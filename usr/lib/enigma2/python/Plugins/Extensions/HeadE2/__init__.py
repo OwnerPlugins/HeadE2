@@ -33,13 +33,17 @@ PluginLanguagePath = "Extensions/HeadE2/locale"
 
 
 def localeInit():
-	gettext.bindtextdomain(PluginLanguageDomain, resolveFilename(SCOPE_PLUGINS, PluginLanguagePath))
+    gettext.bindtextdomain(
+        PluginLanguageDomain,
+        resolveFilename(
+            SCOPE_PLUGINS,
+            PluginLanguagePath))
 
 
 def _(text):
-	"""Plugin catalogue first, then enigma2's own (common words are already translated there)."""
-	translated = gettext.dgettext(PluginLanguageDomain, text)
-	return translated if translated != text else gettext.gettext(text)
+    """Plugin catalogue first, then enigma2's own (common words are already translated there)."""
+    translated = gettext.dgettext(PluginLanguageDomain, text)
+    return translated if translated != text else gettext.gettext(text)
 
 
 localeInit()
