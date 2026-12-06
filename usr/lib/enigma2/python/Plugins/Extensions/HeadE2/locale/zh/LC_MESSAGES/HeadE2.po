@@ -2,22 +2,13 @@
 # Copyright (C) 2026 Lululla Team
 # This file is distributed under the same license as the package.
 msgid ""
-msgstr ""
-"Project-Id-Version: HeadE2\n"
-"POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-06 16:30+0000\n"
-"Last-Translator: root <EMAIL@ADDRESS>\n"
-"Language-Team: Chinese\n"
-"Language: zh\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: HeadE2\nPOT-Creation-Date: \nPO-Revision-Date: 2026-12-06 16:30+0000\nLast-Translator: root <EMAIL@ADDRESS>\nLanguage-Team: Chinese\nLanguage: zh\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
 
 msgid "%d channels"
-msgstr ""
+msgstr "%d 频道"
 
 msgid "%d channels  ·  %d programmes"
-msgstr ""
+msgstr "%d 频道 · %d 程序"
 
 msgid "%d min"
 msgstr ""
@@ -32,179 +23,154 @@ msgid "%d seasons"
 msgstr ""
 
 msgid "1 season"
-msgstr ""
+msgstr "1 季"
 
-msgid ""
-"A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n"
-"\n"
-"• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
-msgstr ""
+msgid "A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n\n• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
+msgstr "图片上方右侧的面板：音轨、字幕、宽高比、睡眠定时器、立即录制、视频设置、频道信息。\n\n• 从快速卡中打开它或将其分配给热键中的某个键（HeadE2 快速设置）。"
 
 msgid "A smart TV style interface for Enigma2: home with live TV, channels, TV guide, recordings, timers, apps, weather and settings, all as cards."
-msgstr ""
+msgstr "Enigma2 的智能电视风格界面：带有直播电视、频道、电视指南、录音、计时器、应用程序、天气和设置的家庭，一切都以卡片的形式。"
 
 msgid "About"
-msgstr ""
+msgstr "关于"
 
 msgid "About HeadE2"
 msgstr ""
 
 msgid "About and credits"
-msgstr ""
+msgstr "关于和制作人员"
 
 msgid "Accent colour"
-msgstr ""
+msgstr "强调色"
 
 msgid "All"
-msgstr ""
+msgstr "全部"
 
 msgid "All channels"
-msgstr ""
+msgstr "所有频道"
 
 msgid "All received channels, in alphabetical order"
-msgstr ""
+msgstr "所有收到的频道，按字母顺序排列"
 
 msgid "Already broadcast"
 msgstr ""
 
 msgid "Appearance"
-msgstr ""
+msgstr "外观"
 
 msgid "Apps and plugins"
 msgstr ""
 
 msgid "Apr"
-msgstr ""
+msgstr "四月"
 
 msgid "Aspect ratio"
-msgstr ""
+msgstr "纵横比"
 
-msgid ""
-"At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n"
-"\n"
-"• LEFT / RIGHT: move on the cards. OK: open.\n"
-"• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n"
-"• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n"
-"• UP: back to the cards. INFO: details of the programme on now. EPG: TV guide.\n"
-"• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
-msgstr ""
+msgid "At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n\n• LEFT / RIGHT: move on the cards. OK: open.\n• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n• UP: back to the cards. INFO: details of the programme on now. EPG: TV guide.\n• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
+msgstr "顶部：频道正在播放，包括节目、进度、描述、海报和背景，然后是时钟、日期和天气。\n\n• 左/右：在卡片上移动。 OK: open.\n• 向下：卡片下方的行，依次为：现在播放（花束的频道）、收藏夹（您最常观看的频道）、继续观看（录制已开始但未结束）。右侧的标签指示下一行。\n• 在某个频道上确定：观看。确定录音：从停止处播放。\n• 向上：回到卡片。信息：现在该计划的详细信息。 EPG: TV guide.\n• 收藏夹自行填写：观看一分钟后的频道才算数，最近的观看数更重要。"
 
 msgid "Audio"
-msgstr ""
+msgstr "音频"
 
 msgid "Audio, subtitles, aspect, sleep timer"
 msgstr ""
 
 msgid "Aug"
-msgstr ""
+msgstr "八月"
 
 msgid "Back"
-msgstr ""
+msgstr "返回"
 
 msgid "Back to %s"
-msgstr ""
+msgstr "返回%s"
 
 msgid "Background colours of every HeadE2 screen: Night blue, Graphite, Purple or OLED black."
-msgstr ""
+msgstr "每个 HeadE2 屏幕的背景颜色：夜蓝色、石墨色、紫色或 OLED 黑色。"
 
 msgid "Blue"
-msgstr ""
+msgstr "蓝色"
 
 msgid "Bouquet"
-msgstr ""
+msgstr "花束"
 
-msgid ""
-"Bouquets and channels as cards, with the programme on now and a panel on the right with poster and description.\n"
-"\n"
-"• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n"
-"• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n"
-"• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n"
-"• On the top level: All channels, Satellites and Providers.\n"
-"• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details. EPG: TV guide. EXIT: level up."
-msgstr ""
+msgid "Bouquets and channels as cards, with the programme on now and a panel on the right with poster and description.\n\n• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n• On the top level: All channels, Satellites and Providers.\n• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details. EPG: TV guide. EXIT: level up."
+msgstr "花束和频道作为卡片，现在正在播放节目，右侧的面板上有海报和说明。\n\n• OK: watch the channel, or open a bouquet. “..”卡上升一级。\n• CH+ / CH−: next / previous bouquet. 0–9：输入频道编号。\n• BLUE: from TV channels to radio and back.收音机卡和RADIO键直接打开收音机。\n• 在顶层：所有频道、卫星和提供商。\n• 黄色：经典OpenATV 列表，用于编辑花束。信息：节目详细信息。 EPG：电视指南。退出：升级。"
 
 msgid "Cable"
-msgstr ""
+msgstr "电缆"
 
 msgid "Cast"
-msgstr ""
+msgstr "演员阵容"
 
 msgid "Channel"
-msgstr ""
+msgstr "频道"
 
 msgid "Channel %s…"
-msgstr ""
+msgstr "频道 %s…"
 
 msgid "Channel information"
-msgstr ""
+msgstr "频道信息"
 
 msgid "Channel list as cards"
-msgstr ""
+msgstr "频道列表为卡片"
 
 msgid "Channel name or programme title"
 msgstr ""
 
 msgid "Channels"
-msgstr ""
+msgstr "渠道"
 
 msgid "Channels and radio"
-msgstr ""
+msgstr "频道和广播"
 
 msgid "Channels by provider"
-msgstr ""
+msgstr "按提供商划分的渠道"
 
 msgid "Channels by satellite, cable and terrestrial"
 msgstr ""
 
-msgid ""
-"Channels in rows, programmes along two hours; the coloured line is now.\n"
-"\n"
-"• Arrows: move between programmes and channels. CH+ / CH−: page.\n"
-"• OK: programme details. GREEN: watch. RED: record.\n"
-"• YELLOW / BLUE: previous / next day.\n"
-"• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n"
-"• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n"
-"• Genre colours can be turned off in the HeadE2 settings."
-msgstr ""
+msgid "Channels in rows, programmes along two hours; the coloured line is now.\n\n• Arrows: move between programmes and channels. CH+ / CH−: page.\n• OK: programme details. GREEN: watch. RED: record.\n• YELLOW / BLUE: previous / next day.\n• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n• Genre colours can be turned off in the HeadE2 settings."
+msgstr "频道成排，节目沿两个小时排列；彩色线是现在。\n\n• 箭头：在节目和频道之间移动。 CH+ / CH−: page.\n• 确定：节目详细信息。 GREEN: watch. RED: record.\n• 黄色/蓝色：前一天/后一天。\n• 流派：节目左侧的彩色条显示其流派：紫色电影、蓝色新闻、绿色体育、黄色儿童、橙色节目、洋红色音乐、青色文化。该流派来自 EPG；当 EPG 没有时，从标题（Tg，Calcio ...）。\n• 0：突出显示一种流派（其他流派淡出），再次按下可显示下一种流派，直到全部恢复。\n• 可以在HeadE2 设置中关闭流派颜色。"
 
 msgid "Channels in the On now row"
 msgstr ""
 
 msgid "City not set (BLUE key)"
-msgstr ""
+msgstr "城市未设置（蓝色键）"
 
 msgid "Close"
-msgstr ""
+msgstr "关闭"
 
 msgid "Colour of the selection border, the progress bars and the highlighted details."
-msgstr ""
+msgstr "选择边框、进度条和突出显示的细节的颜色。"
 
 msgid "Completed"
-msgstr ""
+msgstr "已完成"
 
 msgid "Continue watching"
-msgstr ""
+msgstr "继续观看"
 
 msgid "Create a timer from the TV guide or from a programme's details (RED key)."
-msgstr ""
+msgstr "根据电视指南或节目详细信息（红色键）创建计时器。"
 
 msgid "Create it for free on themoviedb.org: Settings > API, copy the v3 'API Key'. Instead of typing it here with the remote you can put it, alone on the first line, in the file /etc/enigma2/HeadE2/tmdb.key"
-msgstr ""
+msgstr "在 themoviedb.org 上免费创建：设置 > API，复制 v3“API 密钥”。您可以将其单独放在文件 /etc/enigma2/HeadE2/tmdb.key 中的第一行，而不是使用遥控器在此处输入"
 
 msgid "Created by Lululla"
-msgstr ""
+msgstr "创建者： 鲁鲁拉"
 
 msgid "Credits"
-msgstr ""
+msgstr "制作人员"
 
 msgid "Culture"
-msgstr ""
+msgstr "文化"
 
 msgid "Debug log"
-msgstr ""
+msgstr "调试日志"
 
 msgid "Dec"
-msgstr ""
+msgstr "十二月"
 
 msgid "Delete the timer '%s'?"
 msgstr ""
@@ -213,790 +179,736 @@ msgid "Directed by"
 msgstr ""
 
 msgid "Disabled"
-msgstr ""
+msgstr "残疾人"
 
 msgid "Do you like HeadE2? Offer a coffee to the developer!"
-msgstr ""
+msgstr "你喜欢HeadE2吗？ Offer a coffee to the developer!"
 
 msgid "E"
-msgstr ""
+msgstr "乙"
 
 msgid "EPG opens the HeadE2 guide"
-msgstr ""
+msgstr "EPG 打开 HeadE2 指南"
 
 msgid "Empty bouquet"
-msgstr ""
+msgstr "空花束"
 
 msgid "Enlarge the selected tile"
-msgstr ""
+msgstr "放大所选图块"
 
 msgid "Every settings page (Video, Audio, Recording...) takes the HeadE2 look."
-msgstr ""
+msgstr "每个设置页面（视频、音频、录制...）都采用 HeadE2 外观。"
 
 msgid "Experimental: enlarges the focused tile in the home."
-msgstr ""
+msgstr "实验性：放大家里的焦点瓷砖。"
 
 msgid "Favourites"
-msgstr ""
+msgstr "收藏夹"
 
 msgid "Feb"
-msgstr ""
+msgstr "二月"
 
 msgid "Feels like"
-msgstr ""
+msgstr "感觉就像"
 
-msgid ""
-"Find a channel by name or a programme in the EPG.\n"
-"\n"
-"• Type with the virtual keyboard (at least 2 letters).\n"
-"• Results as cards: Channel, On air, Later.\n"
-"• OK on a channel or a programme on air: watch it. OK on a later programme: details, with Record and Reminder.\n"
-"• GREEN: new search. INFO: details."
-msgstr ""
+msgid "Find a channel by name or a programme in the EPG.\n\n• Type with the virtual keyboard (at least 2 letters).\n• Results as cards: Channel, On air, Later.\n• OK on a channel or a programme on air: watch it. OK on a later programme: details, with Record and Reminder.\n• GREEN: new search. INFO: details."
+msgstr "按名称查找频道或 EPG 中的节目。\n\n• 使用虚拟键盘键入（至少2 个字母）。\n• Results as cards: Channel, On air, Later.\n• OK 在某个频道或正在播出的节目上：观看。确定稍后的节目：详细信息，带有记录和提醒。\n• 绿色：新搜索。信息：详细信息。"
 
 msgid "Folder"
-msgstr ""
+msgstr "文件夹"
 
 msgid "Font: Inter by Rasmus Andersson (SIL Open Font License)"
-msgstr ""
+msgstr "字体：Rasmus Andersson 设计的 Inter（SIL 开放字体许可证）"
 
 msgid "Forecast"
-msgstr ""
+msgstr "预测"
 
 msgid "Fri"
-msgstr ""
+msgstr "周五"
 
 msgid "Full menu"
-msgstr ""
+msgstr "完整菜单"
 
 msgid "GREEN opens the HeadE2 timers or apps"
-msgstr ""
+msgstr "绿色打开 HeadE2 计时器或应用程序"
 
 msgid "Genre colours in the guide"
-msgstr ""
+msgstr "指南中的流派颜色"
 
 msgid "Genre: %s"
-msgstr ""
+msgstr "类型：%s"
 
 msgid "Getting started"
-msgstr ""
+msgstr "开始使用"
 
 msgid "Graphite"
-msgstr ""
+msgstr "石墨"
 
 msgid "Green"
-msgstr ""
+msgstr "绿色"
 
 msgid "Hard disk or USB (kept after a restart)"
-msgstr ""
+msgstr "硬盘或USB（重启后保留）"
 
 msgid "HeadE2 InfoBar (experimental)"
-msgstr ""
+msgstr "HeadE2 InfoBar （实验）"
 
 msgid "HeadE2 TV guide"
-msgstr ""
+msgstr "HeadE2 电视指南"
 
 msgid "HeadE2 apps and plugins"
-msgstr ""
+msgstr "HeadE2 应用程序和插件"
 
 msgid "HeadE2 channels"
-msgstr ""
+msgstr "HeadE2 频道"
 
 msgid "HeadE2 enabled"
-msgstr ""
+msgstr "HeadE2 已启用"
 
 msgid "HeadE2 help"
-msgstr ""
+msgstr "HeadE2 帮助"
 
 msgid "HeadE2 home"
-msgstr ""
+msgstr "HeadE2 家"
 
-msgid ""
-"HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n"
-"\n"
-"• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n"
-"• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n"
-"• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n"
-"• Each key can be given back to OpenATV in the HeadE2 settings."
-msgstr ""
+msgid "HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n\n• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n• Each key can be given back to OpenATV in the HeadE2 settings."
+msgstr "HeadE2 打开其屏幕，而 OpenATV 将使用图像自己的键打开经典屏幕。\n\n• 菜单主页、EPG 指南、INFO 详细信息、PVR / 视频录音、TIMER 计时器、插件按键应用程序、列表按键频道、RADIO 广播。\n• 绿色：没有子服务，它会打开HeadE2 计时器或应用程序，如OpenATV 中选择的（设置> 使用> 绿色键）。\n• 热键（菜单 › 设置 › 系统 › 热键）：列表包含HeadE2 主页、指南、频道、广播、搜索、录音、定时器、应用程序、天气、节目详细信息、快速设置、帮助。设置为插件浏览器或计时器的热键可打开 HeadE2 版本。\n• 每个密钥都可以返回给HeadE2 设置中的OpenATV。"
 
 msgid "HeadE2 programme details"
-msgstr ""
+msgstr "HeadE2 程序详细信息"
 
 msgid "HeadE2 quick settings"
-msgstr ""
+msgstr "HeadE2 快速设置"
 
 msgid "HeadE2 radio"
-msgstr ""
+msgstr "HeadE2 无线电"
 
 msgid "HeadE2 recordings"
-msgstr ""
+msgstr "HeadE2 录音"
 
 msgid "HeadE2 search"
-msgstr ""
+msgstr "HeadE2 搜索"
 
 msgid "HeadE2 settings"
-msgstr ""
+msgstr "HeadE2 设置"
 
-msgid ""
-"HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n"
-"\n"
-"• Theme (Night blue, Graphite, Purple, OLED black) and accent colour.\n"
-"• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n"
-"• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style (channel, programme now and next, progress). Needs a GUI restart. If something looks wrong, turn it off there.\n"
-"• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n"
-"• In the settings: YELLOW this guide, BLUE about and credits."
-msgstr ""
+msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style (channel, programme now and next, progress). Needs a GUI restart. If something looks wrong, turn it off there.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
+msgstr "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar（实验性）：更改频道时显示的栏采用HeadE2 样式（频道、现在和下一个节目、进度）。 Needs a GUI restart.如果看起来有问题，请将其关闭。\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
 
 msgid "HeadE2 timers"
-msgstr ""
+msgstr "HeadE2 计时器"
 
-msgid ""
-"HeadE2 turns the box into a smart TV: the TV starts as always, and MENU opens the HeadE2 home.\n"
-"\n"
-"• MENU: HeadE2 home. EXIT: back to TV.\n"
-"• In the home, BLUE opens the classic OpenATV menu.\n"
-"• Every HeadE2 screen has its keys written at the bottom.\n"
-"• Settings: the HeadE2 card in the home, or Menu › Setup › System › HeadE2. There you can turn HeadE2 off: every key then works as in standard OpenATV.\n"
-"• Programme pictures, cast and votes come from TMDB and need an internet connection."
-msgstr ""
+msgid "HeadE2 turns the box into a smart TV: the TV starts as always, and MENU opens the HeadE2 home.\n\n• MENU: HeadE2 home. EXIT: back to TV.\n• In the home, BLUE opens the classic OpenATV menu.\n• Every HeadE2 screen has its keys written at the bottom.\n• Settings: the HeadE2 card in the home, or Menu › Setup › System › HeadE2. There you can turn HeadE2 off: every key then works as in standard OpenATV.\n• Programme pictures, cast and votes come from TMDB and need an internet connection."
+msgstr "HeadE2 turns the box into a smart TV: the TV starts as always, and MENU opens the HeadE2 home.\n\n• 菜单：HeadE2 主页。退出：返回电视。\n• In the home, BLUE opens the classic OpenATV menu.\n• Every HeadE2 screen has its keys written at the bottom.\n• Settings: the HeadE2 card in the home, or Menu › Setup › System › HeadE2. There you can turn HeadE2 off: every key then works as in standard OpenATV.\n• Programme pictures, cast and votes come from TMDB and need an internet connection."
 
 msgid "HeadE2 weather"
-msgstr ""
+msgstr "HeadE2 天气"
 
 msgid "Help"
-msgstr ""
+msgstr "帮助"
 
 msgid "Hide"
-msgstr ""
+msgstr "隐藏"
 
 msgid "Home"
-msgstr ""
+msgstr "首页"
 
 msgid "Hour by hour"
-msgstr ""
+msgstr "每小时"
 
 msgid "How many channels of the bouquet the row shows (from channel 1 on, with the one you are watching already selected). With a limit, it shows those around the channel being watched."
-msgstr ""
+msgstr "该行显示了花束的多少个频道（从频道 1 开始，您正在观看的频道已被选中）。在有限制的情况下，它会显示正在观看的频道周围的人。"
 
 msgid "How many minutes before the start of a programme with a reminder the HeadE2 notice appears. OK on the notice switches to the channel."
-msgstr ""
+msgstr "节目开始前多少分钟会出现 HeadE2 通知提醒。 OK就通知切换到频道。"
 
 msgid "Humidity"
-msgstr ""
+msgstr "湿度"
 
-msgid ""
-"INFO on the TV, in the home, in the channels or OK in the guide.\n"
-"\n"
-"• Backdrop and poster of the programme, from TMDB.\n"
-"• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n"
-"• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n"
-"• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n"
-"• UP / DOWN: scroll a long description.\n"
-"• TMDB finds films and series by title: a news or a show may have no picture or cast."
-msgstr ""
+msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
+msgstr "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder.绿色手表，红色记录，黄色提醒。\n• 向上/向下：滚动长描述。\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
 
 msgid "INFO opens the programme details"
-msgstr ""
+msgstr "INFO 打开程序详细信息"
 
 msgid "If a key already has a function in the hotkey settings, HeadE2 leaves it alone."
-msgstr ""
+msgstr "如果某个键在热键设置中已具有功能，则 HeadE2 会保留它。"
 
 msgid "Image cache"
-msgstr ""
+msgstr "图片缓存"
 
 msgid "Image cache size"
-msgstr ""
+msgstr "图片缓存大小"
 
 msgid "In %d min"
-msgstr ""
+msgstr "在 %d 分钟内"
 
 msgid "In the TV guide a coloured strip shows the genre of each programme (films, news, sport...) and key 0 highlights one genre."
-msgstr ""
+msgstr "在电视指南中，彩色条显示每个节目的类型（电影、新闻、体育...），而键 0 突出显示一种类型。"
 
 msgid "Information"
-msgstr ""
+msgstr "信息"
 
 msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr ""
+msgstr "从插件 > 下载插件安装 OAWeather 以查看天气。"
 
 msgid "Jan"
-msgstr ""
+msgstr "扬"
 
 msgid "Jul"
-msgstr ""
+msgstr "七月"
 
 msgid "Jun"
-msgstr ""
+msgstr "君"
 
 msgid "Keys"
-msgstr ""
+msgstr "按键"
 
 msgid "Keys and hotkeys"
-msgstr ""
+msgstr "键和热键"
 
 msgid "Kids"
-msgstr ""
+msgstr "儿童"
 
 msgid "Language used for titles and images."
-msgstr ""
+msgstr "用于标题和图像的语言。"
 
 msgid "Later"
-msgstr ""
+msgstr "后来"
 
 msgid "License: GNU GPL v3"
-msgstr ""
+msgstr "许可证：GNU GPL v3"
 
 msgid "Live TV"
-msgstr ""
+msgstr "电视直播"
 
 msgid "Looks up each recording on TMDB and shows its poster on the card."
-msgstr ""
+msgstr "查找 TMDB 上的每条录音并在卡上显示其海报。"
 
 msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. An internet connection and a free TMDB API key are needed."
-msgstr ""
+msgstr "查找 TMDB 上播出的节目并显示其海报和背景。需要互联网连接和免费的 TMDB API 密钥。"
 
 msgid "MENU opens the HeadE2 home"
-msgstr ""
+msgstr "MENU 打开 HeadE2 主页"
 
 msgid "Magenta"
-msgstr ""
+msgstr "洋红色"
 
 msgid "Mar"
-msgstr ""
+msgstr "三月"
 
 msgid "May"
-msgstr ""
+msgstr "五月"
 
 msgid "Media"
-msgstr ""
+msgstr "媒体"
 
 msgid "Memory (/tmp, lost at restart)"
-msgstr ""
+msgstr "内存（/tmp，重启时丢失）"
 
 msgid "Menu '%s' not found."
-msgstr ""
+msgstr "未找到菜单“%s”。"
 
 msgid "Menu Navigation Actions"
-msgstr ""
+msgstr "菜单导航操作"
 
 msgid "Mon"
-msgstr ""
+msgstr "周一"
 
 msgid "Move down a row"
-msgstr ""
+msgstr "向下移动一行"
 
 msgid "Move down a screen"
-msgstr ""
+msgstr "向下移动一个屏幕"
 
 msgid "Move left a item"
-msgstr ""
+msgstr "向左移动一个项目"
 
 msgid "Move right a item"
-msgstr ""
+msgstr "向右移动一个项目"
 
 msgid "Move to first item"
-msgstr ""
+msgstr "移至第一项"
 
 msgid "Move to last item"
-msgstr ""
+msgstr "移至最后一项"
 
 msgid "Move to the first item"
-msgstr ""
+msgstr "移至第一项"
 
 msgid "Move to the last item"
-msgstr ""
+msgstr "移至最后一项"
 
 msgid "Move up a row"
-msgstr ""
+msgstr "上移一行"
 
 msgid "Move up a screen"
-msgstr ""
+msgstr "上移一个屏幕"
 
 msgid "Movies"
-msgstr ""
+msgstr "电影"
 
 msgid "Music"
-msgstr ""
+msgstr "音乐"
 
-msgid ""
-"Needs the OAWeather plugin (Plugins › Download plugins).\n"
-"\n"
-"• Now: temperature, conditions, feels like, humidity, wind.\n"
-"• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n"
-"• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
-msgstr ""
+msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
+msgstr "需要 OAWeather 插件（插件 › 下载插件）。\n\n• 现在：温度、条件、感觉、湿度、风。\n• 六天：向左/向右选择日期，在其下方显示每小时的预报。\n• 好的：完整的OAWeather 插件。蓝色：天气设置（城市、服务）。"
 
 msgid "News"
-msgstr ""
+msgstr "新闻动态"
 
 msgid "Next"
-msgstr ""
+msgstr "下一步"
 
 msgid "Next broadcasts"
-msgstr ""
+msgstr "下一个广播"
 
 msgid "Night blue"
-msgstr ""
+msgstr "夜蓝色"
 
 msgid "No channels"
-msgstr ""
+msgstr "无频道"
 
 msgid "No description available."
-msgstr ""
+msgstr "没有可用的描述。"
 
 msgid "No information"
-msgstr ""
+msgstr "暂无信息"
 
 msgid "No plugins installed"
-msgstr ""
+msgstr "没有安装插件"
 
 msgid "No programme information for this channel."
-msgstr ""
+msgstr "该频道没有节目信息。"
 
 msgid "No programme information."
-msgstr ""
+msgstr "没有节目信息。"
 
 msgid "No recordings"
-msgstr ""
+msgstr "没有录音"
 
 msgid "No timers"
-msgstr ""
+msgstr "没有计时器"
 
 msgid "Nothing found. GREEN for a new search."
-msgstr ""
+msgstr "什么也没找到。绿色表示新搜索。"
 
 msgid "Nov"
-msgstr ""
+msgstr "十一月"
 
 msgid "OAWeather not installed"
-msgstr ""
+msgstr "OAWeather 未安装"
 
 msgid "OK open   ·   EXIT close"
-msgstr ""
+msgstr "OK 打开 · EXIT 关闭"
 
 msgid "OK open  ·  INFO programme  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"
-msgstr ""
+msgstr "OK 打开 · INFO 节目 · EPG 指南 · 蓝色经典菜单 · 退出电视"
 
 msgid "OLED black"
-msgstr ""
+msgstr "OLED黑色"
 
 msgid "OSD settings"
-msgstr ""
+msgstr "屏显设置"
 
 msgid "Oct"
-msgstr ""
+msgstr "十月"
 
 msgid "Off"
-msgstr ""
+msgstr "关闭"
 
 msgid "On"
-msgstr ""
+msgstr "开"
 
 msgid "On air"
-msgstr ""
+msgstr "正在播出"
 
 msgid "On air  ·  %d min left"
-msgstr ""
+msgstr "正在播出 · 还剩 %d 分钟"
 
 msgid "On now"
-msgstr ""
+msgstr "现在开启"
 
 msgid "Open the HeadE2 home"
-msgstr ""
+msgstr "打开 HeadE2 主目录"
 
 msgid "Orange"
-msgstr ""
+msgstr "橙色"
 
 msgid "PVR opens the recordings as cards"
-msgstr ""
+msgstr "PVR 以卡片形式打开录音"
 
 msgid "Plugin key opens the app grid"
-msgstr ""
+msgstr "插件键打开应用程序网格"
 
 msgid "Poster and backdrop from TMDB"
-msgstr ""
+msgstr "海报和背景来自TMDB"
 
 msgid "Posters on recordings"
-msgstr ""
+msgstr "录音海报"
 
 msgid "Power"
-msgstr ""
+msgstr "电源"
 
 msgid "Programme details"
-msgstr ""
+msgstr "节目详情"
 
 msgid "Programme images: TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB."
-msgstr ""
+msgstr "程序图像：TMDB。本产品使用 TMDB API，但未经 TMDB 认可或认证。"
 
 msgid "Programme not found in the guide, the timer cannot be created."
-msgstr ""
+msgstr "指南中未找到程序，无法创建计时器。"
 
 msgid "Providers"
-msgstr ""
+msgstr "供应商"
 
 msgid "Purple"
-msgstr ""
+msgstr "紫色"
 
 msgid "Quick"
-msgstr ""
+msgstr "快"
 
 msgid "Quick settings"
-msgstr ""
+msgstr "快速设置"
 
 msgid "Radio"
-msgstr ""
+msgstr "收音机"
 
 msgid "Record"
-msgstr ""
+msgstr "记录"
 
 msgid "Record now"
-msgstr ""
+msgstr "立即录制"
 
-msgid ""
-"Record timers and HeadE2 reminders as cards, with a coloured state.\n"
-"\n"
-"• OK: edit a timer. RED: delete. BLUE: classic OpenATV timer list (new manual timer, log).\n"
-"• A reminder is set with YELLOW in the programme details or in the guide details. A few minutes before the start a notice appears: OK switches to the channel, EXIT closes it. Nothing changes channel by itself.\n"
-"• How many minutes before: HeadE2 settings › Reminders."
-msgstr ""
+msgid "Record timers and HeadE2 reminders as cards, with a coloured state.\n\n• OK: edit a timer. RED: delete. BLUE: classic OpenATV timer list (new manual timer, log).\n• A reminder is set with YELLOW in the programme details or in the guide details. A few minutes before the start a notice appears: OK switches to the channel, EXIT closes it. Nothing changes channel by itself.\n• How many minutes before: HeadE2 settings › Reminders."
+msgstr "将计时器和 HeadE2 提醒记录为卡片，并带有彩色状态。\n\n• 确定：编辑计时器。红色：删除。蓝色：经典的 OpenATV 计时器列表（新的手动计时器、日志）。\n• 在节目详细信息或指南详细信息中用黄色设置提醒。开始前几分钟会出现一条通知：“确定”切换到该频道，“退出”将其关闭。没有任何东西会自行改变频道。\n• 提前多少分钟：HeadE2 设置 › 提醒。"
 
 msgid "Recording"
-msgstr ""
+msgstr "录音"
 
 msgid "Recordings"
-msgstr ""
+msgstr "录音"
 
 msgid "Reminder"
-msgstr ""
+msgstr "提醒"
 
 msgid "Reminder notice (minutes before)"
-msgstr ""
+msgstr "提醒通知（分钟前）"
 
 msgid "Reminders"
-msgstr ""
+msgstr "提醒事项"
 
 msgid "Remove reminder"
-msgstr ""
+msgstr "删除提醒"
 
 msgid "Remove timer"
-msgstr ""
+msgstr "删除计时器"
 
 msgid "Respect hotkeys"
-msgstr ""
+msgstr "尊重热键"
 
 msgid "SETUP opens the settings as cards"
-msgstr ""
+msgstr "SETUP 以卡片形式打开设置"
 
 msgid "Sat"
-msgstr ""
+msgstr "星期六"
 
 msgid "Satellites"
-msgstr ""
+msgstr "卫星"
 
 msgid "Scan the code with your phone camera"
-msgstr ""
+msgstr "使用手机摄像头扫描代码"
 
 msgid "Scheduled"
-msgstr ""
+msgstr "预定"
 
 msgid "Search"
-msgstr ""
+msgstr "搜索"
 
 msgid "Sep"
-msgstr ""
+msgstr "九月"
 
 msgid "Settings"
-msgstr ""
+msgstr "设置"
 
 msgid "Settings and appearance"
-msgstr ""
+msgstr "设置和外观"
 
 msgid "Settings with HeadE2 look"
-msgstr ""
+msgstr "具有 HeadE2 外观的设置"
 
 msgid "Show"
-msgstr ""
+msgstr "显示"
 
 msgid "Show the Continue watching row"
-msgstr ""
+msgstr "显示继续观看行"
 
 msgid "Show the Favourites row"
-msgstr ""
+msgstr "显示收藏夹行"
 
 msgid "Show the On now row"
-msgstr ""
+msgstr "显示“立即”行"
 
 msgid "Shows"
-msgstr ""
+msgstr "演出"
 
 msgid "Shows in the home the channels you watch the most."
-msgstr ""
+msgstr "在家里显示您最常观看的频道。"
 
 msgid "Shows in the home the recordings you started and did not finish."
-msgstr ""
+msgstr "在家里显示您开始和未完成的录音。"
 
 msgid "Shows the channels of the current bouquet with the programme on air in the home."
-msgstr ""
+msgstr "显示当前花束的频道以及家里正在播放的节目。"
 
 msgid "Sleep timer"
-msgstr ""
+msgstr "睡眠定时器"
 
 msgid "Smart TV interface - settings"
-msgstr ""
+msgstr "智能电视界面-设置"
 
 msgid "Sport"
-msgstr ""
+msgstr "运动"
 
 msgid "Starting in %d min"
-msgstr ""
+msgstr "%d 分钟后开始"
 
 msgid "Starting now"
-msgstr ""
+msgstr "现在开始"
 
 msgid "Subtitles"
-msgstr ""
+msgstr "字幕"
 
 msgid "Sun"
-msgstr ""
+msgstr "太阳"
 
 msgid "TIMER opens the timers as cards"
-msgstr ""
+msgstr "TIMER 以卡片形式打开计时器"
 
 msgid "TMDB API key (v3)"
-msgstr ""
+msgstr "TMDB API 密钥 (v3)"
 
 msgid "TMDB images"
-msgstr ""
+msgstr "TMDB 图片"
 
 msgid "TMDB language"
-msgstr ""
+msgstr "TMDB 语言"
 
 msgid "TV / Radio"
-msgstr ""
+msgstr "电视/广播"
 
 msgid "TV guide"
-msgstr ""
+msgstr "电视指南"
 
 msgid "Terrestrial"
-msgstr ""
+msgstr "陆地的"
 
 msgid "Thank you!"
-msgstr ""
+msgstr "谢谢！"
 
 msgid "The EPG key opens the HeadE2 grid TV guide."
-msgstr ""
+msgstr "EPG 键可打开 HeadE2 网格电视指南。"
 
 msgid "The INFO key opens the details of the programme on air, with poster, plot and Record."
-msgstr ""
+msgstr "INFO 键可打开正在播出的节目的详细信息，包括海报、情节和记录。"
 
 msgid "The MENU key opens the HeadE2 home instead of the classic main menu. In the home, the BLUE key opens the classic menu."
-msgstr ""
+msgstr "MENU 键可打开 HeadE2 主菜单，而不是经典的主菜单。在家里，蓝色键可打开经典菜单。"
 
 msgid "The PVR / VIDEO key opens the HeadE2 recordings as cards."
-msgstr ""
+msgstr "PVR / VIDEO 键以卡片形式打开 HeadE2 录音。"
 
 msgid "The SETUP key (on remotes that have it) opens the settings as a grid of cards."
-msgstr ""
+msgstr "SETUP 键（在有该键的遥控器上）可打开卡片网格形式的设置。"
 
 msgid "The channel info bar takes the HeadE2 look. A GUI restart is needed. If something goes wrong, turn it off here."
-msgstr ""
+msgstr "频道信息栏采用 HeadE2 外观。需要重新启动 GUI。如果出现问题，请在此处将其关闭。"
 
 msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
-msgstr ""
+msgstr "打开频道列表的键（上/下、OK、TV、花束、长 CH）以卡片形式打开 HeadE2 花束和频道。在列表中，黄色打开经典列表（用于编辑花束）。"
 
 msgid "The plugin / directory key opens the HeadE2 app grid instead of the classic plugin browser."
-msgstr ""
+msgstr "插件/目录键打开 HeadE2 应用程序网格，而不是经典的插件浏览器。"
 
-msgid ""
-"The recordings folder as cards, with TMDB posters and how much you watched.\n"
-"\n"
-"• OK: play (from where you stopped) or open a folder. EXIT: folder up.\n"
-"• YELLOW: sort by date or by name.\n"
-"• BLUE: classic OpenATV list, to delete, move or rename.\n"
-"• Recordings started and not finished also appear in the home, in Continue watching."
-msgstr ""
+msgid "The recordings folder as cards, with TMDB posters and how much you watched.\n\n• OK: play (from where you stopped) or open a folder. EXIT: folder up.\n• YELLOW: sort by date or by name.\n• BLUE: classic OpenATV list, to delete, move or rename.\n• Recordings started and not finished also appear in the home, in Continue watching."
+msgstr "录音文件夹以卡片形式，包含 TMDB 海报以及您观看的时间。\n\n• 确定：播放（从停止处开始）或打开文件夹。退出：文件夹向上。\n• 黄色：按日期或名称排序。\n• 蓝色：经典OpenATV 列表，用于删除、移动或重命名。\n• 已开始和未完成的录制也会出现在主页中的“继续观看”中。"
 
 msgid "The timer key opens the HeadE2 timers as cards."
-msgstr ""
+msgstr "定时器键以卡片形式打开 HeadE2 定时器。"
 
 msgid "Theme"
-msgstr ""
+msgstr "主题"
 
 msgid "Thu"
-msgstr ""
+msgstr "星期四"
 
 msgid "Timers"
-msgstr ""
+msgstr "定时器"
 
 msgid "Timers and reminders"
-msgstr ""
+msgstr "计时器和提醒"
 
 msgid "Today"
-msgstr ""
+msgstr "今天"
 
 msgid "Tue"
-msgstr ""
+msgstr "星期二"
 
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
-msgstr ""
+msgstr "打开或关闭 HeadE2 接口。关闭时，每个键都按照标准 OpenATV 工作。"
 
 msgid "Version %s"
-msgstr ""
+msgstr "版本 %s"
 
-msgid ""
-"Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n"
-"\n"
-"• HeadE2 is free software (GNU GPL v3).\n"
-"• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
-msgstr ""
+msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
+msgstr "版本、制作人员和许可证：主页中的“关于”卡或 HeadE2 设置中的蓝色。\n\n• HeadE2 是免费软件(GNU GPL v3)。\n• 如果您喜欢，您可以使用屏幕上的PayPal 或Ko-fi 二维码向开发人员提供一杯咖啡。谢谢你！"
 
 msgid "Video settings"
-msgstr ""
+msgstr "视频设置"
 
 msgid "W"
-msgstr ""
+msgstr "瓦"
 
 msgid "Watch the channel"
-msgstr ""
+msgstr "观看频道"
 
 msgid "Weather"
-msgstr ""
+msgstr "天气"
 
 msgid "Weather: OAWeather"
-msgstr ""
+msgstr "天气：OAWeather"
 
 msgid "Wed"
-msgstr ""
+msgstr "周三"
 
 msgid "When the cache grows past this size, the images not used for the longest time are deleted."
-msgstr ""
+msgstr "当缓存超过此大小时，最长时间未使用的图像将被删除。"
 
 msgid "Where downloaded posters and backdrops are kept. On hard disk or USB they are kept after a restart and the box does not download them again."
-msgstr ""
+msgstr "下载的海报和背景的保存位置。重启后它们会保留在硬盘或 USB 上，并且盒子不会再次下载它们。"
 
 msgid "Wind"
-msgstr ""
+msgstr "风"
 
 msgid "Without subservices the GREEN key opens the screen chosen in OpenATV (Settings › Usage › green key: timers or plugin browser) in its HeadE2 version. With subservices it stays OpenATV's."
-msgstr ""
+msgstr "如果没有子服务，绿键将打开其 HeadE2 版本中 OpenATV（设置 › 用法 › 绿键：计时器或插件浏览器）中选择的屏幕。对于子服务，它仍然是 OpenATV 的。"
 
 msgid "Writes extra HeadE2 lines in the enigma2 log."
-msgstr ""
+msgstr "在 enigma2 日志中写入额外的 HeadE2 行。"
 
 msgid "back"
-msgstr ""
+msgstr "回来"
 
 msgid "bouquet"
-msgstr ""
+msgstr "花束"
 
 msgid "channel number"
-msgstr ""
+msgstr "频道号"
 
 msgid "classic browser"
-msgstr ""
+msgstr "经典浏览器"
 
 msgid "classic list"
-msgstr ""
+msgstr "经典清单"
 
 msgid "classic list (delete, move)"
-msgstr ""
+msgstr "经典列表（删除、移动）"
 
 msgid "classic timers (new, log)"
-msgstr ""
+msgstr "经典计时器（新，日志）"
 
 msgid "close"
-msgstr ""
+msgstr "关闭"
 
 msgid "confirm"
-msgstr ""
+msgstr "确认"
 
 msgid "day"
-msgstr ""
+msgstr "日"
 
 msgid "delete"
-msgstr ""
+msgstr "删除"
 
 msgid "details"
-msgstr ""
+msgstr "详情"
 
 msgid "download"
-msgstr ""
+msgstr "下载"
 
 msgid "edit"
-msgstr ""
+msgstr "编辑"
 
 msgid "folder up"
-msgstr ""
+msgstr "向上文件夹"
 
 msgid "full weather plugin"
-msgstr ""
+msgstr "全天气插件"
 
 msgid "genre"
-msgstr ""
+msgstr "流派"
 
 msgid "go to entry"
-msgstr ""
+msgstr "进入条目"
 
 msgid "guide"
-msgstr ""
+msgstr "指南"
 
 msgid "level up"
-msgstr ""
+msgstr "升级"
 
 msgid "n/a"
-msgstr ""
+msgstr "不适用"
 
 msgid "new search"
-msgstr ""
+msgstr "新搜索"
 
 msgid "next day"
-msgstr ""
+msgstr "第二天"
 
 msgid "open"
-msgstr ""
+msgstr "打开"
 
 msgid "page"
-msgstr ""
+msgstr "页面"
 
 msgid "previous day"
-msgstr ""
+msgstr "前一天"
 
 msgid "rain %d%%"
-msgstr ""
+msgstr "雨 %d%%"
 
 msgid "record"
-msgstr ""
+msgstr "记录"
 
 msgid "reminder"
-msgstr ""
+msgstr "提醒"
 
 msgid "remove"
-msgstr ""
+msgstr "删除"
 
 msgid "scroll text"
-msgstr ""
+msgstr "滚动文字"
 
 msgid "sort"
-msgstr ""
+msgstr "排序"
 
 msgid "topic"
-msgstr ""
+msgstr "主题"
 
 msgid "update"
-msgstr ""
+msgstr "更新"
 
 msgid "watch"
-msgstr ""
+msgstr "手表"
 
 msgid "watch / details"
-msgstr ""
+msgstr "观看/详情"
 
 msgid "watch / open"
-msgstr ""
+msgstr "观看/打开"
 
 msgid "watched %d%%"
-msgstr ""
+msgstr "观看了 %d%%"
 
 msgid "weather settings (city)"
-msgstr ""
+msgstr "天气设置（城市）"

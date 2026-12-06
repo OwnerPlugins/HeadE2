@@ -2,1002 +2,913 @@
 # Copyright (C) 2026 Lululla Team
 # This file is distributed under the same license as the package.
 msgid ""
-msgstr ""
-"Project-Id-Version: HeadE2\n"
-"POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-06 16:30+0000\n"
-"Last-Translator: root <EMAIL@ADDRESS>\n"
-"Language-Team: Japanese <translation-team-ja@lists.sourceforge.net>\n"
-"Language: ja\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+msgstr "Project-Id-Version: HeadE2\nPOT-Creation-Date: \nPO-Revision-Date: 2026-12-06 16:30+0000\nLast-Translator: root <EMAIL@ADDRESS>\nLanguage-Team: Japanese <translation-team-ja@lists.sourceforge.net>\nLanguage: ja\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
 
 msgid "%d channels"
-msgstr ""
+msgstr "%d チャンネル"
 
 msgid "%d channels  ·  %d programmes"
-msgstr ""
+msgstr "%d チャンネル · %d プログラム"
 
 msgid "%d min"
-msgstr ""
+msgstr "%d 分"
 
 msgid "%d min left"
-msgstr ""
+msgstr "残り %d 分"
 
 msgid "%d of %d plugins"
-msgstr ""
+msgstr "%d/%d プラグイン"
 
 msgid "%d seasons"
-msgstr ""
+msgstr "%d シーズン"
 
 msgid "1 season"
-msgstr ""
+msgstr "1シーズン"
 
-msgid ""
-"A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n"
-"\n"
-"• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
-msgstr ""
+msgid "A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n\n• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
+msgstr "画像上の右側のパネル: オーディオ トラック、字幕、アスペクト比、スリープ タイマー、今すぐ録画、ビデオ設定、チャンネル情報。\n\n• クイック カードから開くか、ホットキーのキーに割り当てます (HeadE2 クイック設定)。"
 
 msgid "A smart TV style interface for Enigma2: home with live TV, channels, TV guide, recordings, timers, apps, weather and settings, all as cards."
-msgstr ""
+msgstr "Enigma2 用のスマート TV スタイルのインターフェイス: ライブ TV、チャンネル、TV ガイド、録画、タイマー、アプリ、天気、設定がすべてカードとして表示される家庭。"
 
 msgid "About"
-msgstr ""
+msgstr "について"
 
 msgid "About HeadE2"
-msgstr ""
+msgstr "HeadE2 について"
 
 msgid "About and credits"
-msgstr ""
+msgstr "概要とクレジット"
 
 msgid "Accent colour"
-msgstr ""
+msgstr "アクセントカラー"
 
 msgid "All"
-msgstr ""
+msgstr "すべて"
 
 msgid "All channels"
-msgstr ""
+msgstr "すべてのチャンネル"
 
 msgid "All received channels, in alphabetical order"
-msgstr ""
+msgstr "受信したすべてのチャンネル (アルファベット順)"
 
 msgid "Already broadcast"
-msgstr ""
+msgstr "すでに放送済み"
 
 msgid "Appearance"
-msgstr ""
+msgstr "外観"
 
 msgid "Apps and plugins"
-msgstr ""
+msgstr "アプリとプラグイン"
 
 msgid "Apr"
-msgstr ""
+msgstr "4月"
 
 msgid "Aspect ratio"
-msgstr ""
+msgstr "アスペクト比"
 
-msgid ""
-"At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n"
-"\n"
-"• LEFT / RIGHT: move on the cards. OK: open.\n"
-"• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n"
-"• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n"
-"• UP: back to the cards. INFO: details of the programme on now. EPG: TV guide.\n"
-"• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
-msgstr ""
+msgid "At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n\n• LEFT / RIGHT: move on the cards. OK: open.\n• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n• UP: back to the cards. INFO: details of the programme on now. EPG: TV guide.\n• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
+msgstr "上部: 現在オンになっているチャンネルと番組、進行状況、説明、ポスターと背景、次に時計、日付、天気。\n\n• 左 / 右: カード上を移動します。 OK: 開きます。\n• 下: カードの下の行を順番に表示します: 現在放送中 (花束のチャンネル)、お気に入り (よく見るチャンネル)、継続視聴 (録画が開始され、まだ終了していない)。右側のラベルは次の行を示します。\n• チャンネルで OK: 視聴します。録音ではOK: 停止したところから再生します。\n• UP: カードに戻ります。 INFO: プログラムの詳細は現在公開中です。 EPG: テレビガイド。\n• お気に入りは自動的に入力されます。チャンネルは 1 分間の視聴後にカウントされ、最近の視聴はさらにカウントされます。"
 
 msgid "Audio"
-msgstr ""
+msgstr "オーディオ"
 
 msgid "Audio, subtitles, aspect, sleep timer"
-msgstr ""
+msgstr "音声、字幕、アスペクト、スリープタイマー"
 
 msgid "Aug"
-msgstr ""
+msgstr "8月"
 
 msgid "Back"
-msgstr ""
+msgstr "戻る"
 
 msgid "Back to %s"
-msgstr ""
+msgstr "%s に戻る"
 
 msgid "Background colours of every HeadE2 screen: Night blue, Graphite, Purple or OLED black."
-msgstr ""
+msgstr "すべての HeadE2 画面の背景色: ナイト ブルー、グラファイト、パープル、または OLED ブラック。"
 
 msgid "Blue"
-msgstr ""
+msgstr "ブルー"
 
 msgid "Bouquet"
-msgstr ""
+msgstr "花束"
 
-msgid ""
-"Bouquets and channels as cards, with the programme on now and a panel on the right with poster and description.\n"
-"\n"
-"• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n"
-"• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n"
-"• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n"
-"• On the top level: All channels, Satellites and Providers.\n"
-"• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details. EPG: TV guide. EXIT: level up."
-msgstr ""
+msgid "Bouquets and channels as cards, with the programme on now and a panel on the right with poster and description.\n\n• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n• On the top level: All channels, Satellites and Providers.\n• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details. EPG: TV guide. EXIT: level up."
+msgstr "花束とチャンネルがカードになっており、現在放送中のプログラムと右側のパネルにポスターと説明が表示されます。\n\n• OK: チャンネルを見るか、花束を開けます。 「..」カードは 1 レベル上になります。\n• CH+ / CH−: 次の / 前のブーケ。 0 ～ 9: チャンネル番号を入力します。\n• 青: TV チャンネルからラジオへ、またその逆。ラジオ カードと RADIO キーは、ラジオを直接開きます。\n• 最上位: すべてのチャネル、サテライト、およびプロバイダー。\n• 黄色: ブーケを編集するためのクラシックな OpenATV リスト。 INFO: プログラムの詳細。 EPG: テレビガイド。終了: レベルアップ。"
 
 msgid "Cable"
-msgstr ""
+msgstr "ケーブル"
 
 msgid "Cast"
-msgstr ""
+msgstr "キャスト"
 
 msgid "Channel"
-msgstr ""
+msgstr "チャンネル"
 
 msgid "Channel %s…"
-msgstr ""
+msgstr "チャンネル %s…"
 
 msgid "Channel information"
-msgstr ""
+msgstr "チャンネル情報"
 
 msgid "Channel list as cards"
-msgstr ""
+msgstr "カードとしてのチャンネルリスト"
 
 msgid "Channel name or programme title"
-msgstr ""
+msgstr "チャンネル名または番組タイトル"
 
 msgid "Channels"
-msgstr ""
+msgstr "チャンネル"
 
 msgid "Channels and radio"
-msgstr ""
+msgstr "チャンネルとラジオ"
 
 msgid "Channels by provider"
-msgstr ""
+msgstr "プロバイダー別のチャネル"
 
 msgid "Channels by satellite, cable and terrestrial"
-msgstr ""
+msgstr "衛星、ケーブル、地上波によるチャンネル"
 
-msgid ""
-"Channels in rows, programmes along two hours; the coloured line is now.\n"
-"\n"
-"• Arrows: move between programmes and channels. CH+ / CH−: page.\n"
-"• OK: programme details. GREEN: watch. RED: record.\n"
-"• YELLOW / BLUE: previous / next day.\n"
-"• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n"
-"• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n"
-"• Genre colours can be turned off in the HeadE2 settings."
-msgstr ""
+msgid "Channels in rows, programmes along two hours; the coloured line is now.\n\n• Arrows: move between programmes and channels. CH+ / CH−: page.\n• OK: programme details. GREEN: watch. RED: record.\n• YELLOW / BLUE: previous / next day.\n• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n• Genre colours can be turned off in the HeadE2 settings."
+msgstr "チャンネルが並んでいて、2 時間の番組があります。色付きの線が今です。\n\n• 矢印: プログラムとチャンネル間を移動します。 CH+ / CH−：ページ。\n• OK: プログラムの詳細。緑: 見てください。赤: 記録します。\n• 黄色 / 青: 前日 / 翌日。\n• ジャンル: 番組の左側にある色付きの帯は、紫色の映画、青のニュース、緑のスポーツ、黄色の子供たち、オレンジ色の番組、マゼンタの音楽、ティール カルチャーなど、そのジャンルを示しています。ジャンルは EPG に由来します。 EPG に何もない場合、タイトルから (Tg、Calcio...)。\n• 0: 1 つのジャンルを強調表示し (他のジャンルは消えます)、すべてが戻るまでもう一度押して次のジャンルを表示します。\n• ジャンルカラーは HeadE2 設定でオフにできます。"
 
 msgid "Channels in the On now row"
-msgstr ""
+msgstr "「現在オン」行のチャンネル"
 
 msgid "City not set (BLUE key)"
-msgstr ""
+msgstr "都市未設定（青キー）"
 
 msgid "Close"
-msgstr ""
+msgstr "閉じる"
 
 msgid "Colour of the selection border, the progress bars and the highlighted details."
-msgstr ""
+msgstr "選択範囲の境界線、進行状況バー、および強調表示された詳細の色。"
 
 msgid "Completed"
-msgstr ""
+msgstr "完了"
 
 msgid "Continue watching"
-msgstr ""
+msgstr "視聴を続ける"
 
 msgid "Create a timer from the TV guide or from a programme's details (RED key)."
-msgstr ""
+msgstr "TV ガイドまたは番組の詳細 (赤いキー) からタイマーを作成します。"
 
 msgid "Create it for free on themoviedb.org: Settings > API, copy the v3 'API Key'. Instead of typing it here with the remote you can put it, alone on the first line, in the file /etc/enigma2/HeadE2/tmdb.key"
-msgstr ""
+msgstr "themoviedb.org で無料で作成します: [設定] > [API] で、v3 の「API キー」をコピーします。リモートを使用してここに入力する代わりに、ファイル /etc/enigma2/HeadE2/tmdb.key の最初の行に単独で入力できます。"
 
 msgid "Created by Lululla"
-msgstr ""
+msgstr "作成者: ルルラ"
 
 msgid "Credits"
-msgstr ""
+msgstr "クレジット"
 
 msgid "Culture"
-msgstr ""
+msgstr "文化"
 
 msgid "Debug log"
-msgstr ""
+msgstr "デバッグログ"
 
 msgid "Dec"
-msgstr ""
+msgstr "12月"
 
 msgid "Delete the timer '%s'?"
-msgstr ""
+msgstr "タイマー「%s」を削除しますか?"
 
 msgid "Directed by"
-msgstr ""
+msgstr "監督"
 
 msgid "Disabled"
-msgstr ""
+msgstr "障害者"
 
 msgid "Do you like HeadE2? Offer a coffee to the developer!"
-msgstr ""
+msgstr "HeadE2 は好きですか?開発者にコーヒーを差し上げましょう!"
 
 msgid "E"
 msgstr ""
 
 msgid "EPG opens the HeadE2 guide"
-msgstr ""
+msgstr "EPG は HeadE2 ガイドを開きます"
 
 msgid "Empty bouquet"
-msgstr ""
+msgstr "空の花束"
 
 msgid "Enlarge the selected tile"
-msgstr ""
+msgstr "選択したタイルを拡大します"
 
 msgid "Every settings page (Video, Audio, Recording...) takes the HeadE2 look."
-msgstr ""
+msgstr "すべての設定ページ (ビデオ、オーディオ、録音など) は HeadE2 の外観になります。"
 
 msgid "Experimental: enlarges the focused tile in the home."
-msgstr ""
+msgstr "実験的: ホーム内のフォーカスされたタイルを拡大します。"
 
 msgid "Favourites"
-msgstr ""
+msgstr "お気に入り"
 
 msgid "Feb"
-msgstr ""
+msgstr "2月"
 
 msgid "Feels like"
-msgstr ""
+msgstr "みたいな感じ"
 
-msgid ""
-"Find a channel by name or a programme in the EPG.\n"
-"\n"
-"• Type with the virtual keyboard (at least 2 letters).\n"
-"• Results as cards: Channel, On air, Later.\n"
-"• OK on a channel or a programme on air: watch it. OK on a later programme: details, with Record and Reminder.\n"
-"• GREEN: new search. INFO: details."
-msgstr ""
+msgid "Find a channel by name or a programme in the EPG.\n\n• Type with the virtual keyboard (at least 2 letters).\n• Results as cards: Channel, On air, Later.\n• OK on a channel or a programme on air: watch it. OK on a later programme: details, with Record and Reminder.\n• GREEN: new search. INFO: details."
+msgstr "EPG 内の名前またはプログラムでチャンネルを検索します。\n\n• 仮想キーボードを使用して入力します (少なくとも 2 文字)。\n• カードとしての結果: チャンネル、オンエア、後で。\n• 放送中のチャンネルまたは番組で OK: 視聴します。後のプログラムで OK: 詳細、記録とリマインダーを使用します。\n• 緑: 新しい検索。情報: 詳細。"
 
 msgid "Folder"
-msgstr ""
+msgstr "フォルダー"
 
 msgid "Font: Inter by Rasmus Andersson (SIL Open Font License)"
-msgstr ""
+msgstr "フォント: Inter by Rasmus Andersson (SIL オープン フォント ライセンス)"
 
 msgid "Forecast"
-msgstr ""
+msgstr "予報"
 
 msgid "Fri"
-msgstr ""
+msgstr "金"
 
 msgid "Full menu"
-msgstr ""
+msgstr "フルメニュー"
 
 msgid "GREEN opens the HeadE2 timers or apps"
-msgstr ""
+msgstr "緑は HeadE2 タイマーまたはアプリを開きます"
 
 msgid "Genre colours in the guide"
-msgstr ""
+msgstr "ガイドのジャンルカラー"
 
 msgid "Genre: %s"
-msgstr ""
+msgstr "ジャンル: %s"
 
 msgid "Getting started"
-msgstr ""
+msgstr "はじめに"
 
 msgid "Graphite"
-msgstr ""
+msgstr "グラファイト"
 
 msgid "Green"
-msgstr ""
+msgstr "緑"
 
 msgid "Hard disk or USB (kept after a restart)"
-msgstr ""
+msgstr "ハードディスクまたはUSB（再起動後も保持）"
 
 msgid "HeadE2 InfoBar (experimental)"
-msgstr ""
+msgstr "HeadE2 InfoBar (実験的)"
 
 msgid "HeadE2 TV guide"
-msgstr ""
+msgstr "HeadE2 テレビ ガイド"
 
 msgid "HeadE2 apps and plugins"
-msgstr ""
+msgstr "HeadE2 アプリとプラグイン"
 
 msgid "HeadE2 channels"
-msgstr ""
+msgstr "HeadE2 チャンネル"
 
 msgid "HeadE2 enabled"
-msgstr ""
+msgstr "HeadE2 が有効になりました"
 
 msgid "HeadE2 help"
-msgstr ""
+msgstr "HeadE2 ヘルプ"
 
 msgid "HeadE2 home"
-msgstr ""
+msgstr "HeadE2 ホーム"
 
-msgid ""
-"HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n"
-"\n"
-"• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n"
-"• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n"
-"• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n"
-"• Each key can be given back to OpenATV in the HeadE2 settings."
-msgstr ""
+msgid "HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n\n• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n• Each key can be given back to OpenATV in the HeadE2 settings."
+msgstr "HeadE2 は、OpenATV が画像独自のキーを使用して従来の画面を開く画面を開きます。\n\n• MENU ホーム、EPG ガイド、INFO 詳細、PVR / VIDEO 録画、TIMER タイマー、プラグイン キー アプリ、リスト キー チャンネル、RADIO ラジオ。\n• 緑: サブサービスなしで、OpenATV で選択したとおりに HeadE2 タイマーまたはアプリを開きます (セットアップ › 使用法 › 緑色のキー)。\n• ホットキー (メニュー › セットアップ › システム › ホットキー): リストには HeadE2 ホーム、ガイド、チャンネル、ラジオ、検索、録音、タイマー、アプリ、天気予報、プログラムの詳細、クイック設定、ヘルプが含まれます。ホットキーをプラグイン ブラウザーまたはタイマーに設定すると、HeadE2 バージョンが開きます。\n• 各キーは、HeadE2 設定の OpenATV に戻すことができます。"
 
 msgid "HeadE2 programme details"
-msgstr ""
+msgstr "HeadE2 プログラムの詳細"
 
 msgid "HeadE2 quick settings"
-msgstr ""
+msgstr "HeadE2 クイック設定"
 
 msgid "HeadE2 radio"
-msgstr ""
+msgstr "HeadE2 ラジオ"
 
 msgid "HeadE2 recordings"
-msgstr ""
+msgstr "HeadE2 件の録音"
 
 msgid "HeadE2 search"
-msgstr ""
+msgstr "HeadE2 検索"
 
 msgid "HeadE2 settings"
-msgstr ""
+msgstr "HeadE2 設定"
 
-msgid ""
-"HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n"
-"\n"
-"• Theme (Night blue, Graphite, Purple, OLED black) and accent colour.\n"
-"• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n"
-"• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style (channel, programme now and next, progress). Needs a GUI restart. If something looks wrong, turn it off there.\n"
-"• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n"
-"• In the settings: YELLOW this guide, BLUE about and credits."
-msgstr ""
+msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style (channel, programme now and next, progress). Needs a GUI restart. If something looks wrong, turn it off there.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
+msgstr "HeadE2 設定: ホームの HeadE2 カード、またはメニュー › セットアップ › システム › HeadE2。\n\n• テーマ (ナイトブルー、グラファイト、パープル、OLED ブラック) とアクセントカラー。\n• HeadE2 の外観を持つ設定: すべての OpenATV 設定ページは HeadE2 スタイルを採用します。\n• HeadE2 InfoBar (実験的): チャンネルを変更するときに表示されるバーは HeadE2 スタイル (チャンネル、現在と次の番組、進行状況) を採用します。 GUIの再起動が必要です。何かがおかしいと思われる場合は、そこでオフにしてください。\n• ホームの行、リマインダー分、TMDB キー、ハードディスクまたは USB 上の画像キャッシュ。\n• 設定内: 黄色はこのガイド、青は説明とクレジット。"
 
 msgid "HeadE2 timers"
-msgstr ""
+msgstr "HeadE2 タイマー"
 
-msgid ""
-"HeadE2 turns the box into a smart TV: the TV starts as always, and MENU opens the HeadE2 home.\n"
-"\n"
-"• MENU: HeadE2 home. EXIT: back to TV.\n"
-"• In the home, BLUE opens the classic OpenATV menu.\n"
-"• Every HeadE2 screen has its keys written at the bottom.\n"
-"• Settings: the HeadE2 card in the home, or Menu › Setup › System › HeadE2. There you can turn HeadE2 off: every key then works as in standard OpenATV.\n"
-"• Programme pictures, cast and votes come from TMDB and need an internet connection."
-msgstr ""
+msgid "HeadE2 turns the box into a smart TV: the TV starts as always, and MENU opens the HeadE2 home.\n\n• MENU: HeadE2 home. EXIT: back to TV.\n• In the home, BLUE opens the classic OpenATV menu.\n• Every HeadE2 screen has its keys written at the bottom.\n• Settings: the HeadE2 card in the home, or Menu › Setup › System › HeadE2. There you can turn HeadE2 off: every key then works as in standard OpenATV.\n• Programme pictures, cast and votes come from TMDB and need an internet connection."
+msgstr "HeadE2 はボックスをスマート TV に変えます。テレビはいつものように起動し、MENU で HeadE2 ホームが開きます。\n\n• メニュー: HeadE2 ホーム。出口: テレビに戻ります。\n• ホームでは、BLUE はクラシック OpenATV メニューを開きます。\n• すべての HeadE2 画面の下部にキーが書かれています。\n• 設定: ホームの HeadE2 カード、またはメニュー › セットアップ › システム › HeadE2。そこで HeadE2 をオフにすることができます。これにより、すべてのキーが標準の OpenATV と同様に機能します。\n• プログラムの画像、キャスト、投票は TMDB から取得されるため、インターネット接続が必要です。"
 
 msgid "HeadE2 weather"
-msgstr ""
+msgstr "HeadE2 天気"
 
 msgid "Help"
-msgstr ""
+msgstr "ヘルプ"
 
 msgid "Hide"
-msgstr ""
+msgstr "隠す"
 
 msgid "Home"
-msgstr ""
+msgstr "ホーム"
 
 msgid "Hour by hour"
-msgstr ""
+msgstr "時間ごとに"
 
 msgid "How many channels of the bouquet the row shows (from channel 1 on, with the one you are watching already selected). With a limit, it shows those around the channel being watched."
-msgstr ""
+msgstr "行に表示される花束のチャンネル数 (チャンネル 1 から、視聴しているチャンネルがすでに選択されているもの)。制限があると、チャンネルの周囲で監視されている人が表示されます。"
 
 msgid "How many minutes before the start of a programme with a reminder the HeadE2 notice appears. OK on the notice switches to the channel."
-msgstr ""
+msgstr "リマインダー付きプログラムの開始何分前に HeadE2 通知が表示されます。通知の OK でチャンネルが切り替わります。"
 
 msgid "Humidity"
-msgstr ""
+msgstr "湿度"
 
-msgid ""
-"INFO on the TV, in the home, in the channels or OK in the guide.\n"
-"\n"
-"• Backdrop and poster of the programme, from TMDB.\n"
-"• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n"
-"• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n"
-"• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n"
-"• UP / DOWN: scroll a long description.\n"
-"• TMDB finds films and series by title: a news or a show may have no picture or cast."
-msgstr ""
+msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
+msgstr "テレビ、家庭、チャンネルの情報、またはガイドの OK。\n\n• プログラムの背景とポスター、TMDB より。\n• タイトルの下: 年、ジャンル、投票 (★)、シーズンまたは長さ、元のタイトル (TMDB)。\n• 右側: 監督、キャスト (TMDB)、および任意のチャンネルでの同じタイトルの次の放送 (EPG)。\n• ボタン: チャンネルの視聴、録画、リマインダー、タイマー/リマインダーの削除。緑の時計、赤のレコード、黄色のリマインダー。\n• UP / DOWN: 長い説明をスクロールします。\n• TMDB は、映画やシリーズをタイトルで検索します。ニュースや番組には写真やキャストがない場合があります。"
 
 msgid "INFO opens the programme details"
-msgstr ""
+msgstr "INFO はプログラムの詳細を開きます"
 
 msgid "If a key already has a function in the hotkey settings, HeadE2 leaves it alone."
-msgstr ""
+msgstr "キーのホットキー設定にすでに機能がある場合、HeadE2 はその機能をそのまま残します。"
 
 msgid "Image cache"
-msgstr ""
+msgstr "画像キャッシュ"
 
 msgid "Image cache size"
-msgstr ""
+msgstr "画像キャッシュサイズ"
 
 msgid "In %d min"
-msgstr ""
+msgstr "%d分後"
 
 msgid "In the TV guide a coloured strip shows the genre of each programme (films, news, sport...) and key 0 highlights one genre."
-msgstr ""
+msgstr "TV ガイドでは、色付きの帯が各番組のジャンル (映画、ニュース、スポーツなど) を示し、キー 0 は 1 つのジャンルを強調表示します。"
 
 msgid "Information"
-msgstr ""
+msgstr "情報"
 
 msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr ""
+msgstr "天気を確認するには、[プラグイン] > [プラグインのダウンロード] から OAWeather をインストールします。"
 
 msgid "Jan"
-msgstr ""
+msgstr "1月"
 
 msgid "Jul"
-msgstr ""
+msgstr "7月"
 
 msgid "Jun"
-msgstr ""
+msgstr "ジュン"
 
 msgid "Keys"
-msgstr ""
+msgstr "キー"
 
 msgid "Keys and hotkeys"
-msgstr ""
+msgstr "キーとホットキー"
 
 msgid "Kids"
-msgstr ""
+msgstr "キッズ"
 
 msgid "Language used for titles and images."
-msgstr ""
+msgstr "タイトルと画像に使用される言語。"
 
 msgid "Later"
-msgstr ""
+msgstr "後で"
 
 msgid "License: GNU GPL v3"
-msgstr ""
+msgstr "ライセンス: GNU GPL v3"
 
 msgid "Live TV"
-msgstr ""
+msgstr "ライブテレビ"
 
 msgid "Looks up each recording on TMDB and shows its poster on the card."
-msgstr ""
+msgstr "TMDB 上の各記録を検索し、そのポスターをカードに表示します。"
 
 msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. An internet connection and a free TMDB API key are needed."
-msgstr ""
+msgstr "TMDB で放送中の番組を検索し、そのポスターと背景を表示します。インターネット接続と無料の TMDB API キーが必要です。"
 
 msgid "MENU opens the HeadE2 home"
-msgstr ""
+msgstr "MENU で HeadE2 ホームが開きます"
 
 msgid "Magenta"
-msgstr ""
+msgstr "マゼンタ"
 
 msgid "Mar"
-msgstr ""
+msgstr "3月"
 
 msgid "May"
-msgstr ""
+msgstr "5月"
 
 msgid "Media"
-msgstr ""
+msgstr "メディア"
 
 msgid "Memory (/tmp, lost at restart)"
-msgstr ""
+msgstr "メモリ (/tmp、再起動時に失われます)"
 
 msgid "Menu '%s' not found."
-msgstr ""
+msgstr "メニュー「%s」が見つかりません。"
 
 msgid "Menu Navigation Actions"
-msgstr ""
+msgstr "メニュー ナビゲーション アクション"
 
 msgid "Mon"
-msgstr ""
+msgstr "月"
 
 msgid "Move down a row"
-msgstr ""
+msgstr "1 行下に移動"
 
 msgid "Move down a screen"
-msgstr ""
+msgstr "画面を下に移動する"
 
 msgid "Move left a item"
-msgstr ""
+msgstr "項目を左に移動"
 
 msgid "Move right a item"
-msgstr ""
+msgstr "項目を右に移動"
 
 msgid "Move to first item"
-msgstr ""
+msgstr "最初の項目に移動"
 
 msgid "Move to last item"
-msgstr ""
+msgstr "最後の項目に移動"
 
 msgid "Move to the first item"
-msgstr ""
+msgstr "最初の項目に移動"
 
 msgid "Move to the last item"
-msgstr ""
+msgstr "最後の項目に移動"
 
 msgid "Move up a row"
-msgstr ""
+msgstr "1 行上に移動"
 
 msgid "Move up a screen"
-msgstr ""
+msgstr "画面を上に移動"
 
 msgid "Movies"
-msgstr ""
+msgstr "映画"
 
 msgid "Music"
-msgstr ""
+msgstr "音楽"
 
-msgid ""
-"Needs the OAWeather plugin (Plugins › Download plugins).\n"
-"\n"
-"• Now: temperature, conditions, feels like, humidity, wind.\n"
-"• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n"
-"• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
-msgstr ""
+msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
+msgstr "OAWeather プラグインが必要です (プラグイン › プラグインのダウンロード)。\n\n• 現在: 温度、条件、感触、湿度、風。\n• 6 日: 左/右で日を選択し、その下に時間ごとの予報が表示されます。\n• OK: 完全な OAWeather プラグイン。青: 天気設定 (都市、サービス)。"
 
 msgid "News"
-msgstr ""
+msgstr "ニュース"
 
 msgid "Next"
-msgstr ""
+msgstr "次へ"
 
 msgid "Next broadcasts"
-msgstr ""
+msgstr "次回の放送"
 
 msgid "Night blue"
-msgstr ""
+msgstr "ナイトブルー"
 
 msgid "No channels"
-msgstr ""
+msgstr "チャンネルがありません"
 
 msgid "No description available."
-msgstr ""
+msgstr "説明はありません。"
 
 msgid "No information"
-msgstr ""
+msgstr "情報なし"
 
 msgid "No plugins installed"
-msgstr ""
+msgstr "プラグインがインストールされていません"
 
 msgid "No programme information for this channel."
-msgstr ""
+msgstr "このチャンネルの番組情報はありません。"
 
 msgid "No programme information."
-msgstr ""
+msgstr "番組情報はありません。"
 
 msgid "No recordings"
-msgstr ""
+msgstr "録音なし"
 
 msgid "No timers"
-msgstr ""
+msgstr "タイマーなし"
 
 msgid "Nothing found. GREEN for a new search."
-msgstr ""
+msgstr "何も見つかりませんでした。新しい検索の場合は緑色。"
 
 msgid "Nov"
-msgstr ""
+msgstr "11月"
 
 msgid "OAWeather not installed"
-msgstr ""
+msgstr "OAWeather がインストールされていません"
 
 msgid "OK open   ·   EXIT close"
-msgstr ""
+msgstr "OKオープン・EXITクローズ"
 
 msgid "OK open  ·  INFO programme  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"
-msgstr ""
+msgstr "OK 開く · INFO プログラム · EPG ガイド · BLUE クラシック メニュー · EXIT TV"
 
 msgid "OLED black"
-msgstr ""
+msgstr "OLEDブラック"
 
 msgid "OSD settings"
-msgstr ""
+msgstr "OSD設定"
 
 msgid "Oct"
-msgstr ""
+msgstr "10月"
 
 msgid "Off"
-msgstr ""
+msgstr "オフ"
 
 msgid "On"
-msgstr ""
+msgstr "オン"
 
 msgid "On air"
-msgstr ""
+msgstr "オンエア"
 
 msgid "On air  ·  %d min left"
-msgstr ""
+msgstr "放送中 · 残り %d 分"
 
 msgid "On now"
-msgstr ""
+msgstr "ただいま開催中"
 
 msgid "Open the HeadE2 home"
-msgstr ""
+msgstr "HeadE2 ホームを開きます"
 
 msgid "Orange"
-msgstr ""
+msgstr "オレンジ"
 
 msgid "PVR opens the recordings as cards"
-msgstr ""
+msgstr "PVR は記録をカードとして開きます"
 
 msgid "Plugin key opens the app grid"
-msgstr ""
+msgstr "プラグイン キーはアプリ グリッドを開きます"
 
 msgid "Poster and backdrop from TMDB"
-msgstr ""
+msgstr "TMDB のポスターと背景"
 
 msgid "Posters on recordings"
-msgstr ""
+msgstr "レコーディングに関するポスター"
 
 msgid "Power"
-msgstr ""
+msgstr "パワー"
 
 msgid "Programme details"
-msgstr ""
+msgstr "プログラム詳細"
 
 msgid "Programme images: TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB."
-msgstr ""
+msgstr "プログラム画像: TMDB。この製品は TMDB API を使用しますが、TMDB によって承認または認定されていません。"
 
 msgid "Programme not found in the guide, the timer cannot be created."
-msgstr ""
+msgstr "ガイドにプログラムが見つからないため、タイマーを作成できません。"
 
 msgid "Providers"
-msgstr ""
+msgstr "プロバイダー"
 
 msgid "Purple"
-msgstr ""
+msgstr "紫"
 
 msgid "Quick"
-msgstr ""
+msgstr "クイック"
 
 msgid "Quick settings"
-msgstr ""
+msgstr "クイック設定"
 
 msgid "Radio"
-msgstr ""
+msgstr "ラジオ"
 
 msgid "Record"
-msgstr ""
+msgstr "記録"
 
 msgid "Record now"
-msgstr ""
+msgstr "今すぐ録音する"
 
-msgid ""
-"Record timers and HeadE2 reminders as cards, with a coloured state.\n"
-"\n"
-"• OK: edit a timer. RED: delete. BLUE: classic OpenATV timer list (new manual timer, log).\n"
-"• A reminder is set with YELLOW in the programme details or in the guide details. A few minutes before the start a notice appears: OK switches to the channel, EXIT closes it. Nothing changes channel by itself.\n"
-"• How many minutes before: HeadE2 settings › Reminders."
-msgstr ""
+msgid "Record timers and HeadE2 reminders as cards, with a coloured state.\n\n• OK: edit a timer. RED: delete. BLUE: classic OpenATV timer list (new manual timer, log).\n• A reminder is set with YELLOW in the programme details or in the guide details. A few minutes before the start a notice appears: OK switches to the channel, EXIT closes it. Nothing changes channel by itself.\n• How many minutes before: HeadE2 settings › Reminders."
+msgstr "タイマーと HeadE2 リマインダーを色付きのカードとして記録します。\n\n• OK: タイマーを編集します。赤: 削除します。青: クラシック OpenATV タイマー リスト (新しい手動タイマー、ログ)。\n• プログラム詳細またはガイド詳細でリマインダーが黄色で設定されています。開始の数分前に通知が表示されます。「OK」を押すとチャンネルに切り替わり、「EXIT」を押すとチャンネルが閉じます。それ自体でチャンネルを変更するものはありません。\n• 何分前: HeadE2 設定 › リマインダー。"
 
 msgid "Recording"
-msgstr ""
+msgstr "録音"
 
 msgid "Recordings"
-msgstr ""
+msgstr "録音"
 
 msgid "Reminder"
-msgstr ""
+msgstr "リマインダー"
 
 msgid "Reminder notice (minutes before)"
-msgstr ""
+msgstr "リマインダー通知（分前）"
 
 msgid "Reminders"
-msgstr ""
+msgstr "リマインダー"
 
 msgid "Remove reminder"
-msgstr ""
+msgstr "リマインダーを削除する"
 
 msgid "Remove timer"
-msgstr ""
+msgstr "タイマーを削除する"
 
 msgid "Respect hotkeys"
-msgstr ""
+msgstr "ホットキーを尊重する"
 
 msgid "SETUP opens the settings as cards"
-msgstr ""
+msgstr "SETUP は設定をカードとして開きます"
 
 msgid "Sat"
-msgstr ""
+msgstr "土"
 
 msgid "Satellites"
-msgstr ""
+msgstr "衛星"
 
 msgid "Scan the code with your phone camera"
-msgstr ""
+msgstr "携帯電話のカメラでコードをスキャンします"
 
 msgid "Scheduled"
-msgstr ""
+msgstr "予定されている"
 
 msgid "Search"
-msgstr ""
+msgstr "検索"
 
 msgid "Sep"
-msgstr ""
+msgstr "9月"
 
 msgid "Settings"
-msgstr ""
+msgstr "設定"
 
 msgid "Settings and appearance"
-msgstr ""
+msgstr "設定と外観"
 
 msgid "Settings with HeadE2 look"
-msgstr ""
+msgstr "HeadE2 の外観の設定"
 
 msgid "Show"
-msgstr ""
+msgstr "表示する"
 
 msgid "Show the Continue watching row"
-msgstr ""
+msgstr "「継続視聴」行を表示"
 
 msgid "Show the Favourites row"
-msgstr ""
+msgstr "お気に入り行を表示"
 
 msgid "Show the On now row"
-msgstr ""
+msgstr "「現在オン」行を表示"
 
 msgid "Shows"
-msgstr ""
+msgstr "番組"
 
 msgid "Shows in the home the channels you watch the most."
-msgstr ""
+msgstr "よく見るチャンネルを家に表示します。"
 
 msgid "Shows in the home the recordings you started and did not finish."
-msgstr ""
+msgstr "開始して終了しなかった録画を自宅に表示します。"
 
 msgid "Shows the channels of the current bouquet with the programme on air in the home."
-msgstr ""
+msgstr "家庭で放送中の番組と現在のブーケのチャンネルを表示します。"
 
 msgid "Sleep timer"
-msgstr ""
+msgstr "スリープタイマー"
 
 msgid "Smart TV interface - settings"
-msgstr ""
+msgstr "スマート TV インターフェイス - 設定"
 
 msgid "Sport"
-msgstr ""
+msgstr "スポーツ"
 
 msgid "Starting in %d min"
-msgstr ""
+msgstr "%d 分後に開始"
 
 msgid "Starting now"
-msgstr ""
+msgstr "今から始める"
 
 msgid "Subtitles"
-msgstr ""
+msgstr "字幕"
 
 msgid "Sun"
-msgstr ""
+msgstr "太陽"
 
 msgid "TIMER opens the timers as cards"
-msgstr ""
+msgstr "TIMER はタイマーをカードとして開きます"
 
 msgid "TMDB API key (v3)"
-msgstr ""
+msgstr "TMDB API キー (v3)"
 
 msgid "TMDB images"
-msgstr ""
+msgstr "TMDB 画像"
 
 msgid "TMDB language"
-msgstr ""
+msgstr "TMDB 言語"
 
 msgid "TV / Radio"
-msgstr ""
+msgstr "テレビ / ラジオ"
 
 msgid "TV guide"
-msgstr ""
+msgstr "テレビガイド"
 
 msgid "Terrestrial"
-msgstr ""
+msgstr "地上波"
 
 msgid "Thank you!"
-msgstr ""
+msgstr "ありがとうございます！"
 
 msgid "The EPG key opens the HeadE2 grid TV guide."
-msgstr ""
+msgstr "EPG キーは、HeadE2 グリッド TV ガイドを開きます。"
 
 msgid "The INFO key opens the details of the programme on air, with poster, plot and Record."
-msgstr ""
+msgstr "INFO キーを押すと、ポスター、あらすじ、録画など、放送中の番組の詳細が開きます。"
 
 msgid "The MENU key opens the HeadE2 home instead of the classic main menu. In the home, the BLUE key opens the classic menu."
-msgstr ""
+msgstr "MENU キーを押すと、従来のメイン メニューの代わりに HeadE2 ホームが開きます。ホームでは、青キーを押すとクラシック メニューが開きます。"
 
 msgid "The PVR / VIDEO key opens the HeadE2 recordings as cards."
-msgstr ""
+msgstr "PVR / VIDEO キーは、HeadE2 録画をカードとして開きます。"
 
 msgid "The SETUP key (on remotes that have it) opens the settings as a grid of cards."
-msgstr ""
+msgstr "SETUP キー (リモコンにある SETUP キー) を押すと、設定がカードのグリッドとして開きます。"
 
 msgid "The channel info bar takes the HeadE2 look. A GUI restart is needed. If something goes wrong, turn it off here."
-msgstr ""
+msgstr "チャンネル情報バーは HeadE2 の外観になります。 GUI の再起動が必要です。何か問題が発生した場合は、ここでオフにします。"
 
 msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
-msgstr ""
+msgstr "チャンネル リストを開くキー (上/下、OK、TV、ブーケ、ロング CH) は、HeadE2 ブーケとチャンネルをカードとして開きます。リストで、YELLOW をクリックすると、クラシック リストが開きます (花束を編集するため)。"
 
 msgid "The plugin / directory key opens the HeadE2 app grid instead of the classic plugin browser."
-msgstr ""
+msgstr "plugin / directory キーは、従来のプラグイン ブラウザーの代わりに HeadE2 アプリ グリッドを開きます。"
 
-msgid ""
-"The recordings folder as cards, with TMDB posters and how much you watched.\n"
-"\n"
-"• OK: play (from where you stopped) or open a folder. EXIT: folder up.\n"
-"• YELLOW: sort by date or by name.\n"
-"• BLUE: classic OpenATV list, to delete, move or rename.\n"
-"• Recordings started and not finished also appear in the home, in Continue watching."
-msgstr ""
+msgid "The recordings folder as cards, with TMDB posters and how much you watched.\n\n• OK: play (from where you stopped) or open a folder. EXIT: folder up.\n• YELLOW: sort by date or by name.\n• BLUE: classic OpenATV list, to delete, move or rename.\n• Recordings started and not finished also appear in the home, in Continue watching."
+msgstr "録画フォルダーはカード形式で、TMDB ポスターと視聴量が表示されます。\n\n• OK: (停止した場所から) 再生するか、フォルダーを開きます。 EXIT: フォルダを上に移動します。\n• 黄色: 日付または名前で並べ替えます。\n• 青: クラシック OpenATV リスト。削除、移動、または名前変更します。\n• 開始された録画と終了していない録画も、ホームの [継続視聴] に表示されます。"
 
 msgid "The timer key opens the HeadE2 timers as cards."
-msgstr ""
+msgstr "タイマー キーは、HeadE2 タイマーをカードとして開きます。"
 
 msgid "Theme"
-msgstr ""
+msgstr "テーマ"
 
 msgid "Thu"
-msgstr ""
+msgstr "木"
 
 msgid "Timers"
-msgstr ""
+msgstr "タイマー"
 
 msgid "Timers and reminders"
-msgstr ""
+msgstr "タイマーとリマインダー"
 
 msgid "Today"
-msgstr ""
+msgstr "今日"
 
 msgid "Tue"
-msgstr ""
+msgstr "火"
 
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
-msgstr ""
+msgstr "HeadE2 インターフェイスをオンまたはオフにします。オフの場合、すべてのキーは標準 OpenATV と同様に機能します。"
 
 msgid "Version %s"
-msgstr ""
+msgstr "バージョン %s"
 
-msgid ""
-"Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n"
-"\n"
-"• HeadE2 is free software (GNU GPL v3).\n"
-"• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
-msgstr ""
+msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
+msgstr "バージョン、クレジット、ライセンス: ホームの「About」カード、または HeadE2 設定の「BLUE」。\n\n• HeadE2 はフリー ソフトウェア (GNU GPL v3) です。\n• 気に入ったら、その画面上の PayPal または Ko-fi QR コードを使用して開発者にコーヒーを提供できます。ありがとう！"
 
 msgid "Video settings"
-msgstr ""
+msgstr "ビデオ設定"
 
 msgid "W"
 msgstr ""
 
 msgid "Watch the channel"
-msgstr ""
+msgstr "チャンネルを見る"
 
 msgid "Weather"
-msgstr ""
+msgstr "天気"
 
 msgid "Weather: OAWeather"
-msgstr ""
+msgstr "天気: OAWeather"
 
 msgid "Wed"
-msgstr ""
+msgstr "水"
 
 msgid "When the cache grows past this size, the images not used for the longest time are deleted."
-msgstr ""
+msgstr "キャッシュがこのサイズを超えると、長期間使用されなかったイメージが削除されます。"
 
 msgid "Where downloaded posters and backdrops are kept. On hard disk or USB they are kept after a restart and the box does not download them again."
-msgstr ""
+msgstr "ダウンロードしたポスターと背景が保管される場所。ハードディスクまたは USB では再起動後も保存され、ボックスはそれらを再度ダウンロードしません。"
 
 msgid "Wind"
-msgstr ""
+msgstr "風"
 
 msgid "Without subservices the GREEN key opens the screen chosen in OpenATV (Settings › Usage › green key: timers or plugin browser) in its HeadE2 version. With subservices it stays OpenATV's."
-msgstr ""
+msgstr "サブサービスがない場合、緑色のキーは、HeadE2 バージョンの OpenATV (設定 › 使用法 › 緑色のキー: タイマーまたはプラグイン ブラウザー) で選択した画面を開きます。サブサービスを使用すると、OpenATV のままになります。"
 
 msgid "Writes extra HeadE2 lines in the enigma2 log."
-msgstr ""
+msgstr "enigma2 ログに追加の HeadE2 行を書き込みます。"
 
 msgid "back"
-msgstr ""
+msgstr "戻る"
 
 msgid "bouquet"
-msgstr ""
+msgstr "花束"
 
 msgid "channel number"
-msgstr ""
+msgstr "チャンネル番号"
 
 msgid "classic browser"
-msgstr ""
+msgstr "クラシックブラウザ"
 
 msgid "classic list"
-msgstr ""
+msgstr "クラシックリスト"
 
 msgid "classic list (delete, move)"
-msgstr ""
+msgstr "クラシックリスト（削除、移動）"
 
 msgid "classic timers (new, log)"
-msgstr ""
+msgstr "クラシック タイマー (新規、ログ)"
 
 msgid "close"
-msgstr ""
+msgstr "閉じる"
 
 msgid "confirm"
-msgstr ""
+msgstr "確認する"
 
 msgid "day"
-msgstr ""
+msgstr "日"
 
 msgid "delete"
-msgstr ""
+msgstr "削除する"
 
 msgid "details"
-msgstr ""
+msgstr "詳細"
 
 msgid "download"
-msgstr ""
+msgstr "ダウンロード"
 
 msgid "edit"
-msgstr ""
+msgstr "編集する"
 
 msgid "folder up"
-msgstr ""
+msgstr "フォルダアップ"
 
 msgid "full weather plugin"
-msgstr ""
+msgstr "全天候型プラグイン"
 
 msgid "genre"
-msgstr ""
+msgstr "ジャンル"
 
 msgid "go to entry"
-msgstr ""
+msgstr "エントリーに行く"
 
 msgid "guide"
-msgstr ""
+msgstr "ガイド"
 
 msgid "level up"
-msgstr ""
+msgstr "レベルアップ"
 
 msgid "n/a"
-msgstr ""
+msgstr "該当なし"
 
 msgid "new search"
-msgstr ""
+msgstr "新しい検索"
 
 msgid "next day"
-msgstr ""
+msgstr "翌日"
 
 msgid "open"
-msgstr ""
+msgstr "開く"
 
 msgid "page"
-msgstr ""
+msgstr "ページ"
 
 msgid "previous day"
-msgstr ""
+msgstr "前日"
 
 msgid "rain %d%%"
-msgstr ""
+msgstr "雨 %d%%"
 
 msgid "record"
-msgstr ""
+msgstr "記録する"
 
 msgid "reminder"
-msgstr ""
+msgstr "リマインダー"
 
 msgid "remove"
-msgstr ""
+msgstr "削除する"
 
 msgid "scroll text"
-msgstr ""
+msgstr "スクロールテキスト"
 
 msgid "sort"
-msgstr ""
+msgstr "並べ替える"
 
 msgid "topic"
-msgstr ""
+msgstr "トピック"
 
 msgid "update"
-msgstr ""
+msgstr "アップデート"
 
 msgid "watch"
-msgstr ""
+msgstr "時計"
 
 msgid "watch / details"
-msgstr ""
+msgstr "時計/詳細"
 
 msgid "watch / open"
-msgstr ""
+msgstr "見る/開く"
 
 msgid "watched %d%%"
-msgstr ""
+msgstr "%d%% を見ました"
 
 msgid "weather settings (city)"
-msgstr ""
+msgstr "天気設定（都市）"

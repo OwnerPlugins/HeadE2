@@ -2,1002 +2,913 @@
 # Copyright (C) 2026 Lululla Team
 # This file is distributed under the same license as the package.
 msgid ""
-msgstr ""
-"Project-Id-Version: HeadE2\n"
-"POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-06 16:30+0000\n"
-"Last-Translator: root <EMAIL@ADDRESS>\n"
-"Language-Team: Ukrainian <translation-team-uk@lists.sourceforge.net>\n"
-"Language: uk\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+msgstr "Project-Id-Version: HeadE2\nPOT-Creation-Date: \nPO-Revision-Date: 2026-12-06 16:30+0000\nLast-Translator: root <EMAIL@ADDRESS>\nLanguage-Team: Ukrainian <translation-team-uk@lists.sourceforge.net>\nLanguage: uk\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
 msgid "%d channels"
-msgstr ""
+msgstr "%d каналів"
 
 msgid "%d channels  ·  %d programmes"
-msgstr ""
+msgstr "%d каналів · %d програм"
 
 msgid "%d min"
-msgstr ""
+msgstr "%d хв"
 
 msgid "%d min left"
-msgstr ""
+msgstr "Залишилося %d хв"
 
 msgid "%d of %d plugins"
-msgstr ""
+msgstr "%d з %d плагінів"
 
 msgid "%d seasons"
-msgstr ""
+msgstr "%d сезонів"
 
 msgid "1 season"
-msgstr ""
+msgstr "1 сезон"
 
-msgid ""
-"A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n"
-"\n"
-"• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
-msgstr ""
+msgid "A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n\n• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
+msgstr "Панель праворуч, над картинкою: звукова доріжка, субтитри, співвідношення сторін, таймер сну, запис зараз, налаштування відео, інформація про канал.\n\n• Відкрийте його з швидкої картки або призначте клавіші в гарячих клавішах (HeadE2 швидкі налаштування)."
 
 msgid "A smart TV style interface for Enigma2: home with live TV, channels, TV guide, recordings, timers, apps, weather and settings, all as cards."
-msgstr ""
+msgstr "Інтерфейс у стилі Smart TV для Enigma2: дім із ТБ у прямому ефірі, каналами, телегідом, записами, таймерами, програмами, прогнозом погоди та налаштуваннями, усе у вигляді карток."
 
 msgid "About"
-msgstr ""
+msgstr "про"
 
 msgid "About HeadE2"
-msgstr ""
+msgstr "Про HeadE2"
 
 msgid "About and credits"
-msgstr ""
+msgstr "Про і кредити"
 
 msgid "Accent colour"
-msgstr ""
+msgstr "Колір акценту"
 
 msgid "All"
-msgstr ""
+msgstr "все"
 
 msgid "All channels"
-msgstr ""
+msgstr "Всі канали"
 
 msgid "All received channels, in alphabetical order"
-msgstr ""
+msgstr "Усі отримані канали в алфавітному порядку"
 
 msgid "Already broadcast"
-msgstr ""
+msgstr "Вже транслювали"
 
 msgid "Appearance"
-msgstr ""
+msgstr "Зовнішній вигляд"
 
 msgid "Apps and plugins"
-msgstr ""
+msgstr "Програми та плагіни"
 
 msgid "Apr"
-msgstr ""
+msgstr "квіт"
 
 msgid "Aspect ratio"
-msgstr ""
+msgstr "Співвідношення сторін"
 
-msgid ""
-"At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n"
-"\n"
-"• LEFT / RIGHT: move on the cards. OK: open.\n"
-"• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n"
-"• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n"
-"• UP: back to the cards. INFO: details of the programme on now. EPG: TV guide.\n"
-"• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
-msgstr ""
+msgid "At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n\n• LEFT / RIGHT: move on the cards. OK: open.\n• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n• UP: back to the cards. INFO: details of the programme on now. EPG: TV guide.\n• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
+msgstr "Угорі: поточний канал із програмою, прогресом, описом, афішою та фоном, потім годинником, датою та погодою.\n\n• ВЛІВО / ВПРАВО: рухайтеся по картках. Добре: відкрити.\n• ВНИЗ: рядки під картками, один за одним: Зараз (канали букету), Вибране (канали, які ви дивитесь найчастіше), Продовжити перегляд (записи розпочаті та незавершені). Мітка праворуч вказує наступний рядок.\n• OK на каналі: дивіться. OK із записом: відтворіть його з того місця, де ви зупинилися.\n• ВГОРУ: назад до карток. ІНФО: деталі програми вже зараз. EPG: телегід.\n• Вибране заповнюється самостійно: канал зараховується після хвилини перегляду, останній перегляд зараховується більше."
 
 msgid "Audio"
-msgstr ""
+msgstr "Аудіо"
 
 msgid "Audio, subtitles, aspect, sleep timer"
-msgstr ""
+msgstr "Аудіо, субтитри, формат, таймер сну"
 
 msgid "Aug"
-msgstr ""
+msgstr "серп"
 
 msgid "Back"
-msgstr ""
+msgstr "Назад"
 
 msgid "Back to %s"
-msgstr ""
+msgstr "Назад до %s"
 
 msgid "Background colours of every HeadE2 screen: Night blue, Graphite, Purple or OLED black."
-msgstr ""
+msgstr "Фонові кольори кожного екрана HeadE2: нічний синій, графітовий, фіолетовий або OLED-чорний."
 
 msgid "Blue"
-msgstr ""
+msgstr "Синій"
 
 msgid "Bouquet"
-msgstr ""
+msgstr "Букет"
 
-msgid ""
-"Bouquets and channels as cards, with the programme on now and a panel on the right with poster and description.\n"
-"\n"
-"• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n"
-"• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n"
-"• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n"
-"• On the top level: All channels, Satellites and Providers.\n"
-"• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details. EPG: TV guide. EXIT: level up."
-msgstr ""
+msgid "Bouquets and channels as cards, with the programme on now and a panel on the right with poster and description.\n\n• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n• On the top level: All channels, Satellites and Providers.\n• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details. EPG: TV guide. EXIT: level up."
+msgstr "Букети та канали як картки, з програмою зараз і панеллю праворуч з афішею та описом.\n\n• ОК: дивіться канал або відкрийте букет. Картка «..» піднімається на один рівень вище.\n• CH+ / CH−: наступний / попередній букет. 0–9: введіть номер каналу.\n• СИНІЙ: від телеканалів до радіо і назад. Радіокарта та клавіша RADIO безпосередньо відкривають радіо.\n• На верхньому рівні: усі канали, супутники та провайдери.\n• ЖОВТИЙ: класичний список OpenATV, для редагування букетів. ІНФО: деталі програми. EPG: телегід. ВИХІД: підвищення рівня."
 
 msgid "Cable"
-msgstr ""
+msgstr "Кабель"
 
 msgid "Cast"
-msgstr ""
+msgstr "акторський склад"
 
 msgid "Channel"
-msgstr ""
+msgstr "Канал"
 
 msgid "Channel %s…"
-msgstr ""
+msgstr "Канал %s…"
 
 msgid "Channel information"
-msgstr ""
+msgstr "Інформація про канал"
 
 msgid "Channel list as cards"
-msgstr ""
+msgstr "Список каналів у вигляді карток"
 
 msgid "Channel name or programme title"
-msgstr ""
+msgstr "Назва каналу або назва програми"
 
 msgid "Channels"
-msgstr ""
+msgstr "Канали"
 
 msgid "Channels and radio"
-msgstr ""
+msgstr "Канали і радіо"
 
 msgid "Channels by provider"
-msgstr ""
+msgstr "Канали за провайдером"
 
 msgid "Channels by satellite, cable and terrestrial"
-msgstr ""
+msgstr "Канали супутникові, кабельні та ефірні"
 
-msgid ""
-"Channels in rows, programmes along two hours; the coloured line is now.\n"
-"\n"
-"• Arrows: move between programmes and channels. CH+ / CH−: page.\n"
-"• OK: programme details. GREEN: watch. RED: record.\n"
-"• YELLOW / BLUE: previous / next day.\n"
-"• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n"
-"• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n"
-"• Genre colours can be turned off in the HeadE2 settings."
-msgstr ""
+msgid "Channels in rows, programmes along two hours; the coloured line is now.\n\n• Arrows: move between programmes and channels. CH+ / CH−: page.\n• OK: programme details. GREEN: watch. RED: record.\n• YELLOW / BLUE: previous / next day.\n• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n• Genre colours can be turned off in the HeadE2 settings."
+msgstr "Канали рядами, програми по дві години; кольорова лінія зараз.\n\n• Стрілки: перехід між програмами та каналами. CH+ / CH−: сторінка.\n• OK: деталі програми. ЗЕЛЕНИЙ: годинник. ЧЕРВОНИЙ: запис.\n• ЖОВТИЙ / СИНІЙ: попередній / наступний день.\n• Жанри: кольорова смужка ліворуч від програми вказує на її жанр: фіолетові фільми, сині новини, зелений спорт, жовті діти, помаранчеві шоу, пурпурова музика, блакитна культура. Жанр походить від EPG; коли EPG не має, з назви (Tg, Calcio...).\n• 0: виділяє один жанр (інші зникають), натисніть знову для наступного, доки всі не повернуться.\n• Кольори жанру можна вимкнути в налаштуваннях HeadE2."
 
 msgid "Channels in the On now row"
-msgstr ""
+msgstr "Канали в рядку Увімкнено"
 
 msgid "City not set (BLUE key)"
-msgstr ""
+msgstr "Місто не встановлено (СИНЯ клавіша)"
 
 msgid "Close"
-msgstr ""
+msgstr "Закрити"
 
 msgid "Colour of the selection border, the progress bars and the highlighted details."
-msgstr ""
+msgstr "Колір межі виділення, індикаторів виконання та виділених деталей."
 
 msgid "Completed"
-msgstr ""
+msgstr "Виконано"
 
 msgid "Continue watching"
-msgstr ""
+msgstr "Продовжити перегляд"
 
 msgid "Create a timer from the TV guide or from a programme's details (RED key)."
-msgstr ""
+msgstr "Створіть таймер з телегіду або з деталей програми (ЧЕРВОНА клавіша)."
 
 msgid "Create it for free on themoviedb.org: Settings > API, copy the v3 'API Key'. Instead of typing it here with the remote you can put it, alone on the first line, in the file /etc/enigma2/HeadE2/tmdb.key"
-msgstr ""
+msgstr "Створіть його безкоштовно на themoviedb.org: Налаштування > API, скопіюйте v3 «ключ API». Замість того, щоб вводити його тут за допомогою пульта дистанційного керування, ви можете розмістити його окремо в першому рядку у файлі /etc/enigma2/HeadE2/tmdb.key"
 
 msgid "Created by Lululla"
-msgstr ""
+msgstr "Створено Lululla"
 
 msgid "Credits"
-msgstr ""
+msgstr "Кредити"
 
 msgid "Culture"
-msgstr ""
+msgstr "Культура"
 
 msgid "Debug log"
-msgstr ""
+msgstr "Журнал налагодження"
 
 msgid "Dec"
-msgstr ""
+msgstr "груд"
 
 msgid "Delete the timer '%s'?"
-msgstr ""
+msgstr "Видалити таймер \"%s\"?"
 
 msgid "Directed by"
-msgstr ""
+msgstr "Режисер"
 
 msgid "Disabled"
-msgstr ""
+msgstr "Вимкнено"
 
 msgid "Do you like HeadE2? Offer a coffee to the developer!"
-msgstr ""
+msgstr "Вам подобається HeadE2? Запропонуйте каву розробнику!"
 
 msgid "E"
 msgstr ""
 
 msgid "EPG opens the HeadE2 guide"
-msgstr ""
+msgstr "EPG відкриває посібник HeadE2"
 
 msgid "Empty bouquet"
-msgstr ""
+msgstr "Порожній букет"
 
 msgid "Enlarge the selected tile"
-msgstr ""
+msgstr "Збільшити вибрану плитку"
 
 msgid "Every settings page (Video, Audio, Recording...) takes the HeadE2 look."
-msgstr ""
+msgstr "Кожна сторінка налаштувань (відео, аудіо, запис...) має вигляд HeadE2."
 
 msgid "Experimental: enlarges the focused tile in the home."
-msgstr ""
+msgstr "Експериментально: збільшує сфокусовану плитку в домі."
 
 msgid "Favourites"
-msgstr ""
+msgstr "Вибране"
 
 msgid "Feb"
-msgstr ""
+msgstr "лютий"
 
 msgid "Feels like"
-msgstr ""
+msgstr "Відчувається як"
 
-msgid ""
-"Find a channel by name or a programme in the EPG.\n"
-"\n"
-"• Type with the virtual keyboard (at least 2 letters).\n"
-"• Results as cards: Channel, On air, Later.\n"
-"• OK on a channel or a programme on air: watch it. OK on a later programme: details, with Record and Reminder.\n"
-"• GREEN: new search. INFO: details."
-msgstr ""
+msgid "Find a channel by name or a programme in the EPG.\n\n• Type with the virtual keyboard (at least 2 letters).\n• Results as cards: Channel, On air, Later.\n• OK on a channel or a programme on air: watch it. OK on a later programme: details, with Record and Reminder.\n• GREEN: new search. INFO: details."
+msgstr "Знайдіть канал за назвою або програму в EPG.\n\n• Введіть за допомогою віртуальної клавіатури (мінімум 2 літери).\n• Результати у вигляді карток: Канал, В ефірі, Пізніше.\n• OK на каналі чи програмі в ефірі: дивіться. Добре для наступної програми: деталі, із записом і нагадуванням.\n• ЗЕЛЕНИЙ: новий пошук. ІНФО: подробиці."
 
 msgid "Folder"
-msgstr ""
+msgstr "Папка"
 
 msgid "Font: Inter by Rasmus Andersson (SIL Open Font License)"
-msgstr ""
+msgstr "Шрифт: Inter від Rasmus Andersson (SIL Open Font License)"
 
 msgid "Forecast"
-msgstr ""
+msgstr "Прогноз"
 
 msgid "Fri"
-msgstr ""
+msgstr "пт"
 
 msgid "Full menu"
-msgstr ""
+msgstr "Повне меню"
 
 msgid "GREEN opens the HeadE2 timers or apps"
-msgstr ""
+msgstr "ЗЕЛЕНИЙ відкриває таймери або програми HeadE2"
 
 msgid "Genre colours in the guide"
-msgstr ""
+msgstr "Жанрові фарби в посібнику"
 
 msgid "Genre: %s"
-msgstr ""
+msgstr "Жанр: %s"
 
 msgid "Getting started"
-msgstr ""
+msgstr "Початок роботи"
 
 msgid "Graphite"
-msgstr ""
+msgstr "Графіт"
 
 msgid "Green"
-msgstr ""
+msgstr "Зелений"
 
 msgid "Hard disk or USB (kept after a restart)"
-msgstr ""
+msgstr "Жорсткий диск або USB (зберігається після перезавантаження)"
 
 msgid "HeadE2 InfoBar (experimental)"
-msgstr ""
+msgstr "HeadE2 InfoBar (експериментальний)"
 
 msgid "HeadE2 TV guide"
-msgstr ""
+msgstr "HeadE2 телегід"
 
 msgid "HeadE2 apps and plugins"
-msgstr ""
+msgstr "HeadE2 програм і плагінів"
 
 msgid "HeadE2 channels"
-msgstr ""
+msgstr "HeadE2 каналів"
 
 msgid "HeadE2 enabled"
-msgstr ""
+msgstr "HeadE2 увімкнено"
 
 msgid "HeadE2 help"
-msgstr ""
+msgstr "HeadE2 допомога"
 
 msgid "HeadE2 home"
-msgstr ""
+msgstr "HeadE2 додому"
 
-msgid ""
-"HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n"
-"\n"
-"• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n"
-"• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n"
-"• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n"
-"• Each key can be given back to OpenATV in the HeadE2 settings."
-msgstr ""
+msgid "HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n\n• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n• Each key can be given back to OpenATV in the HeadE2 settings."
+msgstr "HeadE2 відкриває свої екрани там, де OpenATV відкрив би класичні, за допомогою власних ключів зображення.\n\n• Головне МЕНЮ, довідник EPG, деталі ІНФОРМАЦІЇ, записи PVR / ВІДЕО, таймери ТАЙМЕРА, додатки для ключа плагінів, ключі списку каналів, радіо радіо.\n• ЗЕЛЕНИЙ: без додаткових служб він відкриває таймери HeadE2 або програми, як вибрано в OpenATV (Налаштування › Використання › зелена клавіша).\n• Гарячі клавіші (Меню › Налаштування › Система › Гарячі клавіші): у списку є HeadE2 дім, путівник, канали, радіо, пошук, записи, таймери, програми, погода, деталі програми, швидкі налаштування, довідка. Гарячі клавіші, налаштовані на браузер плагінів або таймери, відкривають версію HeadE2.\n• Кожен ключ можна повернути до OpenATV в налаштуваннях HeadE2."
 
 msgid "HeadE2 programme details"
-msgstr ""
+msgstr "HeadE2 деталі програми"
 
 msgid "HeadE2 quick settings"
-msgstr ""
+msgstr "HeadE2 швидкі налаштування"
 
 msgid "HeadE2 radio"
-msgstr ""
+msgstr "HeadE2 радіо"
 
 msgid "HeadE2 recordings"
-msgstr ""
+msgstr "HeadE2 записів"
 
 msgid "HeadE2 search"
-msgstr ""
+msgstr "HeadE2 пошук"
 
 msgid "HeadE2 settings"
-msgstr ""
+msgstr "Налаштування HeadE2"
 
-msgid ""
-"HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n"
-"\n"
-"• Theme (Night blue, Graphite, Purple, OLED black) and accent colour.\n"
-"• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n"
-"• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style (channel, programme now and next, progress). Needs a GUI restart. If something looks wrong, turn it off there.\n"
-"• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n"
-"• In the settings: YELLOW this guide, BLUE about and credits."
-msgstr ""
+msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style (channel, programme now and next, progress). Needs a GUI restart. If something looks wrong, turn it off there.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
+msgstr "Налаштування HeadE2: картка HeadE2 на головній сторінці або Меню › Налаштування › Система › HeadE2.\n\n• Тема (синій, графітовий, фіолетовий, чорний OLED) і акцентний колір.\n• Налаштування з виглядом HeadE2: кожна сторінка налаштувань OpenATV має стиль HeadE2.\n• HeadE2 InfoBar (експериментальний): панель, яка відображається, коли ви змінюєте канал, має стиль HeadE2 (канал, програма зараз і далі, прогрес). Потрібен перезапуск GUI. Якщо щось виглядає не так, вимкніть це там.\n• Рядки будинку, хвилини нагадування, ключ TMDB, кеш зображень на жорсткому диску або USB.\n• У налаштуваннях: ЖОВТИЙ цей посібник, СИНІЙ про та кредити."
 
 msgid "HeadE2 timers"
-msgstr ""
+msgstr "HeadE2 таймерів"
 
-msgid ""
-"HeadE2 turns the box into a smart TV: the TV starts as always, and MENU opens the HeadE2 home.\n"
-"\n"
-"• MENU: HeadE2 home. EXIT: back to TV.\n"
-"• In the home, BLUE opens the classic OpenATV menu.\n"
-"• Every HeadE2 screen has its keys written at the bottom.\n"
-"• Settings: the HeadE2 card in the home, or Menu › Setup › System › HeadE2. There you can turn HeadE2 off: every key then works as in standard OpenATV.\n"
-"• Programme pictures, cast and votes come from TMDB and need an internet connection."
-msgstr ""
+msgid "HeadE2 turns the box into a smart TV: the TV starts as always, and MENU opens the HeadE2 home.\n\n• MENU: HeadE2 home. EXIT: back to TV.\n• In the home, BLUE opens the classic OpenATV menu.\n• Every HeadE2 screen has its keys written at the bottom.\n• Settings: the HeadE2 card in the home, or Menu › Setup › System › HeadE2. There you can turn HeadE2 off: every key then works as in standard OpenATV.\n• Programme pictures, cast and votes come from TMDB and need an internet connection."
+msgstr "HeadE2 перетворює коробку на смарт-телевізор: телевізор запускається як завжди, а МЕНЮ відкриває домашню сторінку HeadE2.\n\n• МЕНЮ: HeadE2 додому. ВИХІД: назад до телевізора.\n• Удома СИНИЙ відкриває класичне меню OpenATV.\n• Унизу кожного екрана HeadE2 є ключі.\n• Налаштування: картка HeadE2 вдома або Меню › Налаштування › Система › HeadE2. Там ви можете вимкнути HeadE2: тоді кожен ключ працюватиме як у стандартному OpenATV.\n• Зображення програми, акторський склад і голоси надходять із TMDB і потребують підключення до Інтернету."
 
 msgid "HeadE2 weather"
-msgstr ""
+msgstr "HeadE2 погода"
 
 msgid "Help"
-msgstr ""
+msgstr "Довідка"
 
 msgid "Hide"
-msgstr ""
+msgstr "Сховати"
 
 msgid "Home"
-msgstr ""
+msgstr "додому"
 
 msgid "Hour by hour"
-msgstr ""
+msgstr "Година за годиною"
 
 msgid "How many channels of the bouquet the row shows (from channel 1 on, with the one you are watching already selected). With a limit, it shows those around the channel being watched."
-msgstr ""
+msgstr "Скільки каналів букета показує рядок (починаючи з каналу 1 і далі, з уже вибраним тим, який ви переглядаєте). З обмеженням показує тих, хто дивиться канал."
 
 msgid "How many minutes before the start of a programme with a reminder the HeadE2 notice appears. OK on the notice switches to the channel."
-msgstr ""
+msgstr "За скільки хвилин до початку програми з нагадуванням з’являється повідомлення HeadE2. OK на сповіщенні перемикає на канал."
 
 msgid "Humidity"
-msgstr ""
+msgstr "Вологість"
 
-msgid ""
-"INFO on the TV, in the home, in the channels or OK in the guide.\n"
-"\n"
-"• Backdrop and poster of the programme, from TMDB.\n"
-"• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n"
-"• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n"
-"• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n"
-"• UP / DOWN: scroll a long description.\n"
-"• TMDB finds films and series by title: a news or a show may have no picture or cast."
-msgstr ""
+msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
+msgstr "ІНФОРМАЦІЯ на телевізорі, удома, у каналах або OK у довіднику.\n\n• Фон і афіша програми, від TMDB.\n• Під назвою: рік, жанри, голосування (★), сезони або тривалість, оригінальна назва (TMDB).\n• Праворуч: режисер, акторський склад (TMDB) і наступні трансляції з такою ж назвою на будь-якому каналі (EPG).\n• Кнопки: Перегляд каналу, Запис, Нагадування, Видалити таймер/нагадування. ЗЕЛЕНИЙ годинник, ЧЕРВОНИЙ запис, ЖОВТИЙ нагадування.\n• ВГОРУ / ВНИЗ: прокручування довгого опису.\n• TMDB знаходить фільми та серіали за назвою: новини чи шоу можуть не мати зображення чи акторського складу."
 
 msgid "INFO opens the programme details"
-msgstr ""
+msgstr "INFO відкриває деталі програми"
 
 msgid "If a key already has a function in the hotkey settings, HeadE2 leaves it alone."
-msgstr ""
+msgstr "Якщо клавіша вже має функцію в налаштуваннях гарячих клавіш, HeadE2 залишає її в спокої."
 
 msgid "Image cache"
-msgstr ""
+msgstr "Кеш зображень"
 
 msgid "Image cache size"
-msgstr ""
+msgstr "Розмір кешу зображення"
 
 msgid "In %d min"
-msgstr ""
+msgstr "Через %d хв"
 
 msgid "In the TV guide a coloured strip shows the genre of each programme (films, news, sport...) and key 0 highlights one genre."
-msgstr ""
+msgstr "У телегіді кольорова смужка показує жанр кожної програми (фільми, новини, спорт...), а клавіша 0 виділяє один жанр."
 
 msgid "Information"
-msgstr ""
+msgstr "Інформація"
 
 msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr ""
+msgstr "Встановіть OAWeather з Плагіни > Завантажити плагіни, щоб побачити погоду."
 
 msgid "Jan"
-msgstr ""
+msgstr "січня"
 
 msgid "Jul"
-msgstr ""
+msgstr "лип"
 
 msgid "Jun"
-msgstr ""
+msgstr "черв"
 
 msgid "Keys"
-msgstr ""
+msgstr "Ключі"
 
 msgid "Keys and hotkeys"
-msgstr ""
+msgstr "Клавіші та гарячі клавіші"
 
 msgid "Kids"
-msgstr ""
+msgstr "діти"
 
 msgid "Language used for titles and images."
-msgstr ""
+msgstr "Мова, яка використовується для заголовків і зображень."
 
 msgid "Later"
-msgstr ""
+msgstr "Пізніше"
 
 msgid "License: GNU GPL v3"
-msgstr ""
+msgstr "Ліцензія: GNU GPL v3"
 
 msgid "Live TV"
-msgstr ""
+msgstr "Пряме телебачення"
 
 msgid "Looks up each recording on TMDB and shows its poster on the card."
-msgstr ""
+msgstr "Шукає кожен запис на TMDB та показує його плакат на картці."
 
 msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. An internet connection and a free TMDB API key are needed."
-msgstr ""
+msgstr "Шукає програму в ефірі на TMDB та показує її плакат і фон. Потрібне підключення до Інтернету та безкоштовний ключ API TMDB."
 
 msgid "MENU opens the HeadE2 home"
-msgstr ""
+msgstr "МЕНЮ відкриває дім HeadE2"
 
 msgid "Magenta"
-msgstr ""
+msgstr "Маджента"
 
 msgid "Mar"
-msgstr ""
+msgstr "березень"
 
 msgid "May"
-msgstr ""
+msgstr "травня"
 
 msgid "Media"
-msgstr ""
+msgstr "ЗМІ"
 
 msgid "Memory (/tmp, lost at restart)"
-msgstr ""
+msgstr "Пам'ять (/tmp, втрачається під час перезавантаження)"
 
 msgid "Menu '%s' not found."
-msgstr ""
+msgstr "Меню \"%s\" не знайдено."
 
 msgid "Menu Navigation Actions"
-msgstr ""
+msgstr "Дії навігації по меню"
 
 msgid "Mon"
-msgstr ""
+msgstr "Пн"
 
 msgid "Move down a row"
-msgstr ""
+msgstr "Перейти на рядок вниз"
 
 msgid "Move down a screen"
-msgstr ""
+msgstr "Перемістіть екран вниз"
 
 msgid "Move left a item"
-msgstr ""
+msgstr "Перемістити елемент ліворуч"
 
 msgid "Move right a item"
-msgstr ""
+msgstr "Перемістити елемент праворуч"
 
 msgid "Move to first item"
-msgstr ""
+msgstr "Перейти до першого елемента"
 
 msgid "Move to last item"
-msgstr ""
+msgstr "Перейти до останнього елемента"
 
 msgid "Move to the first item"
-msgstr ""
+msgstr "Перейти до першого пункту"
 
 msgid "Move to the last item"
-msgstr ""
+msgstr "Перехід до останнього елемента"
 
 msgid "Move up a row"
-msgstr ""
+msgstr "Перейти на рядок вгору"
 
 msgid "Move up a screen"
-msgstr ""
+msgstr "Переміщення на екран вгору"
 
 msgid "Movies"
-msgstr ""
+msgstr "фільми"
 
 msgid "Music"
-msgstr ""
+msgstr "музика"
 
-msgid ""
-"Needs the OAWeather plugin (Plugins › Download plugins).\n"
-"\n"
-"• Now: temperature, conditions, feels like, humidity, wind.\n"
-"• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n"
-"• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
-msgstr ""
+msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
+msgstr "Потрібен плагін OAWeather (Плагіни › Завантажити плагіни).\n\n• Зараз: температура, умови, відчуття, вологість, вітер.\n• Шість днів: ВЛІВО / ВПРАВО виберіть день, під ним погодинний прогноз.\n• OK: повний плагін OAWeather. СИНИЙ: налаштування погоди (місто, служба)."
 
 msgid "News"
-msgstr ""
+msgstr "Новини"
 
 msgid "Next"
-msgstr ""
+msgstr "Далі"
 
 msgid "Next broadcasts"
-msgstr ""
+msgstr "Наступні ефіри"
 
 msgid "Night blue"
-msgstr ""
+msgstr "Нічна синя"
 
 msgid "No channels"
-msgstr ""
+msgstr "Немає каналів"
 
 msgid "No description available."
-msgstr ""
+msgstr "Немає опису."
 
 msgid "No information"
-msgstr ""
+msgstr "Немає інформації"
 
 msgid "No plugins installed"
-msgstr ""
+msgstr "Плагіни не встановлено"
 
 msgid "No programme information for this channel."
-msgstr ""
+msgstr "Немає інформації про програму для цього каналу."
 
 msgid "No programme information."
-msgstr ""
+msgstr "Немає інформації про програму."
 
 msgid "No recordings"
-msgstr ""
+msgstr "Немає записів"
 
 msgid "No timers"
-msgstr ""
+msgstr "Без таймерів"
 
 msgid "Nothing found. GREEN for a new search."
-msgstr ""
+msgstr "Нічого не знайдено. ЗЕЛЕНИЙ для нового пошуку."
 
 msgid "Nov"
-msgstr ""
+msgstr "лист"
 
 msgid "OAWeather not installed"
-msgstr ""
+msgstr "OAWeather не встановлено"
 
 msgid "OK open   ·   EXIT close"
-msgstr ""
+msgstr "OK відкрити · EXIT закрити"
 
 msgid "OK open  ·  INFO programme  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"
-msgstr ""
+msgstr "OK відкрити · ІНФО-програма · EPG путівник · СИНЄ класичне меню · ВИХІД з TV"
 
 msgid "OLED black"
-msgstr ""
+msgstr "Чорний OLED"
 
 msgid "OSD settings"
-msgstr ""
+msgstr "Налаштування OSD"
 
 msgid "Oct"
-msgstr ""
+msgstr "жовт"
 
 msgid "Off"
-msgstr ""
+msgstr "Вимкнено"
 
 msgid "On"
-msgstr ""
+msgstr "Увімкнено"
 
 msgid "On air"
-msgstr ""
+msgstr "В ефірі"
 
 msgid "On air  ·  %d min left"
-msgstr ""
+msgstr "В ефірі · Залишилося %d хв"
 
 msgid "On now"
-msgstr ""
+msgstr "Зараз"
 
 msgid "Open the HeadE2 home"
-msgstr ""
+msgstr "Відкрийте дім HeadE2"
 
 msgid "Orange"
-msgstr ""
+msgstr "Помаранчевий"
 
 msgid "PVR opens the recordings as cards"
-msgstr ""
+msgstr "PVR відкриває записи як картки"
 
 msgid "Plugin key opens the app grid"
-msgstr ""
+msgstr "Клавіша плагіна відкриває сітку програми"
 
 msgid "Poster and backdrop from TMDB"
-msgstr ""
+msgstr "Плакат і фон від TMDB"
 
 msgid "Posters on recordings"
-msgstr ""
+msgstr "Плакати на записи"
 
 msgid "Power"
-msgstr ""
+msgstr "потужність"
 
 msgid "Programme details"
-msgstr ""
+msgstr "Деталі програми"
 
 msgid "Programme images: TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB."
-msgstr ""
+msgstr "Зображення програми: TMDB. Цей продукт використовує TMDB API, але не схвалений і не сертифікований TMDB."
 
 msgid "Programme not found in the guide, the timer cannot be created."
-msgstr ""
+msgstr "Програму не знайдено в посібнику, таймер не може бути створений."
 
 msgid "Providers"
-msgstr ""
+msgstr "Провайдери"
 
 msgid "Purple"
-msgstr ""
+msgstr "Фіолетовий"
 
 msgid "Quick"
-msgstr ""
+msgstr "швидко"
 
 msgid "Quick settings"
-msgstr ""
+msgstr "Швидкі налаштування"
 
 msgid "Radio"
-msgstr ""
+msgstr "радіо"
 
 msgid "Record"
-msgstr ""
+msgstr "запис"
 
 msgid "Record now"
-msgstr ""
+msgstr "Записуйте зараз"
 
-msgid ""
-"Record timers and HeadE2 reminders as cards, with a coloured state.\n"
-"\n"
-"• OK: edit a timer. RED: delete. BLUE: classic OpenATV timer list (new manual timer, log).\n"
-"• A reminder is set with YELLOW in the programme details or in the guide details. A few minutes before the start a notice appears: OK switches to the channel, EXIT closes it. Nothing changes channel by itself.\n"
-"• How many minutes before: HeadE2 settings › Reminders."
-msgstr ""
+msgid "Record timers and HeadE2 reminders as cards, with a coloured state.\n\n• OK: edit a timer. RED: delete. BLUE: classic OpenATV timer list (new manual timer, log).\n• A reminder is set with YELLOW in the programme details or in the guide details. A few minutes before the start a notice appears: OK switches to the channel, EXIT closes it. Nothing changes channel by itself.\n• How many minutes before: HeadE2 settings › Reminders."
+msgstr "Записуйте таймери та HeadE2 нагадування як картки з кольоровим станом.\n\n• OK: редагувати таймер. ЧЕРВОНИЙ: видалити. СИНІЙ: класичний список таймерів OpenATV (новий ручний таймер, журнал).\n• Нагадування позначено ЖОВТИМ у деталях програми або в деталях путівника. За кілька хвилин до початку з'являється сповіщення: OK перемикає канал, EXIT закриває. Ніщо не змінює канал само собою.\n• Скільки хвилин до: налаштування HeadE2 › Нагадування."
 
 msgid "Recording"
-msgstr ""
+msgstr "Запис"
 
 msgid "Recordings"
-msgstr ""
+msgstr "Записи"
 
 msgid "Reminder"
-msgstr ""
+msgstr "Нагадування"
 
 msgid "Reminder notice (minutes before)"
-msgstr ""
+msgstr "Нагадування (за хвилини до)"
 
 msgid "Reminders"
-msgstr ""
+msgstr "Нагадування"
 
 msgid "Remove reminder"
-msgstr ""
+msgstr "Видалити нагадування"
 
 msgid "Remove timer"
-msgstr ""
+msgstr "Видаліть таймер"
 
 msgid "Respect hotkeys"
-msgstr ""
+msgstr "Поважайте гарячі клавіші"
 
 msgid "SETUP opens the settings as cards"
-msgstr ""
+msgstr "SETUP відкриває налаштування у вигляді карток"
 
 msgid "Sat"
-msgstr ""
+msgstr "сб"
 
 msgid "Satellites"
-msgstr ""
+msgstr "Супутники"
 
 msgid "Scan the code with your phone camera"
-msgstr ""
+msgstr "Відскануйте код камерою телефону"
 
 msgid "Scheduled"
-msgstr ""
+msgstr "За розкладом"
 
 msgid "Search"
-msgstr ""
+msgstr "Пошук"
 
 msgid "Sep"
-msgstr ""
+msgstr "вер"
 
 msgid "Settings"
-msgstr ""
+msgstr "Налаштування"
 
 msgid "Settings and appearance"
-msgstr ""
+msgstr "Налаштування та зовнішній вигляд"
 
 msgid "Settings with HeadE2 look"
-msgstr ""
+msgstr "Налаштування з виглядом HeadE2"
 
 msgid "Show"
-msgstr ""
+msgstr "Показати"
 
 msgid "Show the Continue watching row"
-msgstr ""
+msgstr "Показати рядок Продовжити перегляд"
 
 msgid "Show the Favourites row"
-msgstr ""
+msgstr "Показати рядок «Вибране»."
 
 msgid "Show the On now row"
-msgstr ""
+msgstr "Показати рядок Увімкнено"
 
 msgid "Shows"
-msgstr ""
+msgstr "Показує"
 
 msgid "Shows in the home the channels you watch the most."
-msgstr ""
+msgstr "Показує вдома канали, які ви дивитесь найчастіше."
 
 msgid "Shows in the home the recordings you started and did not finish."
-msgstr ""
+msgstr "Показує вдома записи, які ви розпочали та не завершили."
 
 msgid "Shows the channels of the current bouquet with the programme on air in the home."
-msgstr ""
+msgstr "Показує канали поточного букету з програмою в ефірі вдома."
 
 msgid "Sleep timer"
-msgstr ""
+msgstr "Таймер сну"
 
 msgid "Smart TV interface - settings"
-msgstr ""
+msgstr "Інтерфейс Smart TV - налаштування"
 
 msgid "Sport"
-msgstr ""
+msgstr "спорт"
 
 msgid "Starting in %d min"
-msgstr ""
+msgstr "Початок через %d хв"
 
 msgid "Starting now"
-msgstr ""
+msgstr "Починаючи зараз"
 
 msgid "Subtitles"
-msgstr ""
+msgstr "Субтитри"
 
 msgid "Sun"
-msgstr ""
+msgstr "сонце"
 
 msgid "TIMER opens the timers as cards"
-msgstr ""
+msgstr "TIMER відкриває таймери як картки"
 
 msgid "TMDB API key (v3)"
-msgstr ""
+msgstr "Ключ API TMDB (v3)"
 
 msgid "TMDB images"
-msgstr ""
+msgstr "TMDB зображень"
 
 msgid "TMDB language"
-msgstr ""
+msgstr "TMDB мова"
 
 msgid "TV / Radio"
-msgstr ""
+msgstr "ТБ / Радіо"
 
 msgid "TV guide"
-msgstr ""
+msgstr "Телегід"
 
 msgid "Terrestrial"
-msgstr ""
+msgstr "Наземний"
 
 msgid "Thank you!"
-msgstr ""
+msgstr "дякую!"
 
 msgid "The EPG key opens the HeadE2 grid TV guide."
-msgstr ""
+msgstr "Клавіша EPG відкриває сітковий телегід HeadE2."
 
 msgid "The INFO key opens the details of the programme on air, with poster, plot and Record."
-msgstr ""
+msgstr "Клавіша INFO відкриває деталі програми в ефірі з афішею, сюжетом і записом."
 
 msgid "The MENU key opens the HeadE2 home instead of the classic main menu. In the home, the BLUE key opens the classic menu."
-msgstr ""
+msgstr "Клавіша МЕНЮ відкриває домашню сторінку HeadE2 замість класичного головного меню. Удома СИНЯ клавіша відкриває класичне меню."
 
 msgid "The PVR / VIDEO key opens the HeadE2 recordings as cards."
-msgstr ""
+msgstr "Клавіша PVR / VIDEO відкриває записи HeadE2 як картки."
 
 msgid "The SETUP key (on remotes that have it) opens the settings as a grid of cards."
-msgstr ""
+msgstr "Клавіша SETUP (на пультах дистанційного керування, які її мають) відкриває налаштування у вигляді сітки карток."
 
 msgid "The channel info bar takes the HeadE2 look. A GUI restart is needed. If something goes wrong, turn it off here."
-msgstr ""
+msgstr "Інформаційна панель каналу має вигляд HeadE2. Необхідно перезапустити GUI. Якщо щось піде не так, вимкніть це тут."
 
 msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
-msgstr ""
+msgstr "Клавіші, які відкривають список каналів (вгору/вниз, OK, TV, букет, довгий канал), відкривають букети HeadE2 і канали як картки. У списку ЖОВТИЙ відкриває класичний (для редагування букетів)."
 
 msgid "The plugin / directory key opens the HeadE2 app grid instead of the classic plugin browser."
-msgstr ""
+msgstr "Ключ плагіна / каталогу відкриває сітку програми HeadE2 замість класичного браузера плагінів."
 
-msgid ""
-"The recordings folder as cards, with TMDB posters and how much you watched.\n"
-"\n"
-"• OK: play (from where you stopped) or open a folder. EXIT: folder up.\n"
-"• YELLOW: sort by date or by name.\n"
-"• BLUE: classic OpenATV list, to delete, move or rename.\n"
-"• Recordings started and not finished also appear in the home, in Continue watching."
-msgstr ""
+msgid "The recordings folder as cards, with TMDB posters and how much you watched.\n\n• OK: play (from where you stopped) or open a folder. EXIT: folder up.\n• YELLOW: sort by date or by name.\n• BLUE: classic OpenATV list, to delete, move or rename.\n• Recordings started and not finished also appear in the home, in Continue watching."
+msgstr "Папка із записами у вигляді карток із постерами TMDB і кількістю переглядів.\n\n• OK: відтворення (з того місця, де ви зупинилися) або відкриття папки. ВИХІД: папка вгору.\n• ЖОВТИЙ: сортування за датою або назвою.\n• СИНІЙ: класичний список OpenATV для видалення, переміщення або перейменування.\n• Початі та незавершені записи також відображаються на головному екрані в розділі Продовжити перегляд."
 
 msgid "The timer key opens the HeadE2 timers as cards."
-msgstr ""
+msgstr "Клавіша таймера відкриває таймери HeadE2 як картки."
 
 msgid "Theme"
-msgstr ""
+msgstr "Тема"
 
 msgid "Thu"
-msgstr ""
+msgstr "чт"
 
 msgid "Timers"
-msgstr ""
+msgstr "Таймери"
 
 msgid "Timers and reminders"
-msgstr ""
+msgstr "Таймери та нагадування"
 
 msgid "Today"
-msgstr ""
+msgstr "Сьогодні"
 
 msgid "Tue"
-msgstr ""
+msgstr "Вт"
 
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
-msgstr ""
+msgstr "Вмикає або вимикає інтерфейс HeadE2. Коли вимкнено, кожна клавіша працює як у стандартному OpenATV."
 
 msgid "Version %s"
-msgstr ""
+msgstr "Версія %s"
 
-msgid ""
-"Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n"
-"\n"
-"• HeadE2 is free software (GNU GPL v3).\n"
-"• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
-msgstr ""
+msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
+msgstr "Версія, кредити та ліцензія: картка «Про програму» на головній сторінці або СИНИЙ колір у налаштуваннях HeadE2.\n\n• HeadE2 є вільним програмним забезпеченням (GNU GPL v3).\n• Якщо вам це подобається, ви можете запропонувати каву розробнику за допомогою QR-коду PayPal або Ko-fi на цьому екрані. дякую!"
 
 msgid "Video settings"
-msgstr ""
+msgstr "Налаштування відео"
 
 msgid "W"
-msgstr ""
+msgstr "В"
 
 msgid "Watch the channel"
-msgstr ""
+msgstr "Дивіться канал"
 
 msgid "Weather"
-msgstr ""
+msgstr "Погода"
 
 msgid "Weather: OAWeather"
-msgstr ""
+msgstr "Погода: OAWeather"
 
 msgid "Wed"
-msgstr ""
+msgstr "ср"
 
 msgid "When the cache grows past this size, the images not used for the longest time are deleted."
-msgstr ""
+msgstr "Коли розмір кешу перевищує цей розмір, зображення, які не використовувалися протягом найдовшого часу, видаляються."
 
 msgid "Where downloaded posters and backdrops are kept. On hard disk or USB they are kept after a restart and the box does not download them again."
-msgstr ""
+msgstr "Де зберігаються завантажені постери та задники. На жорсткому диску або USB вони зберігаються після перезапуску, і програма не завантажує їх знову."
 
 msgid "Wind"
-msgstr ""
+msgstr "Вітер"
 
 msgid "Without subservices the GREEN key opens the screen chosen in OpenATV (Settings › Usage › green key: timers or plugin browser) in its HeadE2 version. With subservices it stays OpenATV's."
-msgstr ""
+msgstr "Без додаткових послуг ЗЕЛЕНА клавіша відкриває екран, вибраний у OpenATV (Налаштування › Використання › зелена клавіша: таймери або браузер плагінів) у версії HeadE2. З підслужбами він залишається OpenATV."
 
 msgid "Writes extra HeadE2 lines in the enigma2 log."
-msgstr ""
+msgstr "Записує додаткові HeadE2 рядки в журнал enigma2."
 
 msgid "back"
-msgstr ""
+msgstr "назад"
 
 msgid "bouquet"
-msgstr ""
+msgstr "букет"
 
 msgid "channel number"
-msgstr ""
+msgstr "номер каналу"
 
 msgid "classic browser"
-msgstr ""
+msgstr "класичний браузер"
 
 msgid "classic list"
-msgstr ""
+msgstr "класичний список"
 
 msgid "classic list (delete, move)"
-msgstr ""
+msgstr "класичний список (видалити, перемістити)"
 
 msgid "classic timers (new, log)"
-msgstr ""
+msgstr "класичні таймери (нові, лог)"
 
 msgid "close"
-msgstr ""
+msgstr "закрити"
 
 msgid "confirm"
-msgstr ""
+msgstr "підтвердити"
 
 msgid "day"
-msgstr ""
+msgstr "день"
 
 msgid "delete"
-msgstr ""
+msgstr "видалити"
 
 msgid "details"
-msgstr ""
+msgstr "деталі"
 
 msgid "download"
-msgstr ""
+msgstr "завантажити"
 
 msgid "edit"
-msgstr ""
+msgstr "редагувати"
 
 msgid "folder up"
-msgstr ""
+msgstr "папку вгору"
 
 msgid "full weather plugin"
-msgstr ""
+msgstr "повний плагін погоди"
 
 msgid "genre"
-msgstr ""
+msgstr "жанр"
 
 msgid "go to entry"
-msgstr ""
+msgstr "перейти до входу"
 
 msgid "guide"
-msgstr ""
+msgstr "керівництво"
 
 msgid "level up"
-msgstr ""
+msgstr "підвищення рівня"
 
 msgid "n/a"
 msgstr ""
 
 msgid "new search"
-msgstr ""
+msgstr "новий пошук"
 
 msgid "next day"
-msgstr ""
+msgstr "наступного дня"
 
 msgid "open"
-msgstr ""
+msgstr "відкритий"
 
 msgid "page"
-msgstr ""
+msgstr "сторінки"
 
 msgid "previous day"
-msgstr ""
+msgstr "попередній день"
 
 msgid "rain %d%%"
-msgstr ""
+msgstr "дощ %d%%"
 
 msgid "record"
-msgstr ""
+msgstr "запис"
 
 msgid "reminder"
-msgstr ""
+msgstr "нагадування"
 
 msgid "remove"
-msgstr ""
+msgstr "видалити"
 
 msgid "scroll text"
-msgstr ""
+msgstr "прокручування тексту"
 
 msgid "sort"
-msgstr ""
+msgstr "сортувати"
 
 msgid "topic"
-msgstr ""
+msgstr "тема"
 
 msgid "update"
-msgstr ""
+msgstr "оновлення"
 
 msgid "watch"
-msgstr ""
+msgstr "дивитися"
 
 msgid "watch / details"
-msgstr ""
+msgstr "годинник / подробиці"
 
 msgid "watch / open"
-msgstr ""
+msgstr "дивитися / відкрити"
 
 msgid "watched %d%%"
-msgstr ""
+msgstr "переглянув %d%%"
 
 msgid "weather settings (city)"
-msgstr ""
+msgstr "налаштування погоди (місто)"
