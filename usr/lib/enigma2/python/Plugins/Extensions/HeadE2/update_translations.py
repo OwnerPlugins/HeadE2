@@ -204,9 +204,13 @@ def load_cache_from_disk():
 # PLACEHOLDER PROTECTION
 # ============================================================
 
-# Product and service names: Google would translate "HeadE2" as "TestaE2", "KopfE2"...
-PROTECTED_NAMES = [name.strip() for name in environ.get(
-    "TRANSLATE_KEEP_NAMES", "HeadE2,OpenATV,Enigma2,enigma2,TMDB,OAWeather,PayPal,Ko-fi,InfoBar,EPG,PVR").split(",") if name.strip()]
+# Product and service names: Google would translate "HeadE2" as "TestaE2",
+# "KopfE2"...
+PROTECTED_NAMES = [
+    name.strip() for name in environ.get(
+        "TRANSLATE_KEEP_NAMES",
+        "HeadE2,OpenATV,Enigma2,enigma2,TMDB,OAWeather,PayPal,Ko-fi,InfoBar,EPG,PVR").split(",") if name.strip()]
+
 
 def _protect_placeholders(text):
     if not text:
@@ -218,8 +222,10 @@ def _protect_placeholders(text):
 
     # %(name)s, %s, %d, %02d, %% and the proper names that must never be translated.
     python_regex = re.compile(
-        r"%(?:\([a-zA-Z_][a-zA-Z0-9_]*\))?[-+ #0]*\d*(?:\.\d+)?[diouxXeEfFgGcrs%]|"
-        + "|".join(r"\b{}\b".format(re.escape(name)) for name in PROTECTED_NAMES))
+        r"%(?:\([a-zA-Z_][a-zA-Z0-9_]*\))?[-+ #0]*\d*(?:\.\d+)?[diouxXeEfFgGcrs%]|" +
+        "|".join(
+            r"\b{}\b".format(
+                re.escape(name)) for name in PROTECTED_NAMES))
     matches = list(python_regex.finditer(protected))
     for index, match in enumerate(reversed(matches)):
         placeholder = match.group(0)
@@ -467,14 +473,18 @@ def auto_translate_po_file(po_file, target_lang):
         msgstr, _ = _read_po_field(lines, "msgstr")
         if msgid is None or msgstr is None or msgid == "" or msgstr.strip():
             continue
-        if any(line.startswith("msgid_plural ") or re.match(r"msgstr\[\d+\]", line) for line in lines):
+        if any(
+            line.startswith("msgid_plural ") or re.match(
+                r"msgstr\[\d+\]",
+                line) for line in lines):
             continue
         todo.append((position, msgid))
 
     results = translate_many([msgid for _, msgid in todo], target_lang)
     for (position, msgid), translated in zip(todo, results):  # noqa: B905 (same length)
         if translated and translated != msgid:
-            entries[position] = _replace_po_field(entries[position], "msgstr", translated)
+            entries[position] = _replace_po_field(
+                entries[position], "msgstr", translated)
             translated_count += 1
             print("  [auto-translated] {}...".format(msgid[:60]))
     output_entries = entries
@@ -512,21 +522,26 @@ def translate_many(texts, target_lang):
         if len(batch) > 1:
             protected, tokens = [], []
             for index in batch:
-                text, python_ph, csharp_ph = _protect_placeholders(texts[index])
+                text, python_ph, csharp_ph = _protect_placeholders(
+                    texts[index])
                 protected.append(text)
                 tokens.append((python_ph, csharp_ph))
             joined = "\n".join(protected)
             cached = _get_cached_translation(joined, target_lang)
-            answer = cached if cached is not None else translate_text(joined, target_lang, use_cache=False, protect=False)
+            answer = cached if cached is not None else translate_text(
+                joined, target_lang, use_cache=False, protect=False)
             lines = answer.split("\n") if answer else []
             if answer and answer != joined and len(lines) == len(batch):
                 if cached is None:
                     _cache_translation(joined, target_lang, answer)
                 for index, line, (python_ph, csharp_ph) in zip(batch, lines, tokens):  # noqa: B905
-                    results[index] = _restore_placeholders(line.strip(), python_ph, csharp_ph)
+                    results[index] = _restore_placeholders(
+                        line.strip(), python_ph, csharp_ph)
                 del batch[:]
                 return
-            _log("Batch of {} lines came back with {} lines: one by one".format(len(batch), len(lines)))
+            _log(
+                "Batch of {} lines came back with {} lines: one by one".format(
+                    len(batch), len(lines)))
         for index in batch:
             results[index] = translate_text(texts[index], target_lang)
         del batch[:]
