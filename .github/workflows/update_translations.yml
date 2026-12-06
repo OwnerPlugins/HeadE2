@@ -1,12 +1,20 @@
 name: Update Translations
 on:
   workflow_dispatch:
+    inputs:
+      online:
+        description: "Fill missing translations with Google Translate"
+        type: boolean
+        default: true
 
 jobs:
   update-translations:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      PLUGIN: usr/lib/enigma2/python/Plugins/Extensions/HeadE2
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -18,21 +26,31 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y gettext
-      - name: Run translation updaters
+      - name: Update catalogues, clear wrong fuzzy entries, apply hand translations
         run: |
-          for pyfile in $(find . -type f -name "update_translations.py"); do
-            plugin_dir=$(dirname "$pyfile")
-            echo "Running translation updater in $plugin_dir"
-            cd "$plugin_dir"
-            python3 update_translations.py
-            if [ -d locale ]; then git add -f locale/; fi
-            cd - > /dev/null
+          (cd "$PLUGIN" && python3 update_translations.py)
+          python3 tools/fix_po.py "$PLUGIN"
+          python3 tools/lang/apply.py "$PLUGIN"
+      - name: Fill missing translations online
+        if: ${{ inputs.online }}
+        env:
+          TRANSLATE_ONLINE: "1"
+        run: |
+          (cd "$PLUGIN" && python3 update_translations.py)
+          python3 tools/fix_po.py "$PLUGIN"
+      - name: Compile .mo files
+        run: |
+          for po in "$PLUGIN"/locale/*/LC_MESSAGES/*.po; do
+            msgfmt -o "${po%.po}.mo" "$po"
+            printf '%s: ' "$(basename "$(dirname "$(dirname "$po")")")"
+            msgfmt --statistics -o /dev/null "$po"
           done
+          rm -f "$PLUGIN/locale/translation_cache.json"
       - name: Commit and push changes
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add .
+          git add -A "$PLUGIN/locale"
           if ! git diff --cached --quiet; then
             git commit -m "Update translations via workflow"
             git pull --rebase origin main
