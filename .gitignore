@@ -25,3 +25,4 @@ desktop.ini
 build/
 dist/
 *.egg-info/
+usr/lib/enigma2/python/Plugins/Extensions/HeadE2/locale/translation_cache.json

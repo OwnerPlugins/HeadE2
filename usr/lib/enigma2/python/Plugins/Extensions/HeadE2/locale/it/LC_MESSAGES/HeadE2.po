@@ -1,6 +1,17 @@
-# HeadE2 translations
+# it translations
+# Copyright (C) 2026 Lululla Team
+#
 msgid ""
-msgstr "Project-Id-Version: HeadE2\nLanguage: it\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: it <ekekaz@gmail.com>\n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 
 msgid "%d channels"
 msgstr "%d canali"
@@ -9,7 +20,7 @@ msgid "%d channels  ·  %d programmes"
 msgstr "%d canali  ·  %d programmi"
 
 msgid "%d min"
-msgstr "%d min"
+msgstr "%min"
 
 msgid "%d min left"
 msgstr "mancano %d min"
@@ -23,11 +34,17 @@ msgstr "%d stagioni"
 msgid "1 season"
 msgstr "1 stagione"
 
+msgid "A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n\n• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
+msgstr "Un pannello a destra, sopra l'immagine: traccia audio, sottotitoli, proporzioni, timer di spegnimento, registra ora, impostazioni video, informazioni sul canale.\n\n• Aprilo dalla scheda Rapida o assegnalo a un tasto nei tasti di scelta rapida (impostazioni rapide HeadE2)."
+
 msgid "A smart TV style interface for Enigma2: home with live TV, channels, TV guide, recordings, timers, apps, weather and settings, all as cards."
 msgstr "Un'interfaccia stile smart TV per Enigma2: home con TV in diretta, canali, guida TV, registrazioni, timer, app, meteo e impostazioni, tutto a card."
 
 msgid "About"
 msgstr "Info e crediti"
+
+msgid "About and credits"
+msgstr "Informazioni e crediti"
 
 msgid "About HeadE2"
 msgstr "Informazioni su HeadE2"
@@ -59,6 +76,9 @@ msgstr "apr"
 msgid "Aspect ratio"
 msgstr "Formato immagine"
 
+msgid "At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n\n• LEFT / RIGHT: move on the cards. OK: open.\n• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n• UP: back to the cards. INFO: details of the programme on now. EPG: TV guide.\n• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
+msgstr "In alto: il canale attivo adesso con programma, avanzamento, descrizione, locandina e fondale, poi orologio, data e meteo.\n\n• SINISTRA/DESTRA: spostarsi sulle carte. OK: apri.\n• GIÙ: le righe sotto le carte, una dopo l'altra: Adesso (i canali del bouquet), Preferiti (i canali che guardi di più), Continua a guardare (registrazioni iniziate e non finite). L'etichetta a destra indica la riga successiva.\n• OK su un canale: guardalo. OK su una registrazione: riproducila da dove ti eri fermato.\n• SU: torna alle carte. INFO: ora i dettagli del programma. EPG: Guida TV.\n• I preferiti si compilano da soli: un canale conta dopo un minuto di visione, la visione recente conta di più."
+
 msgid "Audio"
 msgstr "Audio"
 
@@ -67,6 +87,9 @@ msgstr "Audio, sottotitoli, formato, spegnimento"
 
 msgid "Aug"
 msgstr "ago"
+
+msgid "back"
+msgstr "indietro"
 
 msgid "Back"
 msgstr "Indietro"
@@ -80,8 +103,14 @@ msgstr "Colori di sfondo di tutte le schermate HeadE2: Notte blu, Grafite, Viola
 msgid "Blue"
 msgstr "Blu"
 
+msgid "bouquet"
+msgstr "mazzolino"
+
 msgid "Bouquet"
-msgstr "Bouquet"
+msgstr "Mazzo"
+
+msgid "Bouquets and channels as cards, with the programme on now and a panel on the right with poster and description.\n\n• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n• On the top level: All channels, Satellites and Providers.\n• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details. EPG: TV guide. EXIT: level up."
+msgstr "Mazzi e canali come cartoline, con il programma adesso e un pannello a destra con poster e descrizione.\n\n• OK: guarda il canale, oppure apri un mazzo. La carta '..' sale di un livello.\n• CH+ / CH−: mazzo successivo/precedente. 0–9: digitare un numero di canale.\n• BLU: dai canali TV alla radio e viceversa. La scheda Radio e il tasto RADIO aprono direttamente la radio.\n• Al livello superiore: Tutti i canali, Satelliti e Provider.\n• GIALLO: lista classica di OpenATV, per modificare i bouquet. INFO: dettagli del programma. EPG: guida TV. USCITA: sali di livello."
 
 msgid "Cable"
 msgstr "Cavo"
@@ -104,8 +133,14 @@ msgstr "Lista canali a card"
 msgid "Channel name or programme title"
 msgstr "Nome del canale o titolo del programma"
 
+msgid "channel number"
+msgstr "numero canale"
+
 msgid "Channels"
 msgstr "Canali"
+
+msgid "Channels and radio"
+msgstr "Canali e radio"
 
 msgid "Channels by provider"
 msgstr "Canali divisi per provider"
@@ -113,11 +148,29 @@ msgstr "Canali divisi per provider"
 msgid "Channels by satellite, cable and terrestrial"
 msgstr "Canali divisi per satellite, cavo e terrestre"
 
+msgid "Channels in rows, programmes along two hours; the coloured line is now.\n\n• Arrows: move between programmes and channels. CH+ / CH−: page.\n• OK: programme details. GREEN: watch. RED: record.\n• YELLOW / BLUE: previous / next day.\n• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n• Genre colours can be turned off in the HeadE2 settings."
+msgstr "Canali in fila, programmi lunghi due ore; la linea colorata è ora.\n\n• Frecce: spostati tra programmi e canali. CH+ / CH−: pagina.\n• OK: dettagli del programma. VERDE: guarda. ROSSO: record.\n• GIALLO / BLU: giorno precedente/successivo.\n• Generi: la striscia colorata a sinistra di un programma ne indica il genere: film viola, notizie blu, sport verde, bambini gialli, spettacoli arancioni, musica magenta, cultura verde acqua. Il genere deriva dall'EPG; quando l'EPG non ne ha, a partire dal titolo (Tg, Calcio...).\n• 0: evidenzia un genere (gli altri sfumano), premere ancora per quello successivo, finché non tornano tutti.\n• I colori dei generi possono essere disattivati ​​nelle impostazioni di HeadE2."
+
 msgid "Channels in the On now row"
 msgstr "Canali nella riga Ora in diretta"
 
 msgid "City not set (BLUE key)"
 msgstr "Città non impostata (tasto BLU)"
+
+msgid "classic browser"
+msgstr "browser classico"
+
+msgid "classic list"
+msgstr "lista classica"
+
+msgid "classic list (delete, move)"
+msgstr "lista classica (cancella, sposta)"
+
+msgid "classic timers (new, log)"
+msgstr "timer classici (nuovo, log)"
+
+msgid "close"
+msgstr "chiudi"
 
 msgid "Close"
 msgstr "Chiudi"
@@ -127,6 +180,9 @@ msgstr "Colore del bordo di selezione, delle barre di avanzamento e dei dettagli
 
 msgid "Completed"
 msgstr "Completato"
+
+msgid "confirm"
+msgstr "conferma"
 
 msgid "Continue watching"
 msgstr "Continua a guardare"
@@ -146,14 +202,23 @@ msgstr "Crediti"
 msgid "Culture"
 msgstr "Cultura"
 
+msgid "day"
+msgstr "giorno"
+
 msgid "Debug log"
 msgstr "Log di debug"
 
 msgid "Dec"
 msgstr "dic"
 
+msgid "delete"
+msgstr "elimina"
+
 msgid "Delete the timer '%s'?"
 msgstr "Eliminare il timer '%s'?"
+
+msgid "details"
+msgstr "dettagli"
 
 msgid "Directed by"
 msgstr "Regia"
@@ -164,17 +229,23 @@ msgstr "Disattivato"
 msgid "Do you like HeadE2? Offer a coffee to the developer!"
 msgstr "Ti piace HeadE2? Offri un caffè allo sviluppatore!"
 
+msgid "download"
+msgstr "scarica"
+
 msgid "E"
 msgstr "E"
 
-msgid "EPG opens the HeadE2 guide"
-msgstr "EPG apre la guida HeadE2"
+msgid "edit"
+msgstr "modifica"
 
 msgid "Empty bouquet"
 msgstr "Bouquet vuoto"
 
 msgid "Enlarge the selected tile"
 msgstr "Ingrandisci la tessera selezionata"
+
+msgid "EPG opens the HeadE2 guide"
+msgstr "EPG apre la guida HeadE2"
 
 msgid "Every settings page (Video, Audio, Recording...) takes the HeadE2 look."
 msgstr "Tutte le pagine di impostazioni (Video, Audio, Registrazione...) prendono la grafica HeadE2."
@@ -191,8 +262,14 @@ msgstr "feb"
 msgid "Feels like"
 msgstr "Percepita"
 
+msgid "Find a channel by name or a programme in the EPG.\n\n• Type with the virtual keyboard (at least 2 letters).\n• Results as cards: Channel, On air, Later.\n• OK on a channel or a programme on air: watch it. OK on a later programme: details, with Record and Reminder.\n• GREEN: new search. INFO: details."
+msgstr "Trova un canale per nome o un programma nell'EPG.\n\n• Digita con la tastiera virtuale (almeno 2 lettere).\n• Risultati come schede: Canale, In onda, Più tardi.\n• OK su un canale o un programma in onda: guardalo. OK su un programma successivo: dettagli, con Registra e Promemoria.\n• VERDE: nuova ricerca. INFORMAZIONI: dettagli."
+
 msgid "Folder"
 msgstr "Cartella"
+
+msgid "folder up"
+msgstr "cartella su"
 
 msgid "Font: Inter by Rasmus Andersson (SIL Open Font License)"
 msgstr "Carattere: Inter di Rasmus Andersson (SIL Open Font License)"
@@ -206,11 +283,23 @@ msgstr "ven"
 msgid "Full menu"
 msgstr "Menu completo"
 
-msgid "GREEN opens the HeadE2 timers or apps"
-msgstr "VERDE apre timer o app di HeadE2"
+msgid "full weather plugin"
+msgstr "plugin meteo completo"
+
+msgid "genre"
+msgstr "genere"
+
+msgid "Genre colours in the guide"
+msgstr "Colori dei generi nella guida"
 
 msgid "Genre: %s"
 msgstr "Genere: %s"
+
+msgid "Getting started"
+msgstr "Iniziare"
+
+msgid "go to entry"
+msgstr "vai alla voce"
 
 msgid "Graphite"
 msgstr "Grafite"
@@ -218,17 +307,17 @@ msgstr "Grafite"
 msgid "Green"
 msgstr "Verde"
 
+msgid "GREEN opens the HeadE2 timers or apps"
+msgstr "VERDE apre timer o app di HeadE2"
+
+msgid "guide"
+msgstr "guida"
+
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "Hard disk o USB (resta dopo un riavvio)"
 
 msgid "HeadE2"
-msgstr "HeadE2"
-
-msgid "HeadE2 InfoBar (experimental)"
-msgstr "InfoBar HeadE2 (sperimentale)"
-
-msgid "HeadE2 TV guide"
-msgstr "HeadE2 guida TV"
+msgstr "TestaE2"
 
 msgid "HeadE2 apps and plugins"
 msgstr "HeadE2 app e plugin"
@@ -239,8 +328,17 @@ msgstr "HeadE2 canali"
 msgid "HeadE2 enabled"
 msgstr "HeadE2 attivo"
 
+msgid "HeadE2 help"
+msgstr "Aiuto HeadE2"
+
 msgid "HeadE2 home"
 msgstr "Home HeadE2"
+
+msgid "HeadE2 InfoBar (experimental)"
+msgstr "InfoBar HeadE2 (sperimentale)"
+
+msgid "HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n\n• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n• Each key can be given back to OpenATV in the HeadE2 settings."
+msgstr "HeadE2 apre le sue schermate dove OpenATV aprirebbe quelle classiche, con i tasti propri dell'immagine.\n\n• MENU home, guida EPG, dettagli INFO, registrazioni PVR / VIDEO, timer TIMER, app chiave plugin, lista tasti canali, radio RADIO.\n• VERDE: senza sottoservizi apre i timer o le app HeadE2, come scelto in OpenATV (Configurazione › Utilizzo › tasto verde).\n• Tasti di scelta rapida (Menu › Configurazione › Sistema › Tasti di scelta rapida): l'elenco contiene Home HeadE2, guida, canali, radio, ricerca, registrazioni, timer, app, meteo, dettagli del programma, impostazioni rapide, guida. I tasti di scelta rapida impostati su Plugin Browser o Timer aprono la versione HeadE2.\n• Ogni tasto può essere restituito a OpenATV nelle impostazioni HeadE2."
 
 msgid "HeadE2 programme details"
 msgstr "HeadE2 scheda programma"
@@ -249,7 +347,7 @@ msgid "HeadE2 quick settings"
 msgstr "HeadE2 impostazioni rapide"
 
 msgid "HeadE2 radio"
-msgstr "HeadE2 radio"
+msgstr "Radio HeadE2"
 
 msgid "HeadE2 recordings"
 msgstr "HeadE2 registrazioni"
@@ -260,14 +358,29 @@ msgstr "HeadE2 cerca"
 msgid "HeadE2 settings"
 msgstr "Impostazioni HeadE2"
 
+msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style (channel, programme now and next, progress). Needs a GUI restart. If something looks wrong, turn it off there.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
+msgstr "Impostazioni HeadE2: la scheda HeadE2 nella home o Menu › Impostazioni › Sistema › HeadE2.\n\n• Tema (Blu notte, Grafite, Viola, Nero OLED) e colore in risalto.\n• Impostazioni con aspetto HeadE2: ogni pagina delle impostazioni di OpenATV assume lo stile HeadE2.\n• InfoBar HeadE2 (sperimentale): la barra visualizzata quando si cambia canale assume lo stile HeadE2 (canale, programma adesso e successivo, avanzamento). È necessario riavviare la GUI. Se qualcosa sembra sbagliato, disattivalo da lì.\n• Righe della home, minuti di promemoria, chiave TMDB, cache delle immagini su disco rigido o USB.\n• Nelle impostazioni: GIALLO questa guida, BLU informazioni e crediti."
+
 msgid "HeadE2 timers"
 msgstr "HeadE2 timer"
+
+msgid "HeadE2 turns the box into a smart TV: the TV starts as always, and MENU opens the HeadE2 home.\n\n• MENU: HeadE2 home. EXIT: back to TV.\n• In the home, BLUE opens the classic OpenATV menu.\n• Every HeadE2 screen has its keys written at the bottom.\n• Settings: the HeadE2 card in the home, or Menu › Setup › System › HeadE2. There you can turn HeadE2 off: every key then works as in standard OpenATV.\n• Programme pictures, cast and votes come from TMDB and need an internet connection."
+msgstr "HeadE2 trasforma il box in una smart TV: la TV si avvia come sempre e MENU apre la home di HeadE2.\n\n• MENU: HeadE2 home. EXIT: torna alla TV.\n• Nella home, BLU apre il classico menu di OpenATV.\n• Ogni schermata HeadE2 ha i suoi tasti scritti in basso.\n• Impostazioni: la scheda HeadE2 nella home, oppure Menu › Setup › Sistema › HeadE2. Lì puoi disattivare HeadE2: ogni tasto funziona come in OpenATV standard.\n• Le immagini del programma, il cast e i voti provengono da TMDB e necessitano di una connessione Internet."
+
+msgid "HeadE2 TV guide"
+msgstr "HeadE2 guida TV"
 
 msgid "HeadE2 weather"
 msgstr "HeadE2 meteo"
 
+msgid "Help"
+msgstr "Aiuto"
+
 msgid "Hide"
 msgstr "Nascondi"
+
+msgid "Home"
+msgstr "Casa"
 
 msgid "Hour by hour"
 msgstr "Ora per ora"
@@ -281,9 +394,6 @@ msgstr "Quanti minuti prima dell'inizio di un programma con promemoria compare l
 msgid "Humidity"
 msgstr "Umidità"
 
-msgid "INFO opens the programme details"
-msgstr "INFO apre la scheda programma"
-
 msgid "If a key already has a function in the hotkey settings, HeadE2 leaves it alone."
 msgstr "Se a un tasto è già assegnata una funzione nelle impostazioni dei tasti rapidi, HeadE2 non lo tocca."
 
@@ -295,6 +405,15 @@ msgstr "Dimensione della cache delle immagini"
 
 msgid "In %d min"
 msgstr "Tra %d min"
+
+msgid "In the TV guide a coloured strip shows the genre of each programme (films, news, sport...) and key 0 highlights one genre."
+msgstr "Nella guida TV una striscia colorata indica il genere di ciascun programma (film, news, sport...) e il tasto 0 evidenzia un genere."
+
+msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
+msgstr "INFO sulla TV, in casa, nei canali o OK nella guida.\n\n• Sfondo e locandina del programma, da TMDB.\n• Sotto il titolo: anno, generi, voto (★), stagioni o durata, titolo originale (TMDB).\n• A destra: regista, cast (TMDB) e le prossime trasmissioni dello stesso titolo su qualsiasi canale (EPG).\n• Pulsanti: Guarda il canale, Registra, Promemoria, Rimuovi timer /promemoria. Orologio VERDE, registrazione ROSSO, promemoria GIALLO.\n• SU/GIÙ: scorre una descrizione lunga.\n• TMDB trova film e serie per titolo: una notizia o uno spettacolo potrebbero non avere immagine o cast."
+
+msgid "INFO opens the programme details"
+msgstr "INFO apre la scheda programma"
 
 msgid "Information"
 msgstr "Informazioni"
@@ -314,6 +433,9 @@ msgstr "giu"
 msgid "Keys"
 msgstr "Tasti"
 
+msgid "Keys and hotkeys"
+msgstr "Tasti e tasti di scelta rapida"
+
 msgid "Kids"
 msgstr "Bambini"
 
@@ -323,8 +445,11 @@ msgstr "Lingua usata per titoli e immagini."
 msgid "Later"
 msgstr "Più tardi"
 
-msgid "License: GNU GPL v2"
-msgstr "Licenza: GNU GPL v2"
+msgid "level up"
+msgstr "livello su"
+
+msgid "License: GNU GPL v3"
+msgstr "Licenza: GNU GPL v3"
 
 msgid "Live TV"
 msgstr "TV in diretta"
@@ -334,9 +459,6 @@ msgstr "Cerca ogni registrazione su TMDB e ne mostra la locandina sulla card."
 
 msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. An internet connection and a free TMDB API key are needed."
 msgstr "Cerca su TMDB il programma in onda e ne mostra poster e sfondo. Servono la connessione a internet e una chiave API TMDB gratuita."
-
-msgid "MENU opens the HeadE2 home"
-msgstr "MENU apre la home HeadE2"
 
 msgid "Magenta"
 msgstr "Magenta"
@@ -358,6 +480,9 @@ msgstr "Menu '%s' non trovato."
 
 msgid "Menu Navigation Actions"
 msgstr "Navigazione menu"
+
+msgid "MENU opens the HeadE2 home"
+msgstr "MENU apre la home HeadE2"
 
 msgid "Mon"
 msgstr "lun"
@@ -398,6 +523,15 @@ msgstr "Film"
 msgid "Music"
 msgstr "Musica"
 
+msgid "n/a"
+msgstr "n/a"
+
+msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
+msgstr "Richiede il plugin OAWeather (Plugin › Scarica plugin).\n\n• Ora: temperatura, condizioni, sensazione, umidità, vento.\n• Sei giorni: SINISTRA/DESTRA scegli il giorno, sotto le previsioni ora per ora.\n• OK: il plugin OAWeather completo. BLU: impostazioni meteo (città, servizio)."
+
+msgid "new search"
+msgstr "nuova ricerca"
+
 msgid "News"
 msgstr "Notizie"
 
@@ -406,6 +540,9 @@ msgstr "Dopo"
 
 msgid "Next broadcasts"
 msgstr "Prossimi passaggi"
+
+msgid "next day"
+msgstr "giorno dopo"
 
 msgid "Night blue"
 msgstr "Notte blu"
@@ -443,6 +580,12 @@ msgstr "nov"
 msgid "OAWeather not installed"
 msgstr "OAWeather non installato"
 
+msgid "Oct"
+msgstr "ott"
+
+msgid "Off"
+msgstr "Spento"
+
 msgid "OK open   ·   EXIT close"
 msgstr "OK apri   ·   EXIT chiudi"
 
@@ -451,15 +594,6 @@ msgstr "OK apri  ·  INFO programma  ·  EPG guida  ·  BLU menu classico  ·  E
 
 msgid "OLED black"
 msgstr "Nero OLED"
-
-msgid "OSD settings"
-msgstr "impostazioni OSD"
-
-msgid "Oct"
-msgstr "ott"
-
-msgid "Off"
-msgstr "Spento"
 
 msgid "On"
 msgstr "Attivo"
@@ -473,14 +607,20 @@ msgstr "In onda  ·  mancano %d min"
 msgid "On now"
 msgstr "Ora in diretta"
 
+msgid "open"
+msgstr "apri"
+
 msgid "Open the HeadE2 home"
 msgstr "Apri la home HeadE2"
 
 msgid "Orange"
 msgstr "Arancio"
 
-msgid "PVR opens the recordings as cards"
-msgstr "PVR apre le registrazioni a card"
+msgid "OSD settings"
+msgstr "impostazioni OSD"
+
+msgid "page"
+msgstr "pagina"
 
 msgid "Plugin key opens the app grid"
 msgstr "Tasto plugin apre la griglia app"
@@ -493,6 +633,9 @@ msgstr "Locandine sulle registrazioni"
 
 msgid "Power"
 msgstr "Spegni"
+
+msgid "previous day"
+msgstr "giorno prima"
 
 msgid "Programme details"
 msgstr "Dettagli programma"
@@ -509,6 +652,9 @@ msgstr "Provider"
 msgid "Purple"
 msgstr "Viola"
 
+msgid "PVR opens the recordings as cards"
+msgstr "PVR apre le registrazioni a card"
+
 msgid "Quick"
 msgstr "Rapide"
 
@@ -518,17 +664,29 @@ msgstr "Impostazioni rapide"
 msgid "Radio"
 msgstr "Radio"
 
+msgid "rain %d%%"
+msgstr "pioggia %d%%"
+
+msgid "record"
+msgstr "registra"
+
 msgid "Record"
 msgstr "Registra"
 
 msgid "Record now"
 msgstr "Registra ora"
 
+msgid "Record timers and HeadE2 reminders as cards, with a coloured state.\n\n• OK: edit a timer. RED: delete. BLUE: classic OpenATV timer list (new manual timer, log).\n• A reminder is set with YELLOW in the programme details or in the guide details. A few minutes before the start a notice appears: OK switches to the channel, EXIT closes it. Nothing changes channel by itself.\n• How many minutes before: HeadE2 settings › Reminders."
+msgstr "Registra timer e promemoria HeadE2 come carte, con uno stato colorato.\n\n• OK: modifica un timer. ROSSO: elimina. BLU: elenco timer classico OpenATV (nuovo timer manuale, log).\n• Un promemoria è impostato con GIALLO nei dettagli del programma o nei dettagli della guida. Pochi minuti prima dell'inizio appare un avviso: OK passa al canale, EXIT lo chiude. Niente cambia canale da solo.\n• Quanti minuti prima: impostazioni HeadE2 › Promemoria."
+
 msgid "Recording"
 msgstr "In registrazione"
 
 msgid "Recordings"
 msgstr "Registrazioni"
+
+msgid "reminder"
+msgstr "promemoria"
 
 msgid "Reminder"
 msgstr "Promemoria"
@@ -539,6 +697,9 @@ msgstr "Avviso del promemoria (minuti prima)"
 msgid "Reminders"
 msgstr "Promemoria"
 
+msgid "remove"
+msgstr "rimuovi"
+
 msgid "Remove reminder"
 msgstr "Rimuovi promemoria"
 
@@ -547,9 +708,6 @@ msgstr "Rimuovi timer"
 
 msgid "Respect hotkeys"
 msgstr "Rispetta i tasti rapidi"
-
-msgid "SETUP opens the settings as cards"
-msgstr "SETUP apre le impostazioni a card"
 
 msgid "Sat"
 msgstr "sab"
@@ -563,6 +721,9 @@ msgstr "Inquadra il codice con la fotocamera del telefono"
 msgid "Scheduled"
 msgstr "Programmato"
 
+msgid "scroll text"
+msgstr "scorri testo"
+
 msgid "Search"
 msgstr "Cerca"
 
@@ -572,8 +733,14 @@ msgstr "set"
 msgid "Settings"
 msgstr "Impostazioni"
 
+msgid "Settings and appearance"
+msgstr "Impostazioni e aspetto"
+
 msgid "Settings with HeadE2 look"
 msgstr "Impostazioni con grafica HeadE2"
+
+msgid "SETUP opens the settings as cards"
+msgstr "SETUP apre le impostazioni a card"
 
 msgid "Show"
 msgstr "Mostra"
@@ -605,6 +772,9 @@ msgstr "Spegnimento programmato"
 msgid "Smart TV interface - settings"
 msgstr "Interfaccia smart TV - impostazioni"
 
+msgid "sort"
+msgstr "ordina"
+
 msgid "Sport"
 msgstr "Sport"
 
@@ -620,26 +790,14 @@ msgstr "Sottotitoli"
 msgid "Sun"
 msgstr "dom"
 
-msgid "TIMER opens the timers as cards"
-msgstr "TIMER apre i timer a card"
-
-msgid "TMDB API key (v3)"
-msgstr "Chiave API TMDB (v3)"
-
-msgid "TMDB images"
-msgstr "Immagini TMDB"
-
-msgid "TMDB language"
-msgstr "Lingua TMDB"
-
-msgid "TV guide"
-msgstr "Guida TV"
-
 msgid "Terrestrial"
 msgstr "Terrestre"
 
 msgid "Thank you!"
 msgstr "Grazie!"
+
+msgid "The channel info bar takes the HeadE2 look. A GUI restart is needed. If something goes wrong, turn it off here."
+msgstr "La barra informazioni sul canale prende la grafica HeadE2. Serve riavviare la GUI. Se qualcosa non va, spegnila da qui."
 
 msgid "The EPG key opens the HeadE2 grid TV guide."
 msgstr "Il tasto EPG apre la guida TV a griglia di HeadE2."
@@ -647,23 +805,23 @@ msgstr "Il tasto EPG apre la guida TV a griglia di HeadE2."
 msgid "The INFO key opens the details of the programme on air, with poster, plot and Record."
 msgstr "Il tasto INFO apre la scheda del programma in onda, con poster, trama e Registra."
 
+msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
+msgstr "I tasti che aprono la lista canali (su/giù, OK, TV, bouquet, CH lungo) aprono i bouquet e i canali a card di HeadE2. Nella lista, GIALLO apre quella classica (per modificare i bouquet)."
+
 msgid "The MENU key opens the HeadE2 home instead of the classic main menu. In the home, the BLUE key opens the classic menu."
 msgstr "Il tasto MENU apre la home HeadE2 al posto del menu principale classico. Nella home, il tasto BLU apre il menu classico."
+
+msgid "The plugin / directory key opens the HeadE2 app grid instead of the classic plugin browser."
+msgstr "Il tasto plugin / directory apre la griglia app di HeadE2 al posto del browser plugin classico."
 
 msgid "The PVR / VIDEO key opens the HeadE2 recordings as cards."
 msgstr "Il tasto PVR / VIDEO apre le registrazioni a card di HeadE2."
 
+msgid "The recordings folder as cards, with TMDB posters and how much you watched.\n\n• OK: play (from where you stopped) or open a folder. EXIT: folder up.\n• YELLOW: sort by date or by name.\n• BLUE: classic OpenATV list, to delete, move or rename.\n• Recordings started and not finished also appear in the home, in Continue watching."
+msgstr "La cartella delle registrazioni come schede, con i poster TMDB e quanto hai guardato.\n\n• OK: riproduci (da dove ti sei fermato) o apri una cartella. EXIT: cartella su.\n• GIALLO: ordina per data o per nome.\n• BLU: elenco classico OpenATV, da eliminare, spostare o rinominare.\n• Le registrazioni iniziate e non terminate compaiono anche nella home, in Continua visione."
+
 msgid "The SETUP key (on remotes that have it) opens the settings as a grid of cards."
 msgstr "Il tasto SETUP (sui telecomandi che lo hanno) apre le impostazioni come griglia di card."
-
-msgid "The channel info bar takes the HeadE2 look. A GUI restart is needed. If something goes wrong, turn it off here."
-msgstr "La barra informazioni sul canale prende la grafica HeadE2. Serve riavviare la GUI. Se qualcosa non va, spegnila da qui."
-
-msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
-msgstr "I tasti che aprono la lista canali (su/giù, OK, TV, bouquet, CH lungo) aprono i bouquet e i canali a card di HeadE2. Nella lista, GIALLO apre quella classica (per modificare i bouquet)."
-
-msgid "The plugin / directory key opens the HeadE2 app grid instead of the classic plugin browser."
-msgstr "Il tasto plugin / directory apre la griglia app di HeadE2 al posto del browser plugin classico."
 
 msgid "The timer key opens the HeadE2 timers as cards."
 msgstr "Il tasto dei timer apre i timer a card di HeadE2."
@@ -674,11 +832,29 @@ msgstr "Tema"
 msgid "Thu"
 msgstr "gio"
 
+msgid "TIMER opens the timers as cards"
+msgstr "TIMER apre i timer a card"
+
 msgid "Timers"
 msgstr "Timer"
 
+msgid "Timers and reminders"
+msgstr "Timer e promemoria"
+
+msgid "TMDB API key (v3)"
+msgstr "Chiave API TMDB (v3)"
+
+msgid "TMDB images"
+msgstr "Immagini TMDB"
+
+msgid "TMDB language"
+msgstr "Lingua TMDB"
+
 msgid "Today"
 msgstr "Oggi"
+
+msgid "topic"
+msgstr "argomento"
 
 msgid "Tue"
 msgstr "mar"
@@ -686,8 +862,20 @@ msgstr "mar"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "Accende o spegne l'interfaccia HeadE2. Se spento, tutti i tasti funzionano come in OpenATV standard."
 
+msgid "TV / Radio"
+msgstr "TV/Radio"
+
+msgid "TV guide"
+msgstr "Guida TV"
+
+msgid "update"
+msgstr "aggiorna"
+
 msgid "Version %s"
 msgstr "Versione %s"
+
+msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
+msgstr "Versione, crediti e licenza: la scheda About nella home o BLU nelle impostazioni di HeadE2.\n\n• HeadE2 è un software gratuito (GNU GPL v3).\n• Se ti piace, puoi offrire un caffè allo sviluppatore con il codice QR PayPal o Ko-fi su quella schermata. Grazie!"
 
 msgid "Video settings"
 msgstr "Impostazioni video"
@@ -695,11 +883,26 @@ msgstr "Impostazioni video"
 msgid "W"
 msgstr "O"
 
+msgid "watch"
+msgstr "guarda"
+
+msgid "watch / details"
+msgstr "guarda / dettagli"
+
+msgid "watch / open"
+msgstr "guarda / apri"
+
 msgid "Watch the channel"
 msgstr "Guarda il canale"
 
+msgid "watched %d%%"
+msgstr "visto al %d%%"
+
 msgid "Weather"
 msgstr "Meteo"
+
+msgid "weather settings (city)"
+msgstr "impostazioni meteo (città)"
 
 msgid "Weather: OAWeather"
 msgstr "Meteo: OAWeather"
@@ -722,116 +925,3 @@ msgstr "Senza sottoservizi il tasto VERDE apre la schermata scelta in OpenATV (I
 msgid "Writes extra HeadE2 lines in the enigma2 log."
 msgstr "Scrive righe aggiuntive di HeadE2 nel log di enigma2."
 
-msgid "back"
-msgstr "indietro"
-
-msgid "bouquet"
-msgstr "bouquet"
-
-msgid "channel number"
-msgstr "numero canale"
-
-msgid "classic browser"
-msgstr "browser classico"
-
-msgid "classic list"
-msgstr "lista classica"
-
-msgid "classic list (delete, move)"
-msgstr "lista classica (cancella, sposta)"
-
-msgid "classic timers (new, log)"
-msgstr "timer classici (nuovo, log)"
-
-msgid "close"
-msgstr "chiudi"
-
-msgid "confirm"
-msgstr "conferma"
-
-msgid "day"
-msgstr "giorno"
-
-msgid "delete"
-msgstr "elimina"
-
-msgid "details"
-msgstr "dettagli"
-
-msgid "download"
-msgstr "scarica"
-
-msgid "edit"
-msgstr "modifica"
-
-msgid "folder up"
-msgstr "cartella su"
-
-msgid "full weather plugin"
-msgstr "plugin meteo completo"
-
-msgid "genre"
-msgstr "genere"
-
-msgid "go to entry"
-msgstr "vai alla voce"
-
-msgid "guide"
-msgstr "guida"
-
-msgid "level up"
-msgstr "livello su"
-
-msgid "n/a"
-msgstr "n/a"
-
-msgid "new search"
-msgstr "nuova ricerca"
-
-msgid "next day"
-msgstr "giorno dopo"
-
-msgid "open"
-msgstr "apri"
-
-msgid "page"
-msgstr "pagina"
-
-msgid "previous day"
-msgstr "giorno prima"
-
-msgid "rain %d%%"
-msgstr "pioggia %d%%"
-
-msgid "record"
-msgstr "registra"
-
-msgid "reminder"
-msgstr "promemoria"
-
-msgid "remove"
-msgstr "rimuovi"
-
-msgid "scroll text"
-msgstr "scorri testo"
-
-msgid "sort"
-msgstr "ordina"
-
-msgid "update"
-msgstr "aggiorna"
-
-msgid "watch"
-msgstr "guarda"
-
-msgid "watch / details"
-msgstr "guarda / dettagli"
-
-msgid "watch / open"
-msgstr "guarda / apri"
-
-msgid "watched %d%%"
-msgstr "visto al %d%%"
-
-msgid "weather settings (city)"
-msgstr "impostazioni meteo (città)"

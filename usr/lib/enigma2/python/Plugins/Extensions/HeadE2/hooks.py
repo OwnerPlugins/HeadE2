@@ -32,17 +32,17 @@ from .settings import cfg, debug
 
 # (ActionMap name in the InfoBar, action name, ButtonSetup key name or None, config switch name)
 HOOKS = (
-    ("MenuActions", "showMenu", "mainMenu", "menuKey"),
-    ("MenuActions", "showSetup", None, "setupKey"),
-    ("actions", "showPluginBrowser", "directory", "pluginKey"),
-    ("EPGActions", "EPGPressed", None, "guideKey"),
-    ("EPGActions", "InfoPressed", None, "infoKey"),
-    ("actions", "showMovies", None, "recordingsKey"),
-    ("actions", "openTimerList", None, "timersKey"),
-    ("ChannelSelectActions", "openServiceList", None, "channelKey"),
-    ("ChannelSelectActions", "ChannelPlusPressedLong", None, "channelKey"),
-    ("ChannelSelectActions", "ChannelMinusPressedLong", None, "channelKey"),
-    ("SubserviceSelectionAction", "selectSubservices", "green", "greenKey"),
+	("MenuActions", "showMenu", "mainMenu", "menuKey"),
+	("MenuActions", "showSetup", None, "setupKey"),
+	("actions", "showPluginBrowser", "directory", "pluginKey"),
+	("EPGActions", "EPGPressed", None, "guideKey"),
+	("EPGActions", "InfoPressed", None, "infoKey"),
+	("actions", "showMovies", None, "recordingsKey"),
+	("actions", "openTimerList", None, "timersKey"),
+	("ChannelSelectActions", "openServiceList", None, "channelKey"),
+	("ChannelSelectActions", "ChannelPlusPressedLong", None, "channelKey"),
+	("ChannelSelectActions", "ChannelMinusPressedLong", None, "channelKey"),
+	("SubserviceSelectionAction", "selectSubservices", "green", "greenKey"),
 )
 
 # InfoBar methods replaced on the instance.  The key maps above hold the methods
@@ -51,378 +51,332 @@ HOOKS = (
 # key ends in self.openServiceList()), the ButtonSetup hotkeys ("Infobar/<method>")
 # and other plugins.  (method, config switch, handler gets the call arguments)
 METHOD_HOOKS = (
-    ("openServiceList", "channelKey", False),
-    ("showMainMenu", "menuKey", False),
-    ("showPluginBrowser", "pluginKey", False),
-    ("showMovies", "recordingsKey", False),
-    ("openTimerList", "timersKey", False),
-    ("EPGPressed", "guideKey", False),
-    ("InfoPressed", "infoKey", False),
-    ("keySelectSubservice", "greenKey", True),
-    ("showMoviePlayer", "recordingsKey", False),
-    # RADIO key: the HeadE2 radio channels.
-    ("showRadio", "channelKey", False),
-    # Hotkeys of Screens/ButtonSetup.py (OpenATV).
-    ("execButtonSetupProtected", "enabled", True),
-    # Hotkeys of Screens/Hotkey.py (images with the older hotkey system).
-    ("execHotkey", "enabled", True),
-    ("mainMenu", "menuKey", False),  # "Infobar/mainMenu" of Screens/Hotkey.py.
-    # "Infobar/openEventView" (INFO default in Screens/Hotkey.py).
-    ("openEventView", "infoKey", False),
+	("openServiceList", "channelKey", False),
+	("showMainMenu", "menuKey", False),
+	("showPluginBrowser", "pluginKey", False),
+	("showMovies", "recordingsKey", False),
+	("openTimerList", "timersKey", False),
+	("EPGPressed", "guideKey", False),
+	("InfoPressed", "infoKey", False),
+	("keySelectSubservice", "greenKey", True),
+	("showMoviePlayer", "recordingsKey", False),
+	("showRadio", "channelKey", False),  # RADIO key: the HeadE2 radio channels.
+	("execButtonSetupProtected", "enabled", True),  # Hotkeys of Screens/ButtonSetup.py (OpenATV).
+	("execHotkey", "enabled", True),  # Hotkeys of Screens/Hotkey.py (images with the older hotkey system).
+	("mainMenu", "menuKey", False),  # "Infobar/mainMenu" of Screens/Hotkey.py.
+	("openEventView", "infoKey", False),  # "Infobar/openEventView" (INFO default in Screens/Hotkey.py).
 )
 
 # Hotkey functions that import and open a classic screen directly ("Module/..."),
 # without any InfoBar function: path -> (config switch, HookManager method).
 HOTKEY_SCREENS = {
-    "Module/Screens.PluginBrowser/PluginBrowser": ("pluginKey", "onPlugins"),
-    "Module/Screens.Timers/RecordTimerOverview": ("timersKey", "onTimers"),
-    "Module/Screens.TimerEdit/TimerEditList": ("timersKey", "onTimers"),
+	"Module/Screens.PluginBrowser/PluginBrowser": ("pluginKey", "onPlugins"),
+	"Module/Screens.Timers/RecordTimerOverview": ("timersKey", "onTimers"),
+	"Module/Screens.TimerEdit/TimerEditList": ("timersKey", "onTimers"),
 }
 
 
 class HookManager:
-    def __init__(self):
-        self.infobar = None
-        self.session = None
-        self.home = None  # Open HeadE2 home, if any.
-        self.pending = None
-        self.laterTimer = None
-        self.saved = {}  # (mapName, action) -> original callable.
-        self.savedMethods = {}  # InfoBar method name -> original bound method.
-        self.attempts = 0
-        self.timer = None
+	def __init__(self):
+		self.infobar = None
+		self.session = None
+		self.home = None  # Open HeadE2 home, if any.
+		self.pending = None
+		self.laterTimer = None
+		self.saved = {}  # (mapName, action) -> original callable.
+		self.savedMethods = {}  # InfoBar method name -> original bound method.
+		self.attempts = 0
+		self.timer = None
 
-    def attach(self, session, infobar):
-        # OpenATV calls WHERE_INFOBARLOADED from InfoBarShowHide.__init__, while the
-        # InfoBar is still being built: "MenuActions" and other maps do not exist yet.
-        # So the keys are redirected a moment later, once the InfoBar is
-        # complete.
-        self.session = session
-        self.infobar = infobar
-        self.attempts = 0
-        try:
-            from .history import history
-            # Viewing time per channel, for the Favourites row.
-            history.start(session)
-            from .reminders import reminders
-            # On-screen notice before programmes with a reminder.
-            reminders.start(session, infobar)
-        except Exception:
-            print_exc()
-        self.timer = eTimer()
-        self.timer.callback.append(self.delayedInstall)
-        self.timer.start(500, True)
+	def attach(self, session, infobar):
+		# OpenATV calls WHERE_INFOBARLOADED from InfoBarShowHide.__init__, while the
+		# InfoBar is still being built: "MenuActions" and other maps do not exist yet.
+		# So the keys are redirected a moment later, once the InfoBar is complete.
+		self.session = session
+		self.infobar = infobar
+		self.attempts = 0
+		try:
+			from .history import history
+			history.start(session)  # Viewing time per channel, for the Favourites row.
+			from .reminders import reminders
+			reminders.start(session, infobar)  # On-screen notice before programmes with a reminder.
+		except Exception:
+			print_exc()
+		self.timer = eTimer()
+		self.timer.callback.append(self.delayedInstall)
+		self.timer.start(500, True)
 
-    def delayedInstall(self):
-        if self.infobar is None:
-            return
-        missing = [
-            f"{mapName}.{action}" for mapName,
-            action,
-            _hotkey,
-            switch in HOOKS if getattr(
-                cfg,
-                switch).value and (
-                self.getActions(mapName) is None or action not in self.getActions(mapName))]
-        if missing and self.attempts < 20:
-            self.attempts += 1
-            # The InfoBar is not complete yet, try again.
-            self.timer.start(500, True)
-            return
-        self.install()
-        redirected = ", ".join(
-            [f"{m}.{a}" for m, a in self.saved] + [f"{m}()" for m in self.savedMethods]) or "none"
-        print(f"[HeadE2] Keys redirected: {redirected}.")
-        try:
-            hotkey = config.misc.ButtonSetup.green.value
-        except Exception:
-            try:
-                hotkey = config.misc.hotkey.green.value  # Screens/Hotkey.py
-            except Exception:
-                hotkey = "?"
-        print(
-            f"[HeadE2] GREEN: hotkey '{hotkey or '-'}', green key setting {getattr(getattr(config.usage, 'subservice', None), 'value', '?')}.")
+	def delayedInstall(self):
+		if self.infobar is None:
+			return
+		missing = [f"{mapName}.{action}" for mapName, action, _hotkey, switch in HOOKS if getattr(cfg, switch).value and (self.getActions(mapName) is None or action not in self.getActions(mapName))]
+		if missing and self.attempts < 20:
+			self.attempts += 1
+			self.timer.start(500, True)  # The InfoBar is not complete yet, try again.
+			return
+		self.install()
+		redirected = ", ".join([f"{m}.{a}" for m, a in self.saved] + [f"{m}()" for m in self.savedMethods]) or "none"
+		print(f"[HeadE2] Keys redirected: {redirected}.")
+		try:
+			hotkey = config.misc.ButtonSetup.green.value
+		except Exception:
+			try:
+				hotkey = config.misc.hotkey.green.value  # Screens/Hotkey.py
+			except Exception:
+				hotkey = "?"
+		print(f"[HeadE2] GREEN: hotkey '{hotkey or '-'}', green key setting {getattr(getattr(config.usage, 'subservice', None), 'value', '?')}.")
 
-    def detach(self):
-        if self.timer is not None:
-            self.timer.stop()
-        self.uninstall()
-        self.infobar = None
+	def detach(self):
+		if self.timer is not None:
+			self.timer.stop()
+		self.uninstall()
+		self.infobar = None
 
-    def install(self):
-        if self.infobar is None or not cfg.enabled.value:
-            return
-        handlers = {
-            "showMenu": self.onMenu,
-            "showSetup": self.onSetup,
-            "showPluginBrowser": self.onPlugins,
-            "openServiceList": self.onChannels,
-            "ChannelPlusPressedLong": self.onChannels,
-            "ChannelMinusPressedLong": self.onChannels,
-            "EPGPressed": self.onGuide,
-            "InfoPressed": self.onInfo,
-            "showMovies": self.onRecordings,
-            "openTimerList": self.onTimers,
-            "showMainMenu": self.onMenu,
-            "keySelectSubservice": self.onSubservice,
-            "showMoviePlayer": self.onRecordings,
-            "showRadio": self.onRadio,
-            "execButtonSetupProtected": lambda *args: self.onHotkey("execButtonSetupProtected", *args),
-            "execHotkey": lambda *args: self.onHotkey("execHotkey", *args),
-            "mainMenu": self.onMenu,
-            "openEventView": self.onInfo,
-            "selectSubservices": self.onSubservice
-        }
-        for name, switch, passArgs in METHOD_HOOKS:
-            if getattr(cfg, switch).value:
-                self.replaceMethod(name, handlers[name], passArgs)
-        for mapName, action, hotkey, switch in HOOKS:
-            if not getattr(cfg, switch).value:
-                continue
-            if hotkey and cfg.respectHotkeys.value and self.hotkeyAssigned(
-                    hotkey):
-                debug(
-                    f"Key '{hotkey}' has a ButtonSetup assignment, '{action}' is left alone.")
-                continue
-            self.replace(mapName, action, handlers[action])
+	def install(self):
+		if self.infobar is None or not cfg.enabled.value:
+			return
+		handlers = {
+			"showMenu": self.onMenu,
+			"showSetup": self.onSetup,
+			"showPluginBrowser": self.onPlugins,
+			"openServiceList": self.onChannels,
+			"ChannelPlusPressedLong": self.onChannels,
+			"ChannelMinusPressedLong": self.onChannels,
+			"EPGPressed": self.onGuide,
+			"InfoPressed": self.onInfo,
+			"showMovies": self.onRecordings,
+			"openTimerList": self.onTimers,
+			"showMainMenu": self.onMenu,
+			"keySelectSubservice": self.onSubservice,
+			"showMoviePlayer": self.onRecordings,
+			"showRadio": self.onRadio,
+			"execButtonSetupProtected": lambda *args: self.onHotkey("execButtonSetupProtected", *args),
+			"execHotkey": lambda *args: self.onHotkey("execHotkey", *args),
+			"mainMenu": self.onMenu,
+			"openEventView": self.onInfo,
+			"selectSubservices": self.onSubservice
+		}
+		for name, switch, passArgs in METHOD_HOOKS:
+			if getattr(cfg, switch).value:
+				self.replaceMethod(name, handlers[name], passArgs)
+		for mapName, action, hotkey, switch in HOOKS:
+			if not getattr(cfg, switch).value:
+				continue
+			if hotkey and cfg.respectHotkeys.value and self.hotkeyAssigned(hotkey):
+				debug(f"Key '{hotkey}' has a ButtonSetup assignment, '{action}' is left alone.")
+				continue
+			self.replace(mapName, action, handlers[action])
 
-    def uninstall(self):
-        if self.infobar is not None:
-            for (mapName, action), original in list(self.saved.items()):
-                actions = self.getActions(mapName)
-                if actions is not None:
-                    actions[action] = original
-            for name in self.savedMethods:
-                if name in self.infobar.__dict__:
-                    # The class method is visible again.
-                    delattr(self.infobar, name)
-        self.saved.clear()
-        self.savedMethods.clear()
+	def uninstall(self):
+		if self.infobar is not None:
+			for (mapName, action), original in list(self.saved.items()):
+				actions = self.getActions(mapName)
+				if actions is not None:
+					actions[action] = original
+			for name in self.savedMethods:
+				if name in self.infobar.__dict__:
+					delattr(self.infobar, name)  # The class method is visible again.
+		self.saved.clear()
+		self.savedMethods.clear()
 
-    def replaceMethod(self, name, handler, passArgs=False):
-        if name in self.infobar.__dict__:
-            delattr(self.infobar, name)  # Never wrap our own wrapper.
-        original = getattr(self.infobar, name, None)
-        if not callable(original):
-            debug(f"InfoBar method '{name}' not in this image.")
-            return
-        self.savedMethods[name] = original
+	def replaceMethod(self, name, handler, passArgs=False):
+		if name in self.infobar.__dict__:
+			delattr(self.infobar, name)  # Never wrap our own wrapper.
+		original = getattr(self.infobar, name, None)
+		if not callable(original):
+			debug(f"InfoBar method '{name}' not in this image.")
+			return
+		self.savedMethods[name] = original
 
-        def wrapper(*args, **kwargs):
-            try:
-                return handler(*args, **kwargs) if passArgs else handler()
-            except Exception:
-                print(
-                    f"[HeadE2] Error: Handler for method '{name}' failed, using the original function.")
-                print_exc()
-                return original(*args, **kwargs)
-        setattr(self.infobar, name, wrapper)
-        debug(f"Replaced InfoBar method '{name}'.")
+		def wrapper(*args, **kwargs):
+			try:
+				return handler(*args, **kwargs) if passArgs else handler()
+			except Exception:
+				print(f"[HeadE2] Error: Handler for method '{name}' failed, using the original function.")
+				print_exc()
+				return original(*args, **kwargs)
+		setattr(self.infobar, name, wrapper)
+		debug(f"Replaced InfoBar method '{name}'.")
 
-    def callOriginalMethod(self, name, *args):
-        """The InfoBar function as OpenATV made it (classic screens)."""
-        original = self.savedMethods.get(name)
-        if original is None and self.infobar is not None:
-            # Class function: never our wrapper.
-            original = getattr(type(self.infobar), name, None)
-            if original is not None:
-                return original(self.infobar, *args)
-        return original(*args) if callable(original) else None
+	def callOriginalMethod(self, name, *args):
+		"""The InfoBar function as OpenATV made it (classic screens)."""
+		original = self.savedMethods.get(name)
+		if original is None and self.infobar is not None:
+			original = getattr(type(self.infobar), name, None)  # Class function: never our wrapper.
+			if original is not None:
+				return original(self.infobar, *args)
+		return original(*args) if callable(original) else None
 
-    def reinstall(self):
-        self.uninstall()
-        self.install()
+	def reinstall(self):
+		self.uninstall()
+		self.install()
 
-    @staticmethod
-    def hotkeyAssigned(key):
-        # OpenATV ButtonSetup.py, older Hotkey.py.
-        for section in ("ButtonSetup", "hotkey"):
-            try:
-                if getattr(getattr(config.misc, section), key).value.strip():
-                    return True
-            except Exception:
-                pass
-        return False
+	@staticmethod
+	def hotkeyAssigned(key):
+		for section in ("ButtonSetup", "hotkey"):  # OpenATV ButtonSetup.py, older Hotkey.py.
+			try:
+				if getattr(getattr(config.misc, section), key).value.strip():
+					return True
+			except Exception:
+				pass
+		return False
 
-    def getActions(self, mapName):
-        try:
-            actionMap = self.infobar[mapName]
-        except Exception:
-            return None
-        actions = getattr(actionMap, "actions", None)
-        return actions if isinstance(actions, dict) else None
+	def getActions(self, mapName):
+		try:
+			actionMap = self.infobar[mapName]
+		except Exception:
+			return None
+		actions = getattr(actionMap, "actions", None)
+		return actions if isinstance(actions, dict) else None
 
-    def replace(self, mapName, action, handler):
-        actions = self.getActions(mapName)
-        if actions is None or action not in actions:
-            print(
-                f"[HeadE2] Warning: InfoBar action '{mapName}.{action}' not found, key not redirected.")
-            return
-        key = (mapName, action)
-        if key not in self.saved:
-            self.saved[key] = actions[action]
-        actions[action] = self.safe(handler, key)
-        debug(f"Redirected '{mapName}.{action}'.")
+	def replace(self, mapName, action, handler):
+		actions = self.getActions(mapName)
+		if actions is None or action not in actions:
+			print(f"[HeadE2] Warning: InfoBar action '{mapName}.{action}' not found, key not redirected.")
+			return
+		key = (mapName, action)
+		if key not in self.saved:
+			self.saved[key] = actions[action]
+		actions[action] = self.safe(handler, key)
+		debug(f"Redirected '{mapName}.{action}'.")
 
-    def safe(self, handler, key):
-        def wrapper(*args, **kwargs):
-            try:
-                return handler()
-            except Exception:
-                print(
-                    f"[HeadE2] Error: Handler for '{key[0]}.{key[1]}' failed, using the original function.")
-                print_exc()
-                return self.callOriginal(*key)
-        return wrapper
+	def safe(self, handler, key):
+		def wrapper(*args, **kwargs):
+			try:
+				return handler()
+			except Exception:
+				print(f"[HeadE2] Error: Handler for '{key[0]}.{key[1]}' failed, using the original function.")
+				print_exc()
+				return self.callOriginal(*key)
+		return wrapper
 
-    def callOriginal(self, mapName, action):
-        original = self.saved.get((mapName, action))
-        if original is None and self.infobar is not None:
-            actions = self.getActions(mapName)
-            original = actions.get(action) if actions else None
-        if callable(original):
-            return original()
-        return None
+	def callOriginal(self, mapName, action):
+		original = self.saved.get((mapName, action))
+		if original is None and self.infobar is not None:
+			actions = self.getActions(mapName)
+			original = actions.get(action) if actions else None
+		if callable(original):
+			return original()
+		return None
 
-    # Key handlers.
-    #
-    def onMenu(self):
-        from .home import HeadE2Home, runAfterHome
+	# Key handlers.
+	#
+	def onMenu(self):
+		from .home import HeadE2Home, runAfterHome
 
-        def closed(result=None):
-            self.home = None
-            runAfterHome(self, result)
-        self.home = self.session.openWithCallback(closed, HeadE2Home, self)
+		def closed(result=None):
+			self.home = None
+			runAfterHome(self, result)
+		self.home = self.session.openWithCallback(closed, HeadE2Home, self)
 
-    def onSetup(self):
-        from .menugrid import openMenuGrid
-        if not openMenuGrid(self.session, "setup"):
-            self.callOriginal("MenuActions", "showSetup")
+	def onSetup(self):
+		from .menugrid import openMenuGrid
+		if not openMenuGrid(self.session, "setup"):
+			self.callOriginal("MenuActions", "showSetup")
 
-    def onChannels(self):
-        from .channels import HeadE2Channels
-        self.session.openWithCallback(
-            self.channelsClosed, HeadE2Channels, self.infobar)
+	def onChannels(self):
+		from .channels import HeadE2Channels
+		self.session.openWithCallback(self.channelsClosed, HeadE2Channels, self.infobar)
 
-    def onHelp(self):
-        from .help import HeadE2Help
-        self.session.open(HeadE2Help)
+	def onHelp(self):
+		from .help import HeadE2Help
+		self.session.open(HeadE2Help)
 
-    def onSearch(self):
-        from .search import HeadE2Search
-        self.session.openWithCallback(
-            self.runResult, HeadE2Search, self.infobar)
+	def onSearch(self):
+		from .search import HeadE2Search
+		self.session.openWithCallback(self.runResult, HeadE2Search, self.infobar)
 
-    def onRadio(self):
-        from .channels import HeadE2Channels
-        self.session.openWithCallback(
-            self.channelsClosed,
-            HeadE2Channels,
-            self.infobar,
-            None,
-            True)
+	def onRadio(self):
+		from .channels import HeadE2Channels
+		self.session.openWithCallback(self.channelsClosed, HeadE2Channels, self.infobar, None, True)
 
-    def channelsClosed(self, result=None):
-        # Opened only now: opening it while the browser was closing crashed
-        # enigma2.
-        if result == "classic":
-            self.callOriginalMethod("openServiceList")
-        elif result == "guide":
-            self.onGuide()
+	def channelsClosed(self, result=None):
+		if result == "classic":  # Opened only now: opening it while the browser was closing crashed enigma2.
+			self.callOriginalMethod("openServiceList")
+		elif result == "guide":
+			self.onGuide()
 
-    def runResult(self, result=None):
-        from .actions import runResult
-        runResult(self.infobar, result)
+	def runResult(self, result=None):
+		from .actions import runResult
+		runResult(self.infobar, result)
 
-    def onGuide(self):
-        from .guide import HeadE2Guide
-        self.session.openWithCallback(
-            self.runResult, HeadE2Guide, self.infobar)
+	def onGuide(self):
+		from .guide import HeadE2Guide
+		self.session.openWithCallback(self.runResult, HeadE2Guide, self.infobar)
 
-    def onInfo(self):
-        from .data import currentEvents, currentService
-        from .eventview import HeadE2Event
-        ref, refString, name, number = currentService(self.session)
-        now, nextEvent = currentEvents(self.session)
-        if now is None or not refString:
-            return self.callOriginal("EPGActions", "InfoPressed")
-        self.session.openWithCallback(
-            self.runResult,
-            HeadE2Event,
-            self.infobar,
-            refString,
-            now)
+	def onInfo(self):
+		from .data import currentEvents, currentService
+		from .eventview import HeadE2Event
+		ref, refString, name, number = currentService(self.session)
+		now, nextEvent = currentEvents(self.session)
+		if now is None or not refString:
+			return self.callOriginal("EPGActions", "InfoPressed")
+		self.session.openWithCallback(self.runResult, HeadE2Event, self.infobar, refString, now)
 
-    def onRecordings(self):
-        from .recordings import HeadE2Recordings
-        self.session.openWithCallback(
-            self.runResult, HeadE2Recordings, self.infobar)
+	def onRecordings(self):
+		from .recordings import HeadE2Recordings
+		self.session.openWithCallback(self.runResult, HeadE2Recordings, self.infobar)
 
-    def onTimers(self):
-        from .timers import HeadE2Timers
-        self.session.openWithCallback(self.runResult, HeadE2Timers)
+	def onTimers(self):
+		from .timers import HeadE2Timers
+		self.session.openWithCallback(self.runResult, HeadE2Timers)
 
-    def onQuick(self):
-        from .quickpanel import HeadE2Quick
-        self.session.openWithCallback(
-            self.runResult, HeadE2Quick, self.infobar)
+	def onQuick(self):
+		from .quickpanel import HeadE2Quick
+		self.session.openWithCallback(self.runResult, HeadE2Quick, self.infobar)
 
-    def onPlugins(self):
-        from .plugingrid import HeadE2Plugins
-        self.session.open(HeadE2Plugins)
+	def onPlugins(self):
+		from .plugingrid import HeadE2Plugins
+		self.session.open(HeadE2Plugins)
 
-    def onSubservice(self, noSubservice=True):
-        """GREEN: subservices stay OpenATV's; without them the screen chosen in OpenATV's
-        "green key" setting (timers or plugin browser) opens as the HeadE2 version."""
-        infobar = self.infobar
-        value = config.usage.subservice.value
-        if value > 1 and infobar.countSubservices():
-            return self.callOriginalMethod("keySelectSubservice", noSubservice)
-        if not noSubservice:
-            return None
-        if value in (0, 2):
-            return self.onTimers() if cfg.timersKey.value else self.callOriginalMethod(
-                "keySelectSubservice", noSubservice)
-        return self.onPlugins() if cfg.pluginKey.value else self.callOriginalMethod(
-            "keySelectSubservice", noSubservice)
+	def onSubservice(self, noSubservice=True):
+		"""GREEN: subservices stay OpenATV's; without them the screen chosen in OpenATV's
+		"green key" setting (timers or plugin browser) opens as the HeadE2 version."""
+		infobar = self.infobar
+		value = config.usage.subservice.value
+		if value > 1 and infobar.countSubservices():
+			return self.callOriginalMethod("keySelectSubservice", noSubservice)
+		if not noSubservice:
+			return None
+		if value in (0, 2):
+			return self.onTimers() if cfg.timersKey.value else self.callOriginalMethod("keySelectSubservice", noSubservice)
+		return self.onPlugins() if cfg.pluginKey.value else self.callOriginalMethod("keySelectSubservice", noSubservice)
 
-    def onHotkey(self, method, selected=None, *args):
-        """A hotkey (Tasti rapidi) that opens the classic plugin browser or timers opens HeadE2's."""
-        path = selected[1] if selected and len(selected) > 1 else ""
-        switch, opener = HOTKEY_SCREENS.get(path, (None, None))
-        if opener and getattr(cfg, switch).value:
-            debug(f"Hotkey '{path}' opens the HeadE2 screen.")
-            return getattr(self, opener)()
-        return self.callOriginalMethod(method, selected, *args)
+	def onHotkey(self, method, selected=None, *args):
+		"""A hotkey (Tasti rapidi) that opens the classic plugin browser or timers opens HeadE2's."""
+		path = selected[1] if selected and len(selected) > 1 else ""
+		switch, opener = HOTKEY_SCREENS.get(path, (None, None))
+		if opener and getattr(cfg, switch).value:
+			debug(f"Hotkey '{path}' opens the HeadE2 screen.")
+			return getattr(self, opener)()
+		return self.callOriginalMethod(method, selected, *args)
 
-    def runLater(self, result):
-        """Runs a result once the screens that produced it have finished closing."""
-        if not result:
-            return
-        self.pending = result
-        self.laterTimer = eTimer()
-        self.laterTimer.callback.append(self.runPending)
-        self.laterTimer.start(250, True)
+	def runLater(self, result):
+		"""Runs a result once the screens that produced it have finished closing."""
+		if not result:
+			return
+		self.pending = result
+		self.laterTimer = eTimer()
+		self.laterTimer.callback.append(self.runPending)
+		self.laterTimer.start(250, True)
 
-    def runPending(self):
-        result, self.pending = getattr(self, "pending", None), None
-        if not result:
-            return
-        home = getattr(self, "home", None)
-        if home is not None and self.session.current_dialog is home:
-            # Back to the TV first; the home runs the result once it has
-            # closed.
-            home.close(result)
-        else:
-            self.runResult(result)
+	def runPending(self):
+		result, self.pending = getattr(self, "pending", None), None
+		if not result:
+			return
+		home = getattr(self, "home", None)
+		if home is not None and self.session.current_dialog is home:
+			home.close(result)  # Back to the TV first; the home runs the result once it has closed.
+		else:
+			self.runResult(result)
 
-    # Original InfoBar functions used by the home tiles.
-    #
-    def openClassicMenu(self):
-        return self.callOriginal("MenuActions", "showMenu")
+	# Original InfoBar functions used by the home tiles.
+	#
+	def openClassicMenu(self):
+		return self.callOriginal("MenuActions", "showMenu")
 
-    def openPluginBrowser(self):
-        return self.callOriginalMethod("showPluginBrowser")
+	def openPluginBrowser(self):
+		return self.callOriginalMethod("showPluginBrowser")
 
 
 hookManager = HookManager()
