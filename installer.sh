@@ -1,7 +1,6 @@
 #!/bin/bash
 # HeadE2 installer: wget -q --no-check-certificate "https://raw.githubusercontent.com/OwnerPlugins/HeadE2/main/installer.sh" -O - | /bin/sh
 
-version='0.1.0'
 REPO='OwnerPlugins/HeadE2'
 TMPPATH=/tmp/HeadE2-install
 FILEPATH=/tmp/HeadE2-main.tar.gz
@@ -17,8 +16,8 @@ cleanup() {
     [ -f "$FILEPATH" ] && rm -f "$FILEPATH"
 }
 
-echo "Installing HeadE2 $version..."
-if ! python --version 2>&1 | grep -q '^Python 3\.'; then
+echo "Installing HeadE2..."
+if ! { python3 --version || python --version; } 2>&1 | grep -q '^Python 3\.'; then
     echo "HeadE2 needs a Python 3 image (OpenATV 7.x / 8.x)."
     exit 1
 fi
@@ -34,6 +33,7 @@ if [ -z "$SOURCE" ]; then
     cleanup
     exit 1
 fi
+version=$(sed -n 's/^__version__ = "\([^"]*\)".*/\1/p' "$SOURCE/__init__.py")
 
 rm -rf "$PLUGINPATH"
 mkdir -p "$PLUGINPATH"
@@ -45,7 +45,7 @@ sync
 cleanup
 
 echo "*****************************************"
-echo "*         HeadE2 $version installed          *"
+echo "     HeadE2 $version installed"
 echo "*              By Lululla               *"
 echo "*****************************************"
 echo "*   Restart the GUI to activate HeadE2  *"

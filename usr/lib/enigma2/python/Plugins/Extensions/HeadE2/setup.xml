@@ -37,5 +37,6 @@
 			</if>
 			<item level="2" text="Debug log" description="Writes extra HeadE2 lines in the enigma2 log." indent="1">config.plugins.HeadE2.debug</item>
 		</if>
+		<item level="0" text="Check for updates at startup" description="A minute after the box starts, HeadE2 looks on GitHub for a newer version and asks whether to install it. You can also update from the About screen (GREEN).">config.plugins.HeadE2.checkUpdates</item>
 	</setup>
 </setupxml>

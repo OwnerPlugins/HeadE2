@@ -90,6 +90,7 @@ TEXTS = [
     "• Nelle impostazioni: GIALLO questa guida, BLU info e crediti.",
 
     "Versione, crediti e licenza: la card Info e crediti nella home oppure BLU nelle impostazioni di HeadE2.\n\n"
+    "• Aggiornamenti: la schermata Info e crediti dice se su GitHub c'è una versione più recente; il VERDE ricontrolla oppure la installa e poi riavvia la GUI. Un minuto dopo l'accensione HeadE2 lo chiede anche da solo quando c'è una nuova versione (impostazione Cerca aggiornamenti all'avvio).\n"
     "• HeadE2 è software libero (GNU GPL v3).\n"
     "• Se ti piace, puoi offrire un caffè allo sviluppatore con il QR code PayPal o Ko-fi di quella schermata. Grazie!",
 ]

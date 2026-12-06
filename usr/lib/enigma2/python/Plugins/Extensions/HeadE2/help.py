@@ -108,6 +108,7 @@ def topics():
             "• In the settings: YELLOW this guide, BLUE about and credits.")),
         ("about", _("About and credits"), _(
             "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n"
+            "• Updates: the About screen says whether a newer version is on GitHub; GREEN checks again or installs it, then restarts the GUI. A minute after the box starts, HeadE2 also asks by itself when there is a new version (setting Check for updates at startup).\n"
             "• HeadE2 is free software (GNU GPL v3).\n"
             "• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!")),
     )
