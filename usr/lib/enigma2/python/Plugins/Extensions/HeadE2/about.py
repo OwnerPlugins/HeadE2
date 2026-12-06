@@ -117,9 +117,12 @@ class HeadE2About(Screen):
         self.checking = False
         self.remote = remote
         if remote is None:
-            self["update"].setText(_("GitHub can't be reached: try again later."))
+            self["update"].setText(
+                _("GitHub can't be reached: try again later."))
         elif isNewer(remote):
-            self["update"].setText(_("New version %s available: press GREEN to update.") % remote)
+            self["update"].setText(
+                _("New version %s available: press GREEN to update.") %
+                remote)
         else:
             self["update"].setText(_("HeadE2 is up to date."))
 

@@ -44,7 +44,8 @@ VERSION_URL = RAW + "usr/lib/enigma2/python/Plugins/Extensions/HeadE2/__init__.p
 INSTALLER_URL = RAW + "installer.sh"
 INSTALL_COMMAND = 'wget -q --no-check-certificate "%s" -O - | /bin/sh' % INSTALLER_URL
 TIMEOUT = 10
-STARTUP_DELAY = 60 * 1000  # ms after the InfoBar is ready: the network is up by then.
+# ms after the InfoBar is ready: the network is up by then.
+STARTUP_DELAY = 60 * 1000
 RETRY_DELAY = 30 * 1000  # ms, while the user is in a menu.
 MAX_RETRIES = 20
 
@@ -52,7 +53,8 @@ MAX_RETRIES = 20
 def versionTuple(version):
     """'0.1.10' -> (0, 1, 10); anything that is not a number is ignored."""
     try:
-        return tuple(int(part) for part in str(version).strip().split(".") if part.isdigit())
+        return tuple(int(part) for part in str(
+            version).strip().split(".") if part.isdigit())
     except Exception:
         return ()
 
@@ -68,7 +70,9 @@ def parseVersion(text):
 
 def _fetchVersion():
     # The query string skips stale copies in the GitHub cache.
-    request = Request(f"{VERSION_URL}?t={int(time())}", headers={"User-Agent": "HeadE2/Enigma2"})
+    request = Request(
+        f"{VERSION_URL}?t={int(time())}", headers={
+            "User-Agent": "HeadE2/Enigma2"})
     with urlopen(request, timeout=TIMEOUT) as response:
         return parseVersion(response.read().decode("utf-8", "ignore"))
 
@@ -100,7 +104,11 @@ def startUpdate(session, onFinished=None):
             _("HeadE2 has been updated. Restart the GUI now to use the new version?"),
             MessageBox.TYPE_YESNO)
 
-    session.openWithCallback(finished, Console, title=_("Updating HeadE2"), cmdlist=[INSTALL_COMMAND])
+    session.openWithCallback(
+        finished,
+        Console,
+        title=_("Updating HeadE2"),
+        cmdlist=[INSTALL_COMMAND])
 
 
 class StartupCheck:
@@ -149,16 +157,21 @@ class StartupCheck:
             return
         from Screens.MessageBox import MessageBox
         session.openWithCallback(
-            self.answered, MessageBox,
-            _("HeadE2 %s is available (installed: %s).\nUpdate now?") % (self.remote, PLUGIN_VERSION),
-            MessageBox.TYPE_YESNO, default=False)
+            self.answered,
+            MessageBox,
+            _("HeadE2 %s is available (installed: %s).\nUpdate now?") %
+            (self.remote,
+             PLUGIN_VERSION),
+            MessageBox.TYPE_YESNO,
+            default=False)
 
     def answered(self, answer):
         if answer:
             startUpdate(self.session)
             return
         try:
-            # Not asked again for this version; the About screen can still update.
+            # Not asked again for this version; the About screen can still
+            # update.
             cfg.updateSkipped.value = self.remote
             cfg.updateSkipped.save()
             from Components.config import configfile
