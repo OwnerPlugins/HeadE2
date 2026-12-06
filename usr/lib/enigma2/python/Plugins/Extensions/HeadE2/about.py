@@ -25,8 +25,8 @@ from . import theme as T
 from .home import resolutionName
 from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, TEXT, TEXT_2, TEXT_3, accent, accentImagePath, e2, imagePath, registerFonts
 from .ui import footer, header
+from .update import GITHUB_REPO, checkVersion, isNewer, startUpdate
 
-GITHUB_REPO = "OwnerPlugins/HeadE2"
 DONATIONS = (("PayPal", "qr_paypal"), ("Ko-fi", "qr_kofi"))
 
 
@@ -35,7 +35,7 @@ def buildSkin():
     a = e2(accent())
     # QR codes are drawn 1:1 on every resolution, so they stay sharp to scan.
     res = resolutionName()
-    keys = footer([("OK", _("close"))])
+    keys = footer([("OK", _("close")), ("green", _("Check for updates"))])
     qrs = ""
     for index, (_name, image) in enumerate(DONATIONS):
         x = 1162 + index * 330
@@ -49,7 +49,8 @@ def buildSkin():
         <ePixmap pixmap="{accentImagePath('logo')}" position="120,276" size="92,92" alphaTest="blend" scale="scale" zPosition="1" />
         <ePixmap pixmap="{accentImagePath('wordmark')}" position="232,280" size="400,84" alphaTest="blend" scale="leftCenter" zPosition="1" />
         <widget name="version" position="120,390" size="920,40" font="{FONT_SEMI};28" foregroundColor="{a}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
-        <widget name="features" position="120,446" size="920,180" font="{FONT_REGULAR};25" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
+        <widget name="features" position="120,446" size="920,130" font="{FONT_REGULAR};25" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
+        <widget name="update" position="120,584" size="920,44" font="{FONT_SEMI};25" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
         <eLabel position="120,640" size="920,2" backgroundColor="{e2(T.TRACK)}" zPosition="1" />
         <widget name="creditsTitle" position="120,660" size="920,40" font="{FONT_BOLD};26" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
         <widget name="credits" position="120,706" size="920,240" font="{FONT_REGULAR};22" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
@@ -90,8 +91,50 @@ class HeadE2About(Screen):
         self["qr1"] = Label(DONATIONS[1][0])
         self["scan"] = Label(_("Scan the code with your phone camera"))
         self["thanks"] = Label("♥  " + _("Thank you!"))
-        self["actions"] = ActionMap(["OkCancelActions", "MenuActions"], {
+        self["update"] = Label("")
+        self.remote = None
+        self.checking = False
+        self["actions"] = ActionMap(["OkCancelActions", "MenuActions", "ColorActions"], {
+            "green": self.keyUpdate,
             "ok": self.close,
             "cancel": self.close,
             "menu": self.close,
         }, prio=-1)
+        self.onLayoutFinish.append(self.check)
+        self.onClose.append(self.closed)
+
+    def closed(self):
+        self.checking = False
+
+    def check(self):
+        self.checking = True
+        self["update"].setText(_("Checking for updates…"))
+        checkVersion(self.checked)
+
+    def checked(self, remote):
+        if not self.checking:
+            return  # The screen was closed meanwhile.
+        self.checking = False
+        self.remote = remote
+        if remote is None:
+            self["update"].setText(_("GitHub can't be reached: try again later."))
+        elif isNewer(remote):
+            self["update"].setText(_("New version %s available: press GREEN to update.") % remote)
+        else:
+            self["update"].setText(_("HeadE2 is up to date."))
+
+    def keyUpdate(self):
+        if self.checking:
+            return
+        if not isNewer(self.remote):
+            self.check()
+            return
+        from Screens.MessageBox import MessageBox
+        self.session.openWithCallback(
+            self.confirmed, MessageBox,
+            _("Update HeadE2 from %s to %s?") % (PLUGIN_VERSION, self.remote),
+            MessageBox.TYPE_YESNO)
+
+    def confirmed(self, answer):
+        if answer:
+            startUpdate(self.session)

@@ -12,6 +12,17 @@ from glob import glob
 from os.path import join
 
 IT = {
+    "Check for updates": "Cerca aggiornamenti",
+    "Checking for updates…": "Ricerca aggiornamenti…",
+    "GitHub can't be reached: try again later.": "GitHub non raggiungibile: riprova più tardi.",
+    "New version %s available: press GREEN to update.": "Nuova versione %s disponibile: premi VERDE per aggiornare.",
+    "HeadE2 is up to date.": "HeadE2 è aggiornato.",
+    "Update HeadE2 from %s to %s?": "Aggiornare HeadE2 dalla %s alla %s?",
+    "Updating HeadE2": "Aggiornamento di HeadE2",
+    "HeadE2 has been updated. Restart the GUI now to use the new version?": "HeadE2 è stato aggiornato. Riavviare ora la GUI per usare la nuova versione?",
+    "HeadE2 %s is available (installed: %s).\nUpdate now?": "È disponibile HeadE2 %s (installata: %s).\nAggiornare ora?",
+    "Check for updates at startup": "Cerca aggiornamenti all'avvio",
+    "A minute after the box starts, HeadE2 looks on GitHub for a newer version and asks whether to install it. You can also update from the About screen (GREEN).": "Un minuto dopo l'accensione HeadE2 cerca su GitHub una versione più recente e chiede se installarla. Puoi aggiornare anche dalla schermata Info e crediti (VERDE).",
     "%d channels  ·  %d programmes": "%d canali  ·  %d programmi",
     "%d seasons": "%d stagioni",
     "1 season": "1 stagione",

@@ -105,6 +105,10 @@ cfg.reminderMinutes = ConfigSelection(
         ("1", "1"), ("2", "2"), ("3", "3"), ("5", "5"), ("10", "10")])
 # Saved HeadE2 reminders (JSON), see reminders.py.
 cfg.reminders = ConfigText(default="", fixed_size=False)
+# Look for a newer version on GitHub once after boot.
+cfg.checkUpdates = ConfigYesNo(default=True)
+# Version the user said "No" to at boot: not asked again for it.
+cfg.updateSkipped = ConfigText(default="", fixed_size=False)
 cfg.debug = ConfigYesNo(default=False)
 
 

@@ -107,6 +107,9 @@ class HookManager:
             from .reminders import reminders
             # On-screen notice before programmes with a reminder.
             reminders.start(session, infobar)
+            from .update import startupCheck
+            # Asks to update when GitHub has a newer version (once per boot).
+            startupCheck.start(session)
         except Exception:
             print_exc()
         self.timer = eTimer()
