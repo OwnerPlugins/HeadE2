@@ -1,0 +1,41 @@
+<setupxml>
+	<setup key="HeadE2" title="HeadE2 settings">
+		<item level="0" text="HeadE2 enabled" description="Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV.">config.plugins.HeadE2.enabled</item>
+		<if conditional="config.plugins.HeadE2.enabled.value">
+			<item level="0" text="Keys" />
+			<item level="0" text="MENU opens the HeadE2 home" description="The MENU key opens the HeadE2 home instead of the classic main menu. In the home, the BLUE key opens the classic menu." indent="1">config.plugins.HeadE2.menuKey</item>
+			<item level="0" text="SETUP opens the settings as cards" description="The SETUP key (on remotes that have it) opens the settings as a grid of cards." indent="1">config.plugins.HeadE2.setupKey</item>
+			<item level="0" text="Channel list as cards" description="The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)." indent="1">config.plugins.HeadE2.channelKey</item>
+			<item level="0" text="EPG opens the HeadE2 guide" description="The EPG key opens the HeadE2 grid TV guide." indent="1">config.plugins.HeadE2.guideKey</item>
+			<item level="0" text="INFO opens the programme details" description="The INFO key opens the details of the programme on air, with poster, plot and Record." indent="1">config.plugins.HeadE2.infoKey</item>
+			<item level="0" text="PVR opens the recordings as cards" description="The PVR / VIDEO key opens the HeadE2 recordings as cards." indent="1">config.plugins.HeadE2.recordingsKey</item>
+			<item level="0" text="TIMER opens the timers as cards" description="The timer key opens the HeadE2 timers as cards." indent="1">config.plugins.HeadE2.timersKey</item>
+			<item level="0" text="Plugin key opens the app grid" description="The plugin / directory key opens the HeadE2 app grid instead of the classic plugin browser." indent="1">config.plugins.HeadE2.pluginKey</item>
+			<item level="0" text="GREEN opens the HeadE2 timers or apps" description="Without subservices the GREEN key opens the screen chosen in OpenATV (Settings › Usage › green key: timers or plugin browser) in its HeadE2 version. With subservices it stays OpenATV's." indent="1">config.plugins.HeadE2.greenKey</item>
+			<item level="1" text="Respect hotkeys" description="If a key already has a function in the hotkey settings, HeadE2 leaves it alone." indent="1">config.plugins.HeadE2.respectHotkeys</item>
+			<item level="0" text="Appearance" />
+			<item level="0" text="Theme" description="Background colours of every HeadE2 screen: Night blue, Graphite, Purple or OLED black." indent="1">config.plugins.HeadE2.theme</item>
+			<item level="0" text="Accent colour" description="Colour of the selection border, the progress bars and the highlighted details." indent="1">config.plugins.HeadE2.accent</item>
+			<item level="1" text="Enlarge the selected tile" description="Experimental: enlarges the focused tile in the home." indent="1">config.plugins.HeadE2.selectionZoom</item>
+			<item level="0" text="Settings with HeadE2 look" description="Every settings page (Video, Audio, Recording...) takes the HeadE2 look." indent="1">config.plugins.HeadE2.setupSkin</item>
+			<item level="0" text="HeadE2 InfoBar (experimental)" description="The channel info bar takes the HeadE2 look. A GUI restart is needed. If something goes wrong, turn it off here." indent="1">config.plugins.HeadE2.infobarSkin</item>
+			<item level="0" text="Show the On now row" description="Shows the channels of the current bouquet with the programme on air in the home." indent="1">config.plugins.HeadE2.showLiveRow</item>
+			<item level="1" text="Channels in the On now row" description="How many channels of the bouquet the row shows (from channel 1 on, with the one you are watching already selected). With a limit, it shows those around the channel being watched." indent="1">config.plugins.HeadE2.liveRowCount</item>
+			<item level="0" text="Genre colours in the guide" description="In the TV guide a coloured strip shows the genre of each programme (films, news, sport...) and key 0 highlights one genre." indent="1">config.plugins.HeadE2.guideGenres</item>
+			<item level="0" text="Show the Favourites row" description="Shows in the home the channels you watch the most." indent="1">config.plugins.HeadE2.showFavouritesRow</item>
+			<item level="0" text="Show the Continue watching row" description="Shows in the home the recordings you started and did not finish." indent="1">config.plugins.HeadE2.showContinueRow</item>
+			<item level="0" text="Reminders" />
+			<item level="0" text="Reminder notice (minutes before)" description="How many minutes before the start of a programme with a reminder the HeadE2 notice appears. OK on the notice switches to the channel." indent="1">config.plugins.HeadE2.reminderMinutes</item>
+			<item level="0" text="TMDB images" />
+			<item level="0" text="Poster and backdrop from TMDB" description="Looks up the programme on air on TMDB and shows its poster and backdrop. An internet connection and a free TMDB API key are needed." indent="1">config.plugins.HeadE2.tmdbEnabled</item>
+			<if conditional="config.plugins.HeadE2.tmdbEnabled.value">
+				<item level="0" text="TMDB API key (v3)" description="Create it for free on themoviedb.org: Settings &gt; API, copy the v3 'API Key'. Instead of typing it here with the remote you can put it, alone on the first line, in the file /etc/enigma2/HeadE2/tmdb.key" indent="1">config.plugins.HeadE2.tmdbApiKey</item>
+				<item level="0" text="TMDB language" description="Language used for titles and images." indent="1">config.plugins.HeadE2.tmdbLanguage</item>
+				<item level="1" text="Image cache" description="Where downloaded posters and backdrops are kept. On hard disk or USB they are kept after a restart and the box does not download them again." indent="1">config.plugins.HeadE2.tmdbCache</item>
+				<item level="1" text="Image cache size" description="When the cache grows past this size, the images not used for the longest time are deleted." indent="1">config.plugins.HeadE2.tmdbCacheSize</item>
+				<item level="0" text="Posters on recordings" description="Looks up each recording on TMDB and shows its poster on the card." indent="1">config.plugins.HeadE2.recordingPosters</item>
+			</if>
+			<item level="2" text="Debug log" description="Writes extra HeadE2 lines in the enigma2 log." indent="1">config.plugins.HeadE2.debug</item>
+		</if>
+	</setup>
+</setupxml>
