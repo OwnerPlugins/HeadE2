@@ -321,9 +321,6 @@ msgstr "Zielony"
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "Dysk twardy lub USB (zachowany po ponownym uruchomieniu)"
 
-msgid "HeadE2"
-msgstr "GłowaE2"
-
 msgid "HeadE2 InfoBar (experimental)"
 msgstr "Pasek informacyjny HeadE2 (eksperymentalny)"
 

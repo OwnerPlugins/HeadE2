@@ -1,0 +1,8 @@
+#!/bin/sh
+echo "*****************************************"
+echo "*            HeadE2 Installed           *"
+echo "*              By Lululla               *"
+echo "*****************************************"
+echo "*   Restart the GUI to activate HeadE2  *"
+echo "*****************************************"
+exit 0

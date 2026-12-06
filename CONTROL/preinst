@@ -1,0 +1,4 @@
+#!/bin/sh
+# Clean install: no stale files from an older version.
+rm -rf /usr/lib/enigma2/python/Plugins/Extensions/HeadE2 > /dev/null 2>&1
+exit 0

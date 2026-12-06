@@ -1,0 +1,8 @@
+#!/bin/sh
+# Only on a real removal: during an upgrade the new files are already in place.
+case "$1" in
+	remove|purge)
+		rm -rf /usr/lib/enigma2/python/Plugins/Extensions/HeadE2 /tmp/HeadE2 > /dev/null 2>&1
+		;;
+esac
+exit 0

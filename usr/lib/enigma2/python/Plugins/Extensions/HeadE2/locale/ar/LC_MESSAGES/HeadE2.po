@@ -321,9 +321,6 @@ msgstr "أخضر"
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "القرص الصلب أو USB (يتم الاحتفاظ به بعد إعادة التشغيل)"
 
-msgid "HeadE2"
-msgstr "رئيسE2"
-
 msgid "HeadE2 InfoBar (experimental)"
 msgstr "شريط معلومات HeadE2 (تجريبي)"
 

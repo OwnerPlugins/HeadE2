@@ -204,6 +204,10 @@ def load_cache_from_disk():
 # PLACEHOLDER PROTECTION
 # ============================================================
 
+# Product and service names: Google would translate "HeadE2" as "TestaE2", "KopfE2"...
+PROTECTED_NAMES = [name.strip() for name in environ.get(
+    "TRANSLATE_KEEP_NAMES", "HeadE2,OpenATV,Enigma2,enigma2,TMDB,OAWeather,PayPal,Ko-fi,InfoBar,EPG,PVR").split(",") if name.strip()]
+
 def _protect_placeholders(text):
     if not text:
         return text, {}, {}
@@ -212,7 +216,10 @@ def _protect_placeholders(text):
     csharp_placeholders = {}
     protected = text
 
-    python_regex = re.compile(r"%\([a-zA-Z_][a-zA-Z0-9_]*\)[diouxXeEfFgGcrs]")
+    # %(name)s, %s, %d, %02d, %% and the proper names that must never be translated.
+    python_regex = re.compile(
+        r"%(?:\([a-zA-Z_][a-zA-Z0-9_]*\))?[-+ #0]*\d*(?:\.\d+)?[diouxXeEfFgGcrs%]|"
+        + "|".join(r"\b{}\b".format(re.escape(name)) for name in PROTECTED_NAMES))
     matches = list(python_regex.finditer(protected))
     for index, match in enumerate(reversed(matches)):
         placeholder = match.group(0)
@@ -267,7 +274,7 @@ def _retry_delay(error, attempt):
     return min(delay + random.uniform(0, min(1.0, delay * 0.1)), MAX_RETRY_WAIT)
 
 
-def translate_text(text, target_lang=None, use_cache=True):
+def translate_text(text, target_lang=None, use_cache=True, protect=True):
     """Translate text; retry temporary failures and throttle API requests."""
     if not text:
         return ""
@@ -279,8 +286,11 @@ def translate_text(text, target_lang=None, use_cache=True):
         _log("Arabic source text skipped")
         return original_text
 
-    protected_text, python_placeholders, csharp_placeholders = _protect_placeholders(
-        original_text)
+    if protect:
+        protected_text, python_placeholders, csharp_placeholders = _protect_placeholders(
+            original_text)
+    else:
+        protected_text, python_placeholders, csharp_placeholders = original_text, {}, {}
 
     if use_cache:
         cached = _get_cached_translation(protected_text, target_lang)
@@ -447,32 +457,27 @@ def auto_translate_po_file(po_file, target_lang):
         return False
 
     entries = _parse_po_entries(original)
-    output_entries = []
     translated_count = 0
 
-    for lines in entries:
+    # Entries to translate: empty singular msgstr only (headers, plurals and
+    # translations already present are kept as they are).
+    todo = []
+    for position, lines in enumerate(entries):
         msgid, _ = _read_po_field(lines, "msgid")
         msgstr, _ = _read_po_field(lines, "msgstr")
-
-        # Keep headers, plural entries, comments and already translated entries
-        # intact.
         if msgid is None or msgstr is None or msgid == "" or msgstr.strip():
-            output_entries.append(lines)
             continue
-        if any(
-            line.startswith("msgid_plural ") or re.match(
-                r"msgstr\[\d+\]",
-                line) for line in lines):
-            output_entries.append(lines)
+        if any(line.startswith("msgid_plural ") or re.match(r"msgstr\[\d+\]", line) for line in lines):
             continue
+        todo.append((position, msgid))
 
-        translated = translate_text(msgid, target_lang)
+    results = translate_many([msgid for _, msgid in todo], target_lang)
+    for (position, msgid), translated in zip(todo, results):  # noqa: B905 (same length)
         if translated and translated != msgid:
-            lines = _replace_po_field(lines, "msgstr", translated)
+            entries[position] = _replace_po_field(entries[position], "msgstr", translated)
             translated_count += 1
             print("  [auto-translated] {}...".format(msgid[:60]))
-
-        output_entries.append(lines)
+    output_entries = entries
 
     try:
         with open(po_file, "w", encoding="utf-8") as f:
@@ -486,6 +491,58 @@ def auto_translate_po_file(po_file, target_lang):
     except Exception as exc:
         print("ERROR writing {}: {}".format(po_file, exc))
         return False
+
+
+BATCH_CHARS = int(environ.get("TRANSLATE_BATCH_CHARS", "1500"))
+
+
+def translate_many(texts, target_lang):
+    """Translate a list of strings with few requests.
+
+    One-line strings are sent together, one per line (about BATCH_CHARS per request):
+    Google keeps the lines, so the answer is split again line by line. A batch whose
+    answer has a different number of lines, and every multi-line string, is translated
+    one string at a time, so translations can never end up on the wrong entry."""
+    results = [None] * len(texts)
+    batch = []
+
+    def flush():
+        if not batch:
+            return
+        if len(batch) > 1:
+            protected, tokens = [], []
+            for index in batch:
+                text, python_ph, csharp_ph = _protect_placeholders(texts[index])
+                protected.append(text)
+                tokens.append((python_ph, csharp_ph))
+            joined = "\n".join(protected)
+            cached = _get_cached_translation(joined, target_lang)
+            answer = cached if cached is not None else translate_text(joined, target_lang, use_cache=False, protect=False)
+            lines = answer.split("\n") if answer else []
+            if answer and answer != joined and len(lines) == len(batch):
+                if cached is None:
+                    _cache_translation(joined, target_lang, answer)
+                for index, line, (python_ph, csharp_ph) in zip(batch, lines, tokens):  # noqa: B905
+                    results[index] = _restore_placeholders(line.strip(), python_ph, csharp_ph)
+                del batch[:]
+                return
+            _log("Batch of {} lines came back with {} lines: one by one".format(len(batch), len(lines)))
+        for index in batch:
+            results[index] = translate_text(texts[index], target_lang)
+        del batch[:]
+
+    size = 0
+    for index, text in enumerate(texts):
+        if "\n" in text or len(text) > BATCH_CHARS:
+            results[index] = translate_text(text, target_lang)
+            continue
+        if size + len(text) + 1 > BATCH_CHARS:
+            flush()
+            size = 0
+        batch.append(index)
+        size += len(text) + 1
+    flush()
+    return results
 
 
 def ensure_directory_structure(lang_code):

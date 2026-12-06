@@ -168,7 +168,7 @@ HOTKEYS = (
 
 def menuEntry(menuid, **kwargs):
     if menuid == "system":
-        return [(_("HeadE2"), openSettings, "headE2_setup", 99)]
+        return [("HeadE2", openSettings, "headE2_setup", 99)]  # Product name: never translated.
     return []
 
 

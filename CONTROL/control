@@ -1,0 +1,13 @@
+Package: enigma2-plugin-extensions-heade2
+Version: 0.1.0
+Section: enigma2
+Priority: optional
+Architecture: all
+Maintainer: lululla
+Description: HeadE2 - smart TV style interface for Enigma2 by Lululla
+Source: enigma2-plugin-extensions-heade2
+Homepage: https://github.com/OwnerPlugins/HeadE2
+OE: Enigma2 Plugin
+License: GPLv3 (code), OFL-1.1 (Inter font)
+Depends: enigma2
+Recommends: enigma2-plugin-extensions-oaweather

@@ -79,7 +79,7 @@ msgid "Apps and plugins"
 msgstr "Apps und Plugins"
 
 msgid "Apr"
-msgstr ""
+msgstr "Apr"
 
 msgid "Aspect ratio"
 msgstr "Seitenverhältnis"
@@ -102,13 +102,13 @@ msgstr ""
 "• Favoriten füllen sich automatisch aus: Ein Kanal zählt nach einer Minute der Wiedergabe, die letzte Wiedergabe zählt mehr."
 
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgid "Audio, subtitles, aspect, sleep timer"
 msgstr "Audio, Untertitel, Seitenverhältnis, Sleep-Timer"
 
 msgid "Aug"
-msgstr ""
+msgstr "Aug"
 
 msgid "Back"
 msgstr "Zurück"
@@ -222,7 +222,7 @@ msgid "Created by Lululla"
 msgstr "Erstellt von Lululla"
 
 msgid "Credits"
-msgstr ""
+msgstr "Danksagung"
 
 msgid "Culture"
 msgstr "Kultur"
@@ -246,7 +246,7 @@ msgid "Do you like HeadE2? Offer a coffee to the developer!"
 msgstr "Gefällt dir HeadE2? Bieten Sie dem Entwickler einen Kaffee an!"
 
 msgid "E"
-msgstr ""
+msgstr "O"
 
 msgid "EPG opens the HeadE2 guide"
 msgstr "EPG öffnet den HeadE2-Guide"
@@ -309,7 +309,7 @@ msgid "Genre colours in the guide"
 msgstr "Genrefarben im Leitfaden"
 
 msgid "Genre: %s"
-msgstr ""
+msgstr "Genre: %s"
 
 msgid "Getting started"
 msgstr "Erste Schritte"
@@ -322,9 +322,6 @@ msgstr "Grün"
 
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "Festplatte oder USB (wird nach einem Neustart beibehalten)"
-
-msgid "HeadE2"
-msgstr "KopfE2"
 
 msgid "HeadE2 InfoBar (experimental)"
 msgstr "HeadE2 InfoBar (experimentell)"
@@ -479,19 +476,19 @@ msgid "In the TV guide a coloured strip shows the genre of each programme (films
 msgstr "Im TV-Guide zeigt ein farbiger Streifen das Genre jeder Sendung an (Filme, Nachrichten, Sport...) und Taste 0 hebt ein Genre hervor."
 
 msgid "Information"
-msgstr ""
+msgstr "Information"
 
 msgid "Install OAWeather from Plugins > Download plugins to see the weather."
 msgstr "Installieren Sie OAWeather über Plugins > Plugins herunterladen, um das Wetter anzuzeigen."
 
 msgid "Jan"
-msgstr ""
+msgstr "Jan"
 
 msgid "Jul"
 msgstr "Juli"
 
 msgid "Jun"
-msgstr ""
+msgstr "Jun"
 
 msgid "Keys"
 msgstr "Schlüssel"
@@ -524,7 +521,7 @@ msgid "MENU opens the HeadE2 home"
 msgstr "MENÜ öffnet die HeadE2-Startseite"
 
 msgid "Magenta"
-msgstr ""
+msgstr "Magenta"
 
 msgid "Mar"
 msgstr "Beschädigen"
@@ -636,7 +633,7 @@ msgid "Nothing found. GREEN for a new search."
 msgstr "Nichts gefunden. GRÜN für eine neue Suche."
 
 msgid "Nov"
-msgstr ""
+msgstr "Nov"
 
 msgid "OAWeather not installed"
 msgstr "OAWeather nicht installiert"
@@ -675,7 +672,7 @@ msgid "Open the HeadE2 home"
 msgstr "Öffnen Sie die HeadE2-Startseite"
 
 msgid "Orange"
-msgstr ""
+msgstr "Orange"
 
 msgid "PVR opens the recordings as cards"
 msgstr "PVR öffnet die Aufnahmen als Karten"
@@ -714,7 +711,7 @@ msgid "Quick settings"
 msgstr "Schnelleinstellungen"
 
 msgid "Radio"
-msgstr ""
+msgstr "Radio"
 
 msgid "Record"
 msgstr "Aufzeichnen"
@@ -820,7 +817,7 @@ msgid "Smart TV interface - settings"
 msgstr "Smart-TV-Schnittstelle – Einstellungen"
 
 msgid "Sport"
-msgstr ""
+msgstr "Sport"
 
 msgid "Starting in %d min"
 msgstr "Beginnt in %d Min"
@@ -922,7 +919,7 @@ msgid "Turns the HeadE2 interface on or off. When off, every key works as in sta
 msgstr "Schaltet die HeadE2-Schnittstelle ein oder aus. Im ausgeschalteten Zustand funktioniert jede Taste wie im Standard-OpenATV."
 
 msgid "Version %s"
-msgstr ""
+msgstr "Version %s"
 
 msgid ""
 "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n"
@@ -930,16 +927,16 @@ msgid ""
 "• HeadE2 is free software (GNU GPL v3).\n"
 "• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
 msgstr ""
-"Version, Credits und Lizenz: die About-Karte im Zuhause oder BLAU in den HeadE2-Einstellungen.\n"
+"Version, Danksagung und Lizenz: die Karte Info in der Startseite oder BLAU in den HeadE2-Einstellungen.\n"
 "\n"
 "• HeadE2 ist freie Software (GNU GPL v3).\n"
-"• Wenn es Ihnen gefällt, können Sie dem Entwickler mit dem PayPal- oder Ko-Fi-QR-Code auf diesem Bildschirm einen Kaffee anbieten. Danke schön!"
+"• Wenn es dir gefällt, kannst du dem Entwickler mit dem PayPal- oder Ko-fi-QR-Code auf diesem Bildschirm einen Kaffee spendieren. Danke!"
 
 msgid "Video settings"
 msgstr "Videoeinstellungen"
 
 msgid "W"
-msgstr ""
+msgstr "W"
 
 msgid "Watch the channel"
 msgstr "Schauen Sie sich den Kanal an"
@@ -960,7 +957,7 @@ msgid "Where downloaded posters and backdrops are kept. On hard disk or USB they
 msgstr "Wo heruntergeladene Poster und Hintergründe aufbewahrt werden. Auf Festplatte oder USB bleiben sie nach einem Neustart erhalten und die Box lädt sie nicht erneut herunter."
 
 msgid "Wind"
-msgstr ""
+msgstr "Wind"
 
 msgid "Without subservices the GREEN key opens the screen chosen in OpenATV (Settings › Usage › green key: timers or plugin browser) in its HeadE2 version. With subservices it stays OpenATV's."
 msgstr "Ohne Unterdienste öffnet die GRÜNE Taste den in OpenATV (Einstellungen › Nutzung › Grüne Taste: Timer oder Plugin-Browser) in der HeadE2-Version ausgewählten Bildschirm. Bei Subservices bleibt es bei OpenATV."

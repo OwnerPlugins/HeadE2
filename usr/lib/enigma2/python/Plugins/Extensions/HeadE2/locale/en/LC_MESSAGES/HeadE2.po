@@ -148,9 +148,8 @@ msgstr ""
 msgid "Channels"
 msgstr "Channels"
 
-#, fuzzy
 msgid "Channels and radio"
-msgstr "Channel information"
+msgstr "Channels and radio"
 
 msgid "Channels by provider"
 msgstr "Channels by provider"
@@ -280,9 +279,8 @@ msgstr ""
 msgid "Genre: %s"
 msgstr ""
 
-#, fuzzy
 msgid "Getting started"
-msgstr "Settings"
+msgstr "Getting started"
 
 msgid "Graphite"
 msgstr "Graphite"
@@ -292,9 +290,6 @@ msgstr "Green"
 
 msgid "Hard disk or USB (kept after a restart)"
 msgstr ""
-
-msgid "HeadE2"
-msgstr "HeadE2"
 
 msgid "HeadE2 InfoBar (experimental)"
 msgstr "HeadE2 InfoBar (experimental)"
@@ -311,9 +306,8 @@ msgstr "HeadE2 channels"
 msgid "HeadE2 enabled"
 msgstr "HeadE2 enabled"
 
-#, fuzzy
 msgid "HeadE2 help"
-msgstr "HeadE2 home"
+msgstr "HeadE2 help"
 
 msgid "HeadE2 home"
 msgstr "HeadE2 home"
@@ -439,9 +433,8 @@ msgstr "Jun"
 msgid "Keys"
 msgstr "Keys"
 
-#, fuzzy
 msgid "Keys and hotkeys"
-msgstr "Respect hotkeys"
+msgstr "Keys and hotkeys"
 
 msgid "Kids"
 msgstr ""
@@ -837,9 +830,8 @@ msgstr "Thu"
 msgid "Timers"
 msgstr "Timers"
 
-#, fuzzy
 msgid "Timers and reminders"
-msgstr "Remove reminder"
+msgstr "Timers and reminders"
 
 msgid "Today"
 msgstr ""

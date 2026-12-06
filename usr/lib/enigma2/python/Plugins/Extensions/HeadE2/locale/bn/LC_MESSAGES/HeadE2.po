@@ -321,9 +321,6 @@ msgstr "সবুজ"
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "হার্ড ডিস্ক বা ইউএসবি (পুনরায় চালু করার পরে রাখা)"
 
-msgid "HeadE2"
-msgstr ""
-
 msgid "HeadE2 InfoBar (experimental)"
 msgstr "HeadE2 ইনফোবার (পরীক্ষামূলক)"
 
@@ -928,10 +925,6 @@ msgid ""
 "• HeadE2 is free software (GNU GPL v3).\n"
 "• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
 msgstr ""
-"সংস্করণ, ক্রেডিট এবং লাইসেন্স: বাড়িতে সম্পর্কে কার্ড বা HeadE2 সেটিংসে নীল।\n"
-"\n"
-"• HeadE2 হল বিনামূল্যের সফটওয়্যার (GNU GPL v3)।\n"
-"• আপনি যদি এটি পছন্দ করেন, আপনি সেই স্ক্রিনে পেপাল বা কো-ফাই QR কোড সহ বিকাশকারীকে একটি কফি অফার করতে পারেন৷ ধন্যবাদ!"
 
 msgid "Video settings"
 msgstr "ভিডিও সেটিংস"
