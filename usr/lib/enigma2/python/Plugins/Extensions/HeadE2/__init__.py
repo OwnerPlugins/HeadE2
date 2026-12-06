@@ -27,7 +27,7 @@ __license__ = "GPLv3"
 PLUGIN_NAME = "HeadE2"
 PLUGIN_PATH = dirname(__file__)
 PLUGIN_VERSION = "0.1.0"
-
+__version__ = PLUGIN_VERSION
 PluginLanguageDomain = "HeadE2"
 PluginLanguagePath = "Extensions/HeadE2/locale"
 
