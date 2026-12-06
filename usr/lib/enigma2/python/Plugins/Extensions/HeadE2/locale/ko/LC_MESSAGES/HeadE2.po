@@ -2,1002 +2,913 @@
 # Copyright (C) 2026 Lululla Team
 # This file is distributed under the same license as the package.
 msgid ""
-msgstr ""
-"Project-Id-Version: HeadE2\n"
-"POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-06 16:30+0000\n"
-"Last-Translator: root <EMAIL@ADDRESS>\n"
-"Language-Team: Korean <translation-team-ko@googlegroups.com>\n"
-"Language: ko\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+msgstr "Project-Id-Version: HeadE2\nPOT-Creation-Date: \nPO-Revision-Date: 2026-12-06 16:30+0000\nLast-Translator: root <EMAIL@ADDRESS>\nLanguage-Team: Korean <translation-team-ko@googlegroups.com>\nLanguage: ko\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
 
 msgid "%d channels"
-msgstr ""
+msgstr "%d 채널"
 
 msgid "%d channels  ·  %d programmes"
-msgstr ""
+msgstr "%d 채널 · %d 프로그램"
 
 msgid "%d min"
-msgstr ""
+msgstr "%d분"
 
 msgid "%d min left"
-msgstr ""
+msgstr "%d분 남음"
 
 msgid "%d of %d plugins"
-msgstr ""
+msgstr "%d 플러그인 중 %d"
 
 msgid "%d seasons"
-msgstr ""
+msgstr "%d 시즌"
 
 msgid "1 season"
-msgstr ""
+msgstr "1시즌"
 
-msgid ""
-"A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n"
-"\n"
-"• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
-msgstr ""
+msgid "A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n\n• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
+msgstr "그림 위 오른쪽 패널: 오디오 트랙, 자막, 화면 비율, 취침 타이머, 지금 녹화, 비디오 설정, 채널 정보.\n\n• 빠른 카드에서 열거나 단축키(HeadE2 빠른 설정)의 키에 할당하세요."
 
 msgid "A smart TV style interface for Enigma2: home with live TV, channels, TV guide, recordings, timers, apps, weather and settings, all as cards."
-msgstr ""
+msgstr "Enigma2용 스마트 TV 스타일 인터페이스: 라이브 TV, 채널, TV 가이드, 녹화, 타이머, 앱, 날씨 및 설정이 모두 카드로 포함된 집입니다."
 
 msgid "About"
-msgstr ""
+msgstr "소개"
 
 msgid "About HeadE2"
-msgstr ""
+msgstr "HeadE2 정보"
 
 msgid "About and credits"
-msgstr ""
+msgstr "정보 및 크레딧"
 
 msgid "Accent colour"
-msgstr ""
+msgstr "악센트 색상"
 
 msgid "All"
-msgstr ""
+msgstr "모두"
 
 msgid "All channels"
-msgstr ""
+msgstr "모든 채널"
 
 msgid "All received channels, in alphabetical order"
-msgstr ""
+msgstr "수신된 모든 채널(알파벳순)"
 
 msgid "Already broadcast"
-msgstr ""
+msgstr "이미 방송 중"
 
 msgid "Appearance"
-msgstr ""
+msgstr "외관"
 
 msgid "Apps and plugins"
-msgstr ""
+msgstr "앱과 플러그인"
 
 msgid "Apr"
-msgstr ""
+msgstr "4월"
 
 msgid "Aspect ratio"
-msgstr ""
+msgstr "종횡비"
 
-msgid ""
-"At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n"
-"\n"
-"• LEFT / RIGHT: move on the cards. OK: open.\n"
-"• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n"
-"• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n"
-"• UP: back to the cards. INFO: details of the programme on now. EPG: TV guide.\n"
-"• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
-msgstr ""
+msgid "At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n\n• LEFT / RIGHT: move on the cards. OK: open.\n• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n• UP: back to the cards. INFO: details of the programme on now. EPG: TV guide.\n• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
+msgstr "상단: 프로그램, 진행 상황, 설명, 포스터 및 배경, 시계, 날짜 및 날씨가 포함된 현재 채널입니다.\n\n• 왼쪽 / 오른쪽: 카드를 이동합니다. 알았어: 열어.\n• DOWN: 카드 아래의 행, 차례로: 지금(부케의 채널), 즐겨찾기(가장 많이 시청하는 채널), 계속 시청(녹화가 시작되었으나 끝나지 않음). 오른쪽 레이블은 다음 행을 알려줍니다.\n• 채널 확인: 시청하세요. 녹음 확인: 중지한 부분부터 재생하세요.\n• UP: 카드로 돌아갑니다. 정보: 현재 진행 중인 프로그램의 세부정보입니다. EPG: TV 가이드.\n• 즐겨찾기는 자동으로 채워집니다. 채널은 시청한 지 1분 후에 계산되며, 최근 시청한 내용이 더 많이 계산됩니다."
 
 msgid "Audio"
-msgstr ""
+msgstr "오디오"
 
 msgid "Audio, subtitles, aspect, sleep timer"
-msgstr ""
+msgstr "오디오, 자막, 화면비, 취침 타이머"
 
 msgid "Aug"
-msgstr ""
+msgstr "8월"
 
 msgid "Back"
-msgstr ""
+msgstr "뒤로"
 
 msgid "Back to %s"
-msgstr ""
+msgstr "%s(으)로 돌아가기"
 
 msgid "Background colours of every HeadE2 screen: Night blue, Graphite, Purple or OLED black."
-msgstr ""
+msgstr "모든 HeadE2 화면의 배경 색상: 나이트 블루, 그래파이트, 퍼플 또는 OLED 블랙."
 
 msgid "Blue"
-msgstr ""
+msgstr "블루"
 
 msgid "Bouquet"
-msgstr ""
+msgstr "꽃다발"
 
-msgid ""
-"Bouquets and channels as cards, with the programme on now and a panel on the right with poster and description.\n"
-"\n"
-"• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n"
-"• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n"
-"• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n"
-"• On the top level: All channels, Satellites and Providers.\n"
-"• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details. EPG: TV guide. EXIT: level up."
-msgstr ""
+msgid "Bouquets and channels as cards, with the programme on now and a panel on the right with poster and description.\n\n• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n• On the top level: All channels, Satellites and Providers.\n• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details. EPG: TV guide. EXIT: level up."
+msgstr "부케와 채널을 카드로, 현재 프로그램이 있고 오른쪽에는 포스터와 설명이 포함된 패널이 있습니다.\n\n• 확인: 채널을 시청하거나 꽃다발을 엽니다. '..' 카드는 한 레벨 위로 올라갑니다.\n• CH+ / CH−: 다음/이전 부케. 0~9: 채널 번호를 입력합니다.\n• 파란색: TV 채널부터 라디오까지. 라디오 카드와 RADIO 키는 라디오를 직접 엽니다.\n• 최상위 수준: 모든 채널, 위성 및 공급자.\n• 노란색: 부케를 편집하기 위한 클래식 OpenATV 목록입니다. 정보: 프로그램 세부정보. EPG: TV 가이드. 종료: 레벨 업."
 
 msgid "Cable"
-msgstr ""
+msgstr "케이블"
 
 msgid "Cast"
-msgstr ""
+msgstr "캐스트"
 
 msgid "Channel"
-msgstr ""
+msgstr "채널"
 
 msgid "Channel %s…"
-msgstr ""
+msgstr "채널 %s…"
 
 msgid "Channel information"
-msgstr ""
+msgstr "채널정보"
 
 msgid "Channel list as cards"
-msgstr ""
+msgstr "카드로 채널 목록"
 
 msgid "Channel name or programme title"
-msgstr ""
+msgstr "채널 이름 또는 프로그램 제목"
 
 msgid "Channels"
-msgstr ""
+msgstr "채널"
 
 msgid "Channels and radio"
-msgstr ""
+msgstr "채널 및 라디오"
 
 msgid "Channels by provider"
-msgstr ""
+msgstr "제공업체별 채널"
 
 msgid "Channels by satellite, cable and terrestrial"
-msgstr ""
+msgstr "위성, 케이블, 지상파별 채널"
 
-msgid ""
-"Channels in rows, programmes along two hours; the coloured line is now.\n"
-"\n"
-"• Arrows: move between programmes and channels. CH+ / CH−: page.\n"
-"• OK: programme details. GREEN: watch. RED: record.\n"
-"• YELLOW / BLUE: previous / next day.\n"
-"• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n"
-"• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n"
-"• Genre colours can be turned off in the HeadE2 settings."
-msgstr ""
+msgid "Channels in rows, programmes along two hours; the coloured line is now.\n\n• Arrows: move between programmes and channels. CH+ / CH−: page.\n• OK: programme details. GREEN: watch. RED: record.\n• YELLOW / BLUE: previous / next day.\n• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n• Genre colours can be turned off in the HeadE2 settings."
+msgstr "연속된 채널, 2시간짜리 프로그램; 컬러 라인은 지금입니다.\n\n• 화살표: 프로그램과 채널 사이를 이동합니다. CH+ / CH−: 페이지.\n• 확인: 프로그램 세부정보입니다. 녹색: 조심하세요. 빨간색: 녹음.\n• 노란색/파란색: 이전/다음 날.\n• 장르: 프로그램 왼쪽에 있는 컬러 스트립은 보라색 영화, 파란색 뉴스, 녹색 스포츠, 노란색 어린이, 주황색 쇼, 자홍색 음악, 청록색 문화 등 해당 장르를 나타냅니다. 장르는 EPG에서 나옵니다. EPG에 제목이 없는 경우(Tg, Calcio...)\n• 0: 한 장르를 강조 표시하고(다른 장르는 희미해짐) 모든 장르가 돌아올 때까지 다음 장르를 위해 다시 누릅니다.\n• 장르 색상은 HeadE2 설정에서 끌 수 있습니다."
 
 msgid "Channels in the On now row"
-msgstr ""
+msgstr "지금 사용 중 행의 채널"
 
 msgid "City not set (BLUE key)"
-msgstr ""
+msgstr "도시가 설정되지 않음(파란색 키)"
 
 msgid "Close"
-msgstr ""
+msgstr "닫기"
 
 msgid "Colour of the selection border, the progress bars and the highlighted details."
-msgstr ""
+msgstr "선택 테두리 색상, 진행률 표시줄 및 강조 표시된 세부정보입니다."
 
 msgid "Completed"
-msgstr ""
+msgstr "완료됨"
 
 msgid "Continue watching"
-msgstr ""
+msgstr "계속 시청"
 
 msgid "Create a timer from the TV guide or from a programme's details (RED key)."
-msgstr ""
+msgstr "TV 가이드 또는 프로그램 세부정보(빨간색 키)에서 타이머를 만듭니다."
 
 msgid "Create it for free on themoviedb.org: Settings > API, copy the v3 'API Key'. Instead of typing it here with the remote you can put it, alone on the first line, in the file /etc/enigma2/HeadE2/tmdb.key"
-msgstr ""
+msgstr "themoviedb.org에서 무료로 생성하세요: 설정 > API에서 v3 'API 키'를 복사하세요. 리모컨으로 여기에 입력하는 대신 /etc/enigma2/HeadE2/tmdb.key 파일의 첫 번째 줄에 입력할 수 있습니다."
 
 msgid "Created by Lululla"
-msgstr ""
+msgstr "제작자 Lululla"
 
 msgid "Credits"
-msgstr ""
+msgstr "크레딧"
 
 msgid "Culture"
-msgstr ""
+msgstr "문화"
 
 msgid "Debug log"
-msgstr ""
+msgstr "디버그 로그"
 
 msgid "Dec"
-msgstr ""
+msgstr "12월"
 
 msgid "Delete the timer '%s'?"
-msgstr ""
+msgstr "'%s' 타이머를 삭제하시겠습니까?"
 
 msgid "Directed by"
-msgstr ""
+msgstr "감독"
 
 msgid "Disabled"
-msgstr ""
+msgstr "장애인"
 
 msgid "Do you like HeadE2? Offer a coffee to the developer!"
-msgstr ""
+msgstr "HeadE2을(를) 좋아하시나요? 개발자에게 커피를 제공하세요!"
 
 msgid "E"
 msgstr ""
 
 msgid "EPG opens the HeadE2 guide"
-msgstr ""
+msgstr "EPG은 HeadE2 가이드를 엽니다."
 
 msgid "Empty bouquet"
-msgstr ""
+msgstr "빈 꽃다발"
 
 msgid "Enlarge the selected tile"
-msgstr ""
+msgstr "선택한 타일 확대"
 
 msgid "Every settings page (Video, Audio, Recording...) takes the HeadE2 look."
-msgstr ""
+msgstr "모든 설정 페이지(비디오, 오디오, 녹음...)는 HeadE2 모양을 취합니다."
 
 msgid "Experimental: enlarges the focused tile in the home."
-msgstr ""
+msgstr "실험적: 집에 있는 집중 타일을 확대합니다."
 
 msgid "Favourites"
-msgstr ""
+msgstr "즐겨찾기"
 
 msgid "Feb"
-msgstr ""
+msgstr "2월"
 
 msgid "Feels like"
-msgstr ""
+msgstr "같은 느낌"
 
-msgid ""
-"Find a channel by name or a programme in the EPG.\n"
-"\n"
-"• Type with the virtual keyboard (at least 2 letters).\n"
-"• Results as cards: Channel, On air, Later.\n"
-"• OK on a channel or a programme on air: watch it. OK on a later programme: details, with Record and Reminder.\n"
-"• GREEN: new search. INFO: details."
-msgstr ""
+msgid "Find a channel by name or a programme in the EPG.\n\n• Type with the virtual keyboard (at least 2 letters).\n• Results as cards: Channel, On air, Later.\n• OK on a channel or a programme on air: watch it. OK on a later programme: details, with Record and Reminder.\n• GREEN: new search. INFO: details."
+msgstr "EPG에서 이름이나 프로그램으로 채널을 찾으세요.\n\n• 가상 키보드로 입력하세요(2자 이상).\n• 카드 결과: 채널, 방송 중, 나중에.\n• 채널이나 방송 중인 프로그램을 확인하세요. 시청하세요. 나중 프로그램에서 OK: 세부 사항, 기록 및 알림 포함.\n• 녹색: 새로운 검색. 정보: 세부정보."
 
 msgid "Folder"
-msgstr ""
+msgstr "폴더"
 
 msgid "Font: Inter by Rasmus Andersson (SIL Open Font License)"
-msgstr ""
+msgstr "글꼴: Rasmus Andersson의 Inter(SIL 오픈 글꼴 라이선스)"
 
 msgid "Forecast"
-msgstr ""
+msgstr "예측"
 
 msgid "Fri"
-msgstr ""
+msgstr "금"
 
 msgid "Full menu"
-msgstr ""
+msgstr "전체 메뉴"
 
 msgid "GREEN opens the HeadE2 timers or apps"
-msgstr ""
+msgstr "GREEN은 HeadE2 타이머 또는 앱을 엽니다."
 
 msgid "Genre colours in the guide"
-msgstr ""
+msgstr "가이드의 장르 색상"
 
 msgid "Genre: %s"
-msgstr ""
+msgstr "장르: %s"
 
 msgid "Getting started"
-msgstr ""
+msgstr "시작하기"
 
 msgid "Graphite"
-msgstr ""
+msgstr "흑연"
 
 msgid "Green"
-msgstr ""
+msgstr "녹색"
 
 msgid "Hard disk or USB (kept after a restart)"
-msgstr ""
+msgstr "하드 디스크 또는 USB(다시 시작한 후에도 보관됨)"
 
 msgid "HeadE2 InfoBar (experimental)"
-msgstr ""
+msgstr "HeadE2 InfoBar(실험적)"
 
 msgid "HeadE2 TV guide"
-msgstr ""
+msgstr "HeadE2 TV 가이드"
 
 msgid "HeadE2 apps and plugins"
-msgstr ""
+msgstr "HeadE2 앱 및 플러그인"
 
 msgid "HeadE2 channels"
-msgstr ""
+msgstr "HeadE2 채널"
 
 msgid "HeadE2 enabled"
-msgstr ""
+msgstr "HeadE2 활성화됨"
 
 msgid "HeadE2 help"
-msgstr ""
+msgstr "HeadE2 도움말"
 
 msgid "HeadE2 home"
-msgstr ""
+msgstr "HeadE2 집"
 
-msgid ""
-"HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n"
-"\n"
-"• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n"
-"• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n"
-"• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n"
-"• Each key can be given back to OpenATV in the HeadE2 settings."
-msgstr ""
+msgid "HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n\n• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n• Each key can be given back to OpenATV in the HeadE2 settings."
+msgstr "HeadE2은(는) OpenATV이 이미지 자체 키를 사용하여 기존 화면을 여는 화면을 엽니다.\n\n• 메뉴 홈, EPG 가이드, INFO 세부정보, PVR / 비디오 녹화, 타이머 타이머, 플러그인 키 앱, 목록 키 채널, RADIO 라디오.\n• 녹색: 하위 서비스 없이 OpenATV(설정 › 사용 › 녹색 키)에서 선택한 대로 HeadE2 타이머 또는 앱을 엽니다.\n• 단축키(메뉴 › 설정 › 시스템 › 단축키): 목록에는 HeadE2 홈, 가이드, 채널, 라디오, 검색, 녹음, 타이머, 앱, 날씨, 프로그램 세부정보, 빠른 설정, 도움말이 있습니다. 플러그인 브라우저 또는 타이머로 설정된 단축키는 HeadE2 버전을 엽니다.\n• 각 키는 HeadE2 설정에서 OpenATV에 다시 제공될 수 있습니다."
 
 msgid "HeadE2 programme details"
-msgstr ""
+msgstr "HeadE2 프로그램 세부정보"
 
 msgid "HeadE2 quick settings"
-msgstr ""
+msgstr "HeadE2 빠른 설정"
 
 msgid "HeadE2 radio"
-msgstr ""
+msgstr "HeadE2 라디오"
 
 msgid "HeadE2 recordings"
-msgstr ""
+msgstr "HeadE2 녹음"
 
 msgid "HeadE2 search"
-msgstr ""
+msgstr "HeadE2 검색"
 
 msgid "HeadE2 settings"
-msgstr ""
+msgstr "HeadE2 설정"
 
-msgid ""
-"HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n"
-"\n"
-"• Theme (Night blue, Graphite, Purple, OLED black) and accent colour.\n"
-"• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n"
-"• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style (channel, programme now and next, progress). Needs a GUI restart. If something looks wrong, turn it off there.\n"
-"• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n"
-"• In the settings: YELLOW this guide, BLUE about and credits."
-msgstr ""
+msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style (channel, programme now and next, progress). Needs a GUI restart. If something looks wrong, turn it off there.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
+msgstr "HeadE2 설정: 홈의 HeadE2 카드 또는 메뉴 › 설정 › 시스템 › HeadE2.\n\n• 테마(나이트 블루, 그래파이트, 퍼플, OLED 블랙) 및 강조 색상.\n• HeadE2 모양의 설정: 모든 OpenATV 설정 페이지는 HeadE2 스타일을 사용합니다.\n• HeadE2 InfoBar(실험적): 채널을 변경할 때 표시되는 막대는 HeadE2 스타일(채널, 현재 및 다음 프로그램, 진행률)을 사용합니다. GUI를 다시 시작해야 합니다. 뭔가 잘못된 것 같으면 거기서 끄세요.\n• 홈 행, 알림 분, TMDB 키, 하드 디스크 또는 USB의 이미지 캐시.\n• 설정에서 이 가이드는 노란색, 정보 및 크레딧은 파란색입니다."
 
 msgid "HeadE2 timers"
-msgstr ""
+msgstr "HeadE2 타이머"
 
-msgid ""
-"HeadE2 turns the box into a smart TV: the TV starts as always, and MENU opens the HeadE2 home.\n"
-"\n"
-"• MENU: HeadE2 home. EXIT: back to TV.\n"
-"• In the home, BLUE opens the classic OpenATV menu.\n"
-"• Every HeadE2 screen has its keys written at the bottom.\n"
-"• Settings: the HeadE2 card in the home, or Menu › Setup › System › HeadE2. There you can turn HeadE2 off: every key then works as in standard OpenATV.\n"
-"• Programme pictures, cast and votes come from TMDB and need an internet connection."
-msgstr ""
+msgid "HeadE2 turns the box into a smart TV: the TV starts as always, and MENU opens the HeadE2 home.\n\n• MENU: HeadE2 home. EXIT: back to TV.\n• In the home, BLUE opens the classic OpenATV menu.\n• Every HeadE2 screen has its keys written at the bottom.\n• Settings: the HeadE2 card in the home, or Menu › Setup › System › HeadE2. There you can turn HeadE2 off: every key then works as in standard OpenATV.\n• Programme pictures, cast and votes come from TMDB and need an internet connection."
+msgstr "HeadE2은 상자를 스마트 TV로 바꿔줍니다. TV는 언제나처럼 시작되고 MENU는 HeadE2 홈을 엽니다.\n\n• 메뉴: HeadE2 집. 종료: TV로 돌아갑니다.\n• 집에서 BLUE는 클래식 OpenATV 메뉴를 엽니다.\n• 모든 HeadE2 화면 하단에는 해당 키가 기록되어 있습니다.\n• 설정: 집에 있는 HeadE2 카드 또는 메뉴 › 설정 › 시스템 › HeadE2. 여기서 HeadE2을 끌 수 있습니다. 그러면 모든 키가 표준 OpenATV에서처럼 작동합니다.\n• 프로그램 사진, 출연진, 투표는 TMDB에서 제공되며 인터넷 연결이 필요합니다."
 
 msgid "HeadE2 weather"
-msgstr ""
+msgstr "HeadE2 날씨"
 
 msgid "Help"
-msgstr ""
+msgstr "도움말"
 
 msgid "Hide"
-msgstr ""
+msgstr "숨기기"
 
 msgid "Home"
-msgstr ""
+msgstr "홈"
 
 msgid "Hour by hour"
-msgstr ""
+msgstr "시간 단위"
 
 msgid "How many channels of the bouquet the row shows (from channel 1 on, with the one you are watching already selected). With a limit, it shows those around the channel being watched."
-msgstr ""
+msgstr "행에 표시되는 부케의 채널 수(채널 1부터 시청 중인 채널이 이미 선택되어 있음) 제한적으로 시청 중인 채널 주변의 사람들을 표시합니다."
 
 msgid "How many minutes before the start of a programme with a reminder the HeadE2 notice appears. OK on the notice switches to the channel."
-msgstr ""
+msgstr "알림이 포함된 프로그램 시작 몇 분 전에 HeadE2 알림이 표시됩니다. 확인을 누르면 채널이 전환됩니다."
 
 msgid "Humidity"
-msgstr ""
+msgstr "습도"
 
-msgid ""
-"INFO on the TV, in the home, in the channels or OK in the guide.\n"
-"\n"
-"• Backdrop and poster of the programme, from TMDB.\n"
-"• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n"
-"• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n"
-"• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n"
-"• UP / DOWN: scroll a long description.\n"
-"• TMDB finds films and series by title: a news or a show may have no picture or cast."
-msgstr ""
+msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
+msgstr "TV, 집, 채널의 INFO 또는 가이드의 OK.\n\n• TMDB의 프로그램 배경화면과 포스터.\n• 제목 아래: 연도, 장르, 투표(★), 시즌 또는 기간, 원제목(TMDB).\n• 오른쪽: 감독, 출연진(TMDB) 및 모든 채널에서 동일한 타이틀의 다음 방송(EPG).\n• 버튼: 채널 시청, 녹화, 알림, 타이머/알림 제거. 녹색 시계, 빨간색 기록, 노란색 알림.\n• UP / DOWN: 긴 설명을 스크롤합니다.\n• TMDB는 제목으로 영화와 시리즈를 찾습니다. 뉴스나 프로그램에는 사진이나 출연진이 없을 수 있습니다."
 
 msgid "INFO opens the programme details"
-msgstr ""
+msgstr "INFO는 프로그램 세부정보를 엽니다."
 
 msgid "If a key already has a function in the hotkey settings, HeadE2 leaves it alone."
-msgstr ""
+msgstr "단축키 설정에 키에 이미 기능이 있는 경우 HeadE2는 해당 키를 그대로 둡니다."
 
 msgid "Image cache"
-msgstr ""
+msgstr "이미지 캐시"
 
 msgid "Image cache size"
-msgstr ""
+msgstr "이미지 캐시 크기"
 
 msgid "In %d min"
-msgstr ""
+msgstr "%d분 후"
 
 msgid "In the TV guide a coloured strip shows the genre of each programme (films, news, sport...) and key 0 highlights one genre."
-msgstr ""
+msgstr "TV 가이드에서 컬러 스트립은 각 프로그램의 장르(영화, 뉴스, 스포츠...)를 표시하고 키 0은 한 장르를 강조 표시합니다."
 
 msgid "Information"
-msgstr ""
+msgstr "정보"
 
 msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr ""
+msgstr "날씨를 보려면 플러그인 > 플러그인 다운로드에서 OAWeather을(를) 설치하세요."
 
 msgid "Jan"
-msgstr ""
+msgstr "1월"
 
 msgid "Jul"
-msgstr ""
+msgstr "7월"
 
 msgid "Jun"
-msgstr ""
+msgstr "준"
 
 msgid "Keys"
-msgstr ""
+msgstr "열쇠"
 
 msgid "Keys and hotkeys"
-msgstr ""
+msgstr "키 및 단축키"
 
 msgid "Kids"
-msgstr ""
+msgstr "어린이"
 
 msgid "Language used for titles and images."
-msgstr ""
+msgstr "제목과 이미지에 사용되는 언어입니다."
 
 msgid "Later"
-msgstr ""
+msgstr "나중에"
 
 msgid "License: GNU GPL v3"
-msgstr ""
+msgstr "라이센스: GNU GPL v3"
 
 msgid "Live TV"
-msgstr ""
+msgstr "라이브 TV"
 
 msgid "Looks up each recording on TMDB and shows its poster on the card."
-msgstr ""
+msgstr "TMDB에서 각 녹음을 찾아보고 카드에 포스터를 표시합니다."
 
 msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. An internet connection and a free TMDB API key are needed."
-msgstr ""
+msgstr "TMDB에서 방송되는 프로그램을 찾아 포스터와 배경을 보여줍니다. 인터넷 연결과 무료 TMDB API 키가 필요합니다."
 
 msgid "MENU opens the HeadE2 home"
-msgstr ""
+msgstr "MENU가 HeadE2 집을 엽니다"
 
 msgid "Magenta"
-msgstr ""
+msgstr "마젠타"
 
 msgid "Mar"
-msgstr ""
+msgstr "3월"
 
 msgid "May"
-msgstr ""
+msgstr "5월"
 
 msgid "Media"
-msgstr ""
+msgstr "미디어"
 
 msgid "Memory (/tmp, lost at restart)"
-msgstr ""
+msgstr "메모리(/tmp, 재시작 시 손실됨)"
 
 msgid "Menu '%s' not found."
-msgstr ""
+msgstr "메뉴 '%s'을(를) 찾을 수 없습니다."
 
 msgid "Menu Navigation Actions"
-msgstr ""
+msgstr "메뉴 탐색 작업"
 
 msgid "Mon"
-msgstr ""
+msgstr "월"
 
 msgid "Move down a row"
-msgstr ""
+msgstr "한 행 아래로 이동"
 
 msgid "Move down a screen"
-msgstr ""
+msgstr "화면 아래로 이동"
 
 msgid "Move left a item"
-msgstr ""
+msgstr "항목을 왼쪽으로 이동"
 
 msgid "Move right a item"
-msgstr ""
+msgstr "항목을 오른쪽으로 이동"
 
 msgid "Move to first item"
-msgstr ""
+msgstr "첫 번째 항목으로 이동"
 
 msgid "Move to last item"
-msgstr ""
+msgstr "마지막 항목으로 이동"
 
 msgid "Move to the first item"
-msgstr ""
+msgstr "첫 번째 항목으로 이동"
 
 msgid "Move to the last item"
-msgstr ""
+msgstr "마지막 항목으로 이동"
 
 msgid "Move up a row"
-msgstr ""
+msgstr "한 행 위로 이동"
 
 msgid "Move up a screen"
-msgstr ""
+msgstr "화면 위로 이동"
 
 msgid "Movies"
-msgstr ""
+msgstr "영화"
 
 msgid "Music"
-msgstr ""
+msgstr "음악"
 
-msgid ""
-"Needs the OAWeather plugin (Plugins › Download plugins).\n"
-"\n"
-"• Now: temperature, conditions, feels like, humidity, wind.\n"
-"• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n"
-"• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
-msgstr ""
+msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
+msgstr "OAWeather 플러그인이 필요합니다(플러그인 › 플러그인 다운로드).\n\n• 현재: 온도, 조건, 느낌, 습도, 바람.\n• 6일: 왼쪽/오른쪽으로 날짜를 선택하고 그 아래에 시간별 예측이 표시됩니다.\n• 확인: 전체 OAWeather 플러그인. 파란색: 날씨 설정(도시, 서비스)."
 
 msgid "News"
-msgstr ""
+msgstr "뉴스"
 
 msgid "Next"
-msgstr ""
+msgstr "다음"
 
 msgid "Next broadcasts"
-msgstr ""
+msgstr "다음 방송"
 
 msgid "Night blue"
-msgstr ""
+msgstr "나이트 블루"
 
 msgid "No channels"
-msgstr ""
+msgstr "채널 없음"
 
 msgid "No description available."
-msgstr ""
+msgstr "설명이 없습니다."
 
 msgid "No information"
-msgstr ""
+msgstr "정보 없음"
 
 msgid "No plugins installed"
-msgstr ""
+msgstr "플러그인이 설치되지 않았습니다."
 
 msgid "No programme information for this channel."
-msgstr ""
+msgstr "이 채널에 대한 프로그램 정보가 없습니다."
 
 msgid "No programme information."
-msgstr ""
+msgstr "프로그램 정보가 없습니다."
 
 msgid "No recordings"
-msgstr ""
+msgstr "녹음 없음"
 
 msgid "No timers"
-msgstr ""
+msgstr "타이머 없음"
 
 msgid "Nothing found. GREEN for a new search."
-msgstr ""
+msgstr "아무것도 발견되지 않았습니다. 새로운 검색은 녹색입니다."
 
 msgid "Nov"
-msgstr ""
+msgstr "11월"
 
 msgid "OAWeather not installed"
-msgstr ""
+msgstr "OAWeather이 설치되지 않았습니다."
 
 msgid "OK open   ·   EXIT close"
-msgstr ""
+msgstr "OK 열림 · EXIT 닫힘"
 
 msgid "OK open  ·  INFO programme  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"
-msgstr ""
+msgstr "OK 오픈 · INFO 프로그램 · EPG 가이드 · BLUE 클래식 메뉴 · EXIT TV"
 
 msgid "OLED black"
-msgstr ""
+msgstr "OLED 블랙"
 
 msgid "OSD settings"
-msgstr ""
+msgstr "OSD 설정"
 
 msgid "Oct"
-msgstr ""
+msgstr "10월"
 
 msgid "Off"
-msgstr ""
+msgstr "끄기"
 
 msgid "On"
-msgstr ""
+msgstr "켜기"
 
 msgid "On air"
-msgstr ""
+msgstr "방송중"
 
 msgid "On air  ·  %d min left"
-msgstr ""
+msgstr "방송 중 · %d분 남음"
 
 msgid "On now"
-msgstr ""
+msgstr "지금 켜짐"
 
 msgid "Open the HeadE2 home"
-msgstr ""
+msgstr "HeadE2 집 열기"
 
 msgid "Orange"
-msgstr ""
+msgstr "오렌지"
 
 msgid "PVR opens the recordings as cards"
-msgstr ""
+msgstr "PVR은 녹음 내용을 카드로 엽니다."
 
 msgid "Plugin key opens the app grid"
-msgstr ""
+msgstr "플러그인 키가 앱 그리드를 엽니다"
 
 msgid "Poster and backdrop from TMDB"
-msgstr ""
+msgstr "TMDB의 포스터와 배경화면"
 
 msgid "Posters on recordings"
-msgstr ""
+msgstr "녹음 포스터"
 
 msgid "Power"
-msgstr ""
+msgstr "힘"
 
 msgid "Programme details"
-msgstr ""
+msgstr "프로그램 세부정보"
 
 msgid "Programme images: TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB."
-msgstr ""
+msgstr "프로그램 이미지: TMDB. 이 제품은 TMDB API를 사용하지만 TMDB에서 보증하거나 인증하지 않았습니다."
 
 msgid "Programme not found in the guide, the timer cannot be created."
-msgstr ""
+msgstr "가이드에 프로그램이 없어 타이머를 생성할 수 없습니다."
 
 msgid "Providers"
-msgstr ""
+msgstr "공급자"
 
 msgid "Purple"
-msgstr ""
+msgstr "보라색"
 
 msgid "Quick"
-msgstr ""
+msgstr "빠른"
 
 msgid "Quick settings"
-msgstr ""
+msgstr "빠른 설정"
 
 msgid "Radio"
-msgstr ""
+msgstr "라디오"
 
 msgid "Record"
-msgstr ""
+msgstr "기록"
 
 msgid "Record now"
-msgstr ""
+msgstr "지금 녹음하세요"
 
-msgid ""
-"Record timers and HeadE2 reminders as cards, with a coloured state.\n"
-"\n"
-"• OK: edit a timer. RED: delete. BLUE: classic OpenATV timer list (new manual timer, log).\n"
-"• A reminder is set with YELLOW in the programme details or in the guide details. A few minutes before the start a notice appears: OK switches to the channel, EXIT closes it. Nothing changes channel by itself.\n"
-"• How many minutes before: HeadE2 settings › Reminders."
-msgstr ""
+msgid "Record timers and HeadE2 reminders as cards, with a coloured state.\n\n• OK: edit a timer. RED: delete. BLUE: classic OpenATV timer list (new manual timer, log).\n• A reminder is set with YELLOW in the programme details or in the guide details. A few minutes before the start a notice appears: OK switches to the channel, EXIT closes it. Nothing changes channel by itself.\n• How many minutes before: HeadE2 settings › Reminders."
+msgstr "타이머와 HeadE2 알림을 색상 상태의 카드로 기록하세요.\n\n• 확인: 타이머를 편집합니다. 빨간색: 삭제합니다. 파란색: 클래식 OpenATV 타이머 목록(새 수동 타이머, 로그).\n• 프로그램 세부정보 또는 가이드 세부정보에서 알림이 노란색으로 설정되어 있습니다. 시작하기 몇 분 전에 알림이 나타납니다. OK는 채널로 전환되고 EXIT는 채널을 닫습니다. 채널 자체는 아무것도 변경되지 않습니다.\n• 몇 분 전: HeadE2 설정 › 알림."
 
 msgid "Recording"
-msgstr ""
+msgstr "녹음"
 
 msgid "Recordings"
-msgstr ""
+msgstr "녹음"
 
 msgid "Reminder"
-msgstr ""
+msgstr "알림"
 
 msgid "Reminder notice (minutes before)"
-msgstr ""
+msgstr "알림 공지(분 전)"
 
 msgid "Reminders"
-msgstr ""
+msgstr "알림"
 
 msgid "Remove reminder"
-msgstr ""
+msgstr "알림 삭제"
 
 msgid "Remove timer"
-msgstr ""
+msgstr "타이머 삭제"
 
 msgid "Respect hotkeys"
-msgstr ""
+msgstr "단축키 존중"
 
 msgid "SETUP opens the settings as cards"
-msgstr ""
+msgstr "SETUP은 설정을 카드로 엽니다."
 
 msgid "Sat"
-msgstr ""
+msgstr "토요일"
 
 msgid "Satellites"
-msgstr ""
+msgstr "위성"
 
 msgid "Scan the code with your phone camera"
-msgstr ""
+msgstr "휴대폰 카메라로 코드를 스캔하세요"
 
 msgid "Scheduled"
-msgstr ""
+msgstr "예정됨"
 
 msgid "Search"
-msgstr ""
+msgstr "검색"
 
 msgid "Sep"
-msgstr ""
+msgstr "9월"
 
 msgid "Settings"
-msgstr ""
+msgstr "설정"
 
 msgid "Settings and appearance"
-msgstr ""
+msgstr "설정 및 외관"
 
 msgid "Settings with HeadE2 look"
-msgstr ""
+msgstr "HeadE2 모양의 설정"
 
 msgid "Show"
-msgstr ""
+msgstr "쇼"
 
 msgid "Show the Continue watching row"
-msgstr ""
+msgstr "계속 시청 행 표시"
 
 msgid "Show the Favourites row"
-msgstr ""
+msgstr "즐겨찾기 행 표시"
 
 msgid "Show the On now row"
-msgstr ""
+msgstr "지금 시작 행 표시"
 
 msgid "Shows"
-msgstr ""
+msgstr "쇼"
 
 msgid "Shows in the home the channels you watch the most."
-msgstr ""
+msgstr "가장 많이 시청하는 채널을 집에 표시합니다."
 
 msgid "Shows in the home the recordings you started and did not finish."
-msgstr ""
+msgstr "시작하고 완료하지 않은 녹음을 집에 표시합니다."
 
 msgid "Shows the channels of the current bouquet with the programme on air in the home."
-msgstr ""
+msgstr "집에서 방송중인 프로그램과 함께 현재 부케의 채널을 보여줍니다."
 
 msgid "Sleep timer"
-msgstr ""
+msgstr "취침 타이머"
 
 msgid "Smart TV interface - settings"
-msgstr ""
+msgstr "스마트 TV 인터페이스 - 설정"
 
 msgid "Sport"
-msgstr ""
+msgstr "스포츠"
 
 msgid "Starting in %d min"
-msgstr ""
+msgstr "%d분 후 시작"
 
 msgid "Starting now"
-msgstr ""
+msgstr "지금 시작"
 
 msgid "Subtitles"
-msgstr ""
+msgstr "자막"
 
 msgid "Sun"
-msgstr ""
+msgstr "태양"
 
 msgid "TIMER opens the timers as cards"
-msgstr ""
+msgstr "TIMER는 타이머를 카드로 엽니다."
 
 msgid "TMDB API key (v3)"
-msgstr ""
+msgstr "TMDB API 키(v3)"
 
 msgid "TMDB images"
-msgstr ""
+msgstr "TMDB 이미지"
 
 msgid "TMDB language"
-msgstr ""
+msgstr "TMDB 언어"
 
 msgid "TV / Radio"
-msgstr ""
+msgstr "TV/라디오"
 
 msgid "TV guide"
-msgstr ""
+msgstr "TV 가이드"
 
 msgid "Terrestrial"
-msgstr ""
+msgstr "지상파"
 
 msgid "Thank you!"
-msgstr ""
+msgstr "감사합니다!"
 
 msgid "The EPG key opens the HeadE2 grid TV guide."
-msgstr ""
+msgstr "EPG 키는 HeadE2 그리드 TV 가이드를 엽니다."
 
 msgid "The INFO key opens the details of the programme on air, with poster, plot and Record."
-msgstr ""
+msgstr "INFO 키를 누르면 포스터, 줄거리, 녹음 등 방송 중인 프로그램의 세부 정보가 열립니다."
 
 msgid "The MENU key opens the HeadE2 home instead of the classic main menu. In the home, the BLUE key opens the classic menu."
-msgstr ""
+msgstr "메뉴 키는 기존 기본 메뉴 대신 HeadE2 홈을 엽니다. 집에서는 파란색 키를 누르면 클래식 메뉴가 열립니다."
 
 msgid "The PVR / VIDEO key opens the HeadE2 recordings as cards."
-msgstr ""
+msgstr "PVR / VIDEO 키는 HeadE2 녹음을 카드로 엽니다."
 
 msgid "The SETUP key (on remotes that have it) opens the settings as a grid of cards."
-msgstr ""
+msgstr "SETUP 키(리모컨이 있는 경우)는 카드 그리드로 설정을 엽니다."
 
 msgid "The channel info bar takes the HeadE2 look. A GUI restart is needed. If something goes wrong, turn it off here."
-msgstr ""
+msgstr "채널 정보 표시줄은 HeadE2 모양을 갖습니다. GUI를 다시 시작해야 합니다. 문제가 발생하면 여기에서 전원을 끄세요."
 
 msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
-msgstr ""
+msgstr "채널 목록(위/아래, OK, TV, 부케, 긴 CH)을 여는 키는 HeadE2 부케와 채널을 카드로 엽니다. 목록에서 YELLOW는 클래식 항목(부케 편집용)을 엽니다."
 
 msgid "The plugin / directory key opens the HeadE2 app grid instead of the classic plugin browser."
-msgstr ""
+msgstr "플러그인/디렉토리 키는 클래식 플러그인 브라우저 대신 HeadE2 앱 그리드를 엽니다."
 
-msgid ""
-"The recordings folder as cards, with TMDB posters and how much you watched.\n"
-"\n"
-"• OK: play (from where you stopped) or open a folder. EXIT: folder up.\n"
-"• YELLOW: sort by date or by name.\n"
-"• BLUE: classic OpenATV list, to delete, move or rename.\n"
-"• Recordings started and not finished also appear in the home, in Continue watching."
-msgstr ""
+msgid "The recordings folder as cards, with TMDB posters and how much you watched.\n\n• OK: play (from where you stopped) or open a folder. EXIT: folder up.\n• YELLOW: sort by date or by name.\n• BLUE: classic OpenATV list, to delete, move or rename.\n• Recordings started and not finished also appear in the home, in Continue watching."
+msgstr "TMDB 포스터와 시청 시간이 포함된 카드 형식의 녹음 폴더입니다.\n\n• 확인: 중지한 위치부터 재생하거나 폴더를 엽니다. 종료: 폴더 위로.\n• 노란색: 날짜 또는 이름별로 정렬합니다.\n• 파란색: 클래식 OpenATV 목록, 삭제, 이동 또는 이름 바꾸기.\n• 시작되었지만 끝나지 않은 녹화도 집의 계속 시청에 표시됩니다."
 
 msgid "The timer key opens the HeadE2 timers as cards."
-msgstr ""
+msgstr "타이머 키는 HeadE2 타이머를 카드로 엽니다."
 
 msgid "Theme"
-msgstr ""
+msgstr "테마"
 
 msgid "Thu"
-msgstr ""
+msgstr "목"
 
 msgid "Timers"
-msgstr ""
+msgstr "타이머"
 
 msgid "Timers and reminders"
-msgstr ""
+msgstr "타이머 및 알림"
 
 msgid "Today"
-msgstr ""
+msgstr "오늘"
 
 msgid "Tue"
-msgstr ""
+msgstr "화요일"
 
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
-msgstr ""
+msgstr "HeadE2 인터페이스를 켜거나 끕니다. 꺼져 있으면 모든 키가 표준 OpenATV에서처럼 작동합니다."
 
 msgid "Version %s"
-msgstr ""
+msgstr "버전 %s"
 
-msgid ""
-"Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n"
-"\n"
-"• HeadE2 is free software (GNU GPL v3).\n"
-"• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
-msgstr ""
+msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
+msgstr "버전, 크레딧 및 라이센스: 집의 정보 카드 또는 HeadE2 설정의 파란색입니다.\n\n• HeadE2은 무료 소프트웨어(GNU GPL v3)입니다.\n• 마음에 들면 해당 화면에 표시된 PayPal 또는 Ko-fi QR 코드를 사용하여 개발자에게 커피를 제공할 수 있습니다. 감사합니다!"
 
 msgid "Video settings"
-msgstr ""
+msgstr "비디오 설정"
 
 msgid "W"
-msgstr ""
+msgstr "여"
 
 msgid "Watch the channel"
-msgstr ""
+msgstr "채널 시청"
 
 msgid "Weather"
-msgstr ""
+msgstr "날씨"
 
 msgid "Weather: OAWeather"
-msgstr ""
+msgstr "날씨: OAWeather"
 
 msgid "Wed"
-msgstr ""
+msgstr "수요일"
 
 msgid "When the cache grows past this size, the images not used for the longest time are deleted."
-msgstr ""
+msgstr "캐시가 이 크기를 초과하면 가장 오랫동안 사용되지 않은 이미지가 삭제됩니다."
 
 msgid "Where downloaded posters and backdrops are kept. On hard disk or USB they are kept after a restart and the box does not download them again."
-msgstr ""
+msgstr "다운로드한 포스터와 배경이 보관되는 곳입니다. 하드 디스크나 USB에는 다시 시작한 후에도 보관되며 상자에서 다시 다운로드하지 않습니다."
 
 msgid "Wind"
-msgstr ""
+msgstr "바람"
 
 msgid "Without subservices the GREEN key opens the screen chosen in OpenATV (Settings › Usage › green key: timers or plugin browser) in its HeadE2 version. With subservices it stays OpenATV's."
-msgstr ""
+msgstr "하위 서비스가 없으면 녹색 키를 누르면 OpenATV(설정 › 사용 › 녹색 키: 타이머 또는 플러그인 브라우저)에서 선택한 화면이 HeadE2 버전으로 열립니다. 하위 서비스를 사용하면 OpenATV로 유지됩니다."
 
 msgid "Writes extra HeadE2 lines in the enigma2 log."
-msgstr ""
+msgstr "enigma2 로그에 추가 HeadE2 줄을 씁니다."
 
 msgid "back"
-msgstr ""
+msgstr "뒤로"
 
 msgid "bouquet"
-msgstr ""
+msgstr "꽃다발"
 
 msgid "channel number"
-msgstr ""
+msgstr "채널 번호"
 
 msgid "classic browser"
-msgstr ""
+msgstr "클래식 브라우저"
 
 msgid "classic list"
-msgstr ""
+msgstr "클래식 목록"
 
 msgid "classic list (delete, move)"
-msgstr ""
+msgstr "클래식 목록(삭제, 이동)"
 
 msgid "classic timers (new, log)"
-msgstr ""
+msgstr "클래식 타이머(신규, 로그)"
 
 msgid "close"
-msgstr ""
+msgstr "닫기"
 
 msgid "confirm"
-msgstr ""
+msgstr "확인하다"
 
 msgid "day"
-msgstr ""
+msgstr "일"
 
 msgid "delete"
-msgstr ""
+msgstr "삭제"
 
 msgid "details"
-msgstr ""
+msgstr "세부사항"
 
 msgid "download"
-msgstr ""
+msgstr "다운로드"
 
 msgid "edit"
-msgstr ""
+msgstr "편집하다"
 
 msgid "folder up"
-msgstr ""
+msgstr "폴더 위로"
 
 msgid "full weather plugin"
-msgstr ""
+msgstr "전천후 플러그인"
 
 msgid "genre"
-msgstr ""
+msgstr "장르"
 
 msgid "go to entry"
-msgstr ""
+msgstr "입장하러 가다"
 
 msgid "guide"
-msgstr ""
+msgstr "가이드"
 
 msgid "level up"
-msgstr ""
+msgstr "레벨 업"
 
 msgid "n/a"
-msgstr ""
+msgstr "해당사항 없음"
 
 msgid "new search"
-msgstr ""
+msgstr "새로운 검색"
 
 msgid "next day"
-msgstr ""
+msgstr "다음날"
 
 msgid "open"
-msgstr ""
+msgstr "열다"
 
 msgid "page"
-msgstr ""
+msgstr "페이지"
 
 msgid "previous day"
-msgstr ""
+msgstr "전날"
 
 msgid "rain %d%%"
-msgstr ""
+msgstr "비 %d%%"
 
 msgid "record"
-msgstr ""
+msgstr "기록"
 
 msgid "reminder"
-msgstr ""
+msgstr "알림"
 
 msgid "remove"
-msgstr ""
+msgstr "제거하다"
 
 msgid "scroll text"
-msgstr ""
+msgstr "텍스트 스크롤"
 
 msgid "sort"
-msgstr ""
+msgstr "정렬"
 
 msgid "topic"
-msgstr ""
+msgstr "주제"
 
 msgid "update"
-msgstr ""
+msgstr "업데이트"
 
 msgid "watch"
-msgstr ""
+msgstr "시계"
 
 msgid "watch / details"
-msgstr ""
+msgstr "시계 / 세부정보"
 
 msgid "watch / open"
-msgstr ""
+msgstr "시계/열다"
 
 msgid "watched %d%%"
-msgstr ""
+msgstr "%d%% 시청함"
 
 msgid "weather settings (city)"
-msgstr ""
+msgstr "날씨 설정(도시)"

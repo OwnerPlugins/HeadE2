@@ -2,1002 +2,913 @@
 # Copyright (C) 2026 Lululla Team
 # This file is distributed under the same license as the package.
 msgid ""
-msgstr ""
-"Project-Id-Version: HeadE2\n"
-"POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-12-06 16:30+0000\n"
-"Last-Translator: root <EMAIL@ADDRESS>\n"
-"Language-Team: Vietnamese <translation-team-vi@lists.sourceforge.net>\n"
-"Language: vi\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=1; plural=0;\n"
+msgstr "Project-Id-Version: HeadE2\nPOT-Creation-Date: \nPO-Revision-Date: 2026-12-06 16:30+0000\nLast-Translator: root <EMAIL@ADDRESS>\nLanguage-Team: Vietnamese <translation-team-vi@lists.sourceforge.net>\nLanguage: vi\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
 
 msgid "%d channels"
-msgstr ""
+msgstr "%d kênh"
 
 msgid "%d channels  ·  %d programmes"
-msgstr ""
+msgstr "%d kênh · %d chương trình"
 
 msgid "%d min"
-msgstr ""
+msgstr "%d phút"
 
 msgid "%d min left"
-msgstr ""
+msgstr "Còn %d phút"
 
 msgid "%d of %d plugins"
-msgstr ""
+msgstr "%d trong số %d plugin"
 
 msgid "%d seasons"
-msgstr ""
+msgstr "%d mùa"
 
 msgid "1 season"
-msgstr ""
+msgstr "1 mùa"
 
-msgid ""
-"A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n"
-"\n"
-"• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
-msgstr ""
+msgid "A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n\n• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
+msgstr "Một bảng điều khiển ở bên phải, phía trên hình ảnh: bản âm thanh, phụ đề, tỷ lệ khung hình, hẹn giờ ngủ, ghi ngay, cài đặt video, thông tin kênh.\n\n• Mở nó từ thẻ Quick hoặc gán nó cho một phím trong phím nóng (HeadE2 cài đặt nhanh)."
 
 msgid "A smart TV style interface for Enigma2: home with live TV, channels, TV guide, recordings, timers, apps, weather and settings, all as cards."
-msgstr ""
+msgstr "Giao diện kiểu TV thông minh dành cho Enigma2: ngôi nhà có truyền hình trực tiếp, các kênh, hướng dẫn truyền hình, bản ghi, bộ hẹn giờ, ứng dụng, thời tiết và cài đặt, tất cả đều dưới dạng thẻ."
 
 msgid "About"
-msgstr ""
+msgstr "Giới thiệu"
 
 msgid "About HeadE2"
-msgstr ""
+msgstr "Giới thiệu về HeadE2"
 
 msgid "About and credits"
-msgstr ""
+msgstr "Giới thiệu và tín dụng"
 
 msgid "Accent colour"
-msgstr ""
+msgstr "Màu nhấn"
 
 msgid "All"
-msgstr ""
+msgstr "Tất cả"
 
 msgid "All channels"
-msgstr ""
+msgstr "Tất cả các kênh"
 
 msgid "All received channels, in alphabetical order"
-msgstr ""
+msgstr "Tất cả các kênh đã nhận, theo thứ tự bảng chữ cái"
 
 msgid "Already broadcast"
-msgstr ""
+msgstr "Đã phát sóng"
 
 msgid "Appearance"
-msgstr ""
+msgstr "Ngoại hình"
 
 msgid "Apps and plugins"
-msgstr ""
+msgstr "Ứng dụng và plugin"
 
 msgid "Apr"
-msgstr ""
+msgstr "tháng tư"
 
 msgid "Aspect ratio"
-msgstr ""
+msgstr "tỷ lệ khung hình"
 
-msgid ""
-"At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n"
-"\n"
-"• LEFT / RIGHT: move on the cards. OK: open.\n"
-"• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n"
-"• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n"
-"• UP: back to the cards. INFO: details of the programme on now. EPG: TV guide.\n"
-"• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
-msgstr ""
+msgid "At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n\n• LEFT / RIGHT: move on the cards. OK: open.\n• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n• UP: back to the cards. INFO: details of the programme on now. EPG: TV guide.\n• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
+msgstr "Ở trên cùng: kênh hiện có chương trình, tiến trình, mô tả, áp phích và phông nền, sau đó là đồng hồ, ngày tháng và thời tiết.\n\n• TRÁI/PHẢI: di chuyển trên các quân bài. Được: mở.\n• DOWN: các hàng bên dưới các thẻ, lần lượt từng hàng: Bật ngay (các kênh của bó hoa), Favorites (các kênh bạn xem nhiều nhất), Tiếp tục xem (đã bắt đầu ghi và chưa kết thúc). Nhãn bên phải cho biết hàng tiếp theo.\n• OK trên một kênh: xem kênh đó. OK trên bản ghi: phát bản ghi đó từ nơi bạn đã dừng.\n• UP: quay lại bài. INFO: chi tiết về chương trình hiện nay. EPG: Hướng dẫn truyền hình.\n• Mục yêu thích tự điền: kênh được tính sau một phút xem, lượt xem gần đây được tính nhiều hơn."
 
 msgid "Audio"
-msgstr ""
+msgstr "Âm thanh"
 
 msgid "Audio, subtitles, aspect, sleep timer"
-msgstr ""
+msgstr "Âm thanh, phụ đề, khía cạnh, hẹn giờ ngủ"
 
 msgid "Aug"
-msgstr ""
+msgstr "tháng 8"
 
 msgid "Back"
-msgstr ""
+msgstr "Quay lại"
 
 msgid "Back to %s"
-msgstr ""
+msgstr "Quay lại %s"
 
 msgid "Background colours of every HeadE2 screen: Night blue, Graphite, Purple or OLED black."
-msgstr ""
+msgstr "Màu nền của mọi màn hình HeadE2: Xanh đêm, Than chì, Tím hoặc đen OLED."
 
 msgid "Blue"
-msgstr ""
+msgstr "Màu xanh"
 
 msgid "Bouquet"
-msgstr ""
+msgstr "Bó hoa"
 
-msgid ""
-"Bouquets and channels as cards, with the programme on now and a panel on the right with poster and description.\n"
-"\n"
-"• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n"
-"• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n"
-"• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n"
-"• On the top level: All channels, Satellites and Providers.\n"
-"• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details. EPG: TV guide. EXIT: level up."
-msgstr ""
+msgid "Bouquets and channels as cards, with the programme on now and a panel on the right with poster and description.\n\n• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n• On the top level: All channels, Satellites and Providers.\n• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details. EPG: TV guide. EXIT: level up."
+msgstr "Bó hoa và kênh dưới dạng thẻ, hiện có chương trình và bảng điều khiển ở bên phải có áp phích và mô tả.\n\n• OK: xem kênh, hoặc mở một bó hoa. Thẻ '..' tăng lên một cấp.\n• CH+ / CH−: bó hoa tiếp theo / trước đó. 0–9: nhập số kênh.\n• BLUE: từ các kênh truyền hình đến radio và ngược lại. Thẻ Radio và phím RADIO mở radio trực tiếp.\n• Ở cấp độ cao nhất: Tất cả các kênh, Vệ tinh và Nhà cung cấp.\n• VÀNG: danh sách OpenATV cổ điển, để chỉnh sửa bó hoa. THÔNG TIN: chi tiết chương trình. EPG: Hướng dẫn truyền hình. EXIT: tăng cấp."
 
 msgid "Cable"
-msgstr ""
+msgstr "Cáp"
 
 msgid "Cast"
-msgstr ""
+msgstr "Truyền"
 
 msgid "Channel"
-msgstr ""
+msgstr "Kênh"
 
 msgid "Channel %s…"
-msgstr ""
+msgstr "Kênh %s…"
 
 msgid "Channel information"
-msgstr ""
+msgstr "Thông tin kênh"
 
 msgid "Channel list as cards"
-msgstr ""
+msgstr "Danh sách kênh dưới dạng thẻ"
 
 msgid "Channel name or programme title"
-msgstr ""
+msgstr "Tên kênh hoặc tiêu đề chương trình"
 
 msgid "Channels"
-msgstr ""
+msgstr "Kênh"
 
 msgid "Channels and radio"
-msgstr ""
+msgstr "Kênh và đài phát thanh"
 
 msgid "Channels by provider"
-msgstr ""
+msgstr "Kênh theo nhà cung cấp"
 
 msgid "Channels by satellite, cable and terrestrial"
-msgstr ""
+msgstr "Các kênh vệ tinh, cáp và mặt đất"
 
-msgid ""
-"Channels in rows, programmes along two hours; the coloured line is now.\n"
-"\n"
-"• Arrows: move between programmes and channels. CH+ / CH−: page.\n"
-"• OK: programme details. GREEN: watch. RED: record.\n"
-"• YELLOW / BLUE: previous / next day.\n"
-"• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n"
-"• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n"
-"• Genre colours can be turned off in the HeadE2 settings."
-msgstr ""
+msgid "Channels in rows, programmes along two hours; the coloured line is now.\n\n• Arrows: move between programmes and channels. CH+ / CH−: page.\n• OK: programme details. GREEN: watch. RED: record.\n• YELLOW / BLUE: previous / next day.\n• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n• Genre colours can be turned off in the HeadE2 settings."
+msgstr "Các kênh theo hàng, các chương trình kéo dài hai giờ; bây giờ là đường màu.\n\n• Mũi tên: di chuyển giữa các chương trình và kênh. CH+ / CH−: trang.\n• OK: chi tiết chương trình. XANH: xem. ĐỎ: ghi âm.\n• VÀNG / XANH: ngày hôm trước / ngày hôm sau.\n• Thể loại: dải màu bên trái chương trình cho biết thể loại: phim tím, tin tức xanh, thể thao xanh, trẻ em vàng, chương trình cam, nhạc đỏ tươi, văn hóa xanh mòng két. Thể loại này xuất phát từ EPG; khi EPG không có, từ tiêu đề (Tg, Calcio...).\n• 0: tô sáng một thể loại (các thể loại khác mờ dần), nhấn lại để chọn thể loại tiếp theo, cho đến khi tất cả trở lại.\n• Có thể tắt màu thể loại trong cài đặt HeadE2."
 
 msgid "Channels in the On now row"
-msgstr ""
+msgstr "Các kênh ở hàng Hiện tại"
 
 msgid "City not set (BLUE key)"
-msgstr ""
+msgstr "Thành phố chưa được đặt (phím XANH)"
 
 msgid "Close"
-msgstr ""
+msgstr "Đóng"
 
 msgid "Colour of the selection border, the progress bars and the highlighted details."
-msgstr ""
+msgstr "Màu của đường viền lựa chọn, thanh tiến trình và các chi tiết được đánh dấu."
 
 msgid "Completed"
-msgstr ""
+msgstr "Đã hoàn thành"
 
 msgid "Continue watching"
-msgstr ""
+msgstr "Tiếp tục xem"
 
 msgid "Create a timer from the TV guide or from a programme's details (RED key)."
-msgstr ""
+msgstr "Tạo bộ hẹn giờ từ hướng dẫn TV hoặc từ chi tiết của chương trình (phím ĐỎ)."
 
 msgid "Create it for free on themoviedb.org: Settings > API, copy the v3 'API Key'. Instead of typing it here with the remote you can put it, alone on the first line, in the file /etc/enigma2/HeadE2/tmdb.key"
-msgstr ""
+msgstr "Tạo miễn phí trên themoviedb.org: Cài đặt > API, sao chép 'Khóa API' v3. Thay vì gõ nó ở đây bằng điều khiển từ xa, bạn có thể đặt nó, riêng trên dòng đầu tiên, trong tệp /etc/enigma2/HeadE2/tmdb.key"
 
 msgid "Created by Lululla"
-msgstr ""
+msgstr "Tạo bởi Lululla"
 
 msgid "Credits"
-msgstr ""
+msgstr "Tín dụng"
 
 msgid "Culture"
-msgstr ""
+msgstr "văn hóa"
 
 msgid "Debug log"
-msgstr ""
+msgstr "Nhật ký gỡ lỗi"
 
 msgid "Dec"
-msgstr ""
+msgstr "Tháng mười hai"
 
 msgid "Delete the timer '%s'?"
-msgstr ""
+msgstr "Xóa bộ hẹn giờ '%s'?"
 
 msgid "Directed by"
-msgstr ""
+msgstr "Đạo diễn bởi"
 
 msgid "Disabled"
-msgstr ""
+msgstr "Đã tắt"
 
 msgid "Do you like HeadE2? Offer a coffee to the developer!"
-msgstr ""
+msgstr "Bạn có thích HeadE2 không? Tặng cà phê cho nhà phát triển!"
 
 msgid "E"
 msgstr ""
 
 msgid "EPG opens the HeadE2 guide"
-msgstr ""
+msgstr "EPG mở hướng dẫn HeadE2"
 
 msgid "Empty bouquet"
-msgstr ""
+msgstr "Bó hoa rỗng"
 
 msgid "Enlarge the selected tile"
-msgstr ""
+msgstr "Phóng to ô đã chọn"
 
 msgid "Every settings page (Video, Audio, Recording...) takes the HeadE2 look."
-msgstr ""
+msgstr "Mọi trang cài đặt (Video, Âm thanh, Ghi âm...) đều có giao diện HeadE2."
 
 msgid "Experimental: enlarges the focused tile in the home."
-msgstr ""
+msgstr "Thử nghiệm: phóng to ô tập trung trong nhà."
 
 msgid "Favourites"
-msgstr ""
+msgstr "Yêu thích"
 
 msgid "Feb"
-msgstr ""
+msgstr "tháng hai"
 
 msgid "Feels like"
-msgstr ""
+msgstr "Cảm thấy như"
 
-msgid ""
-"Find a channel by name or a programme in the EPG.\n"
-"\n"
-"• Type with the virtual keyboard (at least 2 letters).\n"
-"• Results as cards: Channel, On air, Later.\n"
-"• OK on a channel or a programme on air: watch it. OK on a later programme: details, with Record and Reminder.\n"
-"• GREEN: new search. INFO: details."
-msgstr ""
+msgid "Find a channel by name or a programme in the EPG.\n\n• Type with the virtual keyboard (at least 2 letters).\n• Results as cards: Channel, On air, Later.\n• OK on a channel or a programme on air: watch it. OK on a later programme: details, with Record and Reminder.\n• GREEN: new search. INFO: details."
+msgstr "Tìm kênh theo tên hoặc chương trình trong EPG.\n\n• Gõ bằng bàn phím ảo (ít nhất 2 chữ cái).\n• Kết quả dưới dạng thẻ: Kênh, Trực tuyến, Sau này.\n• OK trên một kênh hoặc một chương trình đang phát sóng: xem nó. OK ở chương trình sau: chi tiết, với Ghi âm và Nhắc nhở.\n• XANH: tìm kiếm mới. THÔNG TIN: chi tiết."
 
 msgid "Folder"
-msgstr ""
+msgstr "Thư mục"
 
 msgid "Font: Inter by Rasmus Andersson (SIL Open Font License)"
-msgstr ""
+msgstr "Phông chữ: Inter của Rasmus Andersson (Giấy phép Phông chữ Mở SIL)"
 
 msgid "Forecast"
-msgstr ""
+msgstr "Dự báo"
 
 msgid "Fri"
-msgstr ""
+msgstr "Thứ sáu"
 
 msgid "Full menu"
-msgstr ""
+msgstr "Thực đơn đầy đủ"
 
 msgid "GREEN opens the HeadE2 timers or apps"
-msgstr ""
+msgstr "XANH mở bộ hẹn giờ hoặc ứng dụng HeadE2"
 
 msgid "Genre colours in the guide"
-msgstr ""
+msgstr "Màu sắc thể loại trong hướng dẫn"
 
 msgid "Genre: %s"
-msgstr ""
+msgstr "Thể loại: %s"
 
 msgid "Getting started"
-msgstr ""
+msgstr "Bắt đầu"
 
 msgid "Graphite"
-msgstr ""
+msgstr "Than chì"
 
 msgid "Green"
-msgstr ""
+msgstr "màu xanh lá cây"
 
 msgid "Hard disk or USB (kept after a restart)"
-msgstr ""
+msgstr "Đĩa cứng hoặc USB (được giữ lại sau khi khởi động lại)"
 
 msgid "HeadE2 InfoBar (experimental)"
-msgstr ""
+msgstr "HeadE2 InfoBar (thử nghiệm)"
 
 msgid "HeadE2 TV guide"
-msgstr ""
+msgstr "HeadE2 Hướng dẫn truyền hình"
 
 msgid "HeadE2 apps and plugins"
-msgstr ""
+msgstr "HeadE2 ứng dụng và plugin"
 
 msgid "HeadE2 channels"
-msgstr ""
+msgstr "HeadE2 kênh"
 
 msgid "HeadE2 enabled"
-msgstr ""
+msgstr "Đã bật HeadE2"
 
 msgid "HeadE2 help"
-msgstr ""
+msgstr "HeadE2 trợ giúp"
 
 msgid "HeadE2 home"
-msgstr ""
+msgstr "HeadE2 nhà"
 
-msgid ""
-"HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n"
-"\n"
-"• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n"
-"• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n"
-"• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n"
-"• Each key can be given back to OpenATV in the HeadE2 settings."
-msgstr ""
+msgid "HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n\n• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n• Each key can be given back to OpenATV in the HeadE2 settings."
+msgstr "HeadE2 mở các màn hình trong đó OpenATV sẽ mở các màn hình cổ điển bằng các phím riêng của hình ảnh.\n\n• Trang chủ MENU, hướng dẫn EPG, chi tiết INFO, PVR / bản ghi VIDEO, bộ hẹn giờ TIMER, ứng dụng khóa plugin, danh sách các kênh phím, đài RADIO.\n• XANH: không có dịch vụ phụ, nó sẽ mở bộ tính giờ hoặc ứng dụng HeadE2, như đã chọn trong OpenATV (Thiết lập > Cách sử dụng > phím màu xanh lá cây).\n• Phím nóng (Menu > Cài đặt > Hệ thống > Phím nóng): danh sách có HeadE2 màn hình chính, hướng dẫn, kênh, radio, tìm kiếm, ghi âm, hẹn giờ, ứng dụng, thời tiết, chi tiết chương trình, cài đặt nhanh, trợ giúp. Phím nóng được đặt thành Trình duyệt plugin hoặc Bộ hẹn giờ sẽ mở phiên bản HeadE2.\n• Mỗi khóa có thể được trả lại cho OpenATV trong cài đặt HeadE2."
 
 msgid "HeadE2 programme details"
-msgstr ""
+msgstr "HeadE2 chi tiết chương trình"
 
 msgid "HeadE2 quick settings"
-msgstr ""
+msgstr "HeadE2 cài đặt nhanh"
 
 msgid "HeadE2 radio"
-msgstr ""
+msgstr "đài phát thanh HeadE2"
 
 msgid "HeadE2 recordings"
-msgstr ""
+msgstr "HeadE2 bản ghi"
 
 msgid "HeadE2 search"
-msgstr ""
+msgstr "HeadE2 tìm kiếm"
 
 msgid "HeadE2 settings"
-msgstr ""
+msgstr "HeadE2 cài đặt"
 
-msgid ""
-"HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n"
-"\n"
-"• Theme (Night blue, Graphite, Purple, OLED black) and accent colour.\n"
-"• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n"
-"• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style (channel, programme now and next, progress). Needs a GUI restart. If something looks wrong, turn it off there.\n"
-"• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n"
-"• In the settings: YELLOW this guide, BLUE about and credits."
-msgstr ""
+msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style (channel, programme now and next, progress). Needs a GUI restart. If something looks wrong, turn it off there.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
+msgstr "Cài đặt HeadE2: thẻ HeadE2 trong nhà hoặc Menu > Cài đặt > Hệ thống > HeadE2.\n\n• Chủ đề (Xanh đêm, Than chì, Tím, Đen OLED) và màu nhấn.\n• Cài đặt có giao diện HeadE2: mọi trang cài đặt OpenATV đều có kiểu HeadE2.\n• HeadE2 InfoBar (thử nghiệm): thanh hiển thị khi bạn thay đổi kênh có kiểu HeadE2 (kênh, chương trình bây giờ và tiếp theo, tiến trình). Cần khởi động lại GUI. Nếu có gì đó không ổn, hãy tắt nó ở đó.\n• Hàng nhà, phút nhắc nhở, phím TMDB, bộ nhớ đệm hình ảnh trên đĩa cứng hoặc USB.\n• Trong cài đặt: VÀNG hướng dẫn này, XANH giới thiệu và ghi nhận."
 
 msgid "HeadE2 timers"
-msgstr ""
+msgstr "HeadE2 bộ hẹn giờ"
 
-msgid ""
-"HeadE2 turns the box into a smart TV: the TV starts as always, and MENU opens the HeadE2 home.\n"
-"\n"
-"• MENU: HeadE2 home. EXIT: back to TV.\n"
-"• In the home, BLUE opens the classic OpenATV menu.\n"
-"• Every HeadE2 screen has its keys written at the bottom.\n"
-"• Settings: the HeadE2 card in the home, or Menu › Setup › System › HeadE2. There you can turn HeadE2 off: every key then works as in standard OpenATV.\n"
-"• Programme pictures, cast and votes come from TMDB and need an internet connection."
-msgstr ""
+msgid "HeadE2 turns the box into a smart TV: the TV starts as always, and MENU opens the HeadE2 home.\n\n• MENU: HeadE2 home. EXIT: back to TV.\n• In the home, BLUE opens the classic OpenATV menu.\n• Every HeadE2 screen has its keys written at the bottom.\n• Settings: the HeadE2 card in the home, or Menu › Setup › System › HeadE2. There you can turn HeadE2 off: every key then works as in standard OpenATV.\n• Programme pictures, cast and votes come from TMDB and need an internet connection."
+msgstr "HeadE2 biến chiếc hộp thành TV thông minh: TV khởi động như thường lệ và MENU sẽ mở HeadE2 home.\n\n• MENU: HeadE2 nhà. EXIT: quay lại TV.\n• Trong nhà, BLUE mở menu OpenATV cổ điển.\n• Mỗi màn hình HeadE2 đều có các phím được viết ở phía dưới.\n• Cài đặt: thẻ HeadE2 trong nhà hoặc Menu > Cài đặt > Hệ thống > HeadE2. Ở đó, bạn có thể tắt HeadE2: mọi phím khi đó sẽ hoạt động như trong OpenATV tiêu chuẩn.\n• Hình ảnh chương trình, dàn diễn viên và phiếu bầu đến từ TMDB và cần có kết nối internet."
 
 msgid "HeadE2 weather"
-msgstr ""
+msgstr "HeadE2 thời tiết"
 
 msgid "Help"
-msgstr ""
+msgstr "Trợ giúp"
 
 msgid "Hide"
-msgstr ""
+msgstr "Ẩn"
 
 msgid "Home"
-msgstr ""
+msgstr "Trang chủ"
 
 msgid "Hour by hour"
-msgstr ""
+msgstr "Từng giờ"
 
 msgid "How many channels of the bouquet the row shows (from channel 1 on, with the one you are watching already selected). With a limit, it shows those around the channel being watched."
-msgstr ""
+msgstr "Hàng hiển thị bao nhiêu kênh của bó hoa (từ kênh 1 trở đi, kênh bạn đang xem đã được chọn). Với một giới hạn, nó hiển thị những người xung quanh kênh đang được theo dõi."
 
 msgid "How many minutes before the start of a programme with a reminder the HeadE2 notice appears. OK on the notice switches to the channel."
-msgstr ""
+msgstr "Bao nhiêu phút trước khi bắt đầu chương trình có lời nhắc, thông báo HeadE2 sẽ xuất hiện. OK trên thông báo chuyển kênh."
 
 msgid "Humidity"
-msgstr ""
+msgstr "Độ ẩm"
 
-msgid ""
-"INFO on the TV, in the home, in the channels or OK in the guide.\n"
-"\n"
-"• Backdrop and poster of the programme, from TMDB.\n"
-"• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n"
-"• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n"
-"• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n"
-"• UP / DOWN: scroll a long description.\n"
-"• TMDB finds films and series by title: a news or a show may have no picture or cast."
-msgstr ""
+msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
+msgstr "INFO trên TV, trong nhà, trên các kênh hoặc OK trong hướng dẫn.\n\n• Phông nền và áp phích của chương trình, từ TMDB.\n• Theo tiêu đề: năm, thể loại, bình chọn (★), mùa hoặc độ dài, tiêu đề gốc (TMDB).\n• Ở bên phải: đạo diễn, dàn diễn viên (TMDB) và các chương trình phát sóng tiếp theo cùng tên trên bất kỳ kênh nào (EPG).\n• Các nút: Xem kênh, Ghi âm, Nhắc nhở, Xóa hẹn giờ/nhắc nhở. Đồng hồ XANH, bản ghi ĐỎ, nhắc nhở VÀNG.\n• LÊN/XUỐNG: cuộn một đoạn mô tả dài.\n• TMDB tìm phim và loạt phim theo tiêu đề: tin tức hoặc chương trình có thể không có hình ảnh hoặc dàn diễn viên."
 
 msgid "INFO opens the programme details"
-msgstr ""
+msgstr "INFO mở chi tiết chương trình"
 
 msgid "If a key already has a function in the hotkey settings, HeadE2 leaves it alone."
-msgstr ""
+msgstr "Nếu một phím đã có chức năng trong cài đặt phím nóng, HeadE2 sẽ để nguyên chức năng đó."
 
 msgid "Image cache"
-msgstr ""
+msgstr "Bộ đệm hình ảnh"
 
 msgid "Image cache size"
-msgstr ""
+msgstr "Kích thước bộ đệm hình ảnh"
 
 msgid "In %d min"
-msgstr ""
+msgstr "Sau %d phút nữa"
 
 msgid "In the TV guide a coloured strip shows the genre of each programme (films, news, sport...) and key 0 highlights one genre."
-msgstr ""
+msgstr "Trong hướng dẫn TV, một dải màu hiển thị thể loại của từng chương trình (phim, tin tức, thể thao...) và phím 0 làm nổi bật một thể loại."
 
 msgid "Information"
-msgstr ""
+msgstr "Thông tin"
 
 msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr ""
+msgstr "Cài đặt OAWeather từ Plugin > Tải xuống plugin để xem thời tiết."
 
 msgid "Jan"
-msgstr ""
+msgstr "tháng một"
 
 msgid "Jul"
-msgstr ""
+msgstr "tháng 7"
 
 msgid "Jun"
-msgstr ""
+msgstr "tháng sáu"
 
 msgid "Keys"
-msgstr ""
+msgstr "Phím"
 
 msgid "Keys and hotkeys"
-msgstr ""
+msgstr "Phím và phím nóng"
 
 msgid "Kids"
-msgstr ""
+msgstr "trẻ em"
 
 msgid "Language used for titles and images."
-msgstr ""
+msgstr "Ngôn ngữ sử dụng cho tiêu đề và hình ảnh."
 
 msgid "Later"
-msgstr ""
+msgstr "sau này"
 
 msgid "License: GNU GPL v3"
-msgstr ""
+msgstr "Giấy phép: GNU GPL v3"
 
 msgid "Live TV"
-msgstr ""
+msgstr "Truyền hình trực tiếp"
 
 msgid "Looks up each recording on TMDB and shows its poster on the card."
-msgstr ""
+msgstr "Tra cứu từng bản ghi trên TMDB và hiển thị áp phích của bản ghi đó trên thẻ."
 
 msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. An internet connection and a free TMDB API key are needed."
-msgstr ""
+msgstr "Tra cứu chương trình được phát sóng vào TMDB và hiển thị áp phích cũng như phông nền của chương trình đó. Cần có kết nối Internet và khóa API TMDB miễn phí."
 
 msgid "MENU opens the HeadE2 home"
-msgstr ""
+msgstr "MENU mở trang chủ HeadE2"
 
 msgid "Magenta"
-msgstr ""
+msgstr "Màu đỏ tươi"
 
 msgid "Mar"
-msgstr ""
+msgstr "tháng 3"
 
 msgid "May"
-msgstr ""
+msgstr "tháng 5"
 
 msgid "Media"
-msgstr ""
+msgstr "Phương tiện truyền thông"
 
 msgid "Memory (/tmp, lost at restart)"
-msgstr ""
+msgstr "Bộ nhớ (/tmp, bị mất khi khởi động lại)"
 
 msgid "Menu '%s' not found."
-msgstr ""
+msgstr "Không tìm thấy trình đơn '%s'."
 
 msgid "Menu Navigation Actions"
-msgstr ""
+msgstr "Thao tác điều hướng menu"
 
 msgid "Mon"
-msgstr ""
+msgstr "Thứ hai"
 
 msgid "Move down a row"
-msgstr ""
+msgstr "Di chuyển xuống một hàng"
 
 msgid "Move down a screen"
-msgstr ""
+msgstr "Di chuyển xuống một màn hình"
 
 msgid "Move left a item"
-msgstr ""
+msgstr "Di chuyển sang trái một mục"
 
 msgid "Move right a item"
-msgstr ""
+msgstr "Di chuyển sang phải một mục"
 
 msgid "Move to first item"
-msgstr ""
+msgstr "Di chuyển đến mục đầu tiên"
 
 msgid "Move to last item"
-msgstr ""
+msgstr "Di chuyển đến mục cuối cùng"
 
 msgid "Move to the first item"
-msgstr ""
+msgstr "Di chuyển đến mục đầu tiên"
 
 msgid "Move to the last item"
-msgstr ""
+msgstr "Di chuyển đến mục cuối cùng"
 
 msgid "Move up a row"
-msgstr ""
+msgstr "Di chuyển lên một hàng"
 
 msgid "Move up a screen"
-msgstr ""
+msgstr "Di chuyển lên một màn hình"
 
 msgid "Movies"
-msgstr ""
+msgstr "Phim"
 
 msgid "Music"
-msgstr ""
+msgstr "Âm nhạc"
 
-msgid ""
-"Needs the OAWeather plugin (Plugins › Download plugins).\n"
-"\n"
-"• Now: temperature, conditions, feels like, humidity, wind.\n"
-"• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n"
-"• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
-msgstr ""
+msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
+msgstr "Cần plugin OAWeather (Plugins > Tải xuống plugin).\n\n• Bây giờ: nhiệt độ, điều kiện, cảm giác, độ ẩm, gió.\n• Sáu ngày: TRÁI / PHẢI chọn ngày, theo đó dự báo từng giờ.\n• OK: plugin OAWeather đầy đủ. XANH: cài đặt thời tiết (thành phố, dịch vụ)."
 
 msgid "News"
-msgstr ""
+msgstr "Tin tức"
 
 msgid "Next"
-msgstr ""
+msgstr "Tiếp theo"
 
 msgid "Next broadcasts"
-msgstr ""
+msgstr "Buổi phát sóng tiếp theo"
 
 msgid "Night blue"
-msgstr ""
+msgstr "Màu xanh đêm"
 
 msgid "No channels"
-msgstr ""
+msgstr "Không có kênh"
 
 msgid "No description available."
-msgstr ""
+msgstr "Không có mô tả có sẵn."
 
 msgid "No information"
-msgstr ""
+msgstr "Không có thông tin"
 
 msgid "No plugins installed"
-msgstr ""
+msgstr "Không có plugin nào được cài đặt"
 
 msgid "No programme information for this channel."
-msgstr ""
+msgstr "Không có thông tin chương trình cho kênh này."
 
 msgid "No programme information."
-msgstr ""
+msgstr "Không có thông tin chương trình."
 
 msgid "No recordings"
-msgstr ""
+msgstr "Không có bản ghi âm"
 
 msgid "No timers"
-msgstr ""
+msgstr "Không có bộ hẹn giờ"
 
 msgid "Nothing found. GREEN for a new search."
-msgstr ""
+msgstr "Không tìm thấy gì. XANH cho một tìm kiếm mới."
 
 msgid "Nov"
-msgstr ""
+msgstr "tháng 11"
 
 msgid "OAWeather not installed"
-msgstr ""
+msgstr "OAWeather chưa được cài đặt"
 
 msgid "OK open   ·   EXIT close"
-msgstr ""
+msgstr "OK mở · EXIT đóng"
 
 msgid "OK open  ·  INFO programme  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"
-msgstr ""
+msgstr "OK mở · Chương trình INFO · EPG hướng dẫn · Menu cổ điển BLUE · EXIT TV"
 
 msgid "OLED black"
-msgstr ""
+msgstr "OLED màu đen"
 
 msgid "OSD settings"
-msgstr ""
+msgstr "cài đặt OSD"
 
 msgid "Oct"
-msgstr ""
+msgstr "Tháng 10"
 
 msgid "Off"
-msgstr ""
+msgstr "Tắt"
 
 msgid "On"
-msgstr ""
+msgstr "Bật"
 
 msgid "On air"
-msgstr ""
+msgstr "Đang phát sóng"
 
 msgid "On air  ·  %d min left"
-msgstr ""
+msgstr "Đang phát sóng · Còn %d phút"
 
 msgid "On now"
-msgstr ""
+msgstr "Bây giờ"
 
 msgid "Open the HeadE2 home"
-msgstr ""
+msgstr "Mở nhà HeadE2"
 
 msgid "Orange"
-msgstr ""
+msgstr "trái cam"
 
 msgid "PVR opens the recordings as cards"
-msgstr ""
+msgstr "PVR mở bản ghi dưới dạng thẻ"
 
 msgid "Plugin key opens the app grid"
-msgstr ""
+msgstr "Phím plugin mở lưới ứng dụng"
 
 msgid "Poster and backdrop from TMDB"
-msgstr ""
+msgstr "Áp phích và phông nền từ TMDB"
 
 msgid "Posters on recordings"
-msgstr ""
+msgstr "Áp phích trên bản ghi âm"
 
 msgid "Power"
-msgstr ""
+msgstr "quyền lực"
 
 msgid "Programme details"
-msgstr ""
+msgstr "Chi tiết chương trình"
 
 msgid "Programme images: TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB."
-msgstr ""
+msgstr "Hình ảnh chương trình: TMDB. Sản phẩm này sử dụng API TMDB nhưng không được TMDB xác nhận hoặc chứng nhận."
 
 msgid "Programme not found in the guide, the timer cannot be created."
-msgstr ""
+msgstr "Không tìm thấy chương trình trong hướng dẫn, không thể tạo bộ hẹn giờ."
 
 msgid "Providers"
-msgstr ""
+msgstr "Nhà cung cấp"
 
 msgid "Purple"
-msgstr ""
+msgstr "Màu tím"
 
 msgid "Quick"
-msgstr ""
+msgstr "nhanh chóng"
 
 msgid "Quick settings"
-msgstr ""
+msgstr "Cài đặt nhanh"
 
 msgid "Radio"
-msgstr ""
+msgstr "Đài phát thanh"
 
 msgid "Record"
-msgstr ""
+msgstr "Ghi lại"
 
 msgid "Record now"
-msgstr ""
+msgstr "Ghi lại ngay bây giờ"
 
-msgid ""
-"Record timers and HeadE2 reminders as cards, with a coloured state.\n"
-"\n"
-"• OK: edit a timer. RED: delete. BLUE: classic OpenATV timer list (new manual timer, log).\n"
-"• A reminder is set with YELLOW in the programme details or in the guide details. A few minutes before the start a notice appears: OK switches to the channel, EXIT closes it. Nothing changes channel by itself.\n"
-"• How many minutes before: HeadE2 settings › Reminders."
-msgstr ""
+msgid "Record timers and HeadE2 reminders as cards, with a coloured state.\n\n• OK: edit a timer. RED: delete. BLUE: classic OpenATV timer list (new manual timer, log).\n• A reminder is set with YELLOW in the programme details or in the guide details. A few minutes before the start a notice appears: OK switches to the channel, EXIT closes it. Nothing changes channel by itself.\n• How many minutes before: HeadE2 settings › Reminders."
+msgstr "Ghi lại bộ hẹn giờ và lời nhắc HeadE2 dưới dạng thẻ, có trạng thái màu.\n\n• OK: chỉnh sửa bộ hẹn giờ. ĐỎ: xóa. XANH DƯƠNG: danh sách bộ hẹn giờ OpenATV cổ điển (bộ hẹn giờ thủ công mới, nhật ký).\n• Lời nhắc được đặt bằng VÀNG trong chi tiết chương trình hoặc chi tiết hướng dẫn. Vài phút trước khi bắt đầu, một thông báo xuất hiện: OK chuyển sang kênh, EXIT đóng kênh đó. Không có gì tự thay đổi kênh.\n• Trước bao nhiêu phút: HeadE2 cài đặt › Lời nhắc."
 
 msgid "Recording"
-msgstr ""
+msgstr "Ghi âm"
 
 msgid "Recordings"
-msgstr ""
+msgstr "Bản ghi âm"
 
 msgid "Reminder"
-msgstr ""
+msgstr "Nhắc nhở"
 
 msgid "Reminder notice (minutes before)"
-msgstr ""
+msgstr "Thông báo nhắc nhở (phút trước)"
 
 msgid "Reminders"
-msgstr ""
+msgstr "Lời nhắc"
 
 msgid "Remove reminder"
-msgstr ""
+msgstr "Xóa lời nhắc"
 
 msgid "Remove timer"
-msgstr ""
+msgstr "Xóa bộ hẹn giờ"
 
 msgid "Respect hotkeys"
-msgstr ""
+msgstr "Tôn trọng phím nóng"
 
 msgid "SETUP opens the settings as cards"
-msgstr ""
+msgstr "SETUP mở cài đặt dưới dạng thẻ"
 
 msgid "Sat"
-msgstr ""
+msgstr "Thứ bảy"
 
 msgid "Satellites"
-msgstr ""
+msgstr "Vệ tinh"
 
 msgid "Scan the code with your phone camera"
-msgstr ""
+msgstr "Quét mã bằng camera điện thoại"
 
 msgid "Scheduled"
-msgstr ""
+msgstr "Đã lên lịch"
 
 msgid "Search"
-msgstr ""
+msgstr "Tìm kiếm"
 
 msgid "Sep"
-msgstr ""
+msgstr "tháng 9"
 
 msgid "Settings"
-msgstr ""
+msgstr "Cài đặt"
 
 msgid "Settings and appearance"
-msgstr ""
+msgstr "Cài đặt và giao diện"
 
 msgid "Settings with HeadE2 look"
-msgstr ""
+msgstr "Cài đặt có giao diện HeadE2"
 
 msgid "Show"
-msgstr ""
+msgstr "Hiển thị"
 
 msgid "Show the Continue watching row"
-msgstr ""
+msgstr "Hiển thị hàng Tiếp tục xem"
 
 msgid "Show the Favourites row"
-msgstr ""
+msgstr "Hiển thị hàng Yêu thích"
 
 msgid "Show the On now row"
-msgstr ""
+msgstr "Hiển thị hàng Hiện tại"
 
 msgid "Shows"
-msgstr ""
+msgstr "Chương trình"
 
 msgid "Shows in the home the channels you watch the most."
-msgstr ""
+msgstr "Hiển thị trong nhà các kênh bạn xem nhiều nhất."
 
 msgid "Shows in the home the recordings you started and did not finish."
-msgstr ""
+msgstr "Hiển thị tại nhà các bản ghi bạn đã bắt đầu và chưa kết thúc."
 
 msgid "Shows the channels of the current bouquet with the programme on air in the home."
-msgstr ""
+msgstr "Hiển thị các kênh của bó hoa hiện tại cùng với chương trình được phát sóng tại nhà."
 
 msgid "Sleep timer"
-msgstr ""
+msgstr "Hẹn giờ ngủ"
 
 msgid "Smart TV interface - settings"
-msgstr ""
+msgstr "Giao diện Smart Tivi - cài đặt"
 
 msgid "Sport"
-msgstr ""
+msgstr "thể thao"
 
 msgid "Starting in %d min"
-msgstr ""
+msgstr "Bắt đầu sau %d phút"
 
 msgid "Starting now"
-msgstr ""
+msgstr "Bắt đầu ngay bây giờ"
 
 msgid "Subtitles"
-msgstr ""
+msgstr "phụ đề"
 
 msgid "Sun"
-msgstr ""
+msgstr "mặt trời"
 
 msgid "TIMER opens the timers as cards"
-msgstr ""
+msgstr "TIMER mở bộ hẹn giờ dưới dạng thẻ"
 
 msgid "TMDB API key (v3)"
-msgstr ""
+msgstr "TMDB Khóa API (v3)"
 
 msgid "TMDB images"
-msgstr ""
+msgstr "TMDB hình ảnh"
 
 msgid "TMDB language"
-msgstr ""
+msgstr "TMDB ngôn ngữ"
 
 msgid "TV / Radio"
-msgstr ""
+msgstr "Truyền hình / Đài phát thanh"
 
 msgid "TV guide"
-msgstr ""
+msgstr "hướng dẫn truyền hình"
 
 msgid "Terrestrial"
-msgstr ""
+msgstr "trên mặt đất"
 
 msgid "Thank you!"
-msgstr ""
+msgstr "Cảm ơn bạn!"
 
 msgid "The EPG key opens the HeadE2 grid TV guide."
-msgstr ""
+msgstr "Phím EPG mở hướng dẫn TV dạng lưới HeadE2."
 
 msgid "The INFO key opens the details of the programme on air, with poster, plot and Record."
-msgstr ""
+msgstr "Phím INFO mở thông tin chi tiết về chương trình đang phát sóng, kèm theo áp phích, cốt truyện và Bản ghi."
 
 msgid "The MENU key opens the HeadE2 home instead of the classic main menu. In the home, the BLUE key opens the classic menu."
-msgstr ""
+msgstr "Phím MENU mở trang chủ HeadE2 thay vì menu chính cổ điển. Trong nhà, phím BLUE sẽ mở menu cổ điển."
 
 msgid "The PVR / VIDEO key opens the HeadE2 recordings as cards."
-msgstr ""
+msgstr "Phím PVR / VIDEO mở bản ghi HeadE2 dưới dạng thẻ."
 
 msgid "The SETUP key (on remotes that have it) opens the settings as a grid of cards."
-msgstr ""
+msgstr "Phím SETUP (trên điều khiển từ xa có phím này) sẽ mở cài đặt dưới dạng lưới các thẻ."
 
 msgid "The channel info bar takes the HeadE2 look. A GUI restart is needed. If something goes wrong, turn it off here."
-msgstr ""
+msgstr "Thanh thông tin kênh có giao diện HeadE2. Cần khởi động lại GUI. Nếu có lỗi xảy ra, hãy tắt nó ở đây."
 
 msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
-msgstr ""
+msgstr "Các phím mở danh sách kênh (lên/xuống, OK, TV, bó, CH dài) mở bó HeadE2 và các kênh dưới dạng thẻ. Trong danh sách, VÀNG mở cái cổ điển (để chỉnh sửa bó hoa)."
 
 msgid "The plugin / directory key opens the HeadE2 app grid instead of the classic plugin browser."
-msgstr ""
+msgstr "Khóa plugin / thư mục mở lưới ứng dụng HeadE2 thay vì trình duyệt plugin cổ điển."
 
-msgid ""
-"The recordings folder as cards, with TMDB posters and how much you watched.\n"
-"\n"
-"• OK: play (from where you stopped) or open a folder. EXIT: folder up.\n"
-"• YELLOW: sort by date or by name.\n"
-"• BLUE: classic OpenATV list, to delete, move or rename.\n"
-"• Recordings started and not finished also appear in the home, in Continue watching."
-msgstr ""
+msgid "The recordings folder as cards, with TMDB posters and how much you watched.\n\n• OK: play (from where you stopped) or open a folder. EXIT: folder up.\n• YELLOW: sort by date or by name.\n• BLUE: classic OpenATV list, to delete, move or rename.\n• Recordings started and not finished also appear in the home, in Continue watching."
+msgstr "Thư mục bản ghi dưới dạng thẻ, có TMDB áp phích và thời lượng bạn đã xem.\n\n• OK: phát (từ nơi bạn đã dừng) hoặc mở một thư mục. EXIT: thư mục lên.\n• VÀNG: sắp xếp theo ngày hoặc theo tên.\n• XANH: danh sách OpenATV cổ điển, để xóa, di chuyển hoặc đổi tên.\n• Các bản ghi đã bắt đầu và chưa kết thúc cũng xuất hiện trong màn hình chính, trong phần Tiếp tục xem."
 
 msgid "The timer key opens the HeadE2 timers as cards."
-msgstr ""
+msgstr "Phím hẹn giờ sẽ mở bộ hẹn giờ HeadE2 dưới dạng thẻ."
 
 msgid "Theme"
-msgstr ""
+msgstr "chủ đề"
 
 msgid "Thu"
-msgstr ""
+msgstr "Thứ năm"
 
 msgid "Timers"
-msgstr ""
+msgstr "Bộ hẹn giờ"
 
 msgid "Timers and reminders"
-msgstr ""
+msgstr "Hẹn giờ và nhắc nhở"
 
 msgid "Today"
-msgstr ""
+msgstr "hôm nay"
 
 msgid "Tue"
-msgstr ""
+msgstr "thứ ba"
 
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
-msgstr ""
+msgstr "Bật hoặc tắt giao diện HeadE2. Khi tắt, mọi phím sẽ hoạt động như trong OpenATV tiêu chuẩn."
 
 msgid "Version %s"
-msgstr ""
+msgstr "Phiên bản %s"
 
-msgid ""
-"Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n"
-"\n"
-"• HeadE2 is free software (GNU GPL v3).\n"
-"• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
-msgstr ""
+msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
+msgstr "Phiên bản, tín dụng và giấy phép: thẻ Giới thiệu trong trang chủ hoặc BLUE trong cài đặt HeadE2.\n\n• HeadE2 là phần mềm miễn phí (GNU GPL v3).\n• Nếu thích, bạn có thể tặng cà phê cho nhà phát triển bằng mã QR PayPal hoặc Ko-fi trên màn hình đó. Cảm ơn!"
 
 msgid "Video settings"
-msgstr ""
+msgstr "Cài đặt video"
 
 msgid "W"
 msgstr ""
 
 msgid "Watch the channel"
-msgstr ""
+msgstr "Xem kênh"
 
 msgid "Weather"
-msgstr ""
+msgstr "Thời tiết"
 
 msgid "Weather: OAWeather"
-msgstr ""
+msgstr "Thời tiết: OAWeather"
 
 msgid "Wed"
-msgstr ""
+msgstr "Thứ tư"
 
 msgid "When the cache grows past this size, the images not used for the longest time are deleted."
-msgstr ""
+msgstr "Khi bộ đệm vượt quá kích thước này, những hình ảnh không được sử dụng trong thời gian dài nhất sẽ bị xóa."
 
 msgid "Where downloaded posters and backdrops are kept. On hard disk or USB they are kept after a restart and the box does not download them again."
-msgstr ""
+msgstr "Nơi lưu giữ các áp phích và phông nền đã tải xuống. Trên đĩa cứng hoặc USB, chúng được lưu giữ sau khi khởi động lại và hộp không tải chúng xuống nữa."
 
 msgid "Wind"
-msgstr ""
+msgstr "Gió"
 
 msgid "Without subservices the GREEN key opens the screen chosen in OpenATV (Settings › Usage › green key: timers or plugin browser) in its HeadE2 version. With subservices it stays OpenATV's."
-msgstr ""
+msgstr "Nếu không có dịch vụ phụ, phím XANH sẽ mở màn hình được chọn trong OpenATV (Cài đặt > Cách sử dụng > phím xanh: bộ hẹn giờ hoặc trình duyệt plugin) trong phiên bản HeadE2 của nó. Với các dịch vụ phụ, nó vẫn là của OpenATV."
 
 msgid "Writes extra HeadE2 lines in the enigma2 log."
-msgstr ""
+msgstr "Ghi thêm dòng HeadE2 vào nhật ký enigma2."
 
 msgid "back"
-msgstr ""
+msgstr "trở lại"
 
 msgid "bouquet"
-msgstr ""
+msgstr "bó hoa"
 
 msgid "channel number"
-msgstr ""
+msgstr "số kênh"
 
 msgid "classic browser"
-msgstr ""
+msgstr "trình duyệt cổ điển"
 
 msgid "classic list"
-msgstr ""
+msgstr "danh sách cổ điển"
 
 msgid "classic list (delete, move)"
-msgstr ""
+msgstr "danh sách cổ điển (xóa, di chuyển)"
 
 msgid "classic timers (new, log)"
-msgstr ""
+msgstr "bộ tính giờ cổ điển (mới, nhật ký)"
 
 msgid "close"
-msgstr ""
+msgstr "đóng"
 
 msgid "confirm"
-msgstr ""
+msgstr "xác nhận"
 
 msgid "day"
-msgstr ""
+msgstr "ngày"
 
 msgid "delete"
-msgstr ""
+msgstr "xóa"
 
 msgid "details"
-msgstr ""
+msgstr "chi tiết"
 
 msgid "download"
-msgstr ""
+msgstr "tải về"
 
 msgid "edit"
-msgstr ""
+msgstr "chỉnh sửa"
 
 msgid "folder up"
-msgstr ""
+msgstr "thư mục lên"
 
 msgid "full weather plugin"
-msgstr ""
+msgstr "plugin thời tiết đầy đủ"
 
 msgid "genre"
-msgstr ""
+msgstr "thể loại"
 
 msgid "go to entry"
-msgstr ""
+msgstr "đi vào"
 
 msgid "guide"
-msgstr ""
+msgstr "hướng dẫn"
 
 msgid "level up"
-msgstr ""
+msgstr "lên cấp"
 
 msgid "n/a"
-msgstr ""
+msgstr "không có"
 
 msgid "new search"
-msgstr ""
+msgstr "tìm kiếm mới"
 
 msgid "next day"
-msgstr ""
+msgstr "ngày hôm sau"
 
 msgid "open"
-msgstr ""
+msgstr "mở"
 
 msgid "page"
-msgstr ""
+msgstr "trang"
 
 msgid "previous day"
-msgstr ""
+msgstr "ngày hôm trước"
 
 msgid "rain %d%%"
-msgstr ""
+msgstr "mưa %d%%"
 
 msgid "record"
-msgstr ""
+msgstr "ghi lại"
 
 msgid "reminder"
-msgstr ""
+msgstr "nhắc nhở"
 
 msgid "remove"
-msgstr ""
+msgstr "loại bỏ"
 
 msgid "scroll text"
-msgstr ""
+msgstr "cuộn văn bản"
 
 msgid "sort"
-msgstr ""
+msgstr "sắp xếp"
 
 msgid "topic"
-msgstr ""
+msgstr "chủ đề"
 
 msgid "update"
-msgstr ""
+msgstr "cập nhật"
 
 msgid "watch"
-msgstr ""
+msgstr "xem"
 
 msgid "watch / details"
-msgstr ""
+msgstr "xem/chi tiết"
 
 msgid "watch / open"
-msgstr ""
+msgstr "xem/mở"
 
 msgid "watched %d%%"
-msgstr ""
+msgstr "đã xem %d%%"
 
 msgid "weather settings (city)"
-msgstr ""
+msgstr "cài đặt thời tiết (thành phố)"
