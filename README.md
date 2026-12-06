@@ -68,6 +68,15 @@ or install the `.ipk` from the [upload feed](https://github.com/OwnerPlugins/upl
 
 **Requirements**: OpenATV 7.x or 8.x (Python 3). Optional: [OAWeather](https://github.com/oe-alliance/OAWeather) for the weather, an internet connection for TMDB pictures and cast.
 
+### TMDB key
+
+Posters, backdrops and cast work right away with the key included in the plugin. If you prefer your own key (free), create it on [themoviedb.org](https://www.themoviedb.org/settings/api) › Settings › API and copy the v3 **API Key**, then either:
+
+- type it in **HeadE2 settings › TMDB API key (v3)**, or
+- put it, alone on the first line, in the file `/etc/enigma2/HeadE2/tmdb.key` (easier than typing it with the remote).
+
+Your own key always takes priority over the included one.
+
 ## Keys
 
 | Key | HeadE2 |
@@ -91,7 +100,7 @@ Every HeadE2 screen shows its keys at the bottom, and the **Help** card explains
 - HeadE2 on / off, and each key on its own (MENU, SETUP, channel list, EPG, INFO, PVR, TIMER, plugin key, GREEN), respecting the hotkeys you already set.
 - Theme, accent colour, settings pages with the HeadE2 look, experimental HeadE2 InfoBar.
 - Home rows (On now, Favourites, Continue watching), genre colours in the guide, reminder notice time.
-- TMDB: posters and backdrops, posters on recordings, language, your own API key (or `/etc/enigma2/HeadE2/tmdb.key`), image cache on hard disk / USB with a size limit.
+- TMDB: posters and backdrops, posters on recordings, language, your own API key (see [TMDB key](#tmdb-key)), image cache on hard disk / USB with a size limit.
 
 ## Translations
 
