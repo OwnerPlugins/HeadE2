@@ -37,268 +37,341 @@ from twisted.internet import threads
 from .settings import cfg, debug
 
 TMP_DIR = "/tmp/HeadE2"
-MOUNTS = ("/media/hdd", "/media/usb", "/media/mmc", "/media/usb1", "/media/usb2")
+MOUNTS = (
+    "/media/hdd",
+    "/media/usb",
+    "/media/mmc",
+    "/media/usb1",
+    "/media/usb2")
 SEARCH = "https://api.themoviedb.org/3/search/multi?api_key=%s&language=%s&query=%s&include_adult=false"
 DETAILS = "https://api.themoviedb.org/3/%s/%s?api_key=%s&language=%s&append_to_response=credits"
 IMAGE = "https://image.tmdb.org/t/p/%s%s"
 TIMEOUT = 8
 KEY_FILES = ("/etc/enigma2/HeadE2/tmdb.key", "/etc/enigma2/headE2_tmdb.key")
-FALLBACK_KEY = "5f131735e0f3315715b3fdfb81f8ef5e"  # Shared key, used when the user has none of his own.
+# Shared key, used when the user has none of his own.
+FALLBACK_KEY = "5f131735e0f3315715b3fdfb81f8ef5e"
 
-_memory = {}  # Clean title -> info dict (see _lookup) or None when TMDB has nothing.
+# Clean title -> info dict (see _lookup) or None when TMDB has nothing.
+_memory = {}
 _pending = {}  # Clean title -> callbacks waiting for the same lookup.
 _cacheDir = None
 _lastTrim = 0
 
 
 def cleanTitle(title):
-	"""Remove the decorations EPG providers add to titles."""
-	title = sub(r"\s*[\(\[].*?[\)\]]", "", title or "")  # (2024), [HD] ...
-	title = sub(r"\s*-\s*(1a|prima)\s*(tv|visione)\b.*$", "", title, flags=IGNORECASE)
-	title = sub(r"\s*(st\.?|stagione|ep\.?|episodio|season|episode)\s*\d+.*$", "", title, flags=IGNORECASE)
-	title = sub(r"[:|].*$", "", title) if len(title) > 40 else title
-	return title.strip(" .-")
+    """Remove the decorations EPG providers add to titles."""
+    title = sub(r"\s*[\(\[].*?[\)\]]", "", title or "")  # (2024), [HD] ...
+    title = sub(
+        r"\s*-\s*(1a|prima)\s*(tv|visione)\b.*$",
+        "",
+        title,
+        flags=IGNORECASE)
+    title = sub(
+        r"\s*(st\.?|stagione|ep\.?|episodio|season|episode)\s*\d+.*$",
+        "",
+        title,
+        flags=IGNORECASE)
+    title = sub(r"[:|].*$", "", title) if len(title) > 40 else title
+    return title.strip(" .-")
 
 
 def apiKey():
-	"""The key typed in the settings, or the first line of a key file (easier than typing it with the remote)."""
-	key = cfg.tmdbApiKey.value.strip()
-	if key:
-		return key
-	for fileName in KEY_FILES:
-		try:
-			with open(fileName) as fd:
-				key = fd.readline().strip()
-			if key:
-				return key
-		except OSError:
-			pass
-	return FALLBACK_KEY
+    """The key typed in the settings, or the first line of a key file (easier than typing it with the remote)."""
+    key = cfg.tmdbApiKey.value.strip()
+    if key:
+        return key
+    for fileName in KEY_FILES:
+        try:
+            with open(fileName) as fd:
+                key = fd.readline().strip()
+            if key:
+                return key
+        except OSError:
+            pass
+    return FALLBACK_KEY
 
 
 def enabled():
-	return cfg.tmdbEnabled.value and len(apiKey()) >= 16
+    return cfg.tmdbEnabled.value and len(apiKey()) >= 16
 
 
 # Cache.
 #
 def cacheDir():
-	"""HeadE2/tmdb on the first mounted, writable hard disk / USB, else /tmp/HeadE2."""
-	global _cacheDir
-	if _cacheDir is None:
-		_cacheDir = TMP_DIR
-		if cfg.tmdbCache.value == "auto":
-			for mount in MOUNTS:
-				folder = join(mount, "HeadE2", "tmdb")
-				try:
-					if ismount(mount):
-						makedirs(folder, exist_ok=True)
-						test = join(folder, ".write")
-						with open(test, "w") as fd:
-							fd.write("1")
-						remove(test)
-						_cacheDir = folder
-						break
-				except OSError:
-					continue
-		makedirs(_cacheDir, exist_ok=True)
-		debug(f"TMDB cache: {_cacheDir}")
-	return _cacheDir
+    """HeadE2/tmdb on the first mounted, writable hard disk / USB, else /tmp/HeadE2."""
+    global _cacheDir
+    if _cacheDir is None:
+        _cacheDir = TMP_DIR
+        if cfg.tmdbCache.value == "auto":
+            for mount in MOUNTS:
+                folder = join(mount, "HeadE2", "tmdb")
+                try:
+                    if ismount(mount):
+                        makedirs(folder, exist_ok=True)
+                        test = join(folder, ".write")
+                        with open(test, "w") as fd:
+                            fd.write("1")
+                        remove(test)
+                        _cacheDir = folder
+                        break
+                except OSError:
+                    continue
+        makedirs(_cacheDir, exist_ok=True)
+        debug(f"TMDB cache: {_cacheDir}")
+    return _cacheDir
 
 
 def resetCache():
-	"""The cache settings changed: choose the folder again."""
-	global _cacheDir
-	_cacheDir = None
+    """The cache settings changed: choose the folder again."""
+    global _cacheDir
+    _cacheDir = None
 
 
 def trimCache():
-	"""Deletes the files not used for the longest time until the cache fits its size.  Worker thread."""
-	folder = cacheDir()
-	limit = int(cfg.tmdbCacheSize.value) * 1024 * 1024
-	files = []
-	total = 0
-	for name in listdir(folder):
-		path = join(folder, name)
-		try:
-			info = stat(path)
-		except OSError:
-			continue
-		files.append((info.st_mtime, info.st_size, path))
-		total += info.st_size
-	files.sort()
-	removed = 0
-	while total > limit and files:
-		_mtime, size, path = files.pop(0)
-		try:
-			remove(path)
-			total -= size
-			removed += 1
-		except OSError:
-			pass
-	if removed:
-		debug(f"TMDB cache trimmed: {removed} files removed.")
+    """Deletes the files not used for the longest time until the cache fits its size.  Worker thread."""
+    folder = cacheDir()
+    limit = int(cfg.tmdbCacheSize.value) * 1024 * 1024
+    files = []
+    total = 0
+    for name in listdir(folder):
+        path = join(folder, name)
+        try:
+            info = stat(path)
+        except OSError:
+            continue
+        files.append((info.st_mtime, info.st_size, path))
+        total += info.st_size
+    files.sort()
+    removed = 0
+    while total > limit and files:
+        _mtime, size, path = files.pop(0)
+        try:
+            remove(path)
+            total -= size
+            removed += 1
+        except OSError:
+            pass
+    if removed:
+        debug(f"TMDB cache trimmed: {removed} files removed.")
 
 
 def _touch(path):
-	"""Marks a cached file as used (the trim keeps recently used files)."""
-	try:
-		utime(path, None)
-	except OSError:
-		pass
+    """Marks a cached file as used (the trim keeps recently used files)."""
+    try:
+        utime(path, None)
+    except OSError:
+        pass
 
 
 def _maybeTrim():
-	global _lastTrim
-	if time() - _lastTrim > 600:
-		_lastTrim = time()
-		threads.deferToThread(trimCache).addErrback(lambda failure: None)
+    global _lastTrim
+    if time() - _lastTrim > 600:
+        _lastTrim = time()
+        threads.deferToThread(trimCache).addErrback(lambda failure: None)
 
 
 # Network (worker threads).
 #
 def _fetch(url):
-	request = Request(url, headers={"User-Agent": "HeadE2/Enigma2", "Accept": "application/json"})
-	with urlopen(request, timeout=TIMEOUT) as response:
-		return response.read()
+    request = Request(
+        url,
+        headers={
+            "User-Agent": "HeadE2/Enigma2",
+            "Accept": "application/json"})
+    with urlopen(request, timeout=TIMEOUT) as response:
+        return response.read()
 
 
 def _download(path, size, target):
-	if isfile(target) and getsize(target) > 0:
-		_touch(target)
-		return target
-	data = _fetch(IMAGE % (size, path))
-	with open(target, "wb") as fd:
-		fd.write(data)
-	return target
+    if isfile(target) and getsize(target) > 0:
+        _touch(target)
+        return target
+    data = _fetch(IMAGE % (size, path))
+    with open(target, "wb") as fd:
+        fd.write(data)
+    return target
 
 
 def _readJson(path):
-	try:
-		with open(path, encoding="utf-8") as fd:
-			_touch(path)
-			return load(fd)
-	except (OSError, ValueError):
-		return None
+    try:
+        with open(path, encoding="utf-8") as fd:
+            _touch(path)
+            return load(fd)
+    except (OSError, ValueError):
+        return None
 
 
 def _writeJson(path, data):
-	try:
-		with open(path, "w", encoding="utf-8") as fd:
-			dump(data, fd, ensure_ascii=False)
-	except OSError:
-		pass
+    try:
+        with open(path, "w", encoding="utf-8") as fd:
+            dump(data, fd, ensure_ascii=False)
+    except OSError:
+        pass
 
 
 def _details(kind, tmdbId, key, language):
-	data = loads(_fetch(DETAILS % (kind, tmdbId, key, language)).decode("utf-8", "ignore"))
-	date = data.get("release_date") or data.get("first_air_date") or ""
-	cast = [person.get("name") for person in (data.get("credits") or {}).get("cast", [])[:6] if person.get("name")]
-	directors = [person.get("name") for person in (data.get("credits") or {}).get("crew", []) if person.get("job") == "Director"][:2]
-	creators = [person.get("name") for person in data.get("created_by", [])][:2]
-	runtime = data.get("runtime") or (data.get("episode_run_time") or [0])[0]
-	return {
-		"year": date[:4],
-		"genres": [genre.get("name") for genre in data.get("genres", []) if genre.get("name")][:3],
-		"cast": cast,
-		"directors": directors or creators,
-		"runtime": runtime or 0,
-		"seasons": data.get("number_of_seasons") or 0,
-		"originalTitle": data.get("original_title") or data.get("original_name") or "",
-		"overview": data.get("overview") or "",
-		"tagline": data.get("tagline") or "",
-	}
+    data = loads(
+        _fetch(
+            DETAILS %
+            (kind,
+             tmdbId,
+             key,
+             language)).decode(
+            "utf-8",
+            "ignore"))
+    date = data.get("release_date") or data.get("first_air_date") or ""
+    cast = [
+        person.get("name") for person in (
+            data.get("credits") or {}).get(
+            "cast", [])[
+                :6] if person.get("name")]
+    directors = [person.get("name") for person in (data.get("credits") or {}).get(
+        "crew", []) if person.get("job") == "Director"][:2]
+    creators = [person.get("name")
+                for person in data.get("created_by", [])][:2]
+    runtime = data.get("runtime") or (data.get("episode_run_time") or [0])[0]
+    return {
+        "year": date[:4],
+        "genres": [genre.get("name") for genre in data.get("genres", []) if genre.get("name")][:3],
+        "cast": cast,
+        "directors": directors or creators,
+        "runtime": runtime or 0,
+        "seasons": data.get("number_of_seasons") or 0,
+        "originalTitle": data.get("original_title") or data.get("original_name") or "",
+        "overview": data.get("overview") or "",
+        "tagline": data.get("tagline") or "",
+    }
 
 
 def _lookup(title, key, language, withDetails, withThumb=False):
-	"""Search, images and (optionally) details for a title.  Worker thread."""
-	folder = cacheDir()
-	name = md5(f"{language}:{title}".encode("utf-8")).hexdigest()
-	infoFile = join(folder, f"{name}.json")
-	info = _readJson(infoFile)
-	if info is None:
-		data = loads(_fetch(SEARCH % (key, language, quote(title))).decode("utf-8", "ignore"))
-		results = [x for x in data.get("results", []) if x.get("media_type") in ("movie", "tv") and (x.get("poster_path") or x.get("backdrop_path"))]
-		if not results:
-			info = {"found": False}
-		else:
-			best = results[0]
-			info = {
-				"found": True,
-				"id": best.get("id"),
-				"kind": best.get("media_type"),
-				"posterPath": best.get("poster_path"),
-				"backdropPath": best.get("backdrop_path"),
-				"vote": best.get("vote_average") or 0,
-				"title": best.get("title") or best.get("name") or title,
-			}
-		_writeJson(infoFile, info)
-	if not info.get("found"):
-		return None
-	if withDetails and "details" not in info and info.get("id"):
-		try:
-			info["details"] = _details(info["kind"], info["id"], key, language)
-			_writeJson(infoFile, info)
-		except Exception as err:
-			print(f"[HeadE2] TMDB details for '{title}' failed: {err}")
-	result = dict(info)
-	result["poster"] = _download(info["posterPath"], "w500", join(folder, f"{name}_p.jpg")) if info.get("posterPath") else None
-	result["backdrop"] = _download(info["backdropPath"], "w1280", join(folder, f"{name}_b.jpg")) if info.get("backdropPath") else None
-	if withThumb and info.get("posterPath"):
-		result["thumb"] = _download(info["posterPath"], "w154", join(folder, f"{name}_t.jpg"))  # Small poster for cards.
-	return result
+    """Search, images and (optionally) details for a title.  Worker thread."""
+    folder = cacheDir()
+    name = md5(f"{language}:{title}".encode("utf-8")).hexdigest()
+    infoFile = join(folder, f"{name}.json")
+    info = _readJson(infoFile)
+    if info is None:
+        data = loads(
+            _fetch(
+                SEARCH %
+                (key,
+                 language,
+                 quote(title))).decode(
+                "utf-8",
+                "ignore"))
+        results = [
+            x for x in data.get(
+                "results",
+                []) if x.get("media_type") in (
+                "movie",
+                "tv") and (
+                x.get("poster_path") or x.get("backdrop_path"))]
+        if not results:
+            info = {"found": False}
+        else:
+            best = results[0]
+            info = {
+                "found": True,
+                "id": best.get("id"),
+                "kind": best.get("media_type"),
+                "posterPath": best.get("poster_path"),
+                "backdropPath": best.get("backdrop_path"),
+                "vote": best.get("vote_average") or 0,
+                "title": best.get("title") or best.get("name") or title,
+            }
+        _writeJson(infoFile, info)
+    if not info.get("found"):
+        return None
+    if withDetails and "details" not in info and info.get("id"):
+        try:
+            info["details"] = _details(info["kind"], info["id"], key, language)
+            _writeJson(infoFile, info)
+        except Exception as err:
+            print(f"[HeadE2] TMDB details for '{title}' failed: {err}")
+    result = dict(info)
+    result["poster"] = _download(info["posterPath"], "w500", join(
+        folder, f"{name}_p.jpg")) if info.get("posterPath") else None
+    result["backdrop"] = _download(info["backdropPath"], "w1280", join(
+        folder, f"{name}_b.jpg")) if info.get("backdropPath") else None
+    if withThumb and info.get("posterPath"):
+        # Small poster for cards.
+        result["thumb"] = _download(
+            info["posterPath"], "w154", join(
+                folder, f"{name}_t.jpg"))
+    return result
 
 
 # Main loop API.
 #
 def requestInfo(title, callback, details=False, thumb=False):
-	"""callback(info dict or None) on the main loop.  info: poster, backdrop (files or None),
-	vote, title, kind and, with details=True, info["details"] (year, genres, cast, directors,
-	runtime, seasons, originalTitle, overview, tagline)."""
-	title = cleanTitle(title)
-	if not title or not enabled():
-		callback(None)
-		return
-	known = _memory.get(title, False)
-	if known is not False and (known is None or ((not details or "details" in known) and (not thumb or "thumb" in known))):
-		callback(known)
-		return
-	key = (title, details, thumb)
-	waiting = _pending.get(key)
-	if waiting is not None:
-		waiting.append(callback)  # Same lookup already running: answer both.
-		return
-	_pending[key] = [callback]
+    """callback(info dict or None) on the main loop.  info: poster, backdrop (files or None),
+    vote, title, kind and, with details=True, info["details"] (year, genres, cast, directors,
+    runtime, seasons, originalTitle, overview, tagline)."""
+    title = cleanTitle(title)
+    if not title or not enabled():
+        callback(None)
+        return
+    known = _memory.get(title, False)
+    if known is not False and (
+        known is None or (
+            (not details or "details" in known) and (
+            not thumb or "thumb" in known))):
+        callback(known)
+        return
+    key = (title, details, thumb)
+    waiting = _pending.get(key)
+    if waiting is not None:
+        waiting.append(callback)  # Same lookup already running: answer both.
+        return
+    _pending[key] = [callback]
 
-	def finish(result):
-		if result is not None and isinstance(_memory.get(title), dict):
-			result = {**_memory[title], **result}  # Keep what an earlier lookup found (details, thumb).
-		_memory[title] = result
-		debug(f"TMDB '{title}' -> {bool(result)}")
-		for function in _pending.pop(key, []):
-			try:
-				function(result)
-			except Exception:
-				print_exc()
-		_maybeTrim()
+    def finish(result):
+        if result is not None and isinstance(_memory.get(title), dict):
+            # Keep what an earlier lookup found (details, thumb).
+            result = {**_memory[title], **result}
+        _memory[title] = result
+        debug(f"TMDB '{title}' -> {bool(result)}")
+        for function in _pending.pop(key, []):
+            try:
+                function(result)
+            except Exception:
+                print_exc()
+        _maybeTrim()
 
-	def failed(failure):
-		print(f"[HeadE2] TMDB lookup for '{title}' failed: {failure.getErrorMessage()}")
-		for function in _pending.pop(key, []):
-			try:
-				function(None)
-			except Exception:
-				print_exc()
+    def failed(failure):
+        print(
+            f"[HeadE2] TMDB lookup for '{title}' failed: {failure.getErrorMessage()}")
+        for function in _pending.pop(key, []):
+            try:
+                function(None)
+            except Exception:
+                print_exc()
 
-	try:
-		threads.deferToThread(_lookup, title, apiKey(), cfg.tmdbLanguage.value, details, thumb).addCallbacks(finish, failed)
-	except Exception:
-		print_exc()
-		_pending.pop(key, None)
-		callback(None)
+    try:
+        threads.deferToThread(
+            _lookup,
+            title,
+            apiKey(),
+            cfg.tmdbLanguage.value,
+            details,
+            thumb).addCallbacks(
+            finish,
+            failed)
+    except Exception:
+        print_exc()
+        _pending.pop(key, None)
+        callback(None)
 
 
 def requestArt(title, callback):
-	"""callback(posterFile or None, backdropFile or None, vote) on the main loop."""
-	requestInfo(title, lambda info: callback(info.get("poster"), info.get("backdrop"), info.get("vote", 0)) if info else callback(None, None, 0))
-
+    """callback(posterFile or None, backdropFile or None, vote) on the main loop."""
+    requestInfo(
+        title,
+        lambda info: callback(
+            info.get("poster"),
+            info.get("backdrop"),
+            info.get(
+                "vote",
+                0)) if info else callback(
+            None,
+            None,
+            0))
