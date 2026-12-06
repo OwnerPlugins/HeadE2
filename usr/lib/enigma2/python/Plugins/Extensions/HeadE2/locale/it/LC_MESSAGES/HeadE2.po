@@ -1,0 +1,837 @@
+# HeadE2 translations
+msgid ""
+msgstr "Project-Id-Version: HeadE2\nLanguage: it\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "%d channels"
+msgstr "%d canali"
+
+msgid "%d channels  ·  %d programmes"
+msgstr "%d canali  ·  %d programmi"
+
+msgid "%d min"
+msgstr "%d min"
+
+msgid "%d min left"
+msgstr "mancano %d min"
+
+msgid "%d of %d plugins"
+msgstr "%d di %d plugin"
+
+msgid "%d seasons"
+msgstr "%d stagioni"
+
+msgid "1 season"
+msgstr "1 stagione"
+
+msgid "A smart TV style interface for Enigma2: home with live TV, channels, TV guide, recordings, timers, apps, weather and settings, all as cards."
+msgstr "Un'interfaccia stile smart TV per Enigma2: home con TV in diretta, canali, guida TV, registrazioni, timer, app, meteo e impostazioni, tutto a card."
+
+msgid "About"
+msgstr "Info e crediti"
+
+msgid "About HeadE2"
+msgstr "Informazioni su HeadE2"
+
+msgid "Accent colour"
+msgstr "Colore di accento"
+
+msgid "All"
+msgstr "Tutti"
+
+msgid "All channels"
+msgstr "Tutti i canali"
+
+msgid "All received channels, in alphabetical order"
+msgstr "Tutti i canali ricevuti, in ordine alfabetico"
+
+msgid "Already broadcast"
+msgstr "Già trasmesso"
+
+msgid "Appearance"
+msgstr "Aspetto"
+
+msgid "Apps and plugins"
+msgstr "App e plugin"
+
+msgid "Apr"
+msgstr "apr"
+
+msgid "Aspect ratio"
+msgstr "Formato immagine"
+
+msgid "Audio"
+msgstr "Audio"
+
+msgid "Audio, subtitles, aspect, sleep timer"
+msgstr "Audio, sottotitoli, formato, spegnimento"
+
+msgid "Aug"
+msgstr "ago"
+
+msgid "Back"
+msgstr "Indietro"
+
+msgid "Back to %s"
+msgstr "Torna a %s"
+
+msgid "Background colours of every HeadE2 screen: Night blue, Graphite, Purple or OLED black."
+msgstr "Colori di sfondo di tutte le schermate HeadE2: Notte blu, Grafite, Viola o Nero OLED."
+
+msgid "Blue"
+msgstr "Blu"
+
+msgid "Bouquet"
+msgstr "Bouquet"
+
+msgid "Cable"
+msgstr "Cavo"
+
+msgid "Cast"
+msgstr "Interpreti"
+
+msgid "Channel"
+msgstr "Canale"
+
+msgid "Channel %s…"
+msgstr "Canale %s…"
+
+msgid "Channel information"
+msgstr "Informazioni canale"
+
+msgid "Channel list as cards"
+msgstr "Lista canali a card"
+
+msgid "Channel name or programme title"
+msgstr "Nome del canale o titolo del programma"
+
+msgid "Channels"
+msgstr "Canali"
+
+msgid "Channels by provider"
+msgstr "Canali divisi per provider"
+
+msgid "Channels by satellite, cable and terrestrial"
+msgstr "Canali divisi per satellite, cavo e terrestre"
+
+msgid "Channels in the On now row"
+msgstr "Canali nella riga Ora in diretta"
+
+msgid "City not set (BLUE key)"
+msgstr "Città non impostata (tasto BLU)"
+
+msgid "Close"
+msgstr "Chiudi"
+
+msgid "Colour of the selection border, the progress bars and the highlighted details."
+msgstr "Colore del bordo di selezione, delle barre di avanzamento e dei dettagli in evidenza."
+
+msgid "Completed"
+msgstr "Completato"
+
+msgid "Continue watching"
+msgstr "Continua a guardare"
+
+msgid "Create a timer from the TV guide or from a programme's details (RED key)."
+msgstr "Crea un timer dalla guida TV o dalla scheda di un programma (tasto ROSSO)."
+
+msgid "Create it for free on themoviedb.org: Settings > API, copy the v3 'API Key'. Instead of typing it here with the remote you can put it, alone on the first line, in the file /etc/enigma2/HeadE2/tmdb.key"
+msgstr "Creala gratis su themoviedb.org: Impostazioni > API, copia la 'API Key' v3. Invece di scriverla qui col telecomando puoi metterla, da sola sulla prima riga, nel file /etc/enigma2/HeadE2/tmdb.key"
+
+msgid "Created by Lululla"
+msgstr "Creato da Lululla"
+
+msgid "Credits"
+msgstr "Crediti"
+
+msgid "Culture"
+msgstr "Cultura"
+
+msgid "Debug log"
+msgstr "Log di debug"
+
+msgid "Dec"
+msgstr "dic"
+
+msgid "Delete the timer '%s'?"
+msgstr "Eliminare il timer '%s'?"
+
+msgid "Directed by"
+msgstr "Regia"
+
+msgid "Disabled"
+msgstr "Disattivato"
+
+msgid "Do you like HeadE2? Offer a coffee to the developer!"
+msgstr "Ti piace HeadE2? Offri un caffè allo sviluppatore!"
+
+msgid "E"
+msgstr "E"
+
+msgid "EPG opens the HeadE2 guide"
+msgstr "EPG apre la guida HeadE2"
+
+msgid "Empty bouquet"
+msgstr "Bouquet vuoto"
+
+msgid "Enlarge the selected tile"
+msgstr "Ingrandisci la tessera selezionata"
+
+msgid "Every settings page (Video, Audio, Recording...) takes the HeadE2 look."
+msgstr "Tutte le pagine di impostazioni (Video, Audio, Registrazione...) prendono la grafica HeadE2."
+
+msgid "Experimental: enlarges the focused tile in the home."
+msgstr "Sperimentale: ingrandisce la tessera a fuoco nella home."
+
+msgid "Favourites"
+msgstr "Preferiti"
+
+msgid "Feb"
+msgstr "feb"
+
+msgid "Feels like"
+msgstr "Percepita"
+
+msgid "Folder"
+msgstr "Cartella"
+
+msgid "Font: Inter by Rasmus Andersson (SIL Open Font License)"
+msgstr "Carattere: Inter di Rasmus Andersson (SIL Open Font License)"
+
+msgid "Forecast"
+msgstr "Previsioni"
+
+msgid "Fri"
+msgstr "ven"
+
+msgid "Full menu"
+msgstr "Menu completo"
+
+msgid "GREEN opens the HeadE2 timers or apps"
+msgstr "VERDE apre timer o app di HeadE2"
+
+msgid "Genre: %s"
+msgstr "Genere: %s"
+
+msgid "Graphite"
+msgstr "Grafite"
+
+msgid "Green"
+msgstr "Verde"
+
+msgid "Hard disk or USB (kept after a restart)"
+msgstr "Hard disk o USB (resta dopo un riavvio)"
+
+msgid "HeadE2"
+msgstr "HeadE2"
+
+msgid "HeadE2 InfoBar (experimental)"
+msgstr "InfoBar HeadE2 (sperimentale)"
+
+msgid "HeadE2 TV guide"
+msgstr "HeadE2 guida TV"
+
+msgid "HeadE2 apps and plugins"
+msgstr "HeadE2 app e plugin"
+
+msgid "HeadE2 channels"
+msgstr "HeadE2 canali"
+
+msgid "HeadE2 enabled"
+msgstr "HeadE2 attivo"
+
+msgid "HeadE2 home"
+msgstr "Home HeadE2"
+
+msgid "HeadE2 programme details"
+msgstr "HeadE2 scheda programma"
+
+msgid "HeadE2 quick settings"
+msgstr "HeadE2 impostazioni rapide"
+
+msgid "HeadE2 radio"
+msgstr "HeadE2 radio"
+
+msgid "HeadE2 recordings"
+msgstr "HeadE2 registrazioni"
+
+msgid "HeadE2 search"
+msgstr "HeadE2 cerca"
+
+msgid "HeadE2 settings"
+msgstr "Impostazioni HeadE2"
+
+msgid "HeadE2 timers"
+msgstr "HeadE2 timer"
+
+msgid "HeadE2 weather"
+msgstr "HeadE2 meteo"
+
+msgid "Hide"
+msgstr "Nascondi"
+
+msgid "Hour by hour"
+msgstr "Ora per ora"
+
+msgid "How many channels of the bouquet the row shows (from channel 1 on, with the one you are watching already selected). With a limit, it shows those around the channel being watched."
+msgstr "Quanti canali del bouquet mostra la riga (dal canale 1 in poi, con quello che stai guardando già selezionato). Con un limite, mostra quelli intorno al canale in visione."
+
+msgid "How many minutes before the start of a programme with a reminder the HeadE2 notice appears. OK on the notice switches to the channel."
+msgstr "Quanti minuti prima dell'inizio di un programma con promemoria compare l'avviso di HeadE2. OK sull'avviso passa al canale."
+
+msgid "Humidity"
+msgstr "Umidità"
+
+msgid "INFO opens the programme details"
+msgstr "INFO apre la scheda programma"
+
+msgid "If a key already has a function in the hotkey settings, HeadE2 leaves it alone."
+msgstr "Se a un tasto è già assegnata una funzione nelle impostazioni dei tasti rapidi, HeadE2 non lo tocca."
+
+msgid "Image cache"
+msgstr "Cache delle immagini"
+
+msgid "Image cache size"
+msgstr "Dimensione della cache delle immagini"
+
+msgid "In %d min"
+msgstr "Tra %d min"
+
+msgid "Information"
+msgstr "Informazioni"
+
+msgid "Install OAWeather from Plugins > Download plugins to see the weather."
+msgstr "Installa OAWeather da Plugin > Scarica plugin per vedere il meteo."
+
+msgid "Jan"
+msgstr "gen"
+
+msgid "Jul"
+msgstr "lug"
+
+msgid "Jun"
+msgstr "giu"
+
+msgid "Keys"
+msgstr "Tasti"
+
+msgid "Kids"
+msgstr "Bambini"
+
+msgid "Language used for titles and images."
+msgstr "Lingua usata per titoli e immagini."
+
+msgid "Later"
+msgstr "Più tardi"
+
+msgid "License: GNU GPL v2"
+msgstr "Licenza: GNU GPL v2"
+
+msgid "Live TV"
+msgstr "TV in diretta"
+
+msgid "Looks up each recording on TMDB and shows its poster on the card."
+msgstr "Cerca ogni registrazione su TMDB e ne mostra la locandina sulla card."
+
+msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. An internet connection and a free TMDB API key are needed."
+msgstr "Cerca su TMDB il programma in onda e ne mostra poster e sfondo. Servono la connessione a internet e una chiave API TMDB gratuita."
+
+msgid "MENU opens the HeadE2 home"
+msgstr "MENU apre la home HeadE2"
+
+msgid "Magenta"
+msgstr "Magenta"
+
+msgid "Mar"
+msgstr "mar"
+
+msgid "May"
+msgstr "mag"
+
+msgid "Media"
+msgstr "Media"
+
+msgid "Memory (/tmp, lost at restart)"
+msgstr "Memoria (/tmp, si perde al riavvio)"
+
+msgid "Menu '%s' not found."
+msgstr "Menu '%s' non trovato."
+
+msgid "Menu Navigation Actions"
+msgstr "Navigazione menu"
+
+msgid "Mon"
+msgstr "lun"
+
+msgid "Move down a row"
+msgstr "Sposta giù di una riga"
+
+msgid "Move down a screen"
+msgstr "Pagina giù"
+
+msgid "Move left a item"
+msgstr "Sposta a sinistra di una voce"
+
+msgid "Move right a item"
+msgstr "Sposta a destra di una voce"
+
+msgid "Move to first item"
+msgstr "Vai alla prima voce"
+
+msgid "Move to last item"
+msgstr "Vai all'ultima voce"
+
+msgid "Move to the first item"
+msgstr "Vai alla prima voce"
+
+msgid "Move to the last item"
+msgstr "Vai all'ultima voce"
+
+msgid "Move up a row"
+msgstr "Sposta su di una riga"
+
+msgid "Move up a screen"
+msgstr "Pagina su"
+
+msgid "Movies"
+msgstr "Film"
+
+msgid "Music"
+msgstr "Musica"
+
+msgid "News"
+msgstr "Notizie"
+
+msgid "Next"
+msgstr "Dopo"
+
+msgid "Next broadcasts"
+msgstr "Prossimi passaggi"
+
+msgid "Night blue"
+msgstr "Notte blu"
+
+msgid "No channels"
+msgstr "Nessun canale"
+
+msgid "No description available."
+msgstr "Nessuna descrizione disponibile."
+
+msgid "No information"
+msgstr "Nessuna informazione"
+
+msgid "No plugins installed"
+msgstr "Nessun plugin installato"
+
+msgid "No programme information for this channel."
+msgstr "Nessuna informazione sul programma per questo canale."
+
+msgid "No programme information."
+msgstr "Nessuna informazione sul programma."
+
+msgid "No recordings"
+msgstr "Nessuna registrazione"
+
+msgid "No timers"
+msgstr "Nessun timer"
+
+msgid "Nothing found. GREEN for a new search."
+msgstr "Nessun risultato. VERDE per una nuova ricerca."
+
+msgid "Nov"
+msgstr "nov"
+
+msgid "OAWeather not installed"
+msgstr "OAWeather non installato"
+
+msgid "OK open   ·   EXIT close"
+msgstr "OK apri   ·   EXIT chiudi"
+
+msgid "OK open  ·  INFO programme  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"
+msgstr "OK apri  ·  INFO programma  ·  EPG guida  ·  BLU menu classico  ·  EXIT TV"
+
+msgid "OLED black"
+msgstr "Nero OLED"
+
+msgid "OSD settings"
+msgstr "impostazioni OSD"
+
+msgid "Oct"
+msgstr "ott"
+
+msgid "Off"
+msgstr "Spento"
+
+msgid "On"
+msgstr "Attivo"
+
+msgid "On air"
+msgstr "In onda"
+
+msgid "On air  ·  %d min left"
+msgstr "In onda  ·  mancano %d min"
+
+msgid "On now"
+msgstr "Ora in diretta"
+
+msgid "Open the HeadE2 home"
+msgstr "Apri la home HeadE2"
+
+msgid "Orange"
+msgstr "Arancio"
+
+msgid "PVR opens the recordings as cards"
+msgstr "PVR apre le registrazioni a card"
+
+msgid "Plugin key opens the app grid"
+msgstr "Tasto plugin apre la griglia app"
+
+msgid "Poster and backdrop from TMDB"
+msgstr "Poster e sfondo da TMDB"
+
+msgid "Posters on recordings"
+msgstr "Locandine sulle registrazioni"
+
+msgid "Power"
+msgstr "Spegni"
+
+msgid "Programme details"
+msgstr "Dettagli programma"
+
+msgid "Programme images: TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB."
+msgstr "Immagini dei programmi: TMDB. Questo prodotto usa le API TMDB ma non è approvato né certificato da TMDB."
+
+msgid "Programme not found in the guide, the timer cannot be created."
+msgstr "Programma non trovato nella guida, impossibile creare il timer."
+
+msgid "Providers"
+msgstr "Provider"
+
+msgid "Purple"
+msgstr "Viola"
+
+msgid "Quick"
+msgstr "Rapide"
+
+msgid "Quick settings"
+msgstr "Impostazioni rapide"
+
+msgid "Radio"
+msgstr "Radio"
+
+msgid "Record"
+msgstr "Registra"
+
+msgid "Record now"
+msgstr "Registra ora"
+
+msgid "Recording"
+msgstr "In registrazione"
+
+msgid "Recordings"
+msgstr "Registrazioni"
+
+msgid "Reminder"
+msgstr "Promemoria"
+
+msgid "Reminder notice (minutes before)"
+msgstr "Avviso del promemoria (minuti prima)"
+
+msgid "Reminders"
+msgstr "Promemoria"
+
+msgid "Remove reminder"
+msgstr "Rimuovi promemoria"
+
+msgid "Remove timer"
+msgstr "Rimuovi timer"
+
+msgid "Respect hotkeys"
+msgstr "Rispetta i tasti rapidi"
+
+msgid "SETUP opens the settings as cards"
+msgstr "SETUP apre le impostazioni a card"
+
+msgid "Sat"
+msgstr "sab"
+
+msgid "Satellites"
+msgstr "Satelliti"
+
+msgid "Scan the code with your phone camera"
+msgstr "Inquadra il codice con la fotocamera del telefono"
+
+msgid "Scheduled"
+msgstr "Programmato"
+
+msgid "Search"
+msgstr "Cerca"
+
+msgid "Sep"
+msgstr "set"
+
+msgid "Settings"
+msgstr "Impostazioni"
+
+msgid "Settings with HeadE2 look"
+msgstr "Impostazioni con grafica HeadE2"
+
+msgid "Show"
+msgstr "Mostra"
+
+msgid "Show the Continue watching row"
+msgstr "Mostra la riga Continua a guardare"
+
+msgid "Show the Favourites row"
+msgstr "Mostra la riga Preferiti"
+
+msgid "Show the On now row"
+msgstr "Mostra la riga Ora in diretta"
+
+msgid "Shows"
+msgstr "Spettacoli"
+
+msgid "Shows in the home the channels you watch the most."
+msgstr "Mostra nella home i canali che guardi di più."
+
+msgid "Shows in the home the recordings you started and did not finish."
+msgstr "Mostra nella home le registrazioni iniziate e non finite."
+
+msgid "Shows the channels of the current bouquet with the programme on air in the home."
+msgstr "Mostra nella home i canali del bouquet corrente con il programma in onda."
+
+msgid "Sleep timer"
+msgstr "Spegnimento programmato"
+
+msgid "Smart TV interface - settings"
+msgstr "Interfaccia smart TV - impostazioni"
+
+msgid "Sport"
+msgstr "Sport"
+
+msgid "Starting in %d min"
+msgstr "Inizia tra %d min"
+
+msgid "Starting now"
+msgstr "Inizia ora"
+
+msgid "Subtitles"
+msgstr "Sottotitoli"
+
+msgid "Sun"
+msgstr "dom"
+
+msgid "TIMER opens the timers as cards"
+msgstr "TIMER apre i timer a card"
+
+msgid "TMDB API key (v3)"
+msgstr "Chiave API TMDB (v3)"
+
+msgid "TMDB images"
+msgstr "Immagini TMDB"
+
+msgid "TMDB language"
+msgstr "Lingua TMDB"
+
+msgid "TV guide"
+msgstr "Guida TV"
+
+msgid "Terrestrial"
+msgstr "Terrestre"
+
+msgid "Thank you!"
+msgstr "Grazie!"
+
+msgid "The EPG key opens the HeadE2 grid TV guide."
+msgstr "Il tasto EPG apre la guida TV a griglia di HeadE2."
+
+msgid "The INFO key opens the details of the programme on air, with poster, plot and Record."
+msgstr "Il tasto INFO apre la scheda del programma in onda, con poster, trama e Registra."
+
+msgid "The MENU key opens the HeadE2 home instead of the classic main menu. In the home, the BLUE key opens the classic menu."
+msgstr "Il tasto MENU apre la home HeadE2 al posto del menu principale classico. Nella home, il tasto BLU apre il menu classico."
+
+msgid "The PVR / VIDEO key opens the HeadE2 recordings as cards."
+msgstr "Il tasto PVR / VIDEO apre le registrazioni a card di HeadE2."
+
+msgid "The SETUP key (on remotes that have it) opens the settings as a grid of cards."
+msgstr "Il tasto SETUP (sui telecomandi che lo hanno) apre le impostazioni come griglia di card."
+
+msgid "The channel info bar takes the HeadE2 look. A GUI restart is needed. If something goes wrong, turn it off here."
+msgstr "La barra informazioni sul canale prende la grafica HeadE2. Serve riavviare la GUI. Se qualcosa non va, spegnila da qui."
+
+msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
+msgstr "I tasti che aprono la lista canali (su/giù, OK, TV, bouquet, CH lungo) aprono i bouquet e i canali a card di HeadE2. Nella lista, GIALLO apre quella classica (per modificare i bouquet)."
+
+msgid "The plugin / directory key opens the HeadE2 app grid instead of the classic plugin browser."
+msgstr "Il tasto plugin / directory apre la griglia app di HeadE2 al posto del browser plugin classico."
+
+msgid "The timer key opens the HeadE2 timers as cards."
+msgstr "Il tasto dei timer apre i timer a card di HeadE2."
+
+msgid "Theme"
+msgstr "Tema"
+
+msgid "Thu"
+msgstr "gio"
+
+msgid "Timers"
+msgstr "Timer"
+
+msgid "Today"
+msgstr "Oggi"
+
+msgid "Tue"
+msgstr "mar"
+
+msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
+msgstr "Accende o spegne l'interfaccia HeadE2. Se spento, tutti i tasti funzionano come in OpenATV standard."
+
+msgid "Version %s"
+msgstr "Versione %s"
+
+msgid "Video settings"
+msgstr "Impostazioni video"
+
+msgid "W"
+msgstr "O"
+
+msgid "Watch the channel"
+msgstr "Guarda il canale"
+
+msgid "Weather"
+msgstr "Meteo"
+
+msgid "Weather: OAWeather"
+msgstr "Meteo: OAWeather"
+
+msgid "Wed"
+msgstr "mer"
+
+msgid "When the cache grows past this size, the images not used for the longest time are deleted."
+msgstr "Quando la cache supera questa dimensione, vengono cancellate le immagini non usate da più tempo."
+
+msgid "Where downloaded posters and backdrops are kept. On hard disk or USB they are kept after a restart and the box does not download them again."
+msgstr "Dove vengono tenute locandine e sfondi scaricati. Su hard disk o USB restano dopo un riavvio e il decoder non li riscarica."
+
+msgid "Wind"
+msgstr "Vento"
+
+msgid "Without subservices the GREEN key opens the screen chosen in OpenATV (Settings › Usage › green key: timers or plugin browser) in its HeadE2 version. With subservices it stays OpenATV's."
+msgstr "Senza sottoservizi il tasto VERDE apre la schermata scelta in OpenATV (Impostazioni › Uso › tasto verde: timer o browser plugin) nella versione HeadE2. Con i sottoservizi resta quello di OpenATV."
+
+msgid "Writes extra HeadE2 lines in the enigma2 log."
+msgstr "Scrive righe aggiuntive di HeadE2 nel log di enigma2."
+
+msgid "back"
+msgstr "indietro"
+
+msgid "bouquet"
+msgstr "bouquet"
+
+msgid "channel number"
+msgstr "numero canale"
+
+msgid "classic browser"
+msgstr "browser classico"
+
+msgid "classic list"
+msgstr "lista classica"
+
+msgid "classic list (delete, move)"
+msgstr "lista classica (cancella, sposta)"
+
+msgid "classic timers (new, log)"
+msgstr "timer classici (nuovo, log)"
+
+msgid "close"
+msgstr "chiudi"
+
+msgid "confirm"
+msgstr "conferma"
+
+msgid "day"
+msgstr "giorno"
+
+msgid "delete"
+msgstr "elimina"
+
+msgid "details"
+msgstr "dettagli"
+
+msgid "download"
+msgstr "scarica"
+
+msgid "edit"
+msgstr "modifica"
+
+msgid "folder up"
+msgstr "cartella su"
+
+msgid "full weather plugin"
+msgstr "plugin meteo completo"
+
+msgid "genre"
+msgstr "genere"
+
+msgid "go to entry"
+msgstr "vai alla voce"
+
+msgid "guide"
+msgstr "guida"
+
+msgid "level up"
+msgstr "livello su"
+
+msgid "n/a"
+msgstr "n/a"
+
+msgid "new search"
+msgstr "nuova ricerca"
+
+msgid "next day"
+msgstr "giorno dopo"
+
+msgid "open"
+msgstr "apri"
+
+msgid "page"
+msgstr "pagina"
+
+msgid "previous day"
+msgstr "giorno prima"
+
+msgid "rain %d%%"
+msgstr "pioggia %d%%"
+
+msgid "record"
+msgstr "registra"
+
+msgid "reminder"
+msgstr "promemoria"
+
+msgid "remove"
+msgstr "rimuovi"
+
+msgid "scroll text"
+msgstr "scorri testo"
+
+msgid "sort"
+msgstr "ordina"
+
+msgid "update"
+msgstr "aggiorna"
+
+msgid "watch"
+msgstr "guarda"
+
+msgid "watch / details"
+msgstr "guarda / dettagli"
+
+msgid "watch / open"
+msgstr "guarda / apri"
+
+msgid "watched %d%%"
+msgstr "visto al %d%%"
+
+msgid "weather settings (city)"
+msgstr "impostazioni meteo (città)"
