@@ -23,11 +23,12 @@ from Tools.Directories import SCOPE_PLUGINS, resolveFilename
 
 __author__ = "Lululla"
 __license__ = "GPLv3"
+__version__ = "0.1.0"  # read by the release workflow: keep it a plain string
 
 PLUGIN_NAME = "HeadE2"
 PLUGIN_PATH = dirname(__file__)
-PLUGIN_VERSION = "0.1.0"
-__version__ = PLUGIN_VERSION
+PLUGIN_VERSION = __version__
+
 PluginLanguageDomain = "HeadE2"
 PluginLanguagePath = "Extensions/HeadE2/locale"
 
