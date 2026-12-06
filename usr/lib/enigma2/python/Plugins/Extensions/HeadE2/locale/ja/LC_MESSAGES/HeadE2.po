@@ -25,6 +25,9 @@ msgstr "%d シーズン"
 msgid "1 season"
 msgstr "1シーズン"
 
+msgid "A minute after the box starts, HeadE2 looks on GitHub for a newer version and asks whether to install it. You can also update from the About screen (GREEN)."
+msgstr "ボックスが起動してから 1 分後、HeadE2 は GitHub で新しいバージョンを探し、それをインストールするかどうかを尋ねます。バージョン情報画面（緑色）からもアップデートできます。"
+
 msgid "A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n\n• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
 msgstr "画像上の右側のパネル: オーディオ トラック、字幕、アスペクト比、スリープ タイマー、今すぐ録画、ビデオ設定、チャンネル情報。\n\n• クイック カードから開くか、ホットキーのキーに割り当てます (HeadE2 クイック設定)。"
 
@@ -136,6 +139,15 @@ msgstr "チャンネルが並んでいて、2 時間の番組があります。�
 msgid "Channels in the On now row"
 msgstr "「現在オン」行のチャンネル"
 
+msgid "Check for updates"
+msgstr "アップデートをチェックする"
+
+msgid "Check for updates at startup"
+msgstr "起動時にアップデートを確認する"
+
+msgid "Checking for updates…"
+msgstr "アップデートをチェック中…"
+
 msgid "City not set (BLUE key)"
 msgstr "都市未設定（青キー）"
 
@@ -241,6 +253,9 @@ msgstr "ジャンル: %s"
 msgid "Getting started"
 msgstr "はじめに"
 
+msgid "GitHub can't be reached: try again later."
+msgstr "GitHub にアクセスできません。後でもう一度試してください。"
+
 msgid "Graphite"
 msgstr "グラファイト"
 
@@ -249,6 +264,9 @@ msgstr "緑"
 
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "ハードディスクまたはUSB（再起動後も保持）"
+
+msgid "HeadE2 %s is available (installed: %s).\nUpdate now?"
+msgstr "HeadE2 %s が利用可能です (インストール済み: %s)。\n今すぐアップデートしますか?"
 
 msgid "HeadE2 InfoBar (experimental)"
 msgstr "HeadE2 InfoBar (実験的)"
@@ -265,11 +283,17 @@ msgstr "HeadE2 チャンネル"
 msgid "HeadE2 enabled"
 msgstr "HeadE2 が有効になりました"
 
+msgid "HeadE2 has been updated. Restart the GUI now to use the new version?"
+msgstr "HeadE2 が更新されました。新しいバージョンを使用するには、今すぐ GUI を再起動しますか?"
+
 msgid "HeadE2 help"
 msgstr "HeadE2 ヘルプ"
 
 msgid "HeadE2 home"
 msgstr "HeadE2 ホーム"
+
+msgid "HeadE2 is up to date."
+msgstr "HeadE2 は最新です。"
 
 msgid "HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n\n• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n• Each key can be given back to OpenATV in the HeadE2 settings."
 msgstr "HeadE2 は、OpenATV が画像独自のキーを使用して従来の画面を開く画面を開きます。\n\n• MENU ホーム、EPG ガイド、INFO 詳細、PVR / VIDEO 録画、TIMER タイマー、プラグイン キー アプリ、リスト キー チャンネル、RADIO ラジオ。\n• 緑: サブサービスなしで、OpenATV で選択したとおりに HeadE2 タイマーまたはアプリを開きます (セットアップ › 使用法 › 緑色のキー)。\n• ホットキー (メニュー › セットアップ › システム › ホットキー): リストには HeadE2 ホーム、ガイド、チャンネル、ラジオ、検索、録音、タイマー、アプリ、天気予報、プログラムの詳細、クイック設定、ヘルプが含まれます。ホットキーをプラグイン ブラウザーまたはタイマーに設定すると、HeadE2 バージョンが開きます。\n• 各キーは、HeadE2 設定の OpenATV に戻すことができます。"
@@ -453,6 +477,9 @@ msgstr "音楽"
 
 msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
 msgstr "OAWeather プラグインが必要です (プラグイン › プラグインのダウンロード)。\n\n• 現在: 温度、条件、感触、湿度、風。\n• 6 日: 左/右で日を選択し、その下に時間ごとの予報が表示されます。\n• OK: 完全な OAWeather プラグイン。青: 天気設定 (都市、サービス)。"
+
+msgid "New version %s available: press GREEN to update."
+msgstr "新しいバージョン %s が利用可能です: 更新するには緑色を押してください。"
 
 msgid "News"
 msgstr "ニュース"
@@ -757,11 +784,17 @@ msgstr "火"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "HeadE2 インターフェイスをオンまたはオフにします。オフの場合、すべてのキーは標準 OpenATV と同様に機能します。"
 
+msgid "Update HeadE2 from %s to %s?"
+msgstr "HeadE2 を %s から %s に更新しますか?"
+
+msgid "Updating HeadE2"
+msgstr "HeadE2 を更新しています"
+
 msgid "Version %s"
 msgstr "バージョン %s"
 
-msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
-msgstr "バージョン、クレジット、ライセンス: ホームの「About」カード、または HeadE2 設定の「BLUE」。\n\n• HeadE2 はフリー ソフトウェア (GNU GPL v3) です。\n• 気に入ったら、その画面上の PayPal または Ko-fi QR コードを使用して開発者にコーヒーを提供できます。ありがとう！"
+msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• Updates: the About screen says whether a newer version is on GitHub; GREEN checks again or installs it, then restarts the GUI. A minute after the box starts, HeadE2 also asks by itself when there is a new version (setting Check for updates at startup).\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
+msgstr "バージョン、クレジット、ライセンス: ホームの「About」カード、または HeadE2 設定の「BLUE」。\n\n• 更新: [バージョン情報] 画面には、新しいバージョンが GitHub にあるかどうかが表示されます。 GREEN は再度チェックするかインストールし、GUI を再起動します。ボックスが起動してから 1 分後に、HeadE2 も新しいバージョンがあるかどうかを自動的に尋ねます (起動時に更新を確認するように設定)。\n• HeadE2 はフリー ソフトウェア (GNU GPL v3) です。\n• 気に入ったら、その画面上の PayPal または Ko-fi QR コードを使用して開発者にコーヒーを提供できます。ありがとう！"
 
 msgid "Video settings"
 msgstr "ビデオ設定"

@@ -25,6 +25,9 @@ msgstr "%d sezonlar"
 msgid "1 season"
 msgstr "1 sezon"
 
+msgid "A minute after the box starts, HeadE2 looks on GitHub for a newer version and asks whether to install it. You can also update from the About screen (GREEN)."
+msgstr "Kutu başladıktan bir dakika sonra HeadE2 GitHub'da daha yeni bir sürüm arar ve kurulup kurulmayacağını sorar. Ayrıca Hakkında ekranından da (YEŞİL) güncelleme yapabilirsiniz."
+
 msgid "A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n\n• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
 msgstr "Sağda, resmin üzerinde bir panel: ses parçası, altyazılar, en boy oranı, uyku zamanlayıcısı, şimdi kaydet, video ayarları, kanal bilgileri.\n\n• Hızlı karttan açın veya kısayol tuşlarındaki bir tuşa atayın (HeadE2 hızlı ayarlar)."
 
@@ -136,6 +139,15 @@ msgstr "Sıra halindeki kanallar, iki saatlik programlar; renkli çizgi şimdi.\
 msgid "Channels in the On now row"
 msgstr "Şimdi Açık satırındaki kanallar"
 
+msgid "Check for updates"
+msgstr "Güncellemeleri kontrol edin"
+
+msgid "Check for updates at startup"
+msgstr "Başlangıçta güncellemeleri kontrol edin"
+
+msgid "Checking for updates…"
+msgstr "Güncellemeler kontrol ediliyor…"
+
 msgid "City not set (BLUE key)"
 msgstr "Şehir ayarlanmadı (MAVİ tuş)"
 
@@ -241,6 +253,9 @@ msgstr "Tür: %s"
 msgid "Getting started"
 msgstr "Başlarken"
 
+msgid "GitHub can't be reached: try again later."
+msgstr "GitHub'a ulaşılamıyor: daha sonra tekrar deneyin."
+
 msgid "Graphite"
 msgstr "Grafit"
 
@@ -249,6 +264,9 @@ msgstr "Yeşil"
 
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "Sabit disk veya USB (yeniden başlatmanın ardından saklanır)"
+
+msgid "HeadE2 %s is available (installed: %s).\nUpdate now?"
+msgstr "HeadE2 %s mevcut (kurulu: %s).\nŞimdi güncellensin mi?"
 
 msgid "HeadE2 InfoBar (experimental)"
 msgstr "HeadE2 InfoBar (deneysel)"
@@ -265,11 +283,17 @@ msgstr "HeadE2 kanallar"
 msgid "HeadE2 enabled"
 msgstr "HeadE2 etkin"
 
+msgid "HeadE2 has been updated. Restart the GUI now to use the new version?"
+msgstr "HeadE2 güncellendi. Yeni sürümü kullanmak için GUI şimdi yeniden başlatılsın mı?"
+
 msgid "HeadE2 help"
 msgstr "HeadE2 yardım"
 
 msgid "HeadE2 home"
 msgstr "HeadE2 ana sayfa"
+
+msgid "HeadE2 is up to date."
+msgstr "HeadE2 güncel."
 
 msgid "HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n\n• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n• Each key can be given back to OpenATV in the HeadE2 settings."
 msgstr "HeadE2, görüntünün kendi tuşlarıyla OpenATV'nin klasik ekranları açacağı ekranları açar.\n\n• MENÜ ana sayfası, EPG kılavuzu, BİLGİ ayrıntıları, PVR / VİDEO kayıtları, ZAMANLAYICI zamanlayıcılar, eklenti anahtar uygulamaları, kanalların listesi tuşları, RADYO radyo.\n• YEŞİL: alt hizmetler olmadan, OpenATV (Kurulum › Kullanım › yeşil tuş) içinde seçildiği gibi HeadE2 zamanlayıcılarını veya uygulamalarını açar.\n• Kısayol Tuşları (Menü › Kurulum › Sistem › Kısayol Tuşları): listede HeadE2 ana sayfa, rehber, kanallar, radyo, arama, kayıtlar, zamanlayıcılar, uygulamalar, hava durumu, program ayrıntıları, hızlı ayarlar ve yardım bulunur. Eklenti Tarayıcısı veya Zamanlayıcılar olarak ayarlanan kısayol tuşları HeadE2 sürümünü açar.\n• Her anahtar, HeadE2 ayarlarında OpenATV'ye geri verilebilir."
@@ -453,6 +477,9 @@ msgstr "Müzik"
 
 msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
 msgstr "OAWeather eklentisi gerekiyor (Eklentiler › Eklentileri indirin).\n\n• Şimdi: sıcaklık, koşullar, his, nem, rüzgar.\n• Altı gün: SOL / SAĞ günü seçin, altında saatlik tahminler bulunur.\n• Tamam: tam OAWeather eklentisi. MAVİ: hava durumu ayarları (şehir, servis)."
+
+msgid "New version %s available: press GREEN to update."
+msgstr "Yeni sürüm %s mevcut: güncellemek için YEŞİL tuşuna basın."
 
 msgid "News"
 msgstr "Haberler"
@@ -757,11 +784,17 @@ msgstr "Salı"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "HeadE2 arayüzünü açar veya kapatır. Kapalıyken her tuş standart OpenATV'deki gibi çalışır."
 
+msgid "Update HeadE2 from %s to %s?"
+msgstr "HeadE2, %s'den %s'ye güncellensin mi?"
+
+msgid "Updating HeadE2"
+msgstr "HeadE2 güncelleniyor"
+
 msgid "Version %s"
 msgstr "Sürüm %s"
 
-msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
-msgstr "Sürüm, krediler ve lisans: Ana sayfadaki Hakkında kartı veya HeadE2 ayarlarındaki MAVİ.\n\n• HeadE2 özgür bir yazılımdır (GNU GPL v3).\n• Beğendiyseniz o ekrandaki PayPal veya Ko-fi QR kodunu kullanarak geliştiriciye kahve ikram edebilirsiniz. Teşekkür ederim!"
+msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• Updates: the About screen says whether a newer version is on GitHub; GREEN checks again or installs it, then restarts the GUI. A minute after the box starts, HeadE2 also asks by itself when there is a new version (setting Check for updates at startup).\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
+msgstr "Sürüm, krediler ve lisans: Ana sayfadaki Hakkında kartı veya HeadE2 ayarlarındaki MAVİ.\n\n• Güncellemeler: Hakkında ekranı GitHub'da daha yeni bir sürümün olup olmadığını belirtir; GREEN tekrar kontrol eder veya yükler, ardından GUI'yi yeniden başlatır. Kutu başladıktan bir dakika sonra, HeadE2 ayrıca yeni bir sürüm olup olmadığını kendi kendine sorar (Başlangıçta güncellemeleri kontrol et ayarı).\n• HeadE2 özgür bir yazılımdır (GNU GPL v3).\n• Beğendiyseniz o ekrandaki PayPal veya Ko-fi QR kodunu kullanarak geliştiriciye kahve ikram edebilirsiniz. Teşekkür ederim!"
 
 msgid "Video settings"
 msgstr "Video ayarları"

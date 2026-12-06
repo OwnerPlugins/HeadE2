@@ -25,6 +25,9 @@ msgstr "%d ฤดูกาล"
 msgid "1 season"
 msgstr "1 ฤดูกาล"
 
+msgid "A minute after the box starts, HeadE2 looks on GitHub for a newer version and asks whether to install it. You can also update from the About screen (GREEN)."
+msgstr "นาทีหลังจากที่กล่องเริ่มทำงาน HeadE2 จะมองหาเวอร์ชันที่ใหม่กว่าใน GitHub และถามว่าจะติดตั้งหรือไม่ คุณยังสามารถอัปเดตได้จากหน้าจอเกี่ยวกับ (สีเขียว)"
+
 msgid "A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n\n• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
 msgstr "แผงทางด้านขวา เหนือรูปภาพ: แทร็กเสียง คำบรรยาย อัตราส่วนภาพ ตัวตั้งเวลาปิดเครื่อง บันทึกทันที การตั้งค่าวิดีโอ ข้อมูลช่อง\n\n• เปิดจากการ์ดด่วนหรือกำหนดให้กับคีย์ในปุ่มลัด (HeadE2 การตั้งค่าด่วน)"
 
@@ -136,6 +139,15 @@ msgstr "ช่องเรียงกันเป็นแถว โปรแ�
 msgid "Channels in the On now row"
 msgstr "ช่องในแถวเปิดอยู่ตอนนี้"
 
+msgid "Check for updates"
+msgstr "ตรวจสอบการอัปเดต"
+
+msgid "Check for updates at startup"
+msgstr "ตรวจสอบการอัปเดตเมื่อเริ่มต้น"
+
+msgid "Checking for updates…"
+msgstr "กำลังตรวจสอบการอัปเดต..."
+
 msgid "City not set (BLUE key)"
 msgstr "ไม่ได้ตั้งค่าเมือง (ปุ่มสีน้ำเงิน)"
 
@@ -241,6 +253,9 @@ msgstr "ประเภท: %s"
 msgid "Getting started"
 msgstr "เริ่มต้นใช้งาน"
 
+msgid "GitHub can't be reached: try again later."
+msgstr "ไม่สามารถเข้าถึง GitHub โปรดลองอีกครั้งในภายหลัง"
+
 msgid "Graphite"
 msgstr "กราไฟท์"
 
@@ -249,6 +264,9 @@ msgstr "สีเขียว"
 
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "ฮาร์ดดิสก์หรือ USB (เก็บไว้หลังจากรีสตาร์ท)"
+
+msgid "HeadE2 %s is available (installed: %s).\nUpdate now?"
+msgstr "HeadE2 %s พร้อมใช้งาน (ติดตั้ง: %s)\nอัพเดตตอนนี้เลย?"
 
 msgid "HeadE2 InfoBar (experimental)"
 msgstr "HeadE2 InfoBar (ทดลอง)"
@@ -265,11 +283,17 @@ msgstr "HeadE2 ช่อง"
 msgid "HeadE2 enabled"
 msgstr "HeadE2 เปิดใช้งานแล้ว"
 
+msgid "HeadE2 has been updated. Restart the GUI now to use the new version?"
+msgstr "HeadE2 ได้รับการอัปเดตแล้ว รีสตาร์ท GUI ตอนนี้เพื่อใช้เวอร์ชันใหม่หรือไม่"
+
 msgid "HeadE2 help"
 msgstr "HeadE2 ช่วยด้วย"
 
 msgid "HeadE2 home"
 msgstr "HeadE2 บ้าน"
+
+msgid "HeadE2 is up to date."
+msgstr "HeadE2 เป็นข้อมูลล่าสุด"
 
 msgid "HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n\n• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n• Each key can be given back to OpenATV in the HeadE2 settings."
 msgstr "HeadE2 เปิดหน้าจอโดยที่ OpenATV จะเปิดหน้าจอแบบคลาสสิกโดยใช้ปุ่มของรูปภาพเอง\n\n• หน้าแรกของ MENU, คำแนะนำ EPG, รายละเอียด INFO, PVR / การบันทึกวิดีโอ, ตัวจับเวลา TIMER, แอปปลั๊กอินคีย์, รายการช่องคีย์, วิทยุ RADIO\n• สีเขียว: หากไม่มีบริการย่อย จะเปิด HeadE2 ตัวจับเวลาหรือแอป ตามที่เลือกใน OpenATV (ตั้งค่า › การใช้งาน › ปุ่มสีเขียว)\n• ปุ่มลัด (เมนู › ตั้งค่า › ระบบ › ปุ่มลัด): รายการมี HeadE2 หน้าหลัก, คู่มือ, ช่อง, วิทยุ, ค้นหา, การบันทึก, ตัวจับเวลา, แอป, สภาพอากาศ, รายละเอียดโปรแกรม, การตั้งค่าด่วน, ความช่วยเหลือ ปุ่มลัดที่ตั้งค่าเป็น Plugin Browser หรือ Timers จะเปิดเวอร์ชัน HeadE2\n• แต่ละคีย์สามารถคืนให้กับ OpenATV ได้ในการตั้งค่า HeadE2"
@@ -453,6 +477,9 @@ msgstr "ดนตรี"
 
 msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
 msgstr "ต้องการปลั๊กอิน OAWeather (ปลั๊กอิน › ดาวน์โหลดปลั๊กอิน)\n\n• ขณะนี้: อุณหภูมิ สภาวะ ความรู้สึก ความชื้น ลม\n• หกวัน: ซ้าย / ขวา เลือกวัน ภายใต้การคาดการณ์แบบชั่วโมงต่อชั่วโมง\n• ตกลง: ปลั๊กอิน OAWeather แบบเต็ม สีฟ้า: การตั้งค่าสภาพอากาศ (เมือง บริการ)"
+
+msgid "New version %s available: press GREEN to update."
+msgstr "มีเวอร์ชันใหม่ %s: กดสีเขียวเพื่ออัปเดต"
 
 msgid "News"
 msgstr "ข่าว"
@@ -757,11 +784,17 @@ msgstr "อ"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "เปิดหรือปิดอินเทอร์เฟซ HeadE2 เมื่อปิด ทุกคีย์จะทำงานตามปกติใน OpenATV"
 
+msgid "Update HeadE2 from %s to %s?"
+msgstr "อัปเดต HeadE2 จาก %s เป็น %s หรือไม่"
+
+msgid "Updating HeadE2"
+msgstr "กำลังอัปเดต HeadE2"
+
 msgid "Version %s"
 msgstr "เวอร์ชัน %s"
 
-msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
-msgstr "เวอร์ชัน เครดิต และใบอนุญาต: การ์ดเกี่ยวกับในบ้านหรือ BLUE ในการตั้งค่า HeadE2\n\n• HeadE2 เป็นซอฟต์แวร์ฟรี (GNU GPL v3)\n• หากคุณชอบ คุณสามารถเสนอกาแฟให้กับนักพัฒนาซอฟต์แวร์ด้วยโค้ด QR PayPal หรือ Ko-fi บนหน้าจอนั้น ขอบคุณ!"
+msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• Updates: the About screen says whether a newer version is on GitHub; GREEN checks again or installs it, then restarts the GUI. A minute after the box starts, HeadE2 also asks by itself when there is a new version (setting Check for updates at startup).\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
+msgstr "เวอร์ชัน เครดิต และใบอนุญาต: การ์ดเกี่ยวกับในบ้านหรือ BLUE ในการตั้งค่า HeadE2\n\n• อัปเดต: หน้าจอเกี่ยวกับระบุว่ามีเวอร์ชันใหม่กว่าบน GitHub หรือไม่ GREEN ตรวจสอบอีกครั้งหรือติดตั้ง จากนั้นรีสตาร์ท GUI หนึ่งนาทีหลังจากที่กล่องเริ่มทำงาน HeadE2 จะถามตัวเองเมื่อมีเวอร์ชันใหม่ (ตั้งค่าตรวจสอบการอัปเดตเมื่อเริ่มต้น)\n• HeadE2 เป็นซอฟต์แวร์ฟรี (GNU GPL v3)\n• หากคุณชอบ คุณสามารถเสนอกาแฟให้กับนักพัฒนาซอฟต์แวร์ด้วยโค้ด QR PayPal หรือ Ko-fi บนหน้าจอนั้น ขอบคุณ!"
 
 msgid "Video settings"
 msgstr "การตั้งค่าวิดีโอ"

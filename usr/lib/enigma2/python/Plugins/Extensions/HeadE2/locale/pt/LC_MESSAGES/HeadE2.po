@@ -25,6 +25,9 @@ msgstr "%d temporadas"
 msgid "1 season"
 msgstr "1 temporada"
 
+msgid "A minute after the box starts, HeadE2 looks on GitHub for a newer version and asks whether to install it. You can also update from the About screen (GREEN)."
+msgstr "Um minuto após o início da caixa, HeadE2 procura no GitHub uma versão mais recente e pergunta se deseja instalá-la. Você também pode atualizar na tela Sobre (VERDE)."
+
 msgid "A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n\n• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
 msgstr "Um painel à direita, sobre a imagem: faixa de áudio, legendas, formato de imagem, desligar programado, gravar agora, definições de vídeo, informação do canal.\n\n• Abre-se com o cartão Rápido ou atribuindo-o a uma tecla rápida (HeadE2 definições rápidas)."
 
@@ -136,6 +139,15 @@ msgstr "Os canais em linhas, os programas ao longo de duas horas; a linha colori
 msgid "Channels in the On now row"
 msgstr "Canais na linha Agora em direto"
 
+msgid "Check for updates"
+msgstr "Verifique se há atualizações"
+
+msgid "Check for updates at startup"
+msgstr "Verifique se há atualizações na inicialização"
+
+msgid "Checking for updates…"
+msgstr "Verificando atualizações…"
+
 msgid "City not set (BLUE key)"
 msgstr "Cidade não definida (tecla AZUL)"
 
@@ -241,6 +253,9 @@ msgstr "Género: %s"
 msgid "Getting started"
 msgstr "Primeiros passos"
 
+msgid "GitHub can't be reached: try again later."
+msgstr "Não é possível acessar o GitHub: tente novamente mais tarde."
+
 msgid "Graphite"
 msgstr "Grafite"
 
@@ -249,6 +264,9 @@ msgstr "Verde"
 
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "Disco rígido ou USB (mantém-se após reiniciar)"
+
+msgid "HeadE2 %s is available (installed: %s).\nUpdate now?"
+msgstr "HeadE2 %s está disponível (instalado: %s).\nAtualizar agora?"
 
 msgid "HeadE2 InfoBar (experimental)"
 msgstr "InfoBar do HeadE2 (experimental)"
@@ -265,11 +283,17 @@ msgstr "HeadE2 canais"
 msgid "HeadE2 enabled"
 msgstr "HeadE2 ativo"
 
+msgid "HeadE2 has been updated. Restart the GUI now to use the new version?"
+msgstr "HeadE2 foi atualizado. Reinicie a GUI agora para usar a nova versão?"
+
 msgid "HeadE2 help"
 msgstr "HeadE2 ajuda"
 
 msgid "HeadE2 home"
 msgstr "HeadE2 início"
+
+msgid "HeadE2 is up to date."
+msgstr "HeadE2 está atualizado."
 
 msgid "HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n\n• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n• Each key can be given back to OpenATV in the HeadE2 settings."
 msgstr "O HeadE2 abre os seus ecrãs onde o OpenATV abriria os clássicos, com as teclas da imagem.\n\n• MENU início, EPG guia, INFO detalhes, PVR / VIDEO gravações, TIMER temporizadores, tecla de plugins apps, teclas da lista canais, RADIO rádio.\n• VERDE: sem subserviços abre os temporizadores ou as apps do HeadE2, conforme escolhido no OpenATV (Definições › Utilização › tecla verde).\n• Teclas rápidas (Menu › Definições › Sistema › Teclas rápidas): a lista inclui HeadE2 início, guia, canais, rádio, pesquisa, gravações, temporizadores, apps, meteorologia, detalhes do programa, definições rápidas, ajuda. As teclas rápidas definidas como Plugin Browser ou Temporizadores abrem a versão do HeadE2.\n• Cada tecla pode ser devolvida ao OpenATV nas definições do HeadE2."
@@ -453,6 +477,9 @@ msgstr "Música"
 
 msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
 msgstr "Precisa do plugin OAWeather (Plugins › Transferir plugins).\n\n• Agora: temperatura, condições, sensação térmica, humidade, vento.\n• Seis dias: ESQUERDA / DIREITA escolhem o dia, por baixo a previsão hora a hora.\n• OK: o plugin OAWeather completo. AZUL: definições de meteorologia (cidade, serviço)."
+
+msgid "New version %s available: press GREEN to update."
+msgstr "Nova versão %s disponível: pressione VERDE para atualizar."
 
 msgid "News"
 msgstr "Notícias"
@@ -757,11 +784,17 @@ msgstr "ter"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "Liga ou desliga a interface do HeadE2. Desligada, todas as teclas funcionam como no OpenATV normal."
 
+msgid "Update HeadE2 from %s to %s?"
+msgstr "Atualizar HeadE2 de %s para %s?"
+
+msgid "Updating HeadE2"
+msgstr "Atualizando HeadE2"
+
 msgid "Version %s"
 msgstr "Versão %s"
 
-msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
-msgstr "Versão, créditos e licença: o cartão Sobre no início ou AZUL nas definições do HeadE2.\n\n• O HeadE2 é software livre (GNU GPL v3).\n• Se gostares, podes oferecer um café ao programador com o código QR do PayPal ou do Ko-fi nesse ecrã. Obrigado!"
+msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• Updates: the About screen says whether a newer version is on GitHub; GREEN checks again or installs it, then restarts the GUI. A minute after the box starts, HeadE2 also asks by itself when there is a new version (setting Check for updates at startup).\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
+msgstr "Versão, créditos e licença: cartão Sobre na página inicial ou AZUL nas configurações HeadE2.\n\n• Atualizações: a tela Sobre informa se há uma versão mais recente no GitHub; GREEN verifica novamente ou instala e reinicia a GUI. Um minuto após o início da caixa, HeadE2 também pergunta sozinho quando há uma nova versão (configuração Verificar atualizações na inicialização).\n• HeadE2 é software livre (GNU GPL v3).\n• Se gostar, você pode oferecer um café ao desenvolvedor com o código QR PayPal ou Ko-fi nessa tela. Obrigado!"
 
 msgid "Video settings"
 msgstr "Definições de vídeo"

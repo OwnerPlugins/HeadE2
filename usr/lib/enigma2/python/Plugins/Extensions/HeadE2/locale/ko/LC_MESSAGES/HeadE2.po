@@ -25,6 +25,9 @@ msgstr "%d 시즌"
 msgid "1 season"
 msgstr "1시즌"
 
+msgid "A minute after the box starts, HeadE2 looks on GitHub for a newer version and asks whether to install it. You can also update from the About screen (GREEN)."
+msgstr "상자가 시작되고 1분 후에 HeadE2은 GitHub에서 최신 버전을 찾아 설치할지 여부를 묻습니다. 정보 화면(녹색)에서도 업데이트할 수 있습니다."
+
 msgid "A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n\n• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
 msgstr "그림 위 오른쪽 패널: 오디오 트랙, 자막, 화면 비율, 취침 타이머, 지금 녹화, 비디오 설정, 채널 정보.\n\n• 빠른 카드에서 열거나 단축키(HeadE2 빠른 설정)의 키에 할당하세요."
 
@@ -136,6 +139,15 @@ msgstr "연속된 채널, 2시간짜리 프로그램; 컬러 라인은 지금입
 msgid "Channels in the On now row"
 msgstr "지금 사용 중 행의 채널"
 
+msgid "Check for updates"
+msgstr "업데이트 확인"
+
+msgid "Check for updates at startup"
+msgstr "시작 시 업데이트 확인"
+
+msgid "Checking for updates…"
+msgstr "업데이트 확인 중…"
+
 msgid "City not set (BLUE key)"
 msgstr "도시가 설정되지 않음(파란색 키)"
 
@@ -241,6 +253,9 @@ msgstr "장르: %s"
 msgid "Getting started"
 msgstr "시작하기"
 
+msgid "GitHub can't be reached: try again later."
+msgstr "GitHub에 연결할 수 없습니다. 나중에 다시 시도하세요."
+
 msgid "Graphite"
 msgstr "흑연"
 
@@ -249,6 +264,9 @@ msgstr "녹색"
 
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "하드 디스크 또는 USB(다시 시작한 후에도 보관됨)"
+
+msgid "HeadE2 %s is available (installed: %s).\nUpdate now?"
+msgstr "HeadE2 %s을(를) 사용할 수 있습니다(설치됨: %s).\n지금 업데이트하시겠습니까?"
 
 msgid "HeadE2 InfoBar (experimental)"
 msgstr "HeadE2 InfoBar(실험적)"
@@ -265,11 +283,17 @@ msgstr "HeadE2 채널"
 msgid "HeadE2 enabled"
 msgstr "HeadE2 활성화됨"
 
+msgid "HeadE2 has been updated. Restart the GUI now to use the new version?"
+msgstr "HeadE2이(가) 업데이트되었습니다. 새 버전을 사용하려면 지금 GUI를 다시 시작하시겠습니까?"
+
 msgid "HeadE2 help"
 msgstr "HeadE2 도움말"
 
 msgid "HeadE2 home"
 msgstr "HeadE2 집"
+
+msgid "HeadE2 is up to date."
+msgstr "HeadE2이(가) 최신 상태입니다."
 
 msgid "HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n\n• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n• Each key can be given back to OpenATV in the HeadE2 settings."
 msgstr "HeadE2은(는) OpenATV이 이미지 자체 키를 사용하여 기존 화면을 여는 화면을 엽니다.\n\n• 메뉴 홈, EPG 가이드, INFO 세부정보, PVR / 비디오 녹화, 타이머 타이머, 플러그인 키 앱, 목록 키 채널, RADIO 라디오.\n• 녹색: 하위 서비스 없이 OpenATV(설정 › 사용 › 녹색 키)에서 선택한 대로 HeadE2 타이머 또는 앱을 엽니다.\n• 단축키(메뉴 › 설정 › 시스템 › 단축키): 목록에는 HeadE2 홈, 가이드, 채널, 라디오, 검색, 녹음, 타이머, 앱, 날씨, 프로그램 세부정보, 빠른 설정, 도움말이 있습니다. 플러그인 브라우저 또는 타이머로 설정된 단축키는 HeadE2 버전을 엽니다.\n• 각 키는 HeadE2 설정에서 OpenATV에 다시 제공될 수 있습니다."
@@ -453,6 +477,9 @@ msgstr "음악"
 
 msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
 msgstr "OAWeather 플러그인이 필요합니다(플러그인 › 플러그인 다운로드).\n\n• 현재: 온도, 조건, 느낌, 습도, 바람.\n• 6일: 왼쪽/오른쪽으로 날짜를 선택하고 그 아래에 시간별 예측이 표시됩니다.\n• 확인: 전체 OAWeather 플러그인. 파란색: 날씨 설정(도시, 서비스)."
+
+msgid "New version %s available: press GREEN to update."
+msgstr "새 버전 %s 사용 가능: 업데이트하려면 녹색을 누르세요."
 
 msgid "News"
 msgstr "뉴스"
@@ -757,11 +784,17 @@ msgstr "화요일"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "HeadE2 인터페이스를 켜거나 끕니다. 꺼져 있으면 모든 키가 표준 OpenATV에서처럼 작동합니다."
 
+msgid "Update HeadE2 from %s to %s?"
+msgstr "HeadE2을 %s에서 %s로 업데이트하시겠습니까?"
+
+msgid "Updating HeadE2"
+msgstr "HeadE2 업데이트 중"
+
 msgid "Version %s"
 msgstr "버전 %s"
 
-msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
-msgstr "버전, 크레딧 및 라이센스: 집의 정보 카드 또는 HeadE2 설정의 파란색입니다.\n\n• HeadE2은 무료 소프트웨어(GNU GPL v3)입니다.\n• 마음에 들면 해당 화면에 표시된 PayPal 또는 Ko-fi QR 코드를 사용하여 개발자에게 커피를 제공할 수 있습니다. 감사합니다!"
+msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• Updates: the About screen says whether a newer version is on GitHub; GREEN checks again or installs it, then restarts the GUI. A minute after the box starts, HeadE2 also asks by itself when there is a new version (setting Check for updates at startup).\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
+msgstr "버전, 크레딧 및 라이센스: 집의 정보 카드 또는 HeadE2 설정의 파란색입니다.\n\n• 업데이트: 정보 화면에는 GitHub에 최신 버전이 있는지 여부가 표시됩니다. GREEN은 다시 확인하거나 설치한 후 GUI를 다시 시작합니다. 상자가 시작되고 1분 후에 HeadE2은 새 버전이 있는지 자체적으로 묻습니다(시작 시 업데이트 확인 설정).\n• HeadE2은 무료 소프트웨어(GNU GPL v3)입니다.\n• 마음에 들면 해당 화면에 표시된 PayPal 또는 Ko-fi QR 코드를 사용하여 개발자에게 커피를 제공할 수 있습니다. 감사합니다!"
 
 msgid "Video settings"
 msgstr "비디오 설정"

@@ -25,6 +25,9 @@ msgstr "%d musim"
 msgid "1 season"
 msgstr "1 musim"
 
+msgid "A minute after the box starts, HeadE2 looks on GitHub for a newer version and asks whether to install it. You can also update from the About screen (GREEN)."
+msgstr "Semenit setelah kotak dimulai, HeadE2 mencari versi yang lebih baru di GitHub dan menanyakan apakah akan menginstalnya. Anda juga dapat memperbarui dari layar Tentang (HIJAU)."
+
 msgid "A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n\n• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
 msgstr "Panel di sebelah kanan, di atas gambar: trek audio, subtitle, rasio aspek, pengatur waktu tidur, rekam sekarang, pengaturan video, informasi saluran.\n\n• Buka dari Kartu cepat atau tetapkan ke tombol di tombol pintas (HeadE2 pengaturan cepat)."
 
@@ -136,6 +139,15 @@ msgstr "Saluran dalam baris, program sepanjang dua jam; garis berwarna sekarang.
 msgid "Channels in the On now row"
 msgstr "Saluran di baris Aktif sekarang"
 
+msgid "Check for updates"
+msgstr "Periksa pembaruan"
+
+msgid "Check for updates at startup"
+msgstr "Periksa pembaruan saat startup"
+
+msgid "Checking for updates…"
+msgstr "Memeriksa pembaruan…"
+
 msgid "City not set (BLUE key)"
 msgstr "Kota tidak disetel (tombol BIRU)"
 
@@ -241,6 +253,9 @@ msgstr ""
 msgid "Getting started"
 msgstr "Memulai"
 
+msgid "GitHub can't be reached: try again later."
+msgstr "GitHub tidak dapat dihubungi: coba lagi nanti."
+
 msgid "Graphite"
 msgstr "Grafit"
 
@@ -249,6 +264,9 @@ msgstr "Hijau"
 
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "Hard disk atau USB (disimpan setelah restart)"
+
+msgid "HeadE2 %s is available (installed: %s).\nUpdate now?"
+msgstr "HeadE2 %s tersedia (terpasang: %s).\nPerbarui sekarang?"
 
 msgid "HeadE2 InfoBar (experimental)"
 msgstr "HeadE2 InfoBar (percobaan)"
@@ -265,11 +283,17 @@ msgstr "HeadE2 saluran"
 msgid "HeadE2 enabled"
 msgstr "HeadE2 diaktifkan"
 
+msgid "HeadE2 has been updated. Restart the GUI now to use the new version?"
+msgstr "HeadE2 telah diperbarui. Mulai ulang GUI sekarang untuk menggunakan versi baru?"
+
 msgid "HeadE2 help"
 msgstr "HeadE2 bantuan"
 
 msgid "HeadE2 home"
 msgstr "HeadE2 rumah"
+
+msgid "HeadE2 is up to date."
+msgstr "HeadE2 sudah yang terbaru."
 
 msgid "HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n\n• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n• Each key can be given back to OpenATV in the HeadE2 settings."
 msgstr "HeadE2 membuka layarnya di mana OpenATV akan membuka layar klasik, dengan kunci gambar itu sendiri.\n\n• Beranda MENU, panduan EPG, detail INFO, rekaman PVR / VIDEO, pengatur waktu TIMER, aplikasi kunci plugin, daftar saluran kunci, radio RADIO.\n• HIJAU: tanpa sublayanan, ini akan membuka pengatur waktu atau aplikasi HeadE2, seperti yang dipilih di OpenATV (Pengaturan › Penggunaan › tombol hijau).\n• Tombol pintas (Menu › Konfigurasi › Sistem › Tombol pintas): daftar berisi HeadE2 beranda, panduan, saluran, radio, pencarian, rekaman, pengatur waktu, aplikasi, cuaca, rincian program, pengaturan cepat, bantuan. Tombol pintas yang disetel ke Plugin Browser atau Timer membuka versi HeadE2.\n• Setiap kunci dapat diberikan kembali ke OpenATV di pengaturan HeadE2."
@@ -453,6 +477,9 @@ msgstr "Musik"
 
 msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
 msgstr "Membutuhkan plugin OAWeather (Plugin › Unduh plugin).\n\n• Sekarang: suhu, kondisi, rasa, kelembapan, angin.\n• Enam hari: KIRI / KANAN pilih hari, di bawahnya ramalan jam demi jam.\n• Oke: plugin OAWeather lengkap. BIRU: pengaturan cuaca (kota, layanan)."
+
+msgid "New version %s available: press GREEN to update."
+msgstr "Versi baru %s tersedia: tekan HIJAU untuk memperbarui."
 
 msgid "News"
 msgstr "Berita"
@@ -757,11 +784,17 @@ msgstr "Selasa"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "Mengaktifkan atau menonaktifkan antarmuka HeadE2. Saat mati, setiap kunci berfungsi seperti pada standar OpenATV."
 
+msgid "Update HeadE2 from %s to %s?"
+msgstr "Perbarui HeadE2 dari %s ke %s?"
+
+msgid "Updating HeadE2"
+msgstr "Memperbarui HeadE2"
+
 msgid "Version %s"
 msgstr "Versi %s"
 
-msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
-msgstr "Versi, kredit, dan lisensi: kartu Tentang di beranda atau BIRU di pengaturan HeadE2.\n\n• HeadE2 adalah perangkat lunak gratis (GNU GPL v3).\n• Jika Anda menyukainya, Anda dapat menawarkan kopi kepada pengembang dengan kode QR PayPal atau Ko-fi di layar itu. Terima kasih!"
+msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• Updates: the About screen says whether a newer version is on GitHub; GREEN checks again or installs it, then restarts the GUI. A minute after the box starts, HeadE2 also asks by itself when there is a new version (setting Check for updates at startup).\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
+msgstr "Versi, kredit, dan lisensi: kartu Tentang di beranda atau BIRU di pengaturan HeadE2.\n\n• Pembaruan: layar Tentang menunjukkan apakah versi yang lebih baru ada di GitHub; HIJAU memeriksa lagi atau menginstalnya, lalu memulai ulang GUI. Semenit setelah kotak dimulai, HeadE2 juga bertanya dengan sendirinya kapan ada versi baru (pengaturan Periksa pembaruan saat startup).\n• HeadE2 adalah perangkat lunak gratis (GNU GPL v3).\n• Jika Anda menyukainya, Anda dapat menawarkan kopi kepada pengembang dengan kode QR PayPal atau Ko-fi di layar itu. Terima kasih!"
 
 msgid "Video settings"
 msgstr "Pengaturan video"

@@ -25,6 +25,9 @@ msgstr "%dটি ঋতু"
 msgid "1 season"
 msgstr "1 মৌসুম"
 
+msgid "A minute after the box starts, HeadE2 looks on GitHub for a newer version and asks whether to install it. You can also update from the About screen (GREEN)."
+msgstr "বক্সটি শুরু হওয়ার এক মিনিট পরে, HeadE2 একটি নতুন সংস্করণের জন্য GitHub-এর দিকে তাকায় এবং এটি ইনস্টল করতে কিনা জিজ্ঞাসা করে৷ এছাড়াও আপনি সম্পর্কে স্ক্রীন (সবুজ) থেকে আপডেট করতে পারেন।"
+
 msgid "A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n\n• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
 msgstr "ডানদিকে একটি প্যানেল, ছবির উপরে: অডিও ট্র্যাক, সাবটাইটেল, অ্যাসপেক্ট রেশিও, স্লিপ টাইমার, এখনই রেকর্ড করুন, ভিডিও সেটিংস, চ্যানেলের তথ্য৷\n\n• কুইক কার্ড থেকে এটি খুলুন বা হটকিগুলির একটি কীতে এটি বরাদ্দ করুন (HeadE2 দ্রুত সেটিংস)৷"
 
@@ -136,6 +139,15 @@ msgstr "সারি সারি চ্যানেল, দুই ঘন্ট�
 msgid "Channels in the On now row"
 msgstr "চ্যানেলগুলি এখন চালু আছে"
 
+msgid "Check for updates"
+msgstr "আপডেটের জন্য চেক করুন"
+
+msgid "Check for updates at startup"
+msgstr "স্টার্টআপে আপডেটের জন্য চেক করুন"
+
+msgid "Checking for updates…"
+msgstr "আপডেটের জন্য পরীক্ষা করা হচ্ছে..."
+
 msgid "City not set (BLUE key)"
 msgstr "শহর সেট করা হয়নি (নীল কী)"
 
@@ -241,6 +253,9 @@ msgstr "ধরণ: %s"
 msgid "Getting started"
 msgstr "শুরু হচ্ছে"
 
+msgid "GitHub can't be reached: try again later."
+msgstr "GitHub এ পৌঁছানো যাবে না: পরে আবার চেষ্টা করুন।"
+
 msgid "Graphite"
 msgstr "গ্রাফাইট"
 
@@ -249,6 +264,9 @@ msgstr "সবুজ"
 
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "হার্ড ডিস্ক বা ইউএসবি (পুনরায় চালু করার পরে রাখা)"
+
+msgid "HeadE2 %s is available (installed: %s).\nUpdate now?"
+msgstr "HeadE2 %s উপলব্ধ (ইনস্টল করা হয়েছে: %s)।\nএখন আপডেট করবেন?"
 
 msgid "HeadE2 InfoBar (experimental)"
 msgstr "HeadE2 ইনফোবার (পরীক্ষামূলক)"
@@ -265,11 +283,17 @@ msgstr "HeadE2 চ্যানেল"
 msgid "HeadE2 enabled"
 msgstr "HeadE2 সক্ষম"
 
+msgid "HeadE2 has been updated. Restart the GUI now to use the new version?"
+msgstr "HeadE2 আপডেট করা হয়েছে। নতুন সংস্করণ ব্যবহার করতে এখন GUI পুনরায় চালু করবেন?"
+
 msgid "HeadE2 help"
 msgstr "HeadE2 সাহায্য"
 
 msgid "HeadE2 home"
 msgstr "HeadE2 বাড়ি"
+
+msgid "HeadE2 is up to date."
+msgstr "HeadE2 আপ টু ডেট৷"
 
 msgid "HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n\n• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n• Each key can be given back to OpenATV in the HeadE2 settings."
 msgstr "HeadE2 তার স্ক্রিনগুলি খোলে যেখানে OpenATV ক্লাসিকগুলিকে ইমেজের নিজস্ব কী দিয়ে খুলবে৷\n\n• মেনু হোম, ইপিজি গাইড, তথ্য বিবরণ, পিভিআর / ভিডিও রেকর্ডিং, টাইমার টাইমার, প্লাগইন কী অ্যাপ, তালিকা কী চ্যানেল, রেডিও রেডিও।\n• সবুজ: সাবসার্ভিস ছাড়াই এটি HeadE2 টাইমার বা অ্যাপ খোলে, যেমন OpenATV (সেটআপ › ব্যবহার › সবুজ কী) বেছে নেওয়া হয়েছে।\n• হটকি (মেনু › সেটআপ › সিস্টেম › হটকি): তালিকায় HeadE2 হোম, গাইড, চ্যানেল, রেডিও, অনুসন্ধান, রেকর্ডিং, টাইমার, অ্যাপস, আবহাওয়া, প্রোগ্রামের বিবরণ, দ্রুত সেটিংস, সহায়তা রয়েছে। প্লাগইন ব্রাউজার বা টাইমারে সেট করা Hotkeys HeadE2 সংস্করণ খুলবে।\n• HeadE2 সেটিংসে প্রতিটি কী OpenATV-এ ফেরত দেওয়া যেতে পারে।"
@@ -453,6 +477,9 @@ msgstr "সঙ্গীত"
 
 msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
 msgstr "OAWeather প্লাগইন প্রয়োজন (প্লাগইন › প্লাগইন ডাউনলোড করুন)।\n\n• এখন: তাপমাত্রা, অবস্থা, অনুভূতি, আর্দ্রতা, বাতাস।\n• ছয় দিন: বাম/ডান দিন বেছে নিন, এর অধীনে ঘণ্টায় ঘণ্টার পূর্বাভাস।\n• ঠিক আছে: সম্পূর্ণ OAWeather প্লাগইন। নীল: আবহাওয়া সেটিংস (শহর, পরিষেবা)।"
+
+msgid "New version %s available: press GREEN to update."
+msgstr "নতুন সংস্করণ %s উপলব্ধ: আপডেট করতে সবুজ টিপুন।"
 
 msgid "News"
 msgstr "খবর"
@@ -757,11 +784,17 @@ msgstr "মঙ্গল"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "HeadE2 ইন্টারফেস চালু বা বন্ধ করে। বন্ধ থাকলে, প্রতিটি কী স্ট্যান্ডার্ড OpenATV-এর মতো কাজ করে।"
 
+msgid "Update HeadE2 from %s to %s?"
+msgstr "HeadE2 কে %s থেকে %s এ আপডেট করবেন?"
+
+msgid "Updating HeadE2"
+msgstr "আপডেট হচ্ছে HeadE2"
+
 msgid "Version %s"
 msgstr "সংস্করণ %s"
 
-msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
-msgstr "সংস্করণ, ক্রেডিট এবং লাইসেন্স: বাড়িতে সম্পর্কে কার্ড বা HeadE2 সেটিংসে নীল।\n\n• HeadE2 বিনামূল্যের সফ্টওয়্যার (GNU GPL v3)।\n• আপনি যদি এটি পছন্দ করেন, আপনি সেই স্ক্রিনে PayPal বা Ko-fi QR কোড সহ বিকাশকারীকে একটি কফি অফার করতে পারেন৷ ধন্যবাদ!"
+msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• Updates: the About screen says whether a newer version is on GitHub; GREEN checks again or installs it, then restarts the GUI. A minute after the box starts, HeadE2 also asks by itself when there is a new version (setting Check for updates at startup).\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
+msgstr "সংস্করণ, ক্রেডিট এবং লাইসেন্স: বাড়িতে সম্পর্কে কার্ড বা HeadE2 সেটিংসে নীল।\n\n• আপডেট: অ্যাবাউট স্ক্রীন বলে যে একটি নতুন সংস্করণ গিটহাবে আছে কিনা; সবুজ আবার চেক করে বা এটি ইনস্টল করে, তারপর GUI পুনরায় চালু করে। বাক্সটি শুরু হওয়ার এক মিনিট পরে, HeadE2 নিজে থেকেই জিজ্ঞাসা করে যখন একটি নতুন সংস্করণ থাকে (স্টার্টআপে আপডেটের জন্য চেক সেট করা)।\n• HeadE2 একটি বিনামূল্যের সফ্টওয়্যার (GNU GPL v3)।\n• আপনি যদি এটি পছন্দ করেন, আপনি সেই স্ক্রিনে PayPal বা Ko-fi QR কোড সহ বিকাশকারীকে একটি কফি অফার করতে পারেন৷ ধন্যবাদ!"
 
 msgid "Video settings"
 msgstr "ভিডিও সেটিংস"

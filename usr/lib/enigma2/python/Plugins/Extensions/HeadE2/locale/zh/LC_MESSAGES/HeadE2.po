@@ -11,19 +11,22 @@ msgid "%d channels  ·  %d programmes"
 msgstr "%d 频道 · %d 程序"
 
 msgid "%d min"
-msgstr ""
+msgstr "%d 分钟"
 
 msgid "%d min left"
-msgstr ""
+msgstr "还剩 %d 分钟"
 
 msgid "%d of %d plugins"
-msgstr ""
+msgstr "%d 个插件（共 %d 个）"
 
 msgid "%d seasons"
-msgstr ""
+msgstr "%d 季节"
 
 msgid "1 season"
 msgstr "1 季"
+
+msgid "A minute after the box starts, HeadE2 looks on GitHub for a newer version and asks whether to install it. You can also update from the About screen (GREEN)."
+msgstr "盒子启动一分钟后，HeadE2 在 GitHub 上查找更新版本并询问是否安装它。您还可以从“关于”屏幕（绿色）进行更新。"
 
 msgid "A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n\n• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
 msgstr "图片上方右侧的面板：音轨、字幕、宽高比、睡眠定时器、立即录制、视频设置、频道信息。\n\n• 从快速卡中打开它或将其分配给热键中的某个键（HeadE2 快速设置）。"
@@ -35,7 +38,7 @@ msgid "About"
 msgstr "关于"
 
 msgid "About HeadE2"
-msgstr ""
+msgstr "关于HeadE2"
 
 msgid "About and credits"
 msgstr "关于和制作人员"
@@ -53,13 +56,13 @@ msgid "All received channels, in alphabetical order"
 msgstr "所有收到的频道，按字母顺序排列"
 
 msgid "Already broadcast"
-msgstr ""
+msgstr "已经播出"
 
 msgid "Appearance"
 msgstr "外观"
 
 msgid "Apps and plugins"
-msgstr ""
+msgstr "应用程序和插件"
 
 msgid "Apr"
 msgstr "四月"
@@ -74,7 +77,7 @@ msgid "Audio"
 msgstr "音频"
 
 msgid "Audio, subtitles, aspect, sleep timer"
-msgstr ""
+msgstr "音频、字幕、宽高比、睡眠定时器"
 
 msgid "Aug"
 msgstr "八月"
@@ -116,7 +119,7 @@ msgid "Channel list as cards"
 msgstr "频道列表为卡片"
 
 msgid "Channel name or programme title"
-msgstr ""
+msgstr "频道名称或节目标题"
 
 msgid "Channels"
 msgstr "渠道"
@@ -128,13 +131,22 @@ msgid "Channels by provider"
 msgstr "按提供商划分的渠道"
 
 msgid "Channels by satellite, cable and terrestrial"
-msgstr ""
+msgstr "卫星、有线和地面频道"
 
 msgid "Channels in rows, programmes along two hours; the coloured line is now.\n\n• Arrows: move between programmes and channels. CH+ / CH−: page.\n• OK: programme details. GREEN: watch. RED: record.\n• YELLOW / BLUE: previous / next day.\n• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n• Genre colours can be turned off in the HeadE2 settings."
 msgstr "频道成排，节目沿两个小时排列；彩色线是现在。\n\n• 箭头：在节目和频道之间移动。 CH+ / CH−: page.\n• 确定：节目详细信息。 GREEN: watch. RED: record.\n• 黄色/蓝色：前一天/后一天。\n• 流派：节目左侧的彩色条显示其流派：紫色电影、蓝色新闻、绿色体育、黄色儿童、橙色节目、洋红色音乐、青色文化。该流派来自 EPG；当 EPG 没有时，从标题（Tg，Calcio ...）。\n• 0：突出显示一种流派（其他流派淡出），再次按下可显示下一种流派，直到全部恢复。\n• 可以在HeadE2 设置中关闭流派颜色。"
 
 msgid "Channels in the On now row"
-msgstr ""
+msgstr "“立即”行中的频道"
+
+msgid "Check for updates"
+msgstr "检查更新"
+
+msgid "Check for updates at startup"
+msgstr "启动时检查更新"
+
+msgid "Checking for updates…"
+msgstr "正在检查更新..."
 
 msgid "City not set (BLUE key)"
 msgstr "城市未设置（蓝色键）"
@@ -173,10 +185,10 @@ msgid "Dec"
 msgstr "十二月"
 
 msgid "Delete the timer '%s'?"
-msgstr ""
+msgstr "删除计时器“%s”？"
 
 msgid "Directed by"
-msgstr ""
+msgstr "导演："
 
 msgid "Disabled"
 msgstr "残疾人"
@@ -241,6 +253,9 @@ msgstr "类型：%s"
 msgid "Getting started"
 msgstr "开始使用"
 
+msgid "GitHub can't be reached: try again later."
+msgstr "无法访问 GitHub：请稍后重试。"
+
 msgid "Graphite"
 msgstr "石墨"
 
@@ -249,6 +264,9 @@ msgstr "绿色"
 
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "硬盘或USB（重启后保留）"
+
+msgid "HeadE2 %s is available (installed: %s).\nUpdate now?"
+msgstr "HeadE2 %s 可用（已安装：%s）。\n现在更新吗？"
 
 msgid "HeadE2 InfoBar (experimental)"
 msgstr "HeadE2 InfoBar （实验）"
@@ -265,11 +283,17 @@ msgstr "HeadE2 频道"
 msgid "HeadE2 enabled"
 msgstr "HeadE2 已启用"
 
+msgid "HeadE2 has been updated. Restart the GUI now to use the new version?"
+msgstr "HeadE2 已更新。现在重新启动 GUI 以使用新版本吗？"
+
 msgid "HeadE2 help"
 msgstr "HeadE2 帮助"
 
 msgid "HeadE2 home"
 msgstr "HeadE2 家"
+
+msgid "HeadE2 is up to date."
+msgstr "HeadE2 是最新的。"
 
 msgid "HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n\n• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n• Each key can be given back to OpenATV in the HeadE2 settings."
 msgstr "HeadE2 打开其屏幕，而 OpenATV 将使用图像自己的键打开经典屏幕。\n\n• 菜单主页、EPG 指南、INFO 详细信息、PVR / 视频录音、TIMER 计时器、插件按键应用程序、列表按键频道、RADIO 广播。\n• 绿色：没有子服务，它会打开HeadE2 计时器或应用程序，如OpenATV 中选择的（设置> 使用> 绿色键）。\n• 热键（菜单 › 设置 › 系统 › 热键）：列表包含HeadE2 主页、指南、频道、广播、搜索、录音、定时器、应用程序、天气、节目详细信息、快速设置、帮助。设置为插件浏览器或计时器的热键可打开 HeadE2 版本。\n• 每个密钥都可以返回给HeadE2 设置中的OpenATV。"
@@ -453,6 +477,9 @@ msgstr "音乐"
 
 msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
 msgstr "需要 OAWeather 插件（插件 › 下载插件）。\n\n• 现在：温度、条件、感觉、湿度、风。\n• 六天：向左/向右选择日期，在其下方显示每小时的预报。\n• 好的：完整的OAWeather 插件。蓝色：天气设置（城市、服务）。"
+
+msgid "New version %s available: press GREEN to update."
+msgstr "新版本 %s 可用：按绿色进行更新。"
 
 msgid "News"
 msgstr "新闻动态"
@@ -757,11 +784,17 @@ msgstr "星期二"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "打开或关闭 HeadE2 接口。关闭时，每个键都按照标准 OpenATV 工作。"
 
+msgid "Update HeadE2 from %s to %s?"
+msgstr "将 HeadE2 从 %s 更新为 %s？"
+
+msgid "Updating HeadE2"
+msgstr "正在更新 HeadE2"
+
 msgid "Version %s"
 msgstr "版本 %s"
 
-msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
-msgstr "版本、制作人员和许可证：主页中的“关于”卡或 HeadE2 设置中的蓝色。\n\n• HeadE2 是免费软件(GNU GPL v3)。\n• 如果您喜欢，您可以使用屏幕上的PayPal 或Ko-fi 二维码向开发人员提供一杯咖啡。谢谢你！"
+msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• Updates: the About screen says whether a newer version is on GitHub; GREEN checks again or installs it, then restarts the GUI. A minute after the box starts, HeadE2 also asks by itself when there is a new version (setting Check for updates at startup).\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
+msgstr "版本、制作人员和许可证：主页中的“关于”卡或 HeadE2 设置中的蓝色。\n\n• 更新：“关于”屏幕显示 GitHub 上是否有更新版本；绿色再次检查或安装它，然后重新启动 GUI。盒子启动一分钟后，HeadE2 也会自行询问何时有新版本（设置启动时检查更新）。\n• HeadE2 是免费软件(GNU GPL v3)。\n• 如果您喜欢，您可以使用屏幕上的PayPal 或Ko-fi 二维码向开发人员提供一杯咖啡。谢谢你！"
 
 msgid "Video settings"
 msgstr "视频设置"
