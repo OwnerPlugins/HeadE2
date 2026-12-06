@@ -2,838 +2,1004 @@
 # Copyright (C) 2026 Lululla Team
 # This file is distributed under the same license as the package.
 msgid ""
-msgstr "Project-Id-Version: HeadE2\nPO-Revision-Date: 2026-12-06 16:30+0000\nLast-Translator: root <EMAIL@ADDRESS>\nLanguage-Team: Hindi <fedora-trans-hi@redhat.com>\nLanguage: hi\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
+msgstr ""
+"Project-Id-Version: HeadE2\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-06 16:30+0000\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Hindi <fedora-trans-hi@redhat.com>\n"
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 
 msgid "%d channels"
-msgstr ""
+msgstr "%d चैनल"
 
 msgid "%d channels  ·  %d programmes"
-msgstr ""
+msgstr "%d चैनल · %d प्रोग्राम"
 
 msgid "%d min"
-msgstr ""
+msgstr "%dmin"
 
 msgid "%d min left"
-msgstr ""
+msgstr "%d मिनट शेष"
 
 msgid "%d of %d plugins"
-msgstr ""
+msgstr "%d प्लगइन्स का %d"
 
 msgid "%d seasons"
-msgstr ""
+msgstr "%d ऋतुएँ"
 
 msgid "1 season"
-msgstr ""
+msgstr "1 सीज़न"
+
+msgid ""
+"A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n"
+"\n"
+"• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
+msgstr "चित्र के ऊपर दाईं ओर एक पैनल: ऑडियो ट्रैक, उपशीर्षक, पहलू अनुपात, स्लीप टाइमर, अभी रिकॉर्ड करें, वीडियो सेटिंग्स, चैनल जानकारी।\n\n• इसे क्विक कार्ड से खोलें या इसे हॉटकीज़ (HeadE2 क्विक सेटिंग्स) में एक कुंजी पर असाइन करें।"
 
 msgid "A smart TV style interface for Enigma2: home with live TV, channels, TV guide, recordings, timers, apps, weather and settings, all as cards."
-msgstr ""
+msgstr "Enigma2 के लिए एक स्मार्ट टीवी शैली इंटरफ़ेस: लाइव टीवी, चैनल, टीवी गाइड, रिकॉर्डिंग, टाइमर, ऐप्स, मौसम और सेटिंग्स, सभी कार्ड के रूप में घर।"
 
 msgid "About"
-msgstr ""
+msgstr "के बारे में"
 
 msgid "About HeadE2"
-msgstr ""
+msgstr "हेडई2 के बारे में"
+
+msgid "About and credits"
+msgstr "के बारे में और श्रेय"
 
 msgid "Accent colour"
-msgstr ""
+msgstr "उच्चारण रंग"
 
 msgid "All"
-msgstr ""
+msgstr "सभी"
 
 msgid "All channels"
-msgstr ""
+msgstr "सभी चैनल"
 
 msgid "All received channels, in alphabetical order"
-msgstr ""
+msgstr "सभी प्राप्त चैनल, वर्णानुक्रम में"
 
 msgid "Already broadcast"
-msgstr ""
+msgstr "पहले ही प्रसारित हो चुका है"
 
 msgid "Appearance"
-msgstr ""
+msgstr "उपस्थिति"
 
 msgid "Apps and plugins"
-msgstr ""
+msgstr "ऐप्स और प्लगइन्स"
 
 msgid "Apr"
-msgstr ""
+msgstr "अप्रैल"
 
 msgid "Aspect ratio"
-msgstr ""
+msgstr "आस्पेक्ट अनुपात"
+
+msgid ""
+"At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n"
+"\n"
+"• LEFT / RIGHT: move on the cards. OK: open.\n"
+"• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n"
+"• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n"
+"• UP: back to the cards. INFO: details of the programme on now. EPG: TV guide.\n"
+"• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
+msgstr "शीर्ष पर: चैनल अब कार्यक्रम, प्रगति, विवरण, पोस्टर और पृष्ठभूमि, फिर घड़ी, तारीख और मौसम के साथ।\n\n• बाएँ/दाएँ: कार्डों पर आगे बढ़ें। ठीक है: खुला.\n• नीचे: कार्ड के नीचे पंक्तियाँ, एक के बाद एक: अभी (गुलदस्ता के चैनल), पसंदीदा (वे चैनल जो आप सबसे अधिक देखते हैं), देखना जारी रखें (रिकॉर्डिंग शुरू हुई और समाप्त नहीं हुई)। दाईं ओर का लेबल अगली पंक्ति बताता है।\n• किसी चैनल पर ठीक है: इसे देखें. रिकॉर्डिंग पर ठीक है: इसे वहीं से चलाएं जहां आपने रोका था।\n• यूपी: कार्ड पर वापस। जानकारी: अभी कार्यक्रम का विवरण। ईपीजी: टीवी गाइड।\n• पसंदीदा अपने आप भर जाते हैं: एक मिनट देखने के बाद एक चैनल गिना जाता है, हाल ही में देखा गया चैनल अधिक गिना जाता है।"
 
 msgid "Audio"
-msgstr ""
+msgstr "ऑडियो"
 
 msgid "Audio, subtitles, aspect, sleep timer"
-msgstr ""
+msgstr "ऑडियो, उपशीर्षक, पहलू, स्लीप टाइमर"
 
 msgid "Aug"
-msgstr ""
+msgstr "अगस्त"
 
 msgid "Back"
-msgstr ""
+msgstr "पीछे"
 
 msgid "Back to %s"
-msgstr ""
+msgstr "%s पर वापस जाएँ"
 
 msgid "Background colours of every HeadE2 screen: Night blue, Graphite, Purple or OLED black."
-msgstr ""
+msgstr "प्रत्येक हेडई2 स्क्रीन के पृष्ठभूमि रंग: रात्रि नीला, ग्रेफाइट, बैंगनी या ओएलईडी काला।"
 
 msgid "Blue"
-msgstr ""
+msgstr "नीला"
 
 msgid "Bouquet"
-msgstr ""
+msgstr "पुष्प गुच्छ"
+
+msgid ""
+"Bouquets and channels as cards, with the programme on now and a panel on the right with poster and description.\n"
+"\n"
+"• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n"
+"• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n"
+"• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n"
+"• On the top level: All channels, Satellites and Providers.\n"
+"• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details. EPG: TV guide. EXIT: level up."
+msgstr "कार्ड के रूप में गुलदस्ते और चैनल, अभी कार्यक्रम के साथ और दाईं ओर पोस्टर और विवरण के साथ एक पैनल।\n\n• ठीक है: चैनल देखें, या गुलदस्ता खोलें। '..' कार्ड एक स्तर ऊपर चला जाता है।\n• CH+ / CH−: अगला/पिछला गुलदस्ता। 0–9: एक चैनल नंबर टाइप करें।\n• नीला: टीवी चैनलों से लेकर रेडियो और वापस तक। रेडियो कार्ड और रेडियो कुंजी सीधे रेडियो खोलते हैं।\n• शीर्ष स्तर पर: सभी चैनल, उपग्रह और प्रदाता।\n• पीला: गुलदस्ते संपादित करने के लिए क्लासिक ओपनएटीवी सूची। जानकारी: कार्यक्रम विवरण. ईपीजी: टीवी गाइड। बाहर निकलें: स्तर ऊपर।"
 
 msgid "Cable"
-msgstr ""
+msgstr "केबल"
 
 msgid "Cast"
-msgstr ""
+msgstr "ढालना"
 
 msgid "Channel"
-msgstr ""
+msgstr "चैनल"
 
 msgid "Channel %s…"
-msgstr ""
+msgstr "चैनल %s…"
 
 msgid "Channel information"
-msgstr ""
+msgstr "चैनल की जानकारी"
 
 msgid "Channel list as cards"
-msgstr ""
+msgstr "कार्ड के रूप में चैनल सूची"
 
 msgid "Channel name or programme title"
-msgstr ""
+msgstr "चैनल का नाम या कार्यक्रम का शीर्षक"
 
 msgid "Channels"
-msgstr ""
+msgstr "चैनल"
+
+msgid "Channels and radio"
+msgstr "चैनल और रेडियो"
 
 msgid "Channels by provider"
-msgstr ""
+msgstr "प्रदाता द्वारा चैनल"
 
 msgid "Channels by satellite, cable and terrestrial"
-msgstr ""
+msgstr "उपग्रह, केबल और स्थलीय द्वारा चैनल"
+
+msgid ""
+"Channels in rows, programmes along two hours; the coloured line is now.\n"
+"\n"
+"• Arrows: move between programmes and channels. CH+ / CH−: page.\n"
+"• OK: programme details. GREEN: watch. RED: record.\n"
+"• YELLOW / BLUE: previous / next day.\n"
+"• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n"
+"• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n"
+"• Genre colours can be turned off in the HeadE2 settings."
+msgstr "पंक्तियों में चैनल, दो घंटे तक कार्यक्रम; रंगीन रेखा अब है.\n\n• तीर: प्रोग्रामों और चैनलों के बीच जाएँ। सीएच+ / सीएच−: पेज।\n• ठीक है: कार्यक्रम विवरण. हरा: देखो. लाल: रिकॉर्ड.\n• पीला / नीला: पिछला / अगला दिन।\n• शैलियाँ: किसी कार्यक्रम के बाईं ओर रंगीन पट्टी उसकी शैली बताती है: बैंगनी फ़िल्में, नीली ख़बरें, हरा खेल, पीले बच्चे, नारंगी शो, मैजेंटा संगीत, चैती संस्कृति। शैली ईपीजी से आती है; जब ईपीजी में कोई नहीं है, तो शीर्षक से (टीजी, कैल्सियो...)।\n• 0: एक शैली को हाइलाइट करता है (अन्य फीकी पड़ जाती हैं), अगली के लिए फिर से दबाएँ, जब तक कि सभी वापस न आ जाएँ।\n• शैली के रंगों को हेडई2 सेटिंग्स में बंद किया जा सकता है।"
 
 msgid "Channels in the On now row"
-msgstr ""
+msgstr "अभी चालू पंक्ति में चैनल"
 
 msgid "City not set (BLUE key)"
-msgstr ""
+msgstr "शहर सेट नहीं है (नीली कुंजी)"
 
 msgid "Close"
-msgstr ""
+msgstr "बंद करना"
 
 msgid "Colour of the selection border, the progress bars and the highlighted details."
-msgstr ""
+msgstr "चयन सीमा का रंग, प्रगति पट्टियाँ और हाइलाइट किए गए विवरण।"
 
 msgid "Completed"
-msgstr ""
+msgstr "पुरा होना।"
 
 msgid "Continue watching"
-msgstr ""
+msgstr "देखना जारी रखें"
 
 msgid "Create a timer from the TV guide or from a programme's details (RED key)."
-msgstr ""
+msgstr "टीवी गाइड से या प्रोग्राम के विवरण (लाल कुंजी) से एक टाइमर बनाएं।"
 
 msgid "Create it for free on themoviedb.org: Settings > API, copy the v3 'API Key'. Instead of typing it here with the remote you can put it, alone on the first line, in the file /etc/enigma2/HeadE2/tmdb.key"
-msgstr ""
+msgstr "इसे themoviedb.org पर निःशुल्क बनाएं: सेटिंग्स > एपीआई, v3 'एपीआई कुंजी' की प्रतिलिपि बनाएँ। इसे यहां रिमोट से टाइप करने के बजाय आप इसे /etc/enigma2/HeadE2/tmdb.key फ़ाइल में पहली पंक्ति में अकेले रख सकते हैं।"
 
 msgid "Created by Lululla"
-msgstr ""
+msgstr "लुलुल्ला द्वारा बनाया गया"
 
 msgid "Credits"
-msgstr ""
+msgstr "क्रेडिट"
 
 msgid "Culture"
-msgstr ""
+msgstr "संस्कृति"
 
 msgid "Debug log"
-msgstr ""
+msgstr "लॉग को डीबग करें"
 
 msgid "Dec"
-msgstr ""
+msgstr "दिसम्बर"
 
 msgid "Delete the timer '%s'?"
-msgstr ""
+msgstr "टाइमर '%s' हटाएँ?"
 
 msgid "Directed by"
-msgstr ""
+msgstr "निर्देशक"
 
 msgid "Disabled"
-msgstr ""
+msgstr "अक्षम"
 
 msgid "Do you like HeadE2? Offer a coffee to the developer!"
-msgstr ""
+msgstr "क्या आपको हेडई2 पसंद है? डेवलपर को कॉफ़ी ऑफ़र करें!"
 
 msgid "E"
-msgstr ""
+msgstr "ई"
 
 msgid "EPG opens the HeadE2 guide"
-msgstr ""
+msgstr "ईपीजी हेडई2 गाइड खोलता है"
 
 msgid "Empty bouquet"
-msgstr ""
+msgstr "ख़ाली गुलदस्ता"
 
 msgid "Enlarge the selected tile"
-msgstr ""
+msgstr "चयनित टाइल को बड़ा करें"
 
 msgid "Every settings page (Video, Audio, Recording...) takes the HeadE2 look."
-msgstr ""
+msgstr "प्रत्येक सेटिंग पृष्ठ (वीडियो, ऑडियो, रिकॉर्डिंग...) हेडई2 जैसा दिखता है।"
 
 msgid "Experimental: enlarges the focused tile in the home."
-msgstr ""
+msgstr "प्रायोगिक: घर में केंद्रित टाइल को बड़ा करता है।"
 
 msgid "Favourites"
-msgstr ""
+msgstr "पसंदीदा"
 
 msgid "Feb"
-msgstr ""
+msgstr "फ़रवरी"
 
 msgid "Feels like"
-msgstr ""
+msgstr "की तरह लगना"
+
+msgid ""
+"Find a channel by name or a programme in the EPG.\n"
+"\n"
+"• Type with the virtual keyboard (at least 2 letters).\n"
+"• Results as cards: Channel, On air, Later.\n"
+"• OK on a channel or a programme on air: watch it. OK on a later programme: details, with Record and Reminder.\n"
+"• GREEN: new search. INFO: details."
+msgstr "ईपीजी में नाम से एक चैनल या एक प्रोग्राम ढूंढें।\n\n• वर्चुअल कीबोर्ड से टाइप करें (कम से कम 2 अक्षर)।\n• कार्ड के रूप में परिणाम: चैनल, ऑन एयर, बाद में।\n• किसी चैनल या प्रसारित होने वाले कार्यक्रम पर ठीक: इसे देखें। बाद के कार्यक्रम पर ठीक: विवरण, रिकॉर्ड और अनुस्मारक के साथ।\n• हरा: नई खोज. जानकारी: विवरण."
 
 msgid "Folder"
-msgstr ""
+msgstr "फ़ोल्डर"
 
 msgid "Font: Inter by Rasmus Andersson (SIL Open Font License)"
-msgstr ""
+msgstr "फ़ॉन्ट: रासमस एंडरसन द्वारा इंटर (एसआईएल ओपन फ़ॉन्ट लाइसेंस)"
 
 msgid "Forecast"
-msgstr ""
+msgstr "पूर्वानुमान"
 
 msgid "Fri"
-msgstr ""
+msgstr "शुक्र"
 
 msgid "Full menu"
-msgstr ""
+msgstr "पूर्ण मेनू"
 
 msgid "GREEN opens the HeadE2 timers or apps"
-msgstr ""
+msgstr "ग्रीन हेडई2 टाइमर या ऐप्स खोलता है"
+
+msgid "Genre colours in the guide"
+msgstr "गाइड में शैली के रंग"
 
 msgid "Genre: %s"
-msgstr ""
+msgstr "शैली: %s"
+
+msgid "Getting started"
+msgstr "शुरू करना"
 
 msgid "Graphite"
-msgstr ""
+msgstr "सीसा"
 
 msgid "Green"
-msgstr ""
+msgstr "हरा"
 
 msgid "Hard disk or USB (kept after a restart)"
-msgstr ""
+msgstr "हार्ड डिस्क या यूएसबी (पुनः आरंभ के बाद रखा गया)"
 
 msgid "HeadE2"
-msgstr ""
+msgstr "हेडई2"
 
 msgid "HeadE2 InfoBar (experimental)"
-msgstr ""
+msgstr "हेडई2 इन्फोबार (प्रायोगिक)"
 
 msgid "HeadE2 TV guide"
-msgstr ""
+msgstr "हेडई2 टीवी गाइड"
 
 msgid "HeadE2 apps and plugins"
-msgstr ""
+msgstr "हेडई2 ऐप्स और प्लगइन्स"
 
 msgid "HeadE2 channels"
-msgstr ""
+msgstr "हेडई2 चैनल"
 
 msgid "HeadE2 enabled"
-msgstr ""
+msgstr "हेडई2 सक्षम"
+
+msgid "HeadE2 help"
+msgstr "हेडई2 सहायता"
 
 msgid "HeadE2 home"
-msgstr ""
+msgstr "हेडई2 होम"
+
+msgid ""
+"HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n"
+"\n"
+"• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n"
+"• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n"
+"• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n"
+"• Each key can be given back to OpenATV in the HeadE2 settings."
+msgstr "हेडई2 अपनी स्क्रीन खोलता है जहां ओपनएटीवी छवि की अपनी कुंजी के साथ क्लासिक स्क्रीन खोलता है।\n\n• मेनू होम, ईपीजी गाइड, सूचना विवरण, पीवीआर/वीडियो रिकॉर्डिंग, टाइमर टाइमर, प्लगइन कुंजी ऐप्स, सूची कुंजी चैनल, रेडियो रेडियो।\n• हरा: उप-सेवाओं के बिना यह हेडई2 टाइमर या ऐप्स खोलता है, जैसा कि ओपनएटीवी में चुना गया है (सेटअप › उपयोग › हरी कुंजी)।\n• हॉटकीज़ (मेनू › सेटअप › सिस्टम › हॉटकीज़): सूची में हेडई2 होम, गाइड, चैनल, रेडियो, खोज, रिकॉर्डिंग, टाइमर, ऐप्स, मौसम, कार्यक्रम विवरण, त्वरित सेटिंग्स, सहायता है। प्लगइन ब्राउज़र या टाइमर पर सेट हॉटकीज़ हेडई2 संस्करण को खोलती हैं।\n• प्रत्येक कुंजी को हेडई2 सेटिंग्स में ओपनएटीवी को वापस दिया जा सकता है।"
 
 msgid "HeadE2 programme details"
-msgstr ""
+msgstr "हेडई2 कार्यक्रम विवरण"
 
 msgid "HeadE2 quick settings"
-msgstr ""
+msgstr "हेडई2 त्वरित सेटिंग्स"
 
 msgid "HeadE2 radio"
-msgstr ""
+msgstr "हेडई2 रेडियो"
 
 msgid "HeadE2 recordings"
-msgstr ""
+msgstr "हेडई2 रिकॉर्डिंग"
 
 msgid "HeadE2 search"
-msgstr ""
+msgstr "हेडई2 खोज"
 
 msgid "HeadE2 settings"
-msgstr ""
+msgstr "हेडई2 सेटिंग्स"
+
+msgid ""
+"HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n"
+"\n"
+"• Theme (Night blue, Graphite, Purple, OLED black) and accent colour.\n"
+"• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n"
+"• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style (channel, programme now and next, progress). Needs a GUI restart. If something looks wrong, turn it off there.\n"
+"• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n"
+"• In the settings: YELLOW this guide, BLUE about and credits."
+msgstr "हेडई2 सेटिंग्स: होम में हेडई2 कार्ड या मेनू › सेटअप › सिस्टम › हेडई2।\n\n• थीम (रात का नीला, ग्रेफाइट, बैंगनी, OLED काला) और उच्चारण रंग।\n• हेडई2 लुक वाली सेटिंग्स: प्रत्येक ओपनएटीवी सेटिंग पृष्ठ हेडई2 शैली अपनाता है।\n• हेडई2 इन्फोबार (प्रयोगात्मक): जब आप चैनल बदलते हैं तो दिखाई देने वाली बार हेडई2 शैली (चैनल, प्रोग्राम अभी और अगला, प्रगति) लेती है। GUI पुनरारंभ की आवश्यकता है. अगर कुछ ग़लत लगे तो उसे वहीं बंद कर दें.\n• होम की पंक्तियाँ, अनुस्मारक मिनट, टीएमडीबी कुंजी, हार्ड डिस्क या यूएसबी पर छवि कैश।\n• सेटिंग्स में: पीला यह गाइड, नीला इसके बारे में और क्रेडिट।"
 
 msgid "HeadE2 timers"
-msgstr ""
+msgstr "हेडई2 टाइमर"
+
+msgid ""
+"HeadE2 turns the box into a smart TV: the TV starts as always, and MENU opens the HeadE2 home.\n"
+"\n"
+"• MENU: HeadE2 home. EXIT: back to TV.\n"
+"• In the home, BLUE opens the classic OpenATV menu.\n"
+"• Every HeadE2 screen has its keys written at the bottom.\n"
+"• Settings: the HeadE2 card in the home, or Menu › Setup › System › HeadE2. There you can turn HeadE2 off: every key then works as in standard OpenATV.\n"
+"• Programme pictures, cast and votes come from TMDB and need an internet connection."
+msgstr "हेडई2 बॉक्स को स्मार्ट टीवी में बदल देता है: टीवी हमेशा की तरह चालू होता है, और मेन्यू हेडई2 होम खोलता है।\n\n• मेनू: हेडई2 होम। बाहर निकलें: टीवी पर वापस।\n• होम में, नीला क्लासिक ओपनएटीवी मेनू खोलता है।\n• प्रत्येक हेडई2 स्क्रीन के नीचे इसकी कुंजियाँ लिखी होती हैं।\n• सेटिंग्स: घर में हेडई2 कार्ड, या मेनू › सेटअप › सिस्टम › हेडई2। वहां आप हेडई2 को बंद कर सकते हैं: फिर प्रत्येक कुंजी मानक ओपनएटीवी की तरह काम करती है।\n• कार्यक्रम की तस्वीरें, कलाकार और वोट टीएमडीबी से आते हैं और इसके लिए इंटरनेट कनेक्शन की आवश्यकता होती है।"
 
 msgid "HeadE2 weather"
-msgstr ""
+msgstr "हेडई2 मौसम"
+
+msgid "Help"
+msgstr "मदद"
 
 msgid "Hide"
-msgstr ""
+msgstr "छिपाना"
+
+msgid "Home"
+msgstr "घर"
 
 msgid "Hour by hour"
-msgstr ""
+msgstr "घंटे दर घंटे"
 
 msgid "How many channels of the bouquet the row shows (from channel 1 on, with the one you are watching already selected). With a limit, it shows those around the channel being watched."
-msgstr ""
+msgstr "पंक्ति गुलदस्ता के कितने चैनल दिखाती है (चैनल 1 से लेकर, जिसे आप देख रहे हैं वह पहले से ही चयनित है)। एक सीमा के साथ, यह दिखाता है कि चैनल के आस-पास के लोगों को देखा जा रहा है।"
 
 msgid "How many minutes before the start of a programme with a reminder the HeadE2 notice appears. OK on the notice switches to the channel."
-msgstr ""
+msgstr "किसी प्रोग्राम के शुरू होने से कितने मिनट पहले एक अनुस्मारक के साथ हेडई2 नोटिस दिखाई देता है। नोटिस पर ओके चैनल पर स्विच करता है।"
 
 msgid "Humidity"
-msgstr ""
+msgstr "नमी"
+
+msgid ""
+"INFO on the TV, in the home, in the channels or OK in the guide.\n"
+"\n"
+"• Backdrop and poster of the programme, from TMDB.\n"
+"• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n"
+"• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n"
+"• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n"
+"• UP / DOWN: scroll a long description.\n"
+"• TMDB finds films and series by title: a news or a show may have no picture or cast."
+msgstr "टीवी पर, घर में, चैनलों में या गाइड में ओके की जानकारी।\n\n• कार्यक्रम की पृष्ठभूमि और पोस्टर, टीएमडीबी की ओर से।\n• शीर्षक के अंतर्गत: वर्ष, शैलियाँ, वोट (★), सीज़न या लंबाई, मूल शीर्षक (टीएमडीबी)।\n• दाईं ओर: निर्देशक, कलाकार (टीएमडीबी) और किसी भी चैनल (ईपीजी) पर उसी शीर्षक के अगले प्रसारण।\n• बटन: चैनल देखें, रिकॉर्ड करें, रिमाइंडर, टाइमर/रिमाइंडर हटाएं। हरी घड़ी, लाल रिकॉर्ड, पीला अनुस्मारक।\n• ऊपर/नीचे: एक लंबा विवरण स्क्रॉल करें।\n• टीएमडीबी फिल्मों और श्रृंखलाओं को शीर्षक के आधार पर ढूंढता है: किसी समाचार या शो में कोई चित्र या कलाकार नहीं हो सकता है।"
 
 msgid "INFO opens the programme details"
-msgstr ""
+msgstr "INFO प्रोग्राम विवरण खोलता है"
 
 msgid "If a key already has a function in the hotkey settings, HeadE2 leaves it alone."
-msgstr ""
+msgstr "यदि किसी कुंजी में हॉटकी सेटिंग्स में पहले से ही कोई फ़ंक्शन है, तो हेडई2 उसे अकेला छोड़ देता है।"
 
 msgid "Image cache"
-msgstr ""
+msgstr "छवि कैश"
 
 msgid "Image cache size"
-msgstr ""
+msgstr "छवि कैश आकार"
 
 msgid "In %d min"
-msgstr ""
+msgstr "%d मिनट में"
+
+msgid "In the TV guide a coloured strip shows the genre of each programme (films, news, sport...) and key 0 highlights one genre."
+msgstr "टीवी गाइड में एक रंगीन पट्टी प्रत्येक कार्यक्रम की शैली (फिल्में, समाचार, खेल...) दिखाती है और कुंजी 0 एक शैली पर प्रकाश डालती है।"
 
 msgid "Information"
-msgstr ""
+msgstr "जानकारी"
 
 msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr ""
+msgstr "प्लगइन्स से OAWeather इंस्टॉल करें > मौसम देखने के लिए प्लगइन्स डाउनलोड करें।"
 
 msgid "Jan"
-msgstr ""
+msgstr "जनवरी"
 
 msgid "Jul"
-msgstr ""
+msgstr "जुलाई"
 
 msgid "Jun"
-msgstr ""
+msgstr "जून"
 
 msgid "Keys"
-msgstr ""
+msgstr "कुंजियाँ"
+
+msgid "Keys and hotkeys"
+msgstr "कुंजियाँ और हॉट कुंजियाँ"
 
 msgid "Kids"
-msgstr ""
+msgstr "बच्चे"
 
 msgid "Language used for titles and images."
-msgstr ""
+msgstr "शीर्षकों और छवियों के लिए प्रयुक्त भाषा."
 
 msgid "Later"
-msgstr ""
+msgstr "बाद में"
 
-msgid "License: GNU GPL v2"
-msgstr ""
+msgid "License: GNU GPL v3"
+msgstr "लाइसेंस: जीएनयू जीपीएल v3"
 
 msgid "Live TV"
-msgstr ""
+msgstr "लाइव टीवी"
 
 msgid "Looks up each recording on TMDB and shows its poster on the card."
-msgstr ""
+msgstr "टीएमडीबी पर प्रत्येक रिकॉर्डिंग को देखता है और कार्ड पर उसका पोस्टर दिखाता है।"
 
 msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. An internet connection and a free TMDB API key are needed."
-msgstr ""
+msgstr "टीएमडीबी पर प्रसारित होने वाले कार्यक्रम को देखता है और उसका पोस्टर और पृष्ठभूमि दिखाता है। एक इंटरनेट कनेक्शन और एक निःशुल्क टीएमडीबी एपीआई कुंजी की आवश्यकता है।"
 
 msgid "MENU opens the HeadE2 home"
-msgstr ""
+msgstr "MENU हेडई2 होम खोलता है"
 
 msgid "Magenta"
-msgstr ""
+msgstr "मैजेंटा"
 
 msgid "Mar"
-msgstr ""
+msgstr "मार्च"
 
 msgid "May"
-msgstr ""
+msgstr "मई"
 
 msgid "Media"
-msgstr ""
+msgstr "मिडिया"
 
 msgid "Memory (/tmp, lost at restart)"
-msgstr ""
+msgstr "मेमोरी (/tmp, पुनः प्रारंभ होने पर खो गई)"
 
 msgid "Menu '%s' not found."
-msgstr ""
+msgstr "मेनू '%s' नहीं मिला."
 
 msgid "Menu Navigation Actions"
-msgstr ""
+msgstr "मेनू नेविगेशन क्रियाएँ"
 
 msgid "Mon"
-msgstr ""
+msgstr "सोम"
 
 msgid "Move down a row"
-msgstr ""
+msgstr "एक पंक्ति में नीचे जाएँ"
 
 msgid "Move down a screen"
-msgstr ""
+msgstr "एक स्क्रीन नीचे ले जाएँ"
 
 msgid "Move left a item"
-msgstr ""
+msgstr "किसी आइटम को बाईं ओर ले जाएं"
 
 msgid "Move right a item"
-msgstr ""
+msgstr "किसी आइटम को दाईं ओर ले जाएं"
 
 msgid "Move to first item"
-msgstr ""
+msgstr "पहले आइटम पर जाएँ"
 
 msgid "Move to last item"
-msgstr ""
+msgstr "अंतिम आइटम पर जाएँ"
 
 msgid "Move to the first item"
-msgstr ""
+msgstr "पहले आइटम पर जाएँ"
 
 msgid "Move to the last item"
-msgstr ""
+msgstr "अंतिम आइटम पर जाएँ"
 
 msgid "Move up a row"
-msgstr ""
+msgstr "एक पंक्ति ऊपर ले जाएँ"
 
 msgid "Move up a screen"
-msgstr ""
+msgstr "एक स्क्रीन ऊपर ले जाएँ"
 
 msgid "Movies"
-msgstr ""
+msgstr "चलचित्र"
 
 msgid "Music"
-msgstr ""
+msgstr "संगीत"
+
+msgid ""
+"Needs the OAWeather plugin (Plugins › Download plugins).\n"
+"\n"
+"• Now: temperature, conditions, feels like, humidity, wind.\n"
+"• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n"
+"• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
+msgstr "OAWeather प्लगइन की आवश्यकता है (प्लगइन्स › प्लगइन्स डाउनलोड करें)।\n\n• अब: तापमान, स्थितियाँ, अहसास, नमी, हवा।\n• छह दिन: बाएं/दाएं दिन चुनें, इसके तहत घंटे दर घंटे पूर्वानुमान लगाएं।\n• ठीक है: पूर्ण OAWeather प्लगइन। नीला: मौसम सेटिंग्स (शहर, सेवा)।"
 
 msgid "News"
-msgstr ""
+msgstr "समाचार"
 
 msgid "Next"
-msgstr ""
+msgstr "अगला"
 
 msgid "Next broadcasts"
-msgstr ""
+msgstr "अगला प्रसारण"
 
 msgid "Night blue"
-msgstr ""
+msgstr "रात नीला"
 
 msgid "No channels"
-msgstr ""
+msgstr "कोई चैनल नहीं"
 
 msgid "No description available."
-msgstr ""
+msgstr "कोई विवरण उपलब्ध नहीं।"
 
 msgid "No information"
-msgstr ""
+msgstr "कोई सूचना नहीं है"
 
 msgid "No plugins installed"
-msgstr ""
+msgstr "कोई प्लगइन्स स्थापित नहीं है"
 
 msgid "No programme information for this channel."
-msgstr ""
+msgstr "इस चैनल के लिए कोई कार्यक्रम की जानकारी नहीं."
 
 msgid "No programme information."
-msgstr ""
+msgstr "कार्यक्रम की कोई जानकारी नहीं."
 
 msgid "No recordings"
-msgstr ""
+msgstr "कोई रिकॉर्डिंग नहीं"
 
 msgid "No timers"
-msgstr ""
+msgstr "कोई टाइमर नहीं"
 
 msgid "Nothing found. GREEN for a new search."
-msgstr ""
+msgstr "कुछ भी नहीं मिला। नई खोज के लिए हरा।"
 
 msgid "Nov"
-msgstr ""
+msgstr "नवंबर"
 
 msgid "OAWeather not installed"
-msgstr ""
+msgstr "OAWeather स्थापित नहीं है"
 
 msgid "OK open   ·   EXIT close"
-msgstr ""
+msgstr "ठीक है खोलें · बाहर निकलें बंद करें"
 
 msgid "OK open  ·  INFO programme  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"
-msgstr ""
+msgstr "ठीक है खोलें · सूचना कार्यक्रम · ईपीजी गाइड · नीला क्लासिक मेनू · टीवी से बाहर निकलें"
 
 msgid "OLED black"
-msgstr ""
+msgstr "ओएलईडी काला"
 
 msgid "OSD settings"
-msgstr ""
+msgstr "ओएसडी सेटिंग्स"
 
 msgid "Oct"
-msgstr ""
+msgstr "अक्टूबर"
 
 msgid "Off"
-msgstr ""
+msgstr "बंद"
 
 msgid "On"
-msgstr ""
+msgstr "पर"
 
 msgid "On air"
-msgstr ""
+msgstr "हवा में"
 
 msgid "On air  ·  %d min left"
-msgstr ""
+msgstr "ऑन एयर · %d मिनट शेष"
 
 msgid "On now"
-msgstr ""
+msgstr "अब चालू"
 
 msgid "Open the HeadE2 home"
-msgstr ""
+msgstr "हेडई2 होम खोलें"
 
 msgid "Orange"
-msgstr ""
+msgstr "नारंगी"
 
 msgid "PVR opens the recordings as cards"
-msgstr ""
+msgstr "पीवीआर रिकॉर्डिंग को कार्ड के रूप में खोलता है"
 
 msgid "Plugin key opens the app grid"
-msgstr ""
+msgstr "प्लगइन कुंजी ऐप ग्रिड खोलती है"
 
 msgid "Poster and backdrop from TMDB"
-msgstr ""
+msgstr "टीएमडीबी से पोस्टर और पृष्ठभूमि"
 
 msgid "Posters on recordings"
-msgstr ""
+msgstr "रिकॉर्डिंग पर पोस्टर"
 
 msgid "Power"
-msgstr ""
+msgstr "शक्ति"
 
 msgid "Programme details"
-msgstr ""
+msgstr "कार्यक्रम विवरण"
 
 msgid "Programme images: TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB."
-msgstr ""
+msgstr "कार्यक्रम छवियाँ: टीएमडीबी। यह उत्पाद टीएमडीबी एपीआई का उपयोग करता है लेकिन टीएमडीबी द्वारा समर्थित या प्रमाणित नहीं है।"
 
 msgid "Programme not found in the guide, the timer cannot be created."
-msgstr ""
+msgstr "गाइड में प्रोग्राम नहीं मिला, टाइमर नहीं बनाया जा सका।"
 
 msgid "Providers"
-msgstr ""
+msgstr "प्रदाताओं"
 
 msgid "Purple"
-msgstr ""
+msgstr "बैंगनी"
 
 msgid "Quick"
-msgstr ""
+msgstr "जल्दी"
 
 msgid "Quick settings"
-msgstr ""
+msgstr "त्वरित सेटिंग"
 
 msgid "Radio"
-msgstr ""
+msgstr "रेडियो"
 
 msgid "Record"
-msgstr ""
+msgstr "अभिलेख"
 
 msgid "Record now"
-msgstr ""
+msgstr "अभी रिकॉर्ड करें"
+
+msgid ""
+"Record timers and HeadE2 reminders as cards, with a coloured state.\n"
+"\n"
+"• OK: edit a timer. RED: delete. BLUE: classic OpenATV timer list (new manual timer, log).\n"
+"• A reminder is set with YELLOW in the programme details or in the guide details. A few minutes before the start a notice appears: OK switches to the channel, EXIT closes it. Nothing changes channel by itself.\n"
+"• How many minutes before: HeadE2 settings › Reminders."
+msgstr "रंगीन स्थिति के साथ टाइमर और हेडई2 अनुस्मारक को कार्ड के रूप में रिकॉर्ड करें।\n\n• ठीक: टाइमर संपादित करें. लाल: हटाएं. नीला: क्लासिक ओपनएटीवी टाइमर सूची (नया मैनुअल टाइमर, लॉग)।\n• प्रोग्राम विवरण या गाइड विवरण में पीले रंग के साथ एक अनुस्मारक सेट किया गया है। प्रारंभ से कुछ मिनट पहले एक सूचना दिखाई देती है: OK चैनल पर स्विच करता है, EXIT इसे बंद कर देता है। कोई भी चीज़ अपने आप चैनल नहीं बदलती.\n• कितने मिनट पहले: हेडई2 सेटिंग्स › अनुस्मारक।"
 
 msgid "Recording"
-msgstr ""
+msgstr "रिकॉर्डिंग"
 
 msgid "Recordings"
-msgstr ""
+msgstr "रिकॉर्डिंग"
 
 msgid "Reminder"
-msgstr ""
+msgstr "अनुस्मारक"
 
 msgid "Reminder notice (minutes before)"
-msgstr ""
+msgstr "अनुस्मारक सूचना (मिनट पहले)"
 
 msgid "Reminders"
-msgstr ""
+msgstr "अनुस्मारक"
 
 msgid "Remove reminder"
-msgstr ""
+msgstr "अनुस्मारक हटाएँ"
 
 msgid "Remove timer"
-msgstr ""
+msgstr "टाइमर हटाएँ"
 
 msgid "Respect hotkeys"
-msgstr ""
+msgstr "हॉटकीज़ का सम्मान करें"
 
 msgid "SETUP opens the settings as cards"
-msgstr ""
+msgstr "SETUP सेटिंग्स को कार्ड के रूप में खोलता है"
 
 msgid "Sat"
-msgstr ""
+msgstr "बैठा"
 
 msgid "Satellites"
-msgstr ""
+msgstr "उपग्रहों"
 
 msgid "Scan the code with your phone camera"
-msgstr ""
+msgstr "अपने फोन कैमरे से कोड को स्कैन करें"
 
 msgid "Scheduled"
-msgstr ""
+msgstr "अनुसूचित"
 
 msgid "Search"
-msgstr ""
+msgstr "खोज"
 
 msgid "Sep"
-msgstr ""
+msgstr "सितम्बर"
 
 msgid "Settings"
-msgstr ""
+msgstr "सेटिंग्स"
+
+msgid "Settings and appearance"
+msgstr "सेटिंग्स और दिखावट"
 
 msgid "Settings with HeadE2 look"
-msgstr ""
+msgstr "हेडई2 लुक वाली सेटिंग्स"
 
 msgid "Show"
-msgstr ""
+msgstr "दिखाओ"
 
 msgid "Show the Continue watching row"
-msgstr ""
+msgstr "देखना जारी रखें पंक्ति दिखाएँ"
 
 msgid "Show the Favourites row"
-msgstr ""
+msgstr "पसंदीदा पंक्ति दिखाएँ"
 
 msgid "Show the On now row"
-msgstr ""
+msgstr "अभी चालू पंक्ति दिखाएँ"
 
 msgid "Shows"
-msgstr ""
+msgstr "दिखाता है"
 
 msgid "Shows in the home the channels you watch the most."
-msgstr ""
+msgstr "घर में वे चैनल दिखाता है जिन्हें आप सबसे अधिक देखते हैं।"
 
 msgid "Shows in the home the recordings you started and did not finish."
-msgstr ""
+msgstr "घर में वह रिकॉर्डिंग दिखाता है जो आपने शुरू की थी और ख़त्म नहीं की थी।"
 
 msgid "Shows the channels of the current bouquet with the programme on air in the home."
-msgstr ""
+msgstr "घर में प्रसारित होने वाले कार्यक्रम के साथ वर्तमान गुलदस्ते के चैनल दिखाता है।"
 
 msgid "Sleep timer"
-msgstr ""
+msgstr "सोने का टाइमर"
 
 msgid "Smart TV interface - settings"
-msgstr ""
+msgstr "स्मार्ट टीवी इंटरफ़ेस - सेटिंग्स"
 
 msgid "Sport"
-msgstr ""
+msgstr "खेल"
 
 msgid "Starting in %d min"
-msgstr ""
+msgstr "%d मिनट में शुरू हो रहा है"
 
 msgid "Starting now"
-msgstr ""
+msgstr "अभी शुरू हो रहा है"
 
 msgid "Subtitles"
-msgstr ""
+msgstr "उपशीर्षक"
 
 msgid "Sun"
-msgstr ""
+msgstr "सूरज"
 
 msgid "TIMER opens the timers as cards"
-msgstr ""
+msgstr "TIMER टाइमर को कार्ड के रूप में खोलता है"
 
 msgid "TMDB API key (v3)"
-msgstr ""
+msgstr "टीएमडीबी एपीआई कुंजी (v3)"
 
 msgid "TMDB images"
-msgstr ""
+msgstr "टीएमडीबी छवियां"
 
 msgid "TMDB language"
-msgstr ""
+msgstr "टीएमडीबी भाषा"
+
+msgid "TV / Radio"
+msgstr "टीवी/रेडियो"
 
 msgid "TV guide"
-msgstr ""
+msgstr "टीवी गाइड"
 
 msgid "Terrestrial"
-msgstr ""
+msgstr "लौकिक"
 
 msgid "Thank you!"
-msgstr ""
+msgstr "धन्यवाद!"
 
 msgid "The EPG key opens the HeadE2 grid TV guide."
-msgstr ""
+msgstr "ईपीजी कुंजी हेडई2 ग्रिड टीवी गाइड खोलती है।"
 
 msgid "The INFO key opens the details of the programme on air, with poster, plot and Record."
-msgstr ""
+msgstr "INFO कुंजी पोस्टर, प्लॉट और रिकॉर्ड के साथ ऑन एयर कार्यक्रम का विवरण खोलती है।"
 
 msgid "The MENU key opens the HeadE2 home instead of the classic main menu. In the home, the BLUE key opens the classic menu."
-msgstr ""
+msgstr "मेनू कुंजी क्लासिक मुख्य मेनू के बजाय हेडई2 होम खोलती है। घर में, नीली कुंजी क्लासिक मेनू खोलती है।"
 
 msgid "The PVR / VIDEO key opens the HeadE2 recordings as cards."
-msgstr ""
+msgstr "पीवीआर/वीडियो कुंजी हेडई2 रिकॉर्डिंग को कार्ड के रूप में खोलती है।"
 
 msgid "The SETUP key (on remotes that have it) opens the settings as a grid of cards."
-msgstr ""
+msgstr "सेटअप कुंजी (जिस रिमोट पर यह है) सेटिंग्स को कार्ड के ग्रिड के रूप में खोलती है।"
 
 msgid "The channel info bar takes the HeadE2 look. A GUI restart is needed. If something goes wrong, turn it off here."
-msgstr ""
+msgstr "चैनल जानकारी बार हेडई2 लुक लेता है। GUI पुनरारंभ की आवश्यकता है. अगर कुछ गलत होता है तो उसे यहीं बंद कर दें."
 
 msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
-msgstr ""
+msgstr "चैनल सूची खोलने वाली कुंजियाँ (ऊपर/नीचे, ओके, टीवी, बुके, लॉन्ग सीएच) हेडई2 बुके और चैनलों को कार्ड के रूप में खोलती हैं। सूची में, पीला क्लासिक (गुलदस्ते संपादित करने के लिए) खोलता है।"
 
 msgid "The plugin / directory key opens the HeadE2 app grid instead of the classic plugin browser."
-msgstr ""
+msgstr "प्लगइन/निर्देशिका कुंजी क्लासिक प्लगइन ब्राउज़र के बजाय हेडई2 ऐप ग्रिड खोलती है।"
+
+msgid ""
+"The recordings folder as cards, with TMDB posters and how much you watched.\n"
+"\n"
+"• OK: play (from where you stopped) or open a folder. EXIT: folder up.\n"
+"• YELLOW: sort by date or by name.\n"
+"• BLUE: classic OpenATV list, to delete, move or rename.\n"
+"• Recordings started and not finished also appear in the home, in Continue watching."
+msgstr "कार्ड के रूप में रिकॉर्डिंग फ़ोल्डर, टीएमडीबी पोस्टर के साथ और आपने कितना देखा।\n\n• ठीक: खेलें (जहां आप रुके थे वहां से) या कोई फ़ोल्डर खोलें। बाहर निकलें: फ़ोल्डर ऊपर.\n• पीला: दिनांक या नाम के अनुसार क्रमबद्ध करें।\n• नीला: क्लासिक ओपनएटीवी सूची, हटाने, स्थानांतरित करने या नाम बदलने के लिए।\n• रिकॉर्डिंग शुरू हुई और ख़त्म नहीं हुई, यह भी होम में, देखना जारी रखें में दिखाई देती है।"
 
 msgid "The timer key opens the HeadE2 timers as cards."
-msgstr ""
+msgstr "टाइमर कुंजी हेडई2 टाइमर को कार्ड के रूप में खोलती है।"
 
 msgid "Theme"
-msgstr ""
+msgstr "विषय"
 
 msgid "Thu"
-msgstr ""
+msgstr "गुरु"
 
 msgid "Timers"
-msgstr ""
+msgstr "टाइमर"
+
+msgid "Timers and reminders"
+msgstr "टाइमर और अनुस्मारक"
 
 msgid "Today"
-msgstr ""
+msgstr "आज"
 
 msgid "Tue"
-msgstr ""
+msgstr "मंगल"
 
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
-msgstr ""
+msgstr "हेडई2 इंटरफ़ेस को चालू या बंद करता है। बंद होने पर, प्रत्येक कुंजी मानक OpenATV की तरह काम करती है।"
 
 msgid "Version %s"
-msgstr ""
+msgstr "संस्करण %s"
+
+msgid ""
+"Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n"
+"\n"
+"• HeadE2 is free software (GNU GPL v3).\n"
+"• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
+msgstr "संस्करण, क्रेडिट और लाइसेंस: होम में अबाउट कार्ड या हेडई2 सेटिंग्स में नीला।\n\n• हेडई2 मुफ़्त सॉफ़्टवेयर (जीएनयू जीपीएल वी3) है।\n• यदि आपको यह पसंद है, तो आप उस स्क्रीन पर पेपैल या को-फाई क्यूआर कोड के साथ डेवलपर को कॉफी की पेशकश कर सकते हैं। धन्यवाद!"
 
 msgid "Video settings"
-msgstr ""
+msgstr "वीडियो सेटिंग"
 
 msgid "W"
-msgstr ""
+msgstr "डब्ल्यू"
 
 msgid "Watch the channel"
-msgstr ""
+msgstr "चैनल देखें"
 
 msgid "Weather"
-msgstr ""
+msgstr "मौसम"
 
 msgid "Weather: OAWeather"
-msgstr ""
+msgstr "मौसम: OAWeather"
 
 msgid "Wed"
-msgstr ""
+msgstr "बुध"
 
 msgid "When the cache grows past this size, the images not used for the longest time are deleted."
-msgstr ""
+msgstr "जब कैश इस आकार से अधिक हो जाता है, तो लंबे समय तक उपयोग न की गई छवियां हटा दी जाती हैं।"
 
 msgid "Where downloaded posters and backdrops are kept. On hard disk or USB they are kept after a restart and the box does not download them again."
-msgstr ""
+msgstr "जहां डाउनलोड किए गए पोस्टर और बैकड्रॉप रखे जाते हैं। हार्ड डिस्क या यूएसबी पर उन्हें पुनः आरंभ करने के बाद रखा जाता है और बॉक्स उन्हें दोबारा डाउनलोड नहीं करता है।"
 
 msgid "Wind"
-msgstr ""
+msgstr "हवा"
 
 msgid "Without subservices the GREEN key opens the screen chosen in OpenATV (Settings › Usage › green key: timers or plugin browser) in its HeadE2 version. With subservices it stays OpenATV's."
-msgstr ""
+msgstr "उपसेवाओं के बिना ग्रीन कुंजी अपने हेडई2 संस्करण में ओपनएटीवी (सेटिंग्स › उपयोग › हरी कुंजी: टाइमर या प्लगइन ब्राउज़र) में चुनी गई स्क्रीन को खोलती है। उपसेवाओं के साथ यह OpenATV का ही बना रहता है।"
 
 msgid "Writes extra HeadE2 lines in the enigma2 log."
-msgstr ""
+msgstr "Enigma2 लॉग में अतिरिक्त हेडE2 लाइनें लिखता है।"
 
 msgid "back"
-msgstr ""
+msgstr "पीछे"
 
 msgid "bouquet"
-msgstr ""
+msgstr "पुष्प गुच्छ"
 
 msgid "channel number"
-msgstr ""
+msgstr "चैनल संख्या"
 
 msgid "classic browser"
-msgstr ""
+msgstr "क्लासिक ब्राउज़र"
 
 msgid "classic list"
-msgstr ""
+msgstr "क्लासिक सूची"
 
 msgid "classic list (delete, move)"
-msgstr ""
+msgstr "क्लासिक सूची (हटाएं, स्थानांतरित करें)"
 
 msgid "classic timers (new, log)"
-msgstr ""
+msgstr "क्लासिक टाइमर (नया, लॉग)"
 
 msgid "close"
-msgstr ""
+msgstr "बंद करना"
 
 msgid "confirm"
-msgstr ""
+msgstr "पुष्टि करना"
 
 msgid "day"
-msgstr ""
+msgstr "दिन"
 
 msgid "delete"
-msgstr ""
+msgstr "मिटाना"
 
 msgid "details"
-msgstr ""
+msgstr "विवरण"
 
 msgid "download"
-msgstr ""
+msgstr "डाउनलोड करना"
 
 msgid "edit"
-msgstr ""
+msgstr "संपादन करना"
 
 msgid "folder up"
-msgstr ""
+msgstr "फ़ोल्डर ऊपर"
 
 msgid "full weather plugin"
-msgstr ""
+msgstr "पूर्ण मौसम प्लगइन"
 
 msgid "genre"
-msgstr ""
+msgstr "शैली"
 
 msgid "go to entry"
-msgstr ""
+msgstr "प्रवेश पर जाएँ"
 
 msgid "guide"
-msgstr ""
+msgstr "मार्गदर्शक"
 
 msgid "level up"
-msgstr ""
+msgstr "ऊपर का स्तर"
 
 msgid "n/a"
-msgstr ""
+msgstr "एन/ए"
 
 msgid "new search"
-msgstr ""
+msgstr "नई खोज"
 
 msgid "next day"
-msgstr ""
+msgstr "अगले दिन"
 
 msgid "open"
-msgstr ""
+msgstr "खुला"
 
 msgid "page"
-msgstr ""
+msgstr "पेज"
 
 msgid "previous day"
-msgstr ""
+msgstr "पिछला दिन"
 
 msgid "rain %d%%"
-msgstr ""
+msgstr "बारिश %d%%"
 
 msgid "record"
-msgstr ""
+msgstr "अभिलेख"
 
 msgid "reminder"
-msgstr ""
+msgstr "अनुस्मारक"
 
 msgid "remove"
-msgstr ""
+msgstr "निकालना"
 
 msgid "scroll text"
-msgstr ""
+msgstr "पाठ स्क्रॉल करें"
 
 msgid "sort"
-msgstr ""
+msgstr "क्रम से लगाना"
+
+msgid "topic"
+msgstr "विषय"
 
 msgid "update"
-msgstr ""
+msgstr "अद्यतन"
 
 msgid "watch"
-msgstr ""
+msgstr "घड़ी"
 
 msgid "watch / details"
-msgstr ""
+msgstr "देखें/विवरण"
 
 msgid "watch / open"
-msgstr ""
+msgstr "देखना/खोलना"
 
 msgid "watched %d%%"
-msgstr ""
+msgstr "%d%% देखा"
 
 msgid "weather settings (city)"
-msgstr ""
+msgstr "मौसम सेटिंग (शहर)"

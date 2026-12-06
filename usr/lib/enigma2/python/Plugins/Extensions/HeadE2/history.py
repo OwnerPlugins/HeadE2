@@ -39,153 +39,133 @@ MAX_ENTRIES = 300
 
 
 def isRecording(refString):
-    """A file played from disk (recording, video) rather than a broadcast channel."""
-    parts = refString.split(":")
-    return len(parts) > 10 and parts[10].startswith("/")
+	"""A file played from disk (recording, video) rather than a broadcast channel."""
+	parts = refString.split(":")
+	return len(parts) > 10 and parts[10].startswith("/")
 
 
 class WatchHistory:
-    def __init__(self):
-        self.session = None
-        # Reference string -> {"s": seconds, "t": last time watched}.
-        self.data = None
-        self.current = None
-        self.since = 0
+	def __init__(self):
+		self.session = None
+		self.data = None  # Reference string -> {"s": seconds, "t": last time watched}.
+		self.current = None
+		self.since = 0
 
-    def start(self, session):
-        if self.session is not None:
-            return
-        self.session = session
-        try:
-            session.nav.event.append(self.navEvent)
-        except Exception:
-            print_exc()
-        self.serviceChanged()
+	def start(self, session):
+		if self.session is not None:
+			return
+		self.session = session
+		try:
+			session.nav.event.append(self.navEvent)
+		except Exception:
+			print_exc()
+		self.serviceChanged()
 
-    def load(self):
-        if self.data is None:
-            try:
-                with open(HISTORY_FILE, encoding="utf-8") as fd:
-                    self.data = load(fd)
-                if not isinstance(self.data, dict):
-                    self.data = {}
-            except (OSError, ValueError):
-                self.data = {}
-        return self.data
+	def load(self):
+		if self.data is None:
+			try:
+				with open(HISTORY_FILE, encoding="utf-8") as fd:
+					self.data = load(fd)
+				if not isinstance(self.data, dict):
+					self.data = {}
+			except (OSError, ValueError):
+				self.data = {}
+		return self.data
 
-    def save(self):
-        try:
-            makedirs("/etc/enigma2/HeadE2", exist_ok=True)
-            temporary = HISTORY_FILE + ".tmp"
-            with open(temporary, "w", encoding="utf-8") as fd:
-                dump(self.data, fd)
-            replace(temporary, HISTORY_FILE)
-        except OSError:
-            print_exc()
+	def save(self):
+		try:
+			makedirs("/etc/enigma2/HeadE2", exist_ok=True)
+			temporary = HISTORY_FILE + ".tmp"
+			with open(temporary, "w", encoding="utf-8") as fd:
+				dump(self.data, fd)
+			replace(temporary, HISTORY_FILE)
+		except OSError:
+			print_exc()
 
-    def navEvent(self, event):
-        if event == iPlayableService.evStart:
-            self.serviceChanged()
+	def navEvent(self, event):
+		if event == iPlayableService.evStart:
+			self.serviceChanged()
 
-    def serviceChanged(self):
-        """Closes the time on the channel left, starts counting on the new one."""
-        now = time()
-        self.closeCurrent(now)
-        try:
-            ref = self.session.nav.getCurrentlyPlayingServiceOrGroup()
-            refString = ref.toString() if ref is not None else ""
-        except Exception:
-            refString = ""
-        self.current = refString if refString and not isRecording(
-            refString) else None
-        self.since = now
+	def serviceChanged(self):
+		"""Closes the time on the channel left, starts counting on the new one."""
+		now = time()
+		self.closeCurrent(now)
+		try:
+			ref = self.session.nav.getCurrentlyPlayingServiceOrGroup()
+			refString = ref.toString() if ref is not None else ""
+		except Exception:
+			refString = ""
+		self.current = refString if refString and not isRecording(refString) else None
+		self.since = now
 
-    def closeCurrent(self, now):
-        if self.current and now - self.since >= MIN_SECONDS:
-            data = self.load()
-            entry = data.setdefault(self.current, {"s": 0, "t": 0})
-            # A day left on one channel counts 6 hours.
-            entry["s"] = int(entry.get("s", 0) +
-                             min(now - self.since, 6 * 3600))
-            entry["t"] = int(now)
-            if len(data) > MAX_ENTRIES:
-                for key in sorted(
-                        data, key=lambda k: self.score(
-                            data[k], now))[
-                        :len(data) - MAX_ENTRIES]:
-                    del data[key]
-            self.save()
-            debug(f"History: {self.current} +{int(now - self.since)}s")
+	def closeCurrent(self, now):
+		if self.current and now - self.since >= MIN_SECONDS:
+			data = self.load()
+			entry = data.setdefault(self.current, {"s": 0, "t": 0})
+			entry["s"] = int(entry.get("s", 0) + min(now - self.since, 6 * 3600))  # A day left on one channel counts 6 hours.
+			entry["t"] = int(now)
+			if len(data) > MAX_ENTRIES:
+				for key in sorted(data, key=lambda k: self.score(data[k], now))[:len(data) - MAX_ENTRIES]:
+					del data[key]
+			self.save()
+			debug(f"History: {self.current} +{int(now - self.since)}s")
 
-    @staticmethod
-    def score(entry, now):
-        ageDays = max(0.0, (now - entry.get("t", 0)) / 86400.0)
-        return entry.get("s", 0) * 0.5 ** (ageDays / HALF_LIFE_DAYS)
+	@staticmethod
+	def score(entry, now):
+		ageDays = max(0.0, (now - entry.get("t", 0)) / 86400.0)
+		return entry.get("s", 0) * 0.5 ** (ageDays / HALF_LIFE_DAYS)
 
-    def favourites(self, count=15, radio=None):
-        """Most watched channels, best first: list of eServiceReference.  radio: only radio
-        (True), only TV (False) or both (None)."""
-        now = time()
-        data = dict(self.load())
-        # The channel on now counts too.
-        if self.current and now - self.since >= MIN_SECONDS:
-            entry = dict(data.get(self.current, {"s": 0}))
-            entry["s"] = entry.get("s", 0) + now - self.since
-            entry["t"] = now
-            data[self.current] = entry
-        refs = []
-        for key in sorted(
-                data,
-                key=lambda k: self.score(
-                    data[k],
-                    now),
-                reverse=True):
-            ref = eServiceReference(key)
-            if not ref.valid():
-                continue
-            if radio is not None:
-                from .channels import isRadioRef
-                if isRadioRef(ref) != radio:
-                    continue
-            refs.append(ref)
-            if len(refs) >= count:
-                break
-        return refs
+	def favourites(self, count=15, radio=None):
+		"""Most watched channels, best first: list of eServiceReference.  radio: only radio
+		(True), only TV (False) or both (None)."""
+		now = time()
+		data = dict(self.load())
+		if self.current and now - self.since >= MIN_SECONDS:  # The channel on now counts too.
+			entry = dict(data.get(self.current, {"s": 0}))
+			entry["s"] = entry.get("s", 0) + now - self.since
+			entry["t"] = now
+			data[self.current] = entry
+		refs = []
+		for key in sorted(data, key=lambda k: self.score(data[k], now), reverse=True):
+			ref = eServiceReference(key)
+			if not ref.valid():
+				continue
+			if radio is not None:
+				from .channels import isRadioRef
+				if isRadioRef(ref) != radio:
+					continue
+			refs.append(ref)
+			if len(refs) >= count:
+				break
+		return refs
 
 
 def continueWatching(count=15):
-    """Recordings started and not finished, last watched first: list of
-    (eServiceReference, title, percent watched, minutes left)."""
-    try:
-        from Screens.InfoBarGenerics import resumePointCache
-    except ImportError:
-        return []
-    items = []
-    for key, entry in sorted(resumePointCache.items(
-    ), key=lambda item: item[1][0] if item[1] else 0, reverse=True):
-        try:
-            lastSeen, position, length = entry
-            path = key.split(":")[-1]
-            if not position or not length or not path.startswith(
-                    "/") or not exists(path):
-                continue
-            percent = int(position * 100 / length)
-            if percent < 3 or percent > 92:  # Barely started or watched to the credits.
-                continue
-            ref = eServiceReference(key)
-            info = eServiceCenter.getInstance().info(ref)
-            title = (
-                info.getName(ref) if info else "") or splitext(
-                basename(path))[0]
-            items.append(
-                (ref, title, percent, max(
-                    1, int(
-                        (length - position) / 90000 / 60))))
-        except Exception:
-            continue
-        if len(items) >= count:
-            break
-    return items
+	"""Recordings started and not finished, last watched first: list of
+	(eServiceReference, title, percent watched, minutes left)."""
+	try:
+		from Screens.InfoBarGenerics import resumePointCache
+	except ImportError:
+		return []
+	items = []
+	for key, entry in sorted(resumePointCache.items(), key=lambda item: item[1][0] if item[1] else 0, reverse=True):
+		try:
+			lastSeen, position, length = entry
+			path = key.split(":")[-1]
+			if not position or not length or not path.startswith("/") or not exists(path):
+				continue
+			percent = int(position * 100 / length)
+			if percent < 3 or percent > 92:  # Barely started or watched to the credits.
+				continue
+			ref = eServiceReference(key)
+			info = eServiceCenter.getInstance().info(ref)
+			title = (info.getName(ref) if info else "") or splitext(basename(path))[0]
+			items.append((ref, title, percent, max(1, int((length - position) / 90000 / 60))))
+		except Exception:
+			continue
+		if len(items) >= count:
+			break
+	return items
 
 
 history = WatchHistory()

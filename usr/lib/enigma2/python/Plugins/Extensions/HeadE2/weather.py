@@ -33,192 +33,137 @@ from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, TEXT, TEXT_2, TEXT_3, acc
 
 
 def buildSkin():
-    T.applyTheme()
-    a = e2(accent())
-    keys = footer([("◀ ▶", _("day")), ("OK", _("full weather plugin")),
-                  ("blue", _("weather settings (city)")), ("EXIT", _("back"))])
-    return f"""
-    <screen name="HeadE2Weather" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{e2(T.BG)}" resolution="1920,1080">
-        {header()}
-        <widget name="city" position="96,180" size="1100,48" font="{FONT_SEMI};30" foregroundColor="{a}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
-        <widget name="icon" position="96,236" size="150,150" alphaTest="blend" scale="centerScaled" zPosition="1" />
-        <widget name="temperature" position="270,220" size="500,130" font="{FONT_BOLD};104" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
-        <widget name="condition" position="276,350" size="700,40" font="{FONT_SEMI};30" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
-        <widget name="details" position="1000,250" size="820,150" font="{FONT_REGULAR};25" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" zPosition="1" />
-        <widget name="forecastLabel" position="96,416" size="800,40" font="{FONT_BOLD};28" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" zPosition="1" />
-        <widget source="days" render="Listbox" position="80,460" size="1760,260" listOrientation="horizontal" itemWidth="290" itemHeight="250" backgroundColor="{e2(T.BG)}" backgroundColorSelected="{e2(T.BG)}" selectionPixmap="{accentImagePath(f'ring_day_{resolutionName()}')}" scrollbarMode="showNever" zPosition="1">
-            <template name="Default" fonts="{FONT_SEMI};26,{FONT_BOLD};34,{FONT_REGULAR};21" itemWidth="290" itemHeight="250">
-                <mode name="default">
-                    <pixmap index="Background" position="8,8" size="274,234" alpha="blend" scale="scale" />
-                    <text index="Day" position="20,22" size="250,36" font="0" horizontalAlignment="center" foregroundColor="{e2(TEXT)}" foregroundColorSelected="{e2(TEXT)}" />
-                    <pixmap index="Icon" position="105,64" size="80,80" alpha="blend" scale="centerScaled" />
-                    <text index="Temperatures" position="20,150" size="250,44" font="1" horizontalAlignment="center" foregroundColor="{e2(TEXT)}" foregroundColorSelected="{e2(TEXT)}" />
-                    <text index="Rain" position="20,198" size="250,32" font="2" horizontalAlignment="center" foregroundColor="{e2(TEXT_3)}" foregroundColorSelected="{e2(TEXT_2)}" />
-                </mode>
-            </template>
-        </widget>
-        <widget name="hourLabel" position="96,734" size="1720,40" font="{FONT_BOLD};26" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
-        <widget source="hours" render="Listbox" position="80,780" size="1760,240" listOrientation="horizontal" itemWidth="146" itemHeight="232" backgroundColor="{e2(T.BG)}" backgroundColorSelected="{e2(T.BG)}" scrollbarMode="showNever" selectionDisabled="1" zPosition="1">
-            <template name="Default" fonts="{FONT_SEMI};22,{FONT_BOLD};30,{FONT_REGULAR};19" itemWidth="146" itemHeight="232">
-                <mode name="default">
-                    <rectangle index="Time" position="6,6" size="134,220" backgroundColor="{e2(T.PANEL)}" backgroundColorSelected="{e2(T.PANEL)}" cornerRadius="18" />
-                    <text index="Time" position="6,20" size="134,32" font="0" horizontalAlignment="center" foregroundColor="{e2(TEXT_2)}" foregroundColorSelected="{e2(TEXT_2)}" />
-                    <pixmap index="Icon" position="37,62" size="72,72" alpha="blend" scale="centerScaled" />
-                    <text index="Temperature" position="6,140" size="134,40" font="1" horizontalAlignment="center" foregroundColor="{e2(TEXT)}" foregroundColorSelected="{e2(TEXT)}" />
-                    <text index="Rain" position="6,184" size="134,30" font="2" horizontalAlignment="center" foregroundColor="{e2(TEXT_3)}" foregroundColorSelected="{e2(TEXT_3)}" />
-                </mode>
-            </template>
-        </widget>
-        {keys}
-    </screen>"""
+	T.applyTheme()
+	a = e2(accent())
+	keys = footer([("◀ ▶", _("day")), ("OK", _("full weather plugin")), ("blue", _("weather settings (city)")), ("EXIT", _("back"))])
+	return f"""
+	<screen name="HeadE2Weather" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{e2(T.BG)}" resolution="1920,1080">
+		{header()}
+		<widget name="city" position="96,180" size="1100,48" font="{FONT_SEMI};30" foregroundColor="{a}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
+		<widget name="icon" position="96,236" size="150,150" alphaTest="blend" scale="centerScaled" zPosition="1" />
+		<widget name="temperature" position="270,220" size="500,130" font="{FONT_BOLD};104" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
+		<widget name="condition" position="276,350" size="700,40" font="{FONT_SEMI};30" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
+		<widget name="details" position="1000,250" size="820,150" font="{FONT_REGULAR};25" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" zPosition="1" />
+		<widget name="forecastLabel" position="96,416" size="800,40" font="{FONT_BOLD};28" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" zPosition="1" />
+		<widget source="days" render="Listbox" position="80,460" size="1760,260" listOrientation="horizontal" itemWidth="290" itemHeight="250" backgroundColor="{e2(T.BG)}" backgroundColorSelected="{e2(T.BG)}" selectionPixmap="{accentImagePath(f'ring_day_{resolutionName()}')}" scrollbarMode="showNever" zPosition="1">
+			<template name="Default" fonts="{FONT_SEMI};26,{FONT_BOLD};34,{FONT_REGULAR};21" itemWidth="290" itemHeight="250">
+				<mode name="default">
+					<pixmap index="Background" position="8,8" size="274,234" alpha="blend" scale="scale" />
+					<text index="Day" position="20,22" size="250,36" font="0" horizontalAlignment="center" foregroundColor="{e2(TEXT)}" foregroundColorSelected="{e2(TEXT)}" />
+					<pixmap index="Icon" position="105,64" size="80,80" alpha="blend" scale="centerScaled" />
+					<text index="Temperatures" position="20,150" size="250,44" font="1" horizontalAlignment="center" foregroundColor="{e2(TEXT)}" foregroundColorSelected="{e2(TEXT)}" />
+					<text index="Rain" position="20,198" size="250,32" font="2" horizontalAlignment="center" foregroundColor="{e2(TEXT_3)}" foregroundColorSelected="{e2(TEXT_2)}" />
+				</mode>
+			</template>
+		</widget>
+		<widget name="hourLabel" position="96,734" size="1720,40" font="{FONT_BOLD};26" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
+		<widget source="hours" render="Listbox" position="80,780" size="1760,240" listOrientation="horizontal" itemWidth="146" itemHeight="232" backgroundColor="{e2(T.BG)}" backgroundColorSelected="{e2(T.BG)}" scrollbarMode="showNever" selectionDisabled="1" zPosition="1">
+			<template name="Default" fonts="{FONT_SEMI};22,{FONT_BOLD};30,{FONT_REGULAR};19" itemWidth="146" itemHeight="232">
+				<mode name="default">
+					<rectangle index="Time" position="6,6" size="134,220" backgroundColor="{e2(T.PANEL)}" backgroundColorSelected="{e2(T.PANEL)}" cornerRadius="18" />
+					<text index="Time" position="6,20" size="134,32" font="0" horizontalAlignment="center" foregroundColor="{e2(TEXT_2)}" foregroundColorSelected="{e2(TEXT_2)}" />
+					<pixmap index="Icon" position="37,62" size="72,72" alpha="blend" scale="centerScaled" />
+					<text index="Temperature" position="6,140" size="134,40" font="1" horizontalAlignment="center" foregroundColor="{e2(TEXT)}" foregroundColorSelected="{e2(TEXT)}" />
+					<text index="Rain" position="6,184" size="134,30" font="2" horizontalAlignment="center" foregroundColor="{e2(TEXT_3)}" foregroundColorSelected="{e2(TEXT_3)}" />
+				</mode>
+			</template>
+		</widget>
+		{keys}
+	</screen>"""
 
 
 class HeadE2Weather(Screen):
-    def __init__(self, session):
-        registerFonts()
-        self.skin = buildSkin()
-        Screen.__init__(self, session)
-        self.skinName = "HeadE2Weather"
-        self.setTitle(_("Weather"))
-        self.weather = Weather(session)
-        for name in (
-            "temperature",
-            "condition",
-            "city",
-            "details",
-            "forecastLabel",
-                "hourLabel"):
-            self[name] = Label("")
-        self["icon"] = Pixmap()
-        self["days"] = List(
-            [],
-            indexNames={
-                "Background": 0,
-                "Day": 1,
-                "Icon": 2,
-                "Temperatures": 3,
-                "Text": 4,
-                "Rain": 5,
-                "Offset": 6})
-        self["days"].onSelectionChanged.append(self.dayChanged)
-        self["hours"] = List(
-            [],
-            indexNames={
-                "Time": 0,
-                "Icon": 1,
-                "Temperature": 2,
-                "Rain": 3})
-        self["actions"] = ActionMap(["OkCancelActions",
-                                     "ColorActions",
-                                     "MenuActions",
-                                     "DirectionActions"],
-                                    {"left": lambda: self["days"].goLeft(),
-                                     "right": lambda: self["days"].goRight(),
-                                     "ok": self.openPlugin,
-                                     "blue": self.openSettings,
-                                     "cancel": self.close,
-                                     "menu": self.close,
-                                     },
-                                    prio=-1)
-        self.onLayoutFinish.append(self.load)
+	def __init__(self, session):
+		registerFonts()
+		self.skin = buildSkin()
+		Screen.__init__(self, session)
+		self.skinName = "HeadE2Weather"
+		self.setTitle(_("Weather"))
+		self.weather = Weather(session)
+		for name in ("temperature", "condition", "city", "details", "forecastLabel", "hourLabel"):
+			self[name] = Label("")
+		self["icon"] = Pixmap()
+		self["days"] = List([], indexNames={"Background": 0, "Day": 1, "Icon": 2, "Temperatures": 3, "Text": 4, "Rain": 5, "Offset": 6})
+		self["days"].onSelectionChanged.append(self.dayChanged)
+		self["hours"] = List([], indexNames={"Time": 0, "Icon": 1, "Temperature": 2, "Rain": 3})
+		self["actions"] = ActionMap(["OkCancelActions", "ColorActions", "MenuActions", "DirectionActions"], {
+			"left": lambda: self["days"].goLeft(),
+			"right": lambda: self["days"].goRight(),
+			"ok": self.openPlugin,
+			"blue": self.openSettings,
+			"cancel": self.close,
+			"menu": self.close,
+		}, prio=-1)
+		self.onLayoutFinish.append(self.load)
 
-    def load(self):
-        source = self.weather.source()
-        if source is None:
-            self["city"].setText(_("OAWeather not installed"))
-            self["condition"].setText(
-                _("Install OAWeather from Plugins > Download plugins to see the weather."))
-            self["icon"].hide()
-            return
-        icon = loadPixmap(
-            imagePath(f"weather_{self.weather.iconName() or 'cloud'}.png"))
-        if icon is not None:
-            self["icon"].instance.setPixmap(icon)
-        self["temperature"].setText(self.weather.temperature() or "--")
-        self["condition"].setText(self.weather.condition())
-        self["city"].setText(
-            self.weather.city() or _("City not set (BLUE key)"))
-        details = []
-        for label, getter in ((_("Feels like"), lambda: source.getFeeltemp()), (_("Humidity"), lambda: source.getHumidity(
-        )), (_("Wind"), lambda: f"{source.getWindSpeed()} {source.getWindDirName()}")):
-            try:
-                value = str(getter()).strip()
-                if value and _("n/a") not in value:
-                    details.append(f"{label}:  {value}")
-            except Exception:
-                pass
-        self["details"].setText("\n".join(details))
-        self["forecastLabel"].setText(_("Forecast"))
-        background = loadPixmap(themedImagePath("card_menu"))
-        days = []
-        for day in range(0, 6):
-            try:
-                name = _("Today") if day == 0 else str(
-                    source.getKeyforDay("day", day, "")).strip()
-                if not name:
-                    continue
-                code = str(source.getYahooCode(day)).strip()
-                icon = loadPixmap(
-                    imagePath(f"weather_{Weather.YAHOO_ICONS.get(code, 'cloud')}.png"))
-                temperatures = f"{source.getMaxTemp(day)}  /  {source.getMinTemp(day)}".replace(
-                    " °", "°")
-                text = str(source.getKeyforDay("text", day, "")).strip()
-                try:
-                    rain = str(source.getPrecipitation(day, True)).strip()
-                except Exception:
-                    rain = ""
-                days.append(
-                    (background,
-                     name.capitalize(),
-                     icon,
-                     temperatures,
-                     text,
-                     rain,
-                     day))
-            except Exception:
-                print_exc()
-        self["days"].setList(days)
-        self.dayChanged()
+	def load(self):
+		source = self.weather.source()
+		if source is None:
+			self["city"].setText(_("OAWeather not installed"))
+			self["condition"].setText(_("Install OAWeather from Plugins > Download plugins to see the weather."))
+			self["icon"].hide()
+			return
+		icon = loadPixmap(imagePath(f"weather_{self.weather.iconName() or 'cloud'}.png"))
+		if icon is not None:
+			self["icon"].instance.setPixmap(icon)
+		self["temperature"].setText(self.weather.temperature() or "--")
+		self["condition"].setText(self.weather.condition())
+		self["city"].setText(self.weather.city() or _("City not set (BLUE key)"))
+		details = []
+		for label, getter in ((_("Feels like"), lambda: source.getFeeltemp()), (_("Humidity"), lambda: source.getHumidity()), (_("Wind"), lambda: f"{source.getWindSpeed()} {source.getWindDirName()}")):
+			try:
+				value = str(getter()).strip()
+				if value and _("n/a") not in value:
+					details.append(f"{label}:  {value}")
+			except Exception:
+				pass
+		self["details"].setText("\n".join(details))
+		self["forecastLabel"].setText(_("Forecast"))
+		background = loadPixmap(themedImagePath("card_menu"))
+		days = []
+		for day in range(0, 6):
+			try:
+				name = _("Today") if day == 0 else str(source.getKeyforDay("day", day, "")).strip()
+				if not name:
+					continue
+				code = str(source.getYahooCode(day)).strip()
+				icon = loadPixmap(imagePath(f"weather_{Weather.YAHOO_ICONS.get(code, 'cloud')}.png"))
+				temperatures = f"{source.getMaxTemp(day)}  /  {source.getMinTemp(day)}".replace(" °", "°")
+				text = str(source.getKeyforDay("text", day, "")).strip()
+				try:
+					rain = str(source.getPrecipitation(day, True)).strip()
+				except Exception:
+					rain = ""
+				days.append((background, name.capitalize(), icon, temperatures, text, rain, day))
+			except Exception:
+				print_exc()
+		self["days"].setList(days)
+		self.dayChanged()
 
-    def dayChanged(self):
-        """Hourly forecast of the day chosen with left / right."""
-        current = self["days"].getCurrent()
-        if not current:
-            self["hourLabel"].setText("")
-            self["hours"].setList([])
-            return
-        _background, name, _icon, _temperatures, text, _rain, day = current
-        hours = self.weather.hourly(day)
-        self["hourLabel"].setText(
-            "   ·   ".join(
-                part for part in (
-                    _("Hour by hour"),
-                    name.capitalize(),
-                    text) if part))
-        rows = [
-            (time,
-             loadPixmap(
-                 imagePath(f"weather_{icon}.png")),
-                f"{temperature}°",
-                _("rain %d%%") %
-                rain) for time,
-            temperature,
-            rain,
-            icon in hours]
-        if not rows:
-            rows = [(_("n/a"), None, "", "")]
-        self["hours"].setList(rows)
+	def dayChanged(self):
+		"""Hourly forecast of the day chosen with left / right."""
+		current = self["days"].getCurrent()
+		if not current:
+			self["hourLabel"].setText("")
+			self["hours"].setList([])
+			return
+		_background, name, _icon, _temperatures, text, _rain, day = current
+		hours = self.weather.hourly(day)
+		self["hourLabel"].setText("   ·   ".join(part for part in (_("Hour by hour"), name.capitalize(), text) if part))
+		rows = [(time, loadPixmap(imagePath(f"weather_{icon}.png")), f"{temperature}°", _("rain %d%%") % rain) for time, temperature, rain, icon in hours]
+		if not rows:
+			rows = [(_("n/a"), None, "", "")]
+		self["hours"].setList(rows)
 
-    def openPlugin(self):
-        plugin = findPlugin("OAWeather")
-        if plugin is not None:
-            plugin(session=self.session)
+	def openPlugin(self):
+		plugin = findPlugin("OAWeather")
+		if plugin is not None:
+			plugin(session=self.session)
 
-    def openSettings(self):
-        try:
-            from Plugins.Extensions.OAWeather.plugin import WeatherSettingsView
-            self.session.openWithCallback(
-                lambda *args: self.load(), WeatherSettingsView)
-        except Exception:
-            print_exc()
-            self.openPlugin()
+	def openSettings(self):
+		try:
+			from Plugins.Extensions.OAWeather.plugin import WeatherSettingsView
+			self.session.openWithCallback(lambda *args: self.load(), WeatherSettingsView)
+		except Exception:
+			print_exc()
+			self.openPlugin()

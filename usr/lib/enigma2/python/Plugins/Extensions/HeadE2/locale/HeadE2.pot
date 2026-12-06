@@ -43,10 +43,10 @@ msgstr ""
 msgid "About"
 msgstr ""
 
-msgid "About and credits"
+msgid "About HeadE2"
 msgstr ""
 
-msgid "About HeadE2"
+msgid "About and credits"
 msgstr ""
 
 msgid "Accent colour"
@@ -88,9 +88,6 @@ msgstr ""
 msgid "Aug"
 msgstr ""
 
-msgid "back"
-msgstr ""
-
 msgid "Back"
 msgstr ""
 
@@ -101,9 +98,6 @@ msgid "Background colours of every HeadE2 screen: Night blue, Graphite, Purple o
 msgstr ""
 
 msgid "Blue"
-msgstr ""
-
-msgid "bouquet"
 msgstr ""
 
 msgid "Bouquet"
@@ -133,9 +127,6 @@ msgstr ""
 msgid "Channel name or programme title"
 msgstr ""
 
-msgid "channel number"
-msgstr ""
-
 msgid "Channels"
 msgstr ""
 
@@ -157,21 +148,6 @@ msgstr ""
 msgid "City not set (BLUE key)"
 msgstr ""
 
-msgid "classic browser"
-msgstr ""
-
-msgid "classic list"
-msgstr ""
-
-msgid "classic list (delete, move)"
-msgstr ""
-
-msgid "classic timers (new, log)"
-msgstr ""
-
-msgid "close"
-msgstr ""
-
 msgid "Close"
 msgstr ""
 
@@ -179,9 +155,6 @@ msgid "Colour of the selection border, the progress bars and the highlighted det
 msgstr ""
 
 msgid "Completed"
-msgstr ""
-
-msgid "confirm"
 msgstr ""
 
 msgid "Continue watching"
@@ -202,22 +175,13 @@ msgstr ""
 msgid "Culture"
 msgstr ""
 
-msgid "day"
-msgstr ""
-
 msgid "Debug log"
 msgstr ""
 
 msgid "Dec"
 msgstr ""
 
-msgid "delete"
-msgstr ""
-
 msgid "Delete the timer '%s'?"
-msgstr ""
-
-msgid "details"
 msgstr ""
 
 msgid "Directed by"
@@ -229,22 +193,16 @@ msgstr ""
 msgid "Do you like HeadE2? Offer a coffee to the developer!"
 msgstr ""
 
-msgid "download"
-msgstr ""
-
 msgid "E"
 msgstr ""
 
-msgid "edit"
+msgid "EPG opens the HeadE2 guide"
 msgstr ""
 
 msgid "Empty bouquet"
 msgstr ""
 
 msgid "Enlarge the selected tile"
-msgstr ""
-
-msgid "EPG opens the HeadE2 guide"
 msgstr ""
 
 msgid "Every settings page (Video, Audio, Recording...) takes the HeadE2 look."
@@ -268,9 +226,6 @@ msgstr ""
 msgid "Folder"
 msgstr ""
 
-msgid "folder up"
-msgstr ""
-
 msgid "Font: Inter by Rasmus Andersson (SIL Open Font License)"
 msgstr ""
 
@@ -283,10 +238,7 @@ msgstr ""
 msgid "Full menu"
 msgstr ""
 
-msgid "full weather plugin"
-msgstr ""
-
-msgid "genre"
+msgid "GREEN opens the HeadE2 timers or apps"
 msgstr ""
 
 msgid "Genre colours in the guide"
@@ -298,25 +250,22 @@ msgstr ""
 msgid "Getting started"
 msgstr ""
 
-msgid "go to entry"
-msgstr ""
-
 msgid "Graphite"
 msgstr ""
 
 msgid "Green"
 msgstr ""
 
-msgid "GREEN opens the HeadE2 timers or apps"
-msgstr ""
-
-msgid "guide"
-msgstr ""
-
 msgid "Hard disk or USB (kept after a restart)"
 msgstr ""
 
 msgid "HeadE2"
+msgstr ""
+
+msgid "HeadE2 InfoBar (experimental)"
+msgstr ""
+
+msgid "HeadE2 TV guide"
 msgstr ""
 
 msgid "HeadE2 apps and plugins"
@@ -332,9 +281,6 @@ msgid "HeadE2 help"
 msgstr ""
 
 msgid "HeadE2 home"
-msgstr ""
-
-msgid "HeadE2 InfoBar (experimental)"
 msgstr ""
 
 msgid "HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n\n• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n• Each key can be given back to OpenATV in the HeadE2 settings."
@@ -367,9 +313,6 @@ msgstr ""
 msgid "HeadE2 turns the box into a smart TV: the TV starts as always, and MENU opens the HeadE2 home.\n\n• MENU: HeadE2 home. EXIT: back to TV.\n• In the home, BLUE opens the classic OpenATV menu.\n• Every HeadE2 screen has its keys written at the bottom.\n• Settings: the HeadE2 card in the home, or Menu › Setup › System › HeadE2. There you can turn HeadE2 off: every key then works as in standard OpenATV.\n• Programme pictures, cast and votes come from TMDB and need an internet connection."
 msgstr ""
 
-msgid "HeadE2 TV guide"
-msgstr ""
-
 msgid "HeadE2 weather"
 msgstr ""
 
@@ -394,6 +337,12 @@ msgstr ""
 msgid "Humidity"
 msgstr ""
 
+msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
+msgstr ""
+
+msgid "INFO opens the programme details"
+msgstr ""
+
 msgid "If a key already has a function in the hotkey settings, HeadE2 leaves it alone."
 msgstr ""
 
@@ -407,12 +356,6 @@ msgid "In %d min"
 msgstr ""
 
 msgid "In the TV guide a coloured strip shows the genre of each programme (films, news, sport...) and key 0 highlights one genre."
-msgstr ""
-
-msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
-msgstr ""
-
-msgid "INFO opens the programme details"
 msgstr ""
 
 msgid "Information"
@@ -445,9 +388,6 @@ msgstr ""
 msgid "Later"
 msgstr ""
 
-msgid "level up"
-msgstr ""
-
 msgid "License: GNU GPL v3"
 msgstr ""
 
@@ -458,6 +398,9 @@ msgid "Looks up each recording on TMDB and shows its poster on the card."
 msgstr ""
 
 msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. An internet connection and a free TMDB API key are needed."
+msgstr ""
+
+msgid "MENU opens the HeadE2 home"
 msgstr ""
 
 msgid "Magenta"
@@ -479,9 +422,6 @@ msgid "Menu '%s' not found."
 msgstr ""
 
 msgid "Menu Navigation Actions"
-msgstr ""
-
-msgid "MENU opens the HeadE2 home"
 msgstr ""
 
 msgid "Mon"
@@ -523,13 +463,7 @@ msgstr ""
 msgid "Music"
 msgstr ""
 
-msgid "n/a"
-msgstr ""
-
 msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
-msgstr ""
-
-msgid "new search"
 msgstr ""
 
 msgid "News"
@@ -539,9 +473,6 @@ msgid "Next"
 msgstr ""
 
 msgid "Next broadcasts"
-msgstr ""
-
-msgid "next day"
 msgstr ""
 
 msgid "Night blue"
@@ -580,12 +511,6 @@ msgstr ""
 msgid "OAWeather not installed"
 msgstr ""
 
-msgid "Oct"
-msgstr ""
-
-msgid "Off"
-msgstr ""
-
 msgid "OK open   ·   EXIT close"
 msgstr ""
 
@@ -593,6 +518,15 @@ msgid "OK open  ·  INFO programme  ·  EPG guide  ·  BLUE classic menu  ·  EX
 msgstr ""
 
 msgid "OLED black"
+msgstr ""
+
+msgid "OSD settings"
+msgstr ""
+
+msgid "Oct"
+msgstr ""
+
+msgid "Off"
 msgstr ""
 
 msgid "On"
@@ -607,19 +541,13 @@ msgstr ""
 msgid "On now"
 msgstr ""
 
-msgid "open"
-msgstr ""
-
 msgid "Open the HeadE2 home"
 msgstr ""
 
 msgid "Orange"
 msgstr ""
 
-msgid "OSD settings"
-msgstr ""
-
-msgid "page"
+msgid "PVR opens the recordings as cards"
 msgstr ""
 
 msgid "Plugin key opens the app grid"
@@ -632,9 +560,6 @@ msgid "Posters on recordings"
 msgstr ""
 
 msgid "Power"
-msgstr ""
-
-msgid "previous day"
 msgstr ""
 
 msgid "Programme details"
@@ -652,9 +577,6 @@ msgstr ""
 msgid "Purple"
 msgstr ""
 
-msgid "PVR opens the recordings as cards"
-msgstr ""
-
 msgid "Quick"
 msgstr ""
 
@@ -662,12 +584,6 @@ msgid "Quick settings"
 msgstr ""
 
 msgid "Radio"
-msgstr ""
-
-msgid "rain %d%%"
-msgstr ""
-
-msgid "record"
 msgstr ""
 
 msgid "Record"
@@ -685,9 +601,6 @@ msgstr ""
 msgid "Recordings"
 msgstr ""
 
-msgid "reminder"
-msgstr ""
-
 msgid "Reminder"
 msgstr ""
 
@@ -697,9 +610,6 @@ msgstr ""
 msgid "Reminders"
 msgstr ""
 
-msgid "remove"
-msgstr ""
-
 msgid "Remove reminder"
 msgstr ""
 
@@ -707,6 +617,9 @@ msgid "Remove timer"
 msgstr ""
 
 msgid "Respect hotkeys"
+msgstr ""
+
+msgid "SETUP opens the settings as cards"
 msgstr ""
 
 msgid "Sat"
@@ -719,9 +632,6 @@ msgid "Scan the code with your phone camera"
 msgstr ""
 
 msgid "Scheduled"
-msgstr ""
-
-msgid "scroll text"
 msgstr ""
 
 msgid "Search"
@@ -737,9 +647,6 @@ msgid "Settings and appearance"
 msgstr ""
 
 msgid "Settings with HeadE2 look"
-msgstr ""
-
-msgid "SETUP opens the settings as cards"
 msgstr ""
 
 msgid "Show"
@@ -772,9 +679,6 @@ msgstr ""
 msgid "Smart TV interface - settings"
 msgstr ""
 
-msgid "sort"
-msgstr ""
-
 msgid "Sport"
 msgstr ""
 
@@ -790,55 +694,7 @@ msgstr ""
 msgid "Sun"
 msgstr ""
 
-msgid "Terrestrial"
-msgstr ""
-
-msgid "Thank you!"
-msgstr ""
-
-msgid "The channel info bar takes the HeadE2 look. A GUI restart is needed. If something goes wrong, turn it off here."
-msgstr ""
-
-msgid "The EPG key opens the HeadE2 grid TV guide."
-msgstr ""
-
-msgid "The INFO key opens the details of the programme on air, with poster, plot and Record."
-msgstr ""
-
-msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
-msgstr ""
-
-msgid "The MENU key opens the HeadE2 home instead of the classic main menu. In the home, the BLUE key opens the classic menu."
-msgstr ""
-
-msgid "The plugin / directory key opens the HeadE2 app grid instead of the classic plugin browser."
-msgstr ""
-
-msgid "The PVR / VIDEO key opens the HeadE2 recordings as cards."
-msgstr ""
-
-msgid "The recordings folder as cards, with TMDB posters and how much you watched.\n\n• OK: play (from where you stopped) or open a folder. EXIT: folder up.\n• YELLOW: sort by date or by name.\n• BLUE: classic OpenATV list, to delete, move or rename.\n• Recordings started and not finished also appear in the home, in Continue watching."
-msgstr ""
-
-msgid "The SETUP key (on remotes that have it) opens the settings as a grid of cards."
-msgstr ""
-
-msgid "The timer key opens the HeadE2 timers as cards."
-msgstr ""
-
-msgid "Theme"
-msgstr ""
-
-msgid "Thu"
-msgstr ""
-
 msgid "TIMER opens the timers as cards"
-msgstr ""
-
-msgid "Timers"
-msgstr ""
-
-msgid "Timers and reminders"
 msgstr ""
 
 msgid "TMDB API key (v3)"
@@ -850,25 +706,67 @@ msgstr ""
 msgid "TMDB language"
 msgstr ""
 
-msgid "Today"
-msgstr ""
-
-msgid "topic"
-msgstr ""
-
-msgid "Tue"
-msgstr ""
-
-msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
-msgstr ""
-
 msgid "TV / Radio"
 msgstr ""
 
 msgid "TV guide"
 msgstr ""
 
-msgid "update"
+msgid "Terrestrial"
+msgstr ""
+
+msgid "Thank you!"
+msgstr ""
+
+msgid "The EPG key opens the HeadE2 grid TV guide."
+msgstr ""
+
+msgid "The INFO key opens the details of the programme on air, with poster, plot and Record."
+msgstr ""
+
+msgid "The MENU key opens the HeadE2 home instead of the classic main menu. In the home, the BLUE key opens the classic menu."
+msgstr ""
+
+msgid "The PVR / VIDEO key opens the HeadE2 recordings as cards."
+msgstr ""
+
+msgid "The SETUP key (on remotes that have it) opens the settings as a grid of cards."
+msgstr ""
+
+msgid "The channel info bar takes the HeadE2 look. A GUI restart is needed. If something goes wrong, turn it off here."
+msgstr ""
+
+msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
+msgstr ""
+
+msgid "The plugin / directory key opens the HeadE2 app grid instead of the classic plugin browser."
+msgstr ""
+
+msgid "The recordings folder as cards, with TMDB posters and how much you watched.\n\n• OK: play (from where you stopped) or open a folder. EXIT: folder up.\n• YELLOW: sort by date or by name.\n• BLUE: classic OpenATV list, to delete, move or rename.\n• Recordings started and not finished also appear in the home, in Continue watching."
+msgstr ""
+
+msgid "The timer key opens the HeadE2 timers as cards."
+msgstr ""
+
+msgid "Theme"
+msgstr ""
+
+msgid "Thu"
+msgstr ""
+
+msgid "Timers"
+msgstr ""
+
+msgid "Timers and reminders"
+msgstr ""
+
+msgid "Today"
+msgstr ""
+
+msgid "Tue"
+msgstr ""
+
+msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr ""
 
 msgid "Version %s"
@@ -883,25 +781,10 @@ msgstr ""
 msgid "W"
 msgstr ""
 
-msgid "watch"
-msgstr ""
-
-msgid "watch / details"
-msgstr ""
-
-msgid "watch / open"
-msgstr ""
-
 msgid "Watch the channel"
 msgstr ""
 
-msgid "watched %d%%"
-msgstr ""
-
 msgid "Weather"
-msgstr ""
-
-msgid "weather settings (city)"
 msgstr ""
 
 msgid "Weather: OAWeather"
@@ -923,5 +806,122 @@ msgid "Without subservices the GREEN key opens the screen chosen in OpenATV (Set
 msgstr ""
 
 msgid "Writes extra HeadE2 lines in the enigma2 log."
+msgstr ""
+
+msgid "back"
+msgstr ""
+
+msgid "bouquet"
+msgstr ""
+
+msgid "channel number"
+msgstr ""
+
+msgid "classic browser"
+msgstr ""
+
+msgid "classic list"
+msgstr ""
+
+msgid "classic list (delete, move)"
+msgstr ""
+
+msgid "classic timers (new, log)"
+msgstr ""
+
+msgid "close"
+msgstr ""
+
+msgid "confirm"
+msgstr ""
+
+msgid "day"
+msgstr ""
+
+msgid "delete"
+msgstr ""
+
+msgid "details"
+msgstr ""
+
+msgid "download"
+msgstr ""
+
+msgid "edit"
+msgstr ""
+
+msgid "folder up"
+msgstr ""
+
+msgid "full weather plugin"
+msgstr ""
+
+msgid "genre"
+msgstr ""
+
+msgid "go to entry"
+msgstr ""
+
+msgid "guide"
+msgstr ""
+
+msgid "level up"
+msgstr ""
+
+msgid "n/a"
+msgstr ""
+
+msgid "new search"
+msgstr ""
+
+msgid "next day"
+msgstr ""
+
+msgid "open"
+msgstr ""
+
+msgid "page"
+msgstr ""
+
+msgid "previous day"
+msgstr ""
+
+msgid "rain %d%%"
+msgstr ""
+
+msgid "record"
+msgstr ""
+
+msgid "reminder"
+msgstr ""
+
+msgid "remove"
+msgstr ""
+
+msgid "scroll text"
+msgstr ""
+
+msgid "sort"
+msgstr ""
+
+msgid "topic"
+msgstr ""
+
+msgid "update"
+msgstr ""
+
+msgid "watch"
+msgstr ""
+
+msgid "watch / details"
+msgstr ""
+
+msgid "watch / open"
+msgstr ""
+
+msgid "watched %d%%"
+msgstr ""
+
+msgid "weather settings (city)"
 msgstr ""
 

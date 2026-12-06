@@ -2,838 +2,1004 @@
 # Copyright (C) 2026 Lululla Team
 # This file is distributed under the same license as the package.
 msgid ""
-msgstr "Project-Id-Version: HeadE2\nPO-Revision-Date: 2026-12-06 16:30+0000\nLast-Translator: root <EMAIL@ADDRESS>\nLanguage-Team: Persian <translation-team-fa@lists.sourceforge.net>\nLanguage: fa\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\n"
+msgstr ""
+"Project-Id-Version: HeadE2\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: 2026-12-06 16:30+0000\n"
+"Last-Translator: root <EMAIL@ADDRESS>\n"
+"Language-Team: Persian <translation-team-fa@lists.sourceforge.net>\n"
+"Language: fa\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
 
 msgid "%d channels"
-msgstr ""
+msgstr "%d کانال"
 
 msgid "%d channels  ·  %d programmes"
-msgstr ""
+msgstr "%d کانال · %d برنامه"
 
 msgid "%d min"
-msgstr ""
+msgstr "%dmin"
 
 msgid "%d min left"
-msgstr ""
+msgstr "%d دقیقه باقی مانده است"
 
 msgid "%d of %d plugins"
-msgstr ""
+msgstr "%d از %d افزونه"
 
 msgid "%d seasons"
-msgstr ""
+msgstr "%d فصل"
 
 msgid "1 season"
-msgstr ""
+msgstr "1 فصل"
+
+msgid ""
+"A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n"
+"\n"
+"• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
+msgstr "یک پانل در سمت راست، روی تصویر: آهنگ صوتی، زیرنویس، نسبت تصویر، تایمر خواب، اکنون ضبط، تنظیمات ویدئو، اطلاعات کانال.\n\n• آن را از کارت Quick باز کنید یا آن را به یک کلید در کلیدهای میانبر اختصاص دهید (تنظیمات سریع HeadE2)."
 
 msgid "A smart TV style interface for Enigma2: home with live TV, channels, TV guide, recordings, timers, apps, weather and settings, all as cards."
-msgstr ""
+msgstr "یک رابط سبک تلویزیون هوشمند برای Enigma2: خانه با تلویزیون زنده، کانال‌ها، راهنمای تلویزیون، ضبط‌ها، تایمرها، برنامه‌ها، آب‌وهوا و تنظیمات، همه به عنوان کارت."
 
 msgid "About"
-msgstr ""
+msgstr "درباره"
 
 msgid "About HeadE2"
-msgstr ""
+msgstr "درباره HeadE2"
+
+msgid "About and credits"
+msgstr "درباره و اعتبار"
 
 msgid "Accent colour"
-msgstr ""
+msgstr "رنگ تاکیدی"
 
 msgid "All"
-msgstr ""
+msgstr "همه"
 
 msgid "All channels"
-msgstr ""
+msgstr "همه کانال ها"
 
 msgid "All received channels, in alphabetical order"
-msgstr ""
+msgstr "تمامی کانال های دریافتی به ترتیب حروف الفبا"
 
 msgid "Already broadcast"
-msgstr ""
+msgstr "قبلا پخش شده"
 
 msgid "Appearance"
-msgstr ""
+msgstr "ظاهر"
 
 msgid "Apps and plugins"
-msgstr ""
+msgstr "برنامه ها و افزونه ها"
 
 msgid "Apr"
-msgstr ""
+msgstr "آوریل"
 
 msgid "Aspect ratio"
-msgstr ""
+msgstr "نسبت ابعاد"
+
+msgid ""
+"At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n"
+"\n"
+"• LEFT / RIGHT: move on the cards. OK: open.\n"
+"• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n"
+"• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n"
+"• UP: back to the cards. INFO: details of the programme on now. EPG: TV guide.\n"
+"• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
+msgstr "در بالا: کانال در حال حاضر با برنامه، پیشرفت، توضیحات، پوستر و پس زمینه، سپس ساعت، تاریخ و آب و هوا.\n\n• چپ / راست: روی کارت ها حرکت کنید. خوب: باز کردن\n• DOWN: ردیف های زیر کارت ها، یکی پس از دیگری: در حال حاضر (کانال های دسته گل)، موارد دلخواه (کانال هایی که بیشتر تماشا می کنید)، ادامه تماشا (ضبط شروع شده و تمام نشده است). برچسب سمت راست ردیف بعدی را نشان می دهد.\n• تأیید در یک کانال: آن را تماشا کنید. OK در ضبط: آن را از جایی که متوقف کردید پخش کنید.\n• بالا: بازگشت به کارت. اطلاعات: جزئیات برنامه در حال حاضر. EPG: راهنمای تلویزیون.\n• موارد دلخواه به خودی خود پر می شوند: یک کانال بعد از یک دقیقه مشاهده شمارش می شود، تعداد بازدیدهای اخیر بیشتر است."
 
 msgid "Audio"
-msgstr ""
+msgstr "صوتی"
 
 msgid "Audio, subtitles, aspect, sleep timer"
-msgstr ""
+msgstr "صدا، زیرنویس، جنبه، تایمر خواب"
 
 msgid "Aug"
-msgstr ""
+msgstr "اوت"
 
 msgid "Back"
-msgstr ""
+msgstr "برگشت"
 
 msgid "Back to %s"
-msgstr ""
+msgstr "بازگشت به %s"
 
 msgid "Background colours of every HeadE2 screen: Night blue, Graphite, Purple or OLED black."
-msgstr ""
+msgstr "رنگ های پس زمینه هر صفحه نمایش HeadE2: آبی شب، گرافیت، بنفش یا مشکی OLED."
 
 msgid "Blue"
-msgstr ""
+msgstr "آبی"
 
 msgid "Bouquet"
-msgstr ""
+msgstr "دسته گل"
+
+msgid ""
+"Bouquets and channels as cards, with the programme on now and a panel on the right with poster and description.\n"
+"\n"
+"• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n"
+"• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n"
+"• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n"
+"• On the top level: All channels, Satellites and Providers.\n"
+"• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details. EPG: TV guide. EXIT: level up."
+msgstr "دسته گل ها و کانال ها به عنوان کارت، با برنامه در حال حاضر و یک پانل در سمت راست با پوستر و توضیحات.\n\n• خوب: کانال را تماشا کنید یا دسته گلی را باز کنید. کارت \"..\" یک سطح بالاتر می رود.\n• CH+ / CH−: دسته گل بعدی / قبلی. 0–9: شماره کانال را تایپ کنید.\n• آبی: از کانال های تلویزیونی گرفته تا رادیو و برعکس. کارت رادیو و کلید RADIO رادیو را مستقیما باز می کنند.\n• در سطح بالا: همه کانال ها، ماهواره ها و ارائه دهندگان.\n• زرد: فهرست کلاسیک OpenATV، برای ویرایش دسته گل ها. اطلاعات: جزئیات برنامه EPG: راهنمای تلویزیون. EXIT: سطح بالا."
 
 msgid "Cable"
-msgstr ""
+msgstr "کابل"
 
 msgid "Cast"
-msgstr ""
+msgstr "بازیگران"
 
 msgid "Channel"
-msgstr ""
+msgstr "کانال"
 
 msgid "Channel %s…"
-msgstr ""
+msgstr "کانال %s…"
 
 msgid "Channel information"
-msgstr ""
+msgstr "اطلاعات کانال"
 
 msgid "Channel list as cards"
-msgstr ""
+msgstr "لیست کانال به عنوان کارت"
 
 msgid "Channel name or programme title"
-msgstr ""
+msgstr "نام کانال یا عنوان برنامه"
 
 msgid "Channels"
-msgstr ""
+msgstr "کانال ها"
+
+msgid "Channels and radio"
+msgstr "کانال ها و رادیو"
 
 msgid "Channels by provider"
-msgstr ""
+msgstr "کانال ها توسط ارائه دهنده"
 
 msgid "Channels by satellite, cable and terrestrial"
-msgstr ""
+msgstr "کانال های ماهواره ای، کابلی و زمینی"
+
+msgid ""
+"Channels in rows, programmes along two hours; the coloured line is now.\n"
+"\n"
+"• Arrows: move between programmes and channels. CH+ / CH−: page.\n"
+"• OK: programme details. GREEN: watch. RED: record.\n"
+"• YELLOW / BLUE: previous / next day.\n"
+"• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n"
+"• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n"
+"• Genre colours can be turned off in the HeadE2 settings."
+msgstr "کانال های ردیفی، برنامه های دو ساعته. خط رنگی اکنون است.\n\n• فلش ها: بین برنامه ها و کانال ها حرکت کنید. CH+ / CH−: صفحه.\n• OK: جزئیات برنامه. سبز: تماشا کنید. قرمز: رکورد.\n• زرد / آبی: قبل / روز بعد.\n• ژانرها: نوار رنگی در سمت چپ برنامه ژانر آن را نشان می دهد: فیلم های بنفش، اخبار آبی، ورزش سبز، بچه های زرد، نمایش های نارنجی، موسیقی سرخابی، فرهنگ آبی. این ژانر از EPG می آید. هنگامی که EPG هیچ، از عنوان (Tg، Calcio...).\n• 0: یک ژانر را برجسته می کند (بقیه محو می شوند)، دوباره برای ژانر بعدی فشار دهید تا همه برگردند.\n• رنگ های ژانر را می توان در تنظیمات HeadE2 خاموش کرد."
 
 msgid "Channels in the On now row"
-msgstr ""
+msgstr "کانال ها در ردیف در حال حاضر"
 
 msgid "City not set (BLUE key)"
-msgstr ""
+msgstr "شهر تنظیم نشده است (کلید آبی)"
 
 msgid "Close"
-msgstr ""
+msgstr "بستن"
 
 msgid "Colour of the selection border, the progress bars and the highlighted details."
-msgstr ""
+msgstr "رنگ حاشیه انتخاب، نوارهای پیشرفت و جزئیات برجسته شده."
 
 msgid "Completed"
-msgstr ""
+msgstr "تکمیل شد"
 
 msgid "Continue watching"
-msgstr ""
+msgstr "به تماشای ادامه دهید"
 
 msgid "Create a timer from the TV guide or from a programme's details (RED key)."
-msgstr ""
+msgstr "یک تایمر از راهنمای تلویزیون یا از جزئیات یک برنامه ایجاد کنید (کلید قرمز)."
 
 msgid "Create it for free on themoviedb.org: Settings > API, copy the v3 'API Key'. Instead of typing it here with the remote you can put it, alone on the first line, in the file /etc/enigma2/HeadE2/tmdb.key"
-msgstr ""
+msgstr "آن را به صورت رایگان در themoviedb.org ایجاد کنید: تنظیمات > API، «کلید API» نسخه 3 را کپی کنید. به جای تایپ کردن آن در اینجا با ریموت، می توانید آن را به تنهایی در خط اول در فایل /etc/enigma2/HeadE2/tmdb.key قرار دهید."
 
 msgid "Created by Lululla"
-msgstr ""
+msgstr "ایجاد شده توسط Lululla"
 
 msgid "Credits"
-msgstr ""
+msgstr "اعتبارات"
 
 msgid "Culture"
-msgstr ""
+msgstr "فرهنگ"
 
 msgid "Debug log"
-msgstr ""
+msgstr "گزارش اشکال زدایی"
 
 msgid "Dec"
-msgstr ""
+msgstr "دسامبر"
 
 msgid "Delete the timer '%s'?"
-msgstr ""
+msgstr "تایمر %s حذف شود؟"
 
 msgid "Directed by"
-msgstr ""
+msgstr "به کارگردانی"
 
 msgid "Disabled"
-msgstr ""
+msgstr "از کار افتاده است"
 
 msgid "Do you like HeadE2? Offer a coffee to the developer!"
-msgstr ""
+msgstr "آیا HeadE2 را دوست دارید؟ یک قهوه به توسعه دهنده پیشنهاد دهید!"
 
 msgid "E"
 msgstr ""
 
 msgid "EPG opens the HeadE2 guide"
-msgstr ""
+msgstr "EPG راهنمای HeadE2 را باز می کند"
 
 msgid "Empty bouquet"
-msgstr ""
+msgstr "دسته گل خالی"
 
 msgid "Enlarge the selected tile"
-msgstr ""
+msgstr "کاشی انتخاب شده را بزرگ کنید"
 
 msgid "Every settings page (Video, Audio, Recording...) takes the HeadE2 look."
-msgstr ""
+msgstr "هر صفحه تنظیمات (ویدئو، صدا، ضبط...) ظاهر HeadE2 را به خود می گیرد."
 
 msgid "Experimental: enlarges the focused tile in the home."
-msgstr ""
+msgstr "آزمایشی: کاشی متمرکز در خانه را بزرگ می کند."
 
 msgid "Favourites"
-msgstr ""
+msgstr "موارد دلخواه"
 
 msgid "Feb"
-msgstr ""
+msgstr "فوریه"
 
 msgid "Feels like"
-msgstr ""
+msgstr "احساس می کند"
+
+msgid ""
+"Find a channel by name or a programme in the EPG.\n"
+"\n"
+"• Type with the virtual keyboard (at least 2 letters).\n"
+"• Results as cards: Channel, On air, Later.\n"
+"• OK on a channel or a programme on air: watch it. OK on a later programme: details, with Record and Reminder.\n"
+"• GREEN: new search. INFO: details."
+msgstr "یک کانال را با نام یا یک برنامه در EPG پیدا کنید.\n\n• با صفحه کلید مجازی تایپ کنید (حداقل 2 حرف).\n• نتایج به عنوان کارت: کانال، پخش، بعدا.\n• تأیید در یک کانال یا یک برنامه در حال پخش: آن را تماشا کنید. OK در برنامه بعدی: جزئیات، با ضبط و یادآوری.\n• سبز: جستجوی جدید. اطلاعات: جزئیات"
 
 msgid "Folder"
-msgstr ""
+msgstr "پوشه"
 
 msgid "Font: Inter by Rasmus Andersson (SIL Open Font License)"
-msgstr ""
+msgstr "قلم: Inter by Rasmus Andersson (مجوز قلم باز SIL)"
 
 msgid "Forecast"
-msgstr ""
+msgstr "پیش بینی"
 
 msgid "Fri"
-msgstr ""
+msgstr "جمعه"
 
 msgid "Full menu"
-msgstr ""
+msgstr "منوی کامل"
 
 msgid "GREEN opens the HeadE2 timers or apps"
-msgstr ""
+msgstr "GREEN تایمرها یا برنامه های HeadE2 را باز می کند"
+
+msgid "Genre colours in the guide"
+msgstr "رنگ های ژانر در راهنما"
 
 msgid "Genre: %s"
-msgstr ""
+msgstr "ژانر: %s"
+
+msgid "Getting started"
+msgstr "شروع کردن"
 
 msgid "Graphite"
-msgstr ""
+msgstr "گرافیت"
 
 msgid "Green"
-msgstr ""
+msgstr "سبز"
 
 msgid "Hard disk or USB (kept after a restart)"
-msgstr ""
+msgstr "هارد دیسک یا USB (پس از راه اندازی مجدد نگهداری می شود)"
 
 msgid "HeadE2"
 msgstr ""
 
 msgid "HeadE2 InfoBar (experimental)"
-msgstr ""
+msgstr "نوار اطلاعات HeadE2 (تجربی)"
 
 msgid "HeadE2 TV guide"
-msgstr ""
+msgstr "راهنمای تلویزیون HeadE2"
 
 msgid "HeadE2 apps and plugins"
-msgstr ""
+msgstr "برنامه ها و پلاگین های HeadE2"
 
 msgid "HeadE2 channels"
-msgstr ""
+msgstr "کانال های HeadE2"
 
 msgid "HeadE2 enabled"
-msgstr ""
+msgstr "HeadE2 فعال است"
+
+msgid "HeadE2 help"
+msgstr "کمک HeadE2"
 
 msgid "HeadE2 home"
-msgstr ""
+msgstr "خانه HeadE2"
+
+msgid ""
+"HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n"
+"\n"
+"• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n"
+"• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n"
+"• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n"
+"• Each key can be given back to OpenATV in the HeadE2 settings."
+msgstr "HeadE2 صفحه‌های خود را در جایی باز می‌کند که OpenATV صفحه‌های کلاسیک را با کلیدهای خود تصویر باز می‌کند.\n\n• صفحه اصلی منو، راهنمای EPG، جزئیات اطلاعات، ضبط های PVR / VIDEO، تایمرهای تایمر، برنامه های کلید پلاگین، کانال های کلیدهای فهرست، رادیو رادیویی.\n• سبز: بدون خدمات فرعی، تایمرها یا برنامه های HeadE2 را همانطور که در OpenATV انتخاب شده است باز می کند (تنظیم › استفاده › کلید سبز).\n• کلیدهای فوری (منو › تنظیم › سیستم › کلیدهای فوری): فهرست دارای صفحه اصلی HeadE2، راهنما، کانال ها، رادیو، جستجو، ضبط، تایمر، برنامه ها، آب و هوا، جزئیات برنامه، تنظیمات سریع، راهنما است. کلیدهای میانبر تنظیم شده روی پلاگین مرورگر یا تایمرها نسخه HeadE2 را باز می کنند.\n• هر کلید را می توان در تنظیمات HeadE2 به OpenATV برگرداند."
 
 msgid "HeadE2 programme details"
-msgstr ""
+msgstr "جزئیات برنامه HeadE2"
 
 msgid "HeadE2 quick settings"
-msgstr ""
+msgstr "تنظیمات سریع HeadE2"
 
 msgid "HeadE2 radio"
-msgstr ""
+msgstr "رادیو HeadE2"
 
 msgid "HeadE2 recordings"
-msgstr ""
+msgstr "ضبط HeadE2"
 
 msgid "HeadE2 search"
-msgstr ""
+msgstr "جستجوی HeadE2"
 
 msgid "HeadE2 settings"
-msgstr ""
+msgstr "تنظیمات HeadE2"
+
+msgid ""
+"HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n"
+"\n"
+"• Theme (Night blue, Graphite, Purple, OLED black) and accent colour.\n"
+"• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n"
+"• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style (channel, programme now and next, progress). Needs a GUI restart. If something looks wrong, turn it off there.\n"
+"• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n"
+"• In the settings: YELLOW this guide, BLUE about and credits."
+msgstr "تنظیمات HeadE2: کارت HeadE2 در خانه یا منو › Setup › System › HeadE2.\n\n• تم (آبی شب، گرافیت، بنفش، مشکی OLED) و رنگ برجسته.\n• تنظیمات با ظاهر HeadE2: هر صفحه تنظیمات OpenATV سبک HeadE2 را می گیرد.\n• HeadE2 InfoBar (تجربی): نواری که هنگام تغییر کانال نشان داده می شود، سبک HeadE2 را می گیرد (کانال، برنامه اکنون و بعدی، پیشرفت). نیاز به راه اندازی مجدد رابط کاربری گرافیکی دارد. اگر مشکلی به نظر می رسد، آن را خاموش کنید.\n• ردیف های خانه، دقیقه یادآوری، کلید TMDB، حافظه پنهان تصویر روی هارد دیسک یا USB.\n• در تنظیمات: زرد این راهنما، آبی در مورد و اعتبار."
 
 msgid "HeadE2 timers"
-msgstr ""
+msgstr "تایمر HeadE2"
+
+msgid ""
+"HeadE2 turns the box into a smart TV: the TV starts as always, and MENU opens the HeadE2 home.\n"
+"\n"
+"• MENU: HeadE2 home. EXIT: back to TV.\n"
+"• In the home, BLUE opens the classic OpenATV menu.\n"
+"• Every HeadE2 screen has its keys written at the bottom.\n"
+"• Settings: the HeadE2 card in the home, or Menu › Setup › System › HeadE2. There you can turn HeadE2 off: every key then works as in standard OpenATV.\n"
+"• Programme pictures, cast and votes come from TMDB and need an internet connection."
+msgstr "HeadE2 جعبه را به یک تلویزیون هوشمند تبدیل می کند: تلویزیون مانند همیشه شروع به کار می کند و MENU صفحه اصلی HeadE2 را باز می کند.\n\n• MENU: خانه HeadE2. خروج: بازگشت به تلویزیون.\n• در خانه، BLUE منوی کلاسیک OpenATV را باز می کند.\n• هر صفحه HeadE2 کلیدهای خود را در پایین نوشته شده است.\n• تنظیمات: کارت HeadE2 در خانه، یا منو › تنظیم › سیستم › HeadE2. در آنجا می‌توانید HeadE2 را خاموش کنید: هر کلید مانند OpenATV استاندارد کار می‌کند.\n• تصاویر برنامه، بازیگران و رای ها از TMDB می آیند و نیاز به اتصال به اینترنت دارند."
 
 msgid "HeadE2 weather"
-msgstr ""
+msgstr "آب و هوای HeadE2"
+
+msgid "Help"
+msgstr "کمک کنید"
 
 msgid "Hide"
-msgstr ""
+msgstr "پنهان کردن"
+
+msgid "Home"
+msgstr "صفحه اصلی"
 
 msgid "Hour by hour"
-msgstr ""
+msgstr "ساعت به ساعت"
 
 msgid "How many channels of the bouquet the row shows (from channel 1 on, with the one you are watching already selected). With a limit, it shows those around the channel being watched."
-msgstr ""
+msgstr "چند کانال از دسته گل را که ردیف نشان می دهد (از کانال 1 به بعد، با کانالی که در حال تماشای آن هستید از قبل انتخاب شده است). با محدودیت، اطرافیان کانال را در حال تماشا نشان می دهد."
 
 msgid "How many minutes before the start of a programme with a reminder the HeadE2 notice appears. OK on the notice switches to the channel."
-msgstr ""
+msgstr "چند دقیقه قبل از شروع یک برنامه با یک یادآوری اعلان HeadE2 ظاهر می شود. OK در اطلاعیه به کانال تغییر می کند."
 
 msgid "Humidity"
-msgstr ""
+msgstr "رطوبت"
+
+msgid ""
+"INFO on the TV, in the home, in the channels or OK in the guide.\n"
+"\n"
+"• Backdrop and poster of the programme, from TMDB.\n"
+"• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n"
+"• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n"
+"• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n"
+"• UP / DOWN: scroll a long description.\n"
+"• TMDB finds films and series by title: a news or a show may have no picture or cast."
+msgstr "اطلاعات در تلویزیون، در خانه، در کانال ها یا OK در راهنما.\n\n• پس زمینه و پوستر برنامه، از TMDB.\n• تحت عنوان: سال، ژانرها، رأی (★)، فصل یا طول، عنوان اصلی (TMDB).\n• در سمت راست: کارگردان، بازیگران (TMDB) و پخش بعدی با همین عنوان در هر کانال (EPG).\n• دکمه ها: تماشای کانال، ضبط، یادآوری، حذف تایمر / یادآوری. ساعت سبز، رکورد قرمز، یادآور زرد.\n• بالا/پایین: یک شرح طولانی را پیمایش کنید.\n• TMDB فیلم ها و سریال ها را بر اساس عنوان پیدا می کند: یک خبر یا نمایش ممکن است تصویر یا بازیگری نداشته باشد."
 
 msgid "INFO opens the programme details"
-msgstr ""
+msgstr "INFO جزئیات برنامه را باز می کند"
 
 msgid "If a key already has a function in the hotkey settings, HeadE2 leaves it alone."
-msgstr ""
+msgstr "اگر یک کلید از قبل عملکردی در تنظیمات کلید میانبر داشته باشد، HeadE2 آن را به حال خود رها می کند."
 
 msgid "Image cache"
-msgstr ""
+msgstr "حافظه پنهان تصویر"
 
 msgid "Image cache size"
-msgstr ""
+msgstr "اندازه حافظه پنهان تصویر"
 
 msgid "In %d min"
-msgstr ""
+msgstr "در %d دقیقه"
+
+msgid "In the TV guide a coloured strip shows the genre of each programme (films, news, sport...) and key 0 highlights one genre."
+msgstr "در راهنمای تلویزیون، یک نوار رنگی ژانر هر برنامه (فیلم، اخبار، ورزش...) را نشان می دهد و کلید 0 یک ژانر را برجسته می کند."
 
 msgid "Information"
-msgstr ""
+msgstr "اطلاعات"
 
 msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr ""
+msgstr "برای مشاهده آب و هوا، OAWeather را از پلاگین > دانلود افزونه ها نصب کنید."
 
 msgid "Jan"
-msgstr ""
+msgstr "ژان"
 
 msgid "Jul"
-msgstr ""
+msgstr "ژوئیه"
 
 msgid "Jun"
-msgstr ""
+msgstr "ژوئن"
 
 msgid "Keys"
-msgstr ""
+msgstr "کلیدها"
+
+msgid "Keys and hotkeys"
+msgstr "کلیدها و کلیدهای میانبر"
 
 msgid "Kids"
-msgstr ""
+msgstr "بچه ها"
 
 msgid "Language used for titles and images."
-msgstr ""
+msgstr "زبان مورد استفاده برای عناوین و تصاویر."
 
 msgid "Later"
-msgstr ""
+msgstr "بعدا"
 
-msgid "License: GNU GPL v2"
-msgstr ""
+msgid "License: GNU GPL v3"
+msgstr "مجوز: GNU GPL v3"
 
 msgid "Live TV"
-msgstr ""
+msgstr "تلویزیون زنده"
 
 msgid "Looks up each recording on TMDB and shows its poster on the card."
-msgstr ""
+msgstr "هر ضبط شده را در TMDB جستجو می کند و پوستر آن را روی کارت نشان می دهد."
 
 msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. An internet connection and a free TMDB API key are needed."
-msgstr ""
+msgstr "برنامه را روی ایر در TMDB جستجو می کند و پوستر و پس زمینه آن را نشان می دهد. اتصال به اینترنت و یک کلید API رایگان TMDB مورد نیاز است."
 
 msgid "MENU opens the HeadE2 home"
-msgstr ""
+msgstr "MENU صفحه اصلی HeadE2 را باز می کند"
 
 msgid "Magenta"
-msgstr ""
+msgstr "سرخابی"
 
 msgid "Mar"
-msgstr ""
+msgstr "مارس"
 
 msgid "May"
-msgstr ""
+msgstr "می"
 
 msgid "Media"
-msgstr ""
+msgstr "رسانه ها"
 
 msgid "Memory (/tmp, lost at restart)"
-msgstr ""
+msgstr "حافظه (/tmp، در راه اندازی مجدد از دست رفت)"
 
 msgid "Menu '%s' not found."
-msgstr ""
+msgstr "منوی '%s' یافت نشد."
 
 msgid "Menu Navigation Actions"
-msgstr ""
+msgstr "اقدامات ناوبری منو"
 
 msgid "Mon"
-msgstr ""
+msgstr "دوشنبه"
 
 msgid "Move down a row"
-msgstr ""
+msgstr "یک ردیف به پایین حرکت کنید"
 
 msgid "Move down a screen"
-msgstr ""
+msgstr "یک صفحه به پایین حرکت کنید"
 
 msgid "Move left a item"
-msgstr ""
+msgstr "یک مورد را به چپ منتقل کنید"
 
 msgid "Move right a item"
-msgstr ""
+msgstr "یک مورد را به سمت راست حرکت دهید"
 
 msgid "Move to first item"
-msgstr ""
+msgstr "به اولین مورد بروید"
 
 msgid "Move to last item"
-msgstr ""
+msgstr "انتقال به آخرین مورد"
 
 msgid "Move to the first item"
-msgstr ""
+msgstr "به اولین مورد بروید"
 
 msgid "Move to the last item"
-msgstr ""
+msgstr "به آخرین مورد بروید"
 
 msgid "Move up a row"
-msgstr ""
+msgstr "یک ردیف به بالا حرکت کنید"
 
 msgid "Move up a screen"
-msgstr ""
+msgstr "یک صفحه به بالا حرکت دهید"
 
 msgid "Movies"
-msgstr ""
+msgstr "فیلم ها"
 
 msgid "Music"
-msgstr ""
+msgstr "موسیقی"
+
+msgid ""
+"Needs the OAWeather plugin (Plugins › Download plugins).\n"
+"\n"
+"• Now: temperature, conditions, feels like, humidity, wind.\n"
+"• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n"
+"• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
+msgstr "به پلاگین OAWeather (افزونه ها › دانلود افزونه ها) نیاز دارد.\n\n• اکنون: دما، شرایط، احساس، رطوبت، باد.\n• شش روز: چپ / راست روز را انتخاب کنید، زیر آن ساعت به ساعت پیش بینی را انتخاب کنید.\n• OK: افزونه OAWeather کامل. آبی: تنظیمات آب و هوا (شهر، خدمات)."
 
 msgid "News"
-msgstr ""
+msgstr "اخبار"
 
 msgid "Next"
-msgstr ""
+msgstr "بعدی"
 
 msgid "Next broadcasts"
-msgstr ""
+msgstr "پخش های بعدی"
 
 msgid "Night blue"
-msgstr ""
+msgstr "آبی شب"
 
 msgid "No channels"
-msgstr ""
+msgstr "بدون کانال"
 
 msgid "No description available."
-msgstr ""
+msgstr "هیچ توضیحی در دسترس نیست."
 
 msgid "No information"
-msgstr ""
+msgstr "بدون اطلاعات"
 
 msgid "No plugins installed"
-msgstr ""
+msgstr "هیچ پلاگینی نصب نشده است"
 
 msgid "No programme information for this channel."
-msgstr ""
+msgstr "هیچ اطلاعات برنامه ای برای این کانال وجود ندارد."
 
 msgid "No programme information."
-msgstr ""
+msgstr "بدون اطلاعات برنامه"
 
 msgid "No recordings"
-msgstr ""
+msgstr "بدون ضبط"
 
 msgid "No timers"
-msgstr ""
+msgstr "بدون تایمر"
 
 msgid "Nothing found. GREEN for a new search."
-msgstr ""
+msgstr "چیزی پیدا نشد سبز برای جستجوی جدید."
 
 msgid "Nov"
-msgstr ""
+msgstr "نوامبر"
 
 msgid "OAWeather not installed"
-msgstr ""
+msgstr "OAWeather نصب نشده است"
 
 msgid "OK open   ·   EXIT close"
-msgstr ""
+msgstr "OK باز شد · EXIT بستن"
 
 msgid "OK open  ·  INFO programme  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"
-msgstr ""
+msgstr "OK open · برنامه INFO · راهنمای EPG · منوی کلاسیک آبی · تلویزیون خروجی"
 
 msgid "OLED black"
-msgstr ""
+msgstr "OLED مشکی"
 
 msgid "OSD settings"
-msgstr ""
+msgstr "تنظیمات OSD"
 
 msgid "Oct"
-msgstr ""
+msgstr "اکتبر"
 
 msgid "Off"
-msgstr ""
+msgstr "خاموش"
 
 msgid "On"
-msgstr ""
+msgstr "روشن"
 
 msgid "On air"
-msgstr ""
+msgstr "روی ایر"
 
 msgid "On air  ·  %d min left"
-msgstr ""
+msgstr "در حال پخش · %d دقیقه باقی مانده است"
 
 msgid "On now"
-msgstr ""
+msgstr "در حال حاضر"
 
 msgid "Open the HeadE2 home"
-msgstr ""
+msgstr "صفحه اصلی HeadE2 را باز کنید"
 
 msgid "Orange"
-msgstr ""
+msgstr "نارنجی"
 
 msgid "PVR opens the recordings as cards"
-msgstr ""
+msgstr "PVR ضبط ها را به عنوان کارت باز می کند"
 
 msgid "Plugin key opens the app grid"
-msgstr ""
+msgstr "کلید پلاگین شبکه برنامه را باز می کند"
 
 msgid "Poster and backdrop from TMDB"
-msgstr ""
+msgstr "پوستر و پس زمینه از TMDB"
 
 msgid "Posters on recordings"
-msgstr ""
+msgstr "پوسترهای ضبط شده"
 
 msgid "Power"
-msgstr ""
+msgstr "قدرت"
 
 msgid "Programme details"
-msgstr ""
+msgstr "جزئیات برنامه"
 
 msgid "Programme images: TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB."
-msgstr ""
+msgstr "تصاویر برنامه: TMDB. این محصول از TMDB API استفاده می کند اما توسط TMDB تایید یا تایید نشده است."
 
 msgid "Programme not found in the guide, the timer cannot be created."
-msgstr ""
+msgstr "برنامه در راهنما یافت نشد، تایمر را نمی توان ایجاد کرد."
 
 msgid "Providers"
-msgstr ""
+msgstr "ارائه دهندگان"
 
 msgid "Purple"
-msgstr ""
+msgstr "بنفش"
 
 msgid "Quick"
-msgstr ""
+msgstr "سریع"
 
 msgid "Quick settings"
-msgstr ""
+msgstr "تنظیمات سریع"
 
 msgid "Radio"
-msgstr ""
+msgstr "رادیو"
 
 msgid "Record"
-msgstr ""
+msgstr "ضبط کنید"
 
 msgid "Record now"
-msgstr ""
+msgstr "اکنون ضبط کنید"
+
+msgid ""
+"Record timers and HeadE2 reminders as cards, with a coloured state.\n"
+"\n"
+"• OK: edit a timer. RED: delete. BLUE: classic OpenATV timer list (new manual timer, log).\n"
+"• A reminder is set with YELLOW in the programme details or in the guide details. A few minutes before the start a notice appears: OK switches to the channel, EXIT closes it. Nothing changes channel by itself.\n"
+"• How many minutes before: HeadE2 settings › Reminders."
+msgstr "تایمرها و یادآورهای HeadE2 را به عنوان کارت، با حالت رنگی ضبط کنید.\n\n• OK: یک تایمر را ویرایش کنید. قرمز: حذف کنید. آبی: لیست تایمر OpenATV کلاسیک (تایمر دستی جدید، گزارش).\n• یک یادآور با رنگ زرد در جزئیات برنامه یا در جزئیات راهنما تنظیم شده است. چند دقیقه قبل از شروع یک اعلان ظاهر می شود: OK به کانال تغییر می کند، EXIT آن را می بندد. هیچ چیزی به خودی خود کانال را تغییر نمی دهد.\n• چند دقیقه قبل: تنظیمات HeadE2 › یادآوری ها."
 
 msgid "Recording"
-msgstr ""
+msgstr "در حال ضبط"
 
 msgid "Recordings"
-msgstr ""
+msgstr "ضبط ها"
 
 msgid "Reminder"
-msgstr ""
+msgstr "یادآوری ها"
 
 msgid "Reminder notice (minutes before)"
-msgstr ""
+msgstr "اطلاعیه یادآوری (دقیقه قبل)"
 
 msgid "Reminders"
-msgstr ""
+msgstr "یادآوری ها"
 
 msgid "Remove reminder"
-msgstr ""
+msgstr "حذف یادآوری"
 
 msgid "Remove timer"
-msgstr ""
+msgstr "تایمر را بردارید"
 
 msgid "Respect hotkeys"
-msgstr ""
+msgstr "به کلیدهای میانبر احترام بگذارید"
 
 msgid "SETUP opens the settings as cards"
-msgstr ""
+msgstr "SETUP تنظیمات را به عنوان کارت باز می کند"
 
 msgid "Sat"
-msgstr ""
+msgstr "نشست"
 
 msgid "Satellites"
-msgstr ""
+msgstr "ماهواره ها"
 
 msgid "Scan the code with your phone camera"
-msgstr ""
+msgstr "کد را با دوربین گوشی خود اسکن کنید"
 
 msgid "Scheduled"
-msgstr ""
+msgstr "برنامه ریزی شده است"
 
 msgid "Search"
-msgstr ""
+msgstr "جستجو کنید"
 
 msgid "Sep"
-msgstr ""
+msgstr "سپتامبر"
 
 msgid "Settings"
-msgstr ""
+msgstr "تنظیمات"
+
+msgid "Settings and appearance"
+msgstr "تنظیمات و ظاهر"
 
 msgid "Settings with HeadE2 look"
-msgstr ""
+msgstr "تنظیمات با ظاهر HeadE2"
 
 msgid "Show"
-msgstr ""
+msgstr "نمایش دهید"
 
 msgid "Show the Continue watching row"
-msgstr ""
+msgstr "ردیف Continue watching را نمایش دهید"
 
 msgid "Show the Favourites row"
-msgstr ""
+msgstr "نمایش ردیف Favorites"
 
 msgid "Show the On now row"
-msgstr ""
+msgstr "ردیف On now را نشان دهید"
 
 msgid "Shows"
-msgstr ""
+msgstr "نشان می دهد"
 
 msgid "Shows in the home the channels you watch the most."
-msgstr ""
+msgstr "کانال هایی را که بیشتر تماشا می کنید در خانه نشان می دهد."
 
 msgid "Shows in the home the recordings you started and did not finish."
-msgstr ""
+msgstr "ضبط‌هایی را که شروع کرده‌اید و تمام نکرده‌اید در خانه نشان می‌دهد."
 
 msgid "Shows the channels of the current bouquet with the programme on air in the home."
-msgstr ""
+msgstr "کانال های دسته گل فعلی را با برنامه روی آنتن در خانه نشان می دهد."
 
 msgid "Sleep timer"
-msgstr ""
+msgstr "تایمر خواب"
 
 msgid "Smart TV interface - settings"
-msgstr ""
+msgstr "رابط تلویزیون هوشمند - تنظیمات"
 
 msgid "Sport"
-msgstr ""
+msgstr "ورزش"
 
 msgid "Starting in %d min"
-msgstr ""
+msgstr "شروع در %d دقیقه"
 
 msgid "Starting now"
-msgstr ""
+msgstr "اکنون شروع می شود"
 
 msgid "Subtitles"
-msgstr ""
+msgstr "زیرنویس"
 
 msgid "Sun"
-msgstr ""
+msgstr "خورشید"
 
 msgid "TIMER opens the timers as cards"
-msgstr ""
+msgstr "TIMER تایمرها را به عنوان کارت باز می کند"
 
 msgid "TMDB API key (v3)"
-msgstr ""
+msgstr "کلید TMDB API (v3)"
 
 msgid "TMDB images"
-msgstr ""
+msgstr "تصاویر TMDB"
 
 msgid "TMDB language"
-msgstr ""
+msgstr "زبان TMDB"
+
+msgid "TV / Radio"
+msgstr "تلویزیون / رادیو"
 
 msgid "TV guide"
-msgstr ""
+msgstr "راهنمای تلویزیون"
 
 msgid "Terrestrial"
-msgstr ""
+msgstr "زمینی"
 
 msgid "Thank you!"
-msgstr ""
+msgstr "متشکرم"
 
 msgid "The EPG key opens the HeadE2 grid TV guide."
-msgstr ""
+msgstr "کلید EPG راهنمای تلویزیون شبکه HeadE2 را باز می کند."
 
 msgid "The INFO key opens the details of the programme on air, with poster, plot and Record."
-msgstr ""
+msgstr "کلید INFO جزئیات برنامه را با پوستر، طرح و ضبط روی ایر باز می کند."
 
 msgid "The MENU key opens the HeadE2 home instead of the classic main menu. In the home, the BLUE key opens the classic menu."
-msgstr ""
+msgstr "کلید MENU صفحه اصلی HeadE2 را به جای منوی اصلی کلاسیک باز می کند. در خانه، کلید BLUE منوی کلاسیک را باز می کند."
 
 msgid "The PVR / VIDEO key opens the HeadE2 recordings as cards."
-msgstr ""
+msgstr "کلید PVR / VIDEO ضبط های HeadE2 را به عنوان کارت باز می کند."
 
 msgid "The SETUP key (on remotes that have it) opens the settings as a grid of cards."
-msgstr ""
+msgstr "کلید SETUP (روی ریموت هایی که آن را دارند) تنظیمات را به صورت شبکه ای از کارت ها باز می کند."
 
 msgid "The channel info bar takes the HeadE2 look. A GUI restart is needed. If something goes wrong, turn it off here."
-msgstr ""
+msgstr "نوار اطلاعات کانال ظاهر HeadE2 را دارد. یک راه اندازی مجدد رابط کاربری گرافیکی مورد نیاز است. اگر مشکلی پیش آمد، اینجا را خاموش کنید."
 
 msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
-msgstr ""
+msgstr "کلیدهایی که لیست کانال ها را باز می کنند (بالا/پایین، OK، تلویزیون، دسته گل، CH طولانی) دسته ها و کانال های HeadE2 را به عنوان کارت باز می کنند. در لیست، YELLOW کلاسیک را باز می کند (برای ویرایش دسته گل)."
 
 msgid "The plugin / directory key opens the HeadE2 app grid instead of the classic plugin browser."
-msgstr ""
+msgstr "کلید پلاگین/دایرکتوری شبکه برنامه HeadE2 را به جای مرورگر پلاگین کلاسیک باز می کند."
+
+msgid ""
+"The recordings folder as cards, with TMDB posters and how much you watched.\n"
+"\n"
+"• OK: play (from where you stopped) or open a folder. EXIT: folder up.\n"
+"• YELLOW: sort by date or by name.\n"
+"• BLUE: classic OpenATV list, to delete, move or rename.\n"
+"• Recordings started and not finished also appear in the home, in Continue watching."
+msgstr "پوشه ضبط به عنوان کارت، با پوسترهای TMDB و میزان تماشای شما.\n\n• OK: پخش کنید (از جایی که توقف کردید) یا پوشه ای را باز کنید. EXIT: پوشه بالا.\n• زرد: مرتب سازی بر اساس تاریخ یا نام.\n• آبی: فهرست کلاسیک OpenATV، برای حذف، انتقال یا تغییر نام.\n• ضبط های شروع شده و ناتمام نیز در خانه ظاهر می شوند، در ادامه تماشا."
 
 msgid "The timer key opens the HeadE2 timers as cards."
-msgstr ""
+msgstr "کلید تایمر تایمرهای HeadE2 را به عنوان کارت باز می کند."
 
 msgid "Theme"
-msgstr ""
+msgstr "تم"
 
 msgid "Thu"
-msgstr ""
+msgstr "پنج شنبه"
 
 msgid "Timers"
-msgstr ""
+msgstr "تایمرها"
+
+msgid "Timers and reminders"
+msgstr "تایمرها و یادآورها"
 
 msgid "Today"
-msgstr ""
+msgstr "امروز"
 
 msgid "Tue"
-msgstr ""
+msgstr "سه شنبه"
 
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
-msgstr ""
+msgstr "رابط HeadE2 را روشن یا خاموش می کند. وقتی خاموش است، هر کلید مانند OpenATV استاندارد کار می کند."
 
 msgid "Version %s"
-msgstr ""
+msgstr "نسخه %s"
+
+msgid ""
+"Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n"
+"\n"
+"• HeadE2 is free software (GNU GPL v3).\n"
+"• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
+msgstr "نسخه، اعتبار و مجوز: کارت درباره در خانه یا آبی در تنظیمات HeadE2.\n\n• HeadE2 یک نرم افزار رایگان (GNU GPL v3) است.\n• اگر آن را دوست دارید، می توانید یک قهوه با کد QR PayPal یا Ko-fi در آن صفحه به توسعه دهنده ارائه دهید. متشکرم"
 
 msgid "Video settings"
-msgstr ""
+msgstr "تنظیمات ویدیو"
 
 msgid "W"
-msgstr ""
+msgstr "دبلیو"
 
 msgid "Watch the channel"
-msgstr ""
+msgstr "کانال را تماشا کنید"
 
 msgid "Weather"
-msgstr ""
+msgstr "آب و هوا"
 
 msgid "Weather: OAWeather"
-msgstr ""
+msgstr "آب و هوا: OAWeather"
 
 msgid "Wed"
-msgstr ""
+msgstr "چهارشنبه"
 
 msgid "When the cache grows past this size, the images not used for the longest time are deleted."
-msgstr ""
+msgstr "هنگامی که حافظه پنهان از این اندازه بیشتر می شود، تصاویری که برای طولانی ترین زمان استفاده نشده اند حذف می شوند."
 
 msgid "Where downloaded posters and backdrops are kept. On hard disk or USB they are kept after a restart and the box does not download them again."
-msgstr ""
+msgstr "جایی که پوسترها و پس زمینه های دانلود شده نگهداری می شوند. روی هارد دیسک یا USB پس از راه اندازی مجدد نگهداری می شوند و جعبه دوباره آنها را دانلود نمی کند."
 
 msgid "Wind"
-msgstr ""
+msgstr "باد"
 
 msgid "Without subservices the GREEN key opens the screen chosen in OpenATV (Settings › Usage › green key: timers or plugin browser) in its HeadE2 version. With subservices it stays OpenATV's."
-msgstr ""
+msgstr "بدون خدمات فرعی، کلید سبز صفحه انتخاب شده در OpenATV (تنظیمات › استفاده › کلید سبز: تایمرها یا مرورگر افزونه) را در نسخه HeadE2 باز می کند. با خدمات فرعی، آن OpenATV باقی می ماند."
 
 msgid "Writes extra HeadE2 lines in the enigma2 log."
-msgstr ""
+msgstr "خطوط اضافی HeadE2 را در لاگ enigma2 می نویسد."
 
 msgid "back"
-msgstr ""
+msgstr "برگشت"
 
 msgid "bouquet"
-msgstr ""
+msgstr "دسته گل"
 
 msgid "channel number"
-msgstr ""
+msgstr "شماره کانال"
 
 msgid "classic browser"
-msgstr ""
+msgstr "مرورگر کلاسیک"
 
 msgid "classic list"
-msgstr ""
+msgstr "لیست کلاسیک"
 
 msgid "classic list (delete, move)"
-msgstr ""
+msgstr "لیست کلاسیک (حذف، انتقال)"
 
 msgid "classic timers (new, log)"
-msgstr ""
+msgstr "تایمرهای کلاسیک (جدید، ورود)"
 
 msgid "close"
-msgstr ""
+msgstr "بستن"
 
 msgid "confirm"
-msgstr ""
+msgstr "تایید کنید"
 
 msgid "day"
-msgstr ""
+msgstr "روز"
 
 msgid "delete"
-msgstr ""
+msgstr "حذف کنید"
 
 msgid "details"
-msgstr ""
+msgstr "جزئیات"
 
 msgid "download"
-msgstr ""
+msgstr "دانلود کنید"
 
 msgid "edit"
-msgstr ""
+msgstr "ویرایش کنید"
 
 msgid "folder up"
-msgstr ""
+msgstr "پوشه بالا"
 
 msgid "full weather plugin"
-msgstr ""
+msgstr "پلاگین آب و هوای کامل"
 
 msgid "genre"
-msgstr ""
+msgstr "ژانر"
 
 msgid "go to entry"
-msgstr ""
+msgstr "به ورودی بروید"
 
 msgid "guide"
-msgstr ""
+msgstr "راهنمای"
 
 msgid "level up"
-msgstr ""
+msgstr "سطح بالا"
 
 msgid "n/a"
 msgstr ""
 
 msgid "new search"
-msgstr ""
+msgstr "جستجوی جدید"
 
 msgid "next day"
-msgstr ""
+msgstr "روز بعد"
 
 msgid "open"
-msgstr ""
+msgstr "باز کردن"
 
 msgid "page"
-msgstr ""
+msgstr "صفحه"
 
 msgid "previous day"
-msgstr ""
+msgstr "روز قبل"
 
 msgid "rain %d%%"
-msgstr ""
+msgstr "باران %d%%"
 
 msgid "record"
-msgstr ""
+msgstr "ثبت کنید"
 
 msgid "reminder"
-msgstr ""
+msgstr "یادآوری ها"
 
 msgid "remove"
-msgstr ""
+msgstr "حذف کنید"
 
 msgid "scroll text"
-msgstr ""
+msgstr "اسکرول متن"
 
 msgid "sort"
-msgstr ""
+msgstr "مرتب کردن"
+
+msgid "topic"
+msgstr "موضوع"
 
 msgid "update"
-msgstr ""
+msgstr "به روز رسانی کنید"
 
 msgid "watch"
-msgstr ""
+msgstr "تماشا کن"
 
 msgid "watch / details"
-msgstr ""
+msgstr "تماشا / جزئیات"
 
 msgid "watch / open"
-msgstr ""
+msgstr "تماشا / باز کردن"
 
 msgid "watched %d%%"
-msgstr ""
+msgstr "%d%% تماشا کرد"
 
 msgid "weather settings (city)"
-msgstr ""
+msgstr "تنظیمات آب و هوا (شهر)"
