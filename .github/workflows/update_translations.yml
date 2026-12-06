@@ -42,8 +42,7 @@ jobs:
         run: |
           for po in "$PLUGIN"/locale/*/LC_MESSAGES/*.po; do
             msgfmt -o "${po%.po}.mo" "$po"
-            printf '%s: ' "$(basename "$(dirname "$(dirname "$po")")")"
-            msgfmt --statistics -o /dev/null "$po"
+            echo "$(basename "$(dirname "$(dirname "$po")")"): $(msgfmt --statistics -o /dev/null "$po" 2>&1)"
           done
           rm -f "$PLUGIN/locale/translation_cache.json"
       - name: Commit and push changes
@@ -53,6 +52,8 @@ jobs:
           git add -A "$PLUGIN/locale"
           if ! git diff --cached --quiet; then
             git commit -m "Update translations via workflow"
+            # Files the scripts touched outside locale/ are not committed: drop them before the rebase.
+            git checkout -- . && git clean -fdq -e "$PLUGIN/locale"
             git pull --rebase origin main
             git push origin main
           else
