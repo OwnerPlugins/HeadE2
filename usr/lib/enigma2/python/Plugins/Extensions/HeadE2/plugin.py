@@ -51,6 +51,8 @@ def infobarLoaded(
     try:
         from .hooks import hookManager
         if reason == 1:
+            from .skins import ensureApplied
+            ensureApplied()
             hookManager.attach(session, instance)
         else:
             hookManager.detach()

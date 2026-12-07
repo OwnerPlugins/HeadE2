@@ -34,19 +34,9 @@ from . import _
 from . import theme as T
 from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, e2
 
-# x, y, width, height of the content on the 1920x1080 page.
-AREA = (80, 236, 1760, 770)
-KEYS = (("key_red", "#E5484D"), ("key_green", "#30A46C"),
-        ("key_yellow", "#F5C343"), ("key_blue", "#3E7BFA"))
-DROP_SOURCES = {
-    "Title",
-    "ScreenPath",
-    "key_help",
-    "key_menu",
-    "key_info",
-    "key_text",
-    "VKeyIcon",
-    "global.CurrentTime"}
+AREA = (80, 236, 1760, 770)  # x, y, width, height of the content on the 1920x1080 page.
+KEYS = (("key_red", "#E5484D"), ("key_green", "#30A46C"), ("key_yellow", "#F5C343"), ("key_blue", "#3E7BFA"))
+DROP_SOURCES = {"Title", "ScreenPath", "key_help", "key_menu", "key_info", "key_text", "VKeyIcon", "global.CurrentTime"}
 DROP_RENDERERS = {"Pig"}  # The page has its own picture in the top bar.
 NUMBER = recompile(r"^-?\d+$")
 POS = recompile(r"(pos|size)\s*=\s*\(\s*(\d+)\s*,\s*(\d+)\s*\)")
@@ -58,32 +48,33 @@ class Unsupported(Exception):
     pass
 
 
-def coordinate(value, parent):
-    """'120', 'e', 'e-40', 'center', 'c', '50%' -> pixels.  Anything else is unsupported."""
+SAFE = recompile(r"^[0-9.+\-*/() ]+$")
+
+
+def coordinate(value, parent, size=0):
+    """A skin coordinate, as enigma2 reads it: numbers, 'e' (parent size), 'c' (half of it),
+    'center', '%' and arithmetic ('e-40', 'c+10', 'e/2-5', '50%').  'w' / 'h' (font units),
+    '*' and anything else are unsupported."""
     value = (value or "0").strip()
     if NUMBER.match(value):
         return int(value)
-    if value == "e":
-        return parent
-    if value.startswith("e-") and NUMBER.match(value[2:]):
-        return parent - int(value[2:])
-    if value.endswith("%") and NUMBER.match(value[:-1]):
-        return parent * int(value[:-1]) // 100
-    raise Unsupported(value)
+    if value in ("center", "c") and size:
+        return max((parent - size) // 2, 0)
+    expression = value.replace("center", str((parent - size) / 2.0))
+    expression = expression.replace("e", str(parent)).replace("c", str(parent / 2.0)).replace("%", f"*{parent / 100.0}")
+    if not SAFE.match(expression):
+        raise Unsupported(value)
+    try:
+        return max(int(eval(expression, {"__builtins__": {}}, {})), 0)  # Digits and + - * / ( ) only.
+    except Exception:
+        raise Unsupported(value)
 
 
 def pair(value, parent, size=None):
     parts = (value or "0,0").split(",")
     if len(parts) != 2:
         raise Unsupported(value)
-    result = []
-    for index, part in enumerate(parts):
-        part = part.strip()
-        if part in ("center", "c") and size is not None:
-            result.append((parent[index] - size[index]) // 2)
-        else:
-            result.append(coordinate(part, parent[index]))
-    return result
+    return [coordinate(part, parent[index], size[index] if size else 0) for index, part in enumerate(parts)]
 
 
 def fontName(name):
@@ -109,8 +100,7 @@ def font(value, factor):
 def scaleNumbers(value, factor):
     """'10,5' -> scaled pair."""
     try:
-        return ",".join(str(round(int(part) * factor))
-                        for part in value.split(","))
+        return ",".join(str(round(int(part) * factor)) for part in value.split(","))
     except ValueError:
         raise Unsupported(value)
 
@@ -120,39 +110,26 @@ def restyleTemplate(template, factor):
     for element in template.iter():
         for attribute in ("position", "size"):
             if attribute in element.attrib:
-                element.set(
-                    attribute, scaleNumbers(
-                        element.get(attribute), factor))
+                element.set(attribute, scaleNumbers(element.get(attribute), factor))
         for attribute in ("itemHeight", "itemWidth"):
             if attribute in element.attrib:
-                element.set(attribute,
-                            str(round(int(element.get(attribute)) * factor)))
+                element.set(attribute, str(round(int(element.get(attribute)) * factor)))
         if "fonts" in element.attrib:
-            element.set("fonts", ",".join(font(part, factor)
-                        for part in element.get("fonts").split(",")))
+            element.set("fonts", ",".join(font(part, factor) for part in element.get("fonts").split(",")))
         if "font" in element.attrib and ";" in element.get("font"):
             element.set("font", font(element.get("font"), factor))
-        for attribute, colour in (
-                ("foregroundColor", T.TEXT), ("foregroundColorSelected", T.TEXT)):
-            if attribute in element.attrib and not element.get(
-                    attribute).startswith("+"):
+        for attribute, colour in (("foregroundColor", T.TEXT), ("foregroundColorSelected", T.TEXT)):
+            if attribute in element.attrib and not element.get(attribute).startswith("+"):
                 element.set(attribute, e2(colour))
-        if "backgroundColorSelected" in element.attrib and not element.get(
-                "backgroundColorSelected").startswith("+"):
+        if "backgroundColorSelected" in element.attrib and not element.get("backgroundColorSelected").startswith("+"):
             element.set("backgroundColorSelected", e2(T.PANEL_SEL))
 
 
 def restyleTemplatedMultiContent(text, factor):
     """Python templates (TemplatedMultiContent): positions, sizes, fonts and item sizes scaled."""
-    text = POS.sub(
-        lambda m: f"{m.group(1)}=({round(int(m.group(2)) * factor)}, {round(int(m.group(3)) * factor)})",
-        text)
-    text = FONT.sub(
-        lambda m: f'gFont("{fontName(m.group(1))}", {max(12, round(int(m.group(2)) * factor))})',
-        text)
-    return ITEM.sub(
-        lambda m: f"{m.group(1)}: {round(int(m.group(2)) * factor)}",
-        text)
+    text = POS.sub(lambda m: f"{m.group(1)}=({round(int(m.group(2)) * factor)}, {round(int(m.group(3)) * factor)})", text)
+    text = FONT.sub(lambda m: f'gFont("{fontName(m.group(1))}", {max(12, round(int(m.group(2)) * factor))})', text)
+    return ITEM.sub(lambda m: f"{m.group(1)}: {round(int(m.group(2)) * factor)}", text)
 
 
 def isKey(widget):
@@ -176,8 +153,7 @@ def restyle(original, header):
     try:
         return _restyle(original, header)
     except Unsupported as err:
-        print(
-            f"[HeadE2] Restyle of '{original.get('name')}' skipped: unsupported value '{err}'.")
+        print(f"[HeadE2] Restyle of '{original.get('name')}' skipped: unsupported value '{err}'.")
     except Exception as err:
         print(f"[HeadE2] Restyle of '{original.get('name')}' skipped: {err}")
     return None
@@ -194,18 +170,12 @@ def _restyle(original, header):
         desktopWidth = 1920
     resolution = original.get("resolution")
     baseWidth = int(resolution.split(",")[0]) if resolution else desktopWidth
-    screenSize = pair(
-        original.get(
-            "size",
-            f"{baseWidth},{baseWidth * 9 // 16}"),
-        (baseWidth,
-         baseWidth * 9 // 16))
+    screenSize = pair(original.get("size", f"{baseWidth},{baseWidth * 9 // 16}"), (baseWidth, baseWidth * 9 // 16))
     # Widgets to keep, with their places in the original.
     widgets, keys = [], []
     for child in original:
         if child.tag != "widget":
-            # Backgrounds, frames, images, panels of the skin: decoration.
-            continue
+            continue  # Backgrounds, frames, images, panels of the skin: decoration.
         if isKey(child):
             keys.append(child)
             continue
@@ -221,16 +191,11 @@ def _restyle(original, header):
     right = max(position[0] + size[0] for _, position, size in widgets)
     bottom = max(position[1] + size[1] for _, position, size in widgets)
     width, height = max(1, right - left), max(1, bottom - top)
-    # Original skin units -> page units (1920), then fitted into the content
-    # area.
+    # Original skin units -> page units (1920), then fitted into the content area.
     factor = min(1920 / baseWidth * 1.0, AREA[2] / width, AREA[3] / height)
-    page = Element("screen",
-                   {"name": original.get("name"),
-                    "position": "0,0",
-                    "size": "1920,1080",
-                    "flags": "wfNoBorder",
-                    "backgroundColor": bg,
-                    "resolution": "1920,1080"})
+    page = Element("screen", {
+        "name": original.get("name"), "position": "0,0", "size": "1920,1080", "flags": "wfNoBorder",
+        "backgroundColor": bg, "resolution": "1920,1080"})
     for attribute in ("title",):
         if attribute in original.attrib:
             page.set(attribute, original.get(attribute))
@@ -238,12 +203,8 @@ def _restyle(original, header):
     for child, position, size in widgets:
         widget = Element("widget", dict(child.attrib))
         widget.extend(list(child))
-        widget.set(
-            "position",
-            f"{AREA[0] + round((position[0] - left) * factor)},{AREA[1] + round((position[1] - top) * factor)}")
-        widget.set(
-            "size",
-            f"{max(1, round(size[0] * factor))},{max(1, round(size[1] * factor))}")
+        widget.set("position", f"{AREA[0] + round((position[0] - left) * factor)},{AREA[1] + round((position[1] - top) * factor)}")
+        widget.set("size", f"{max(1, round(size[0] * factor))},{max(1, round(size[1] * factor))}")
         for attribute, value in list(widget.attrib.items()):
             lower = attribute.lower()
             if lower.endswith("font") and ";" in value:
@@ -252,19 +213,12 @@ def _restyle(original, header):
                 widget.set(attribute, str(max(1, round(int(value) * factor))))
             elif attribute in ("selectionPixmap", "backgroundPixmap", "scrollbarSliderPicture", "scrollbarBackgroundPicture", "scrollbarbackgroundPixmap", "borderColor", "borderWidth", "shadowColor", "shadowOffset", "backgroundGradient", "backgroundGradientSelected"):
                 del widget.attrib[attribute]
-        isList = widget.get("render") == "Listbox" or "itemHeight" in widget.attrib or widget.get(
-            "name") in ("list", "config", "menu")
-        if widget.get("render") not in (
-            "Pixmap",
-            "Picon",
-            "PiconUni",
-            "XPicon",
-                "Progress"):
+        isList = widget.get("render") == "Listbox" or "itemHeight" in widget.attrib or widget.get("name") in ("list", "config", "menu")
+        if widget.get("render") not in ("Pixmap", "Picon", "PiconUni", "XPicon", "Progress"):
             widget.set("foregroundColor", e2(T.TEXT))
             widget.set("backgroundColor", bg)
             if isList:
-                # Opaque lists: no selection left behind when moving.
-                widget.attrib.pop("transparent", None)
+                widget.attrib.pop("transparent", None)  # Opaque lists: no selection left behind when moving.
             else:
                 widget.set("transparent", "1")
         if isList or "foregroundColorSelected" in widget.attrib:
@@ -282,64 +236,29 @@ def _restyle(original, header):
             restyleTemplate(template, factor)
         for convert in widget.iter("convert"):
             if convert.get("type") == "TemplatedMultiContent" and convert.text:
-                convert.text = restyleTemplatedMultiContent(
-                    convert.text, factor)
-        widget.set("zPosition", str(
-            max(1, int(child.get("zPosition", "1") or 1))))
+                convert.text = restyleTemplatedMultiContent(convert.text, factor)
+        widget.set("zPosition", str(max(1, int(child.get("zPosition", "1") or 1))))
         page.append(widget)
-    # Coloured key hints, with the same widgets as the original (source or
-    # name).
+    # Coloured key hints, with the same widgets as the original (source or name).
     x = 96
     for colour, code in KEYS:
-        found = next(
-            (key for key in keys if (
-                key.get("source") or key.get("name")) == colour),
-            None)
+        found = next((key for key in keys if (key.get("source") or key.get("name")) == colour), None)
         if found is None:
             continue
-        SubElement(page,
-                   "eLabel",
-                   {"position": f"{x},1043",
-                    "size": "18,18",
-                    "backgroundColor": e2(code),
-                    "cornerRadius": "9"})
-        attributes = {
-            "position": f"{x + 28},1032",
-            "size": "300,40",
-            "font": f"{FONT_REGULAR};21",
-            "foregroundColor": e2(
-                T.TEXT_3),
-            "backgroundColor": bg,
-            "transparent": "1",
-            "verticalAlignment": "center",
-            "noWrap": "1",
-            "zPosition": "1"}
+        SubElement(page, "eLabel", {"position": f"{x},1043", "size": "18,18", "backgroundColor": e2(code), "cornerRadius": "9"})
+        attributes = {"position": f"{x + 28},1032", "size": "300,40", "font": f"{FONT_REGULAR};21",
+                      "foregroundColor": e2(T.TEXT_3), "backgroundColor": bg, "transparent": "1",
+                      "verticalAlignment": "center", "noWrap": "1", "zPosition": "1"}
         if found.get("source"):
             attributes.update(source=found.get("source"), render="Label")
         else:
             attributes.update(name=found.get("name"))
         SubElement(page, "widget", attributes)
         x += 360
-    SubElement(page,
-               "eLabel",
-               {"text": "EXIT",
-                "position": "1500,1034",
-                "size": "76,36",
-                "font": f"{FONT_SEMI};19",
-                "foregroundColor": e2(T.TEXT),
-                "backgroundColor": e2(T.TRACK),
-                "cornerRadius": "8",
-                "horizontalAlignment": "center",
-                "verticalAlignment": "center"})
-    SubElement(page,
-               "eLabel",
-               {"text": _("back"),
-                "position": "1586,1032",
-                "size": "240,40",
-                "font": f"{FONT_REGULAR};21",
-                "foregroundColor": e2(T.TEXT_3),
-                "backgroundColor": bg,
-                "transparent": "1",
-                "verticalAlignment": "center",
-                "noWrap": "1"})
+    SubElement(page, "eLabel", {"text": "EXIT", "position": "1500,1034", "size": "76,36", "font": f"{FONT_SEMI};19",
+                                "foregroundColor": e2(T.TEXT), "backgroundColor": e2(T.TRACK), "cornerRadius": "8",
+                                "horizontalAlignment": "center", "verticalAlignment": "center"})
+    SubElement(page, "eLabel", {"text": _("back"), "position": "1586,1032", "size": "240,40", "font": f"{FONT_REGULAR};21",
+                                "foregroundColor": e2(T.TEXT_3), "backgroundColor": bg, "transparent": "1",
+                                "verticalAlignment": "center", "noWrap": "1"})
     return tostring(page, encoding="unicode")
