@@ -433,8 +433,8 @@ msgstr "ปุ่มและปุ่มลัด"
 msgid "Kids"
 msgstr "เด็กๆ"
 
-msgid "Language used for titles and images."
-msgstr "ภาษาที่ใช้สำหรับชื่อเรื่องและรูปภาพ"
+msgid "Language of titles, plots and posters from TMDB. Same as the receiver follows the language set in OpenATV."
+msgstr ""
 
 msgid "Later"
 msgstr "ต่อมา"
@@ -692,6 +692,9 @@ msgid "SETUP opens the settings as cards"
 msgstr "SETUP จะเปิดการตั้งค่าเป็นการ์ด"
 
 msgid "SUB"
+msgstr ""
+
+msgid "Same as the receiver"
 msgstr ""
 
 msgid "Sat"
@@ -1032,3 +1035,6 @@ msgstr "ดู %d%%"
 
 msgid "weather settings (city)"
 msgstr "การตั้งค่าสภาพอากาศ (เมือง)"
+
+#~ msgid "Language used for titles and images."
+#~ msgstr "ภาษาที่ใช้สำหรับชื่อเรื่องและรูปภาพ"

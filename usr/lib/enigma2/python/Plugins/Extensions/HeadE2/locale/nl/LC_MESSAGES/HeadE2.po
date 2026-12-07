@@ -433,8 +433,8 @@ msgstr "Toetsen en sneltoetsen"
 msgid "Kids"
 msgstr "Kinderen"
 
-msgid "Language used for titles and images."
-msgstr "Taal gebruikt voor titels en afbeeldingen."
+msgid "Language of titles, plots and posters from TMDB. Same as the receiver follows the language set in OpenATV."
+msgstr ""
 
 msgid "Later"
 msgstr "Later"
@@ -692,6 +692,9 @@ msgid "SETUP opens the settings as cards"
 msgstr "SETUP opent de instellingen als kaarten"
 
 msgid "SUB"
+msgstr ""
+
+msgid "Same as the receiver"
 msgstr ""
 
 msgid "Sat"
@@ -1032,6 +1035,9 @@ msgstr "bekeken %d%%"
 
 msgid "weather settings (city)"
 msgstr "weerinstellingen (stad)"
+
+#~ msgid "Language used for titles and images."
+#~ msgstr "Taal gebruikt voor titels en afbeeldingen."
 
 #~ msgid ""
 #~ "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n"

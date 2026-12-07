@@ -54,11 +54,9 @@ cfg.setupSkin = ConfigYesNo(default=True)
 cfg.infobarSkin = ConfigYesNo(default=False)
 # Audio track / subtitle screen (audio key) with the HeadE2 look.
 cfg.audioSkin = ConfigYesNo(default=True)
-# Messages, choices, input, volume, mute and pause / fast forward with the
-# HeadE2 look.
+# Messages, choices, input, volume, mute and pause / fast forward with the HeadE2 look.
 cfg.dialogSkin = ConfigYesNo(default=True)
-# Other screens of the image (information, tuner, scans, network, devices,
-# software...).
+# Other screens of the image (information, tuner, scans, network, devices, software...).
 cfg.systemSkin = ConfigYesNo(default=True)
 # Leave keys assigned in ButtonSetup to the user.
 cfg.respectHotkeys = ConfigYesNo(default=True)
@@ -88,19 +86,91 @@ cfg.liveRowCount = ConfigSelection(
 # Uses the included key, or your own (settings or key file).
 cfg.tmdbEnabled = ConfigYesNo(default=True)
 cfg.tmdbApiKey = ConfigText(default="", fixed_size=False)
+# Languages of the TMDB translations (ISO 639-1 language - ISO 3166-1 country).
+# "auto": the language of the receiver.
+TMDB_LANGUAGES = [
+        ("af-ZA", "Afrikaans"),
+        ("ar-AE", "العربية (الإمارات)"),
+        ("ar-SA", "العربية"),
+        ("be-BY", "Беларуская"),
+        ("bg-BG", "Български"),
+        ("bn-BD", "বাংলা"),
+        ("ca-ES", "Català"),
+        ("cs-CZ", "Čeština"),
+        ("cy-GB", "Cymraeg"),
+        ("da-DK", "Dansk"),
+        ("de-AT", "Deutsch (Österreich)"),
+        ("de-CH", "Deutsch (Schweiz)"),
+        ("de-DE", "Deutsch"),
+        ("el-GR", "Ελληνικά"),
+        ("en-AU", "English (Australia)"),
+        ("en-CA", "English (Canada)"),
+        ("en-GB", "English (UK)"),
+        ("en-IE", "English (Ireland)"),
+        ("en-NZ", "English (New Zealand)"),
+        ("en-US", "English (US)"),
+        ("eo-EO", "Esperanto"),
+        ("es-ES", "Español"),
+        ("es-MX", "Español (México)"),
+        ("et-EE", "Eesti"),
+        ("eu-ES", "Euskara"),
+        ("fa-IR", "فارسی"),
+        ("fi-FI", "Suomi"),
+        ("fr-CA", "Français (Canada)"),
+        ("fr-FR", "Français"),
+        ("ga-IE", "Gaeilge"),
+        ("gd-GB", "Gàidhlig"),
+        ("gl-ES", "Galego"),
+        ("he-IL", "עברית"),
+        ("hi-IN", "हिन्दी"),
+        ("hr-HR", "Hrvatski"),
+        ("hu-HU", "Magyar"),
+        ("id-ID", "Bahasa Indonesia"),
+        ("it-IT", "Italiano"),
+        ("ja-JP", "日本語"),
+        ("ka-GE", "ქართული"),
+        ("kk-KZ", "Қазақ"),
+        ("kn-IN", "ಕನ್ನಡ"),
+        ("ko-KR", "한국어"),
+        ("ky-KG", "Кыргызча"),
+        ("lt-LT", "Lietuvių"),
+        ("lv-LV", "Latviešu"),
+        ("ml-IN", "മലയാളം"),
+        ("mr-IN", "मराठी"),
+        ("ms-MY", "Bahasa Melayu"),
+        ("ms-SG", "Bahasa Melayu (Singapura)"),
+        ("nb-NO", "Norsk bokmål"),
+        ("nl-BE", "Nederlands (België)"),
+        ("nl-NL", "Nederlands"),
+        ("no-NO", "Norsk"),
+        ("pa-IN", "ਪੰਜਾਬੀ"),
+        ("pl-PL", "Polski"),
+        ("pt-BR", "Português (Brasil)"),
+        ("pt-PT", "Português"),
+        ("ro-RO", "Română"),
+        ("ru-RU", "Русский"),
+        ("si-LK", "සිංහල"),
+        ("sk-SK", "Slovenčina"),
+        ("sl-SI", "Slovenščina"),
+        ("sq-AL", "Shqip"),
+        ("sr-RS", "Српски"),
+        ("sv-SE", "Svenska"),
+        ("ta-IN", "தமிழ்"),
+        ("te-IN", "తెలుగు"),
+        ("th-TH", "ไทย"),
+        ("tl-PH", "Tagalog"),
+        ("tr-TR", "Türkçe"),
+        ("uk-UA", "Українська"),
+        ("vi-VN", "Tiếng Việt"),
+        ("zh-CN", "中文 (简体)"),
+        ("zh-HK", "中文 (香港)"),
+        ("zh-SG", "中文 (新加坡)"),
+        ("zh-TW", "中文 (繁體)"),
+        ("zu-ZA", "isiZulu"),
+]
 cfg.tmdbLanguage = ConfigSelection(
-    default="it-IT",
-    choices=[
-        ("it-IT",
-         "Italiano"),
-        ("en-US",
-         "English"),
-        ("de-DE",
-         "Deutsch"),
-        ("fr-FR",
-         "Français"),
-        ("es-ES",
-         "Español")])
+    default="auto",
+    choices=[("auto", _("Same as the receiver"))] + TMDB_LANGUAGES)
 cfg.tmdbCache = ConfigSelection(
     default="auto",
     choices=[

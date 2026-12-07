@@ -433,8 +433,8 @@ msgstr "키 및 단축키"
 msgid "Kids"
 msgstr "어린이"
 
-msgid "Language used for titles and images."
-msgstr "제목과 이미지에 사용되는 언어입니다."
+msgid "Language of titles, plots and posters from TMDB. Same as the receiver follows the language set in OpenATV."
+msgstr ""
 
 msgid "Later"
 msgstr "나중에"
@@ -692,6 +692,9 @@ msgid "SETUP opens the settings as cards"
 msgstr "SETUP은 설정을 카드로 엽니다."
 
 msgid "SUB"
+msgstr ""
+
+msgid "Same as the receiver"
 msgstr ""
 
 msgid "Sat"
@@ -1032,3 +1035,6 @@ msgstr "%d%% 시청함"
 
 msgid "weather settings (city)"
 msgstr "날씨 설정(도시)"
+
+#~ msgid "Language used for titles and images."
+#~ msgstr "제목과 이미지에 사용되는 언어입니다."

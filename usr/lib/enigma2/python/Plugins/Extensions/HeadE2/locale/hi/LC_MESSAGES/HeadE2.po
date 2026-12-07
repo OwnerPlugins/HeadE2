@@ -433,8 +433,8 @@ msgstr "कुंजियाँ और हॉट कुंजियाँ"
 msgid "Kids"
 msgstr "बच्चे"
 
-msgid "Language used for titles and images."
-msgstr "शीर्षकों और छवियों के लिए प्रयुक्त भाषा."
+msgid "Language of titles, plots and posters from TMDB. Same as the receiver follows the language set in OpenATV."
+msgstr ""
 
 msgid "Later"
 msgstr "बाद में"
@@ -692,6 +692,9 @@ msgid "SETUP opens the settings as cards"
 msgstr "SETUP सेटिंग्स को कार्ड के रूप में खोलता है"
 
 msgid "SUB"
+msgstr ""
+
+msgid "Same as the receiver"
 msgstr ""
 
 msgid "Sat"
@@ -1032,3 +1035,6 @@ msgstr "%d%% देखा"
 
 msgid "weather settings (city)"
 msgstr "मौसम सेटिंग (शहर)"
+
+#~ msgid "Language used for titles and images."
+#~ msgstr "शीर्षकों और छवियों के लिए प्रयुक्त भाषा."

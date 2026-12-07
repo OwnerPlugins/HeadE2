@@ -433,8 +433,8 @@ msgstr "Tuşlar ve kısayol tuşları"
 msgid "Kids"
 msgstr "Çocuklar"
 
-msgid "Language used for titles and images."
-msgstr "Başlıklar ve görseller için kullanılan dil."
+msgid "Language of titles, plots and posters from TMDB. Same as the receiver follows the language set in OpenATV."
+msgstr ""
 
 msgid "Later"
 msgstr "Daha sonra"
@@ -692,6 +692,9 @@ msgid "SETUP opens the settings as cards"
 msgstr "KURULUM ayarları kartlar halinde açar"
 
 msgid "SUB"
+msgstr ""
+
+msgid "Same as the receiver"
 msgstr ""
 
 msgid "Sat"
@@ -1032,3 +1035,6 @@ msgstr "%d%% izledim"
 
 msgid "weather settings (city)"
 msgstr "hava durumu ayarları (şehir)"
+
+#~ msgid "Language used for titles and images."
+#~ msgstr "Başlıklar ve görseller için kullanılan dil."

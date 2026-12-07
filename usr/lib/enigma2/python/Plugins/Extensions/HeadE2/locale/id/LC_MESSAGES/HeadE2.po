@@ -433,8 +433,8 @@ msgstr "Tombol dan tombol pintas"
 msgid "Kids"
 msgstr "Anak-anak"
 
-msgid "Language used for titles and images."
-msgstr "Bahasa yang digunakan untuk judul dan gambar."
+msgid "Language of titles, plots and posters from TMDB. Same as the receiver follows the language set in OpenATV."
+msgstr ""
 
 msgid "Later"
 msgstr "Nanti"
@@ -692,6 +692,9 @@ msgid "SETUP opens the settings as cards"
 msgstr "SETUP membuka pengaturan sebagai kartu"
 
 msgid "SUB"
+msgstr ""
+
+msgid "Same as the receiver"
 msgstr ""
 
 msgid "Sat"
@@ -1032,3 +1035,6 @@ msgstr "menonton %d%%"
 
 msgid "weather settings (city)"
 msgstr "pengaturan cuaca (kota)"
+
+#~ msgid "Language used for titles and images."
+#~ msgstr "Bahasa yang digunakan untuk judul dan gambar."

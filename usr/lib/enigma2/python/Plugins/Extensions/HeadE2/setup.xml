@@ -34,7 +34,7 @@
 			<item level="0" text="Poster and backdrop from TMDB" description="Looks up the programme on air on TMDB and shows its poster and backdrop. Needs an internet connection. It works with the key included in HeadE2; you can set your own key below." indent="1">config.plugins.HeadE2.tmdbEnabled</item>
 			<if conditional="config.plugins.HeadE2.tmdbEnabled.value">
 				<item level="0" text="TMDB API key (v3)" description="Create it for free on themoviedb.org: Settings &gt; API, copy the v3 'API Key'. Instead of typing it here with the remote you can put it, alone on the first line, in the file /etc/enigma2/HeadE2/tmdb.key" indent="1">config.plugins.HeadE2.tmdbApiKey</item>
-				<item level="0" text="TMDB language" description="Language used for titles and images." indent="1">config.plugins.HeadE2.tmdbLanguage</item>
+				<item level="0" text="TMDB language" description="Language of titles, plots and posters from TMDB. Same as the receiver follows the language set in OpenATV." indent="1">config.plugins.HeadE2.tmdbLanguage</item>
 				<item level="1" text="Image cache" description="Where downloaded posters and backdrops are kept. On hard disk or USB they are kept after a restart and the box does not download them again." indent="1">config.plugins.HeadE2.tmdbCache</item>
 				<item level="1" text="Image cache size" description="When the cache grows past this size, the images not used for the longest time are deleted." indent="1">config.plugins.HeadE2.tmdbCacheSize</item>
 				<item level="0" text="Posters on recordings" description="Looks up each recording on TMDB and shows its poster on the card." indent="1">config.plugins.HeadE2.recordingPosters</item>

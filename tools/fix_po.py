@@ -12,6 +12,8 @@ from glob import glob
 from os.path import join
 
 IT = {
+    "Same as the receiver": "Come il ricevitore",
+    "Language of titles, plots and posters from TMDB. Same as the receiver follows the language set in OpenATV.": "Lingua di titoli, trame e locandine da TMDB. Come il ricevitore segue la lingua impostata in OpenATV.",
     "The channel info bar takes the HeadE2 look: programme poster, progress, next programme, and the channel data (video format, audio track, tuner, signal, encryption, recording) and the weather. A GUI restart is needed. If something goes wrong, turn it off here.": "La barra informazioni del canale prende la grafica HeadE2: locandina del programma, avanzamento, programma successivo, i dati del canale (formato video, traccia audio, tuner, segnale, codifica, registrazione) e il meteo. Serve riavviare la GUI. Se qualcosa non va, spegnila da qui.",
     "System screens with HeadE2 look": "Schermate di sistema con grafica HeadE2",
     "Channel information, hotkey settings, input devices, language, tuner configuration, scans, signal finder, plugin management, software update, flashing, backups, multiboot, network, mounts, devices, passwords and scripts take the HeadE2 look. Made from the skin's own screens: if one looks wrong, turn this off.": "Informazioni canale, tasti rapidi, dispositivi di input, lingua, configurazione tuner, scansioni, misuratore di segnale, gestione plugin, aggiornamento software, flash, backup, multiboot, rete, montaggi, dispositivi, password e script prendono la grafica HeadE2. Sono ricavate dalle schermate della skin: se una non va bene, spegni questa opzione.",

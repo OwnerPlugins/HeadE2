@@ -302,6 +302,25 @@ def _lookup(title, key, language, withDetails, withThumb=False):
 
 # Main loop API.
 #
+def tmdbLanguage():
+    """TMDB language: the one chosen, or the receiver's ('auto'), e.g. 'tr_TR' -> 'tr-TR'."""
+    value = cfg.tmdbLanguage.value
+    if value != "auto":
+        return value
+    try:
+        from Components.Language import language
+        code = language.getLanguage()  # 'tr_TR'
+    except Exception:
+        code = ""
+    code = (code or "en_US").replace("_", "-")
+    from .settings import TMDB_LANGUAGES
+    codes = [choice for choice, name in TMDB_LANGUAGES]
+    if code in codes:
+        return code
+    # Same language, other country (e.g. 'de-LU' -> 'de-DE'), else the bare language.
+    return next((choice for choice in codes if choice.split("-")[0] == code.split("-")[0]), code.split("-")[0] or "en-US")
+
+
 def requestInfo(title, callback, details=False, thumb=False):
     """callback(info dict or None) on the main loop.  info: poster, backdrop (files or None),
     vote, title, kind and, with details=True, info["details"] (year, genres, cast, directors,
@@ -351,7 +370,7 @@ def requestInfo(title, callback, details=False, thumb=False):
             _lookup,
             title,
             apiKey(),
-            cfg.tmdbLanguage.value,
+            tmdbLanguage(),
             details,
             thumb).addCallbacks(
             finish,

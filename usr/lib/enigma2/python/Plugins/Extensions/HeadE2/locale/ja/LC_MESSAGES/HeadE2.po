@@ -433,8 +433,8 @@ msgstr "キーとホットキー"
 msgid "Kids"
 msgstr "キッズ"
 
-msgid "Language used for titles and images."
-msgstr "タイトルと画像に使用される言語。"
+msgid "Language of titles, plots and posters from TMDB. Same as the receiver follows the language set in OpenATV."
+msgstr ""
 
 msgid "Later"
 msgstr "後で"
@@ -692,6 +692,9 @@ msgid "SETUP opens the settings as cards"
 msgstr "SETUP は設定をカードとして開きます"
 
 msgid "SUB"
+msgstr ""
+
+msgid "Same as the receiver"
 msgstr ""
 
 msgid "Sat"
@@ -1032,3 +1035,6 @@ msgstr "%d%% を見ました"
 
 msgid "weather settings (city)"
 msgstr "天気設定（都市）"
+
+#~ msgid "Language used for titles and images."
+#~ msgstr "タイトルと画像に使用される言語。"

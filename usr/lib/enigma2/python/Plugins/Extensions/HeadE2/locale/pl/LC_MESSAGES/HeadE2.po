@@ -433,8 +433,8 @@ msgstr "Klawisze i skróty klawiszowe"
 msgid "Kids"
 msgstr "Dzieci"
 
-msgid "Language used for titles and images."
-msgstr "Język używany w tytułach i obrazach."
+msgid "Language of titles, plots and posters from TMDB. Same as the receiver follows the language set in OpenATV."
+msgstr ""
 
 msgid "Later"
 msgstr "Później"
@@ -692,6 +692,9 @@ msgid "SETUP opens the settings as cards"
 msgstr "SETUP otwiera ustawienia w formie kart"
 
 msgid "SUB"
+msgstr ""
+
+msgid "Same as the receiver"
 msgstr ""
 
 msgid "Sat"
@@ -1032,3 +1035,6 @@ msgstr "obejrzałem %d%%"
 
 msgid "weather settings (city)"
 msgstr "ustawienia pogody (miasto)"
+
+#~ msgid "Language used for titles and images."
+#~ msgstr "Język używany w tytułach i obrazach."

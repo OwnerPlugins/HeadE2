@@ -433,8 +433,8 @@ msgstr "键和热键"
 msgid "Kids"
 msgstr "儿童"
 
-msgid "Language used for titles and images."
-msgstr "用于标题和图像的语言。"
+msgid "Language of titles, plots and posters from TMDB. Same as the receiver follows the language set in OpenATV."
+msgstr ""
 
 msgid "Later"
 msgstr "后来"
@@ -692,6 +692,9 @@ msgid "SETUP opens the settings as cards"
 msgstr "SETUP 以卡片形式打开设置"
 
 msgid "SUB"
+msgstr ""
+
+msgid "Same as the receiver"
 msgstr ""
 
 msgid "Sat"
@@ -1032,3 +1035,6 @@ msgstr "观看了 %d%%"
 
 msgid "weather settings (city)"
 msgstr "天气设置（城市）"
+
+#~ msgid "Language used for titles and images."
+#~ msgstr "用于标题和图像的语言。"

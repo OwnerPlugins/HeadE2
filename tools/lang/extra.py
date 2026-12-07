@@ -6,6 +6,12 @@ placeholders, line breaks and product names.  The long help texts are in HELP (s
 kept apart for readability.
 """
 EXTRA = {
+    "Same as the receiver": {"de": "Wie der Receiver", "fr": "Comme le récepteur", "es": "Como el receptor", "pt": "Como o recetor"},
+    "Language of titles, plots and posters from TMDB. Same as the receiver follows the language set in OpenATV.": {
+        "de": "Sprache von Titeln, Handlungen und Postern von TMDB. Wie der Receiver folgt der in OpenATV eingestellten Sprache.",
+        "fr": "Langue des titres, résumés et affiches de TMDB. Comme le récepteur suit la langue réglée dans OpenATV.",
+        "es": "Idioma de títulos, sinopsis y pósteres de TMDB. Como el receptor sigue el idioma configurado en OpenATV.",
+        "pt": "Idioma de títulos, sinopses e cartazes do TMDB. Como o recetor segue o idioma definido no OpenATV."},
     "%d fps": {"de": "%d fps", "fr": "%d i/s", "es": "%d fps", "pt": "%d fps"},
     "%d tracks": {"de": "%d Tonspuren", "fr": "%d pistes", "es": "%d pistas", "pt": "%d faixas"},
     "Audio tracks with HeadE2 look": {"de": "Tonspuren im HeadE2-Stil", "fr": "Pistes audio au style HeadE2", "es": "Pistas de audio con estilo HeadE2", "pt": "Faixas de áudio com estilo HeadE2"},
