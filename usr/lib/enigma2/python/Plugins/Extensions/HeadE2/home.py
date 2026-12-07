@@ -273,7 +273,10 @@ class HeadE2Home(Screen):
         self.setRow(0)
         self.refreshTimer.start(30000)
         if self["lights"].instance:
-            self.lightFrames = [loadPixmap(imagePath(f"lights_{frame}_christmas.png")) for frame in (0, 1)]
+            self.lightFrames = [
+                loadPixmap(
+                    imagePath(f"lights_{frame}_christmas.png")) for frame in (
+                    0, 1)]
             if all(self.lightFrames):
                 self.blinkLights()
                 self.lightsTimer.start(LIGHTS_BLINK)

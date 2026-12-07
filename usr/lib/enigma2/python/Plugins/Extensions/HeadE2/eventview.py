@@ -42,8 +42,8 @@ from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, 
 def buildSkin():
     T.applyTheme()
     a = e2(accent())
-    keys = footer([("OK", _("confirm")), ("green", _("watch")), ("red", _(
-        "record")), ("yellow", _("reminder")), ("blue", _("TMDB plot")), ("▲▼", _("scroll text")), ("EXIT", _("back"))])
+    keys = footer([("OK", _("confirm")), ("green", _("watch")), ("red", _("record")), ("yellow", _(
+        "reminder")), ("blue", _("TMDB plot")), ("▲▼", _("scroll text")), ("EXIT", _("back"))])
     return f"""
     <screen name="HeadE2Event" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{e2(T.BG)}" resolution="1920,1080">
         <widget name="backdrop" position="580,0" size="1340,760" zPosition="0" />
@@ -237,11 +237,14 @@ class HeadE2Event(Screen):
         """BLUE: the TMDB plot in place of the EPG text, and back."""
         if self.showingPlot:
             self.showingPlot = False
-            self["description"].setText(self.event.description() or _("No description available."))
+            self["description"].setText(
+                self.event.description() or _("No description available."))
         elif not tmdb.enabled():
-            self["state"].setText(_("TMDB is turned off in the HeadE2 settings."))
+            self["state"].setText(
+                _("TMDB is turned off in the HeadE2 settings."))
         elif self.details is None:
-            self["state"].setText(_("TMDB: still looking, try again in a moment."))
+            self["state"].setText(
+                _("TMDB: still looking, try again in a moment."))
         elif not self.plotText():
             self["state"].setText(_("No TMDB plot for this programme."))
         else:

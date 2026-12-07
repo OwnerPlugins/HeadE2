@@ -86,8 +86,12 @@ def extraPairs(lang):
     sys.path.insert(0, HERE)
     from extra import EXTRA
     from help_extra import HELP
-    pairs = {source: texts[lang] for source, texts in EXTRA.items() if lang in texts}
-    helps = {prefix: "\n".join(lines[lang]) for prefix, lines in HELP.items() if lang in lines}
+    pairs = {source: texts[lang]
+             for source, texts in EXTRA.items() if lang in texts}
+    helps = {
+        prefix: "\n".join(
+            lines[lang]) for prefix,
+        lines in HELP.items() if lang in lines}
     return pairs, helps
 
 
@@ -111,12 +115,14 @@ def apply(plugin, lang, pairs):
         if msgid and not msgstr:
             candidate = pairs.get(msgid) or extras.get(msgid)
             if candidate is None:
-                candidate = next((t for prefix, t in helps.items() if msgid.startswith(prefix)), None)
+                candidate = next(
+                    (t for prefix, t in helps.items() if msgid.startswith(prefix)), None)
             if candidate is not None and valid(msgid, candidate):
                 msgstr = candidate
                 filled[0] += 1
             elif candidate is not None:
-                print(f"   {lang}: skipped (placeholders, names or lines differ): {msgid[:50]!r}")
+                print(
+                    f"   {lang}: skipped (placeholders, names or lines differ): {msgid[:50]!r}")
         return f"{comments}msgid {json.dumps(msgid, ensure_ascii=False)}\nmsgstr {json.dumps(msgstr, ensure_ascii=False)}"
     open(path, "w", encoding="utf-8").write(ENTRY.sub(entry, text))
     return filled[0]

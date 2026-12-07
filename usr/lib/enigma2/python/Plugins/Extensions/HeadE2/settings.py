@@ -54,9 +54,11 @@ cfg.setupSkin = ConfigYesNo(default=True)
 cfg.infobarSkin = ConfigYesNo(default=False)
 # Audio track / subtitle screen (audio key) with the HeadE2 look.
 cfg.audioSkin = ConfigYesNo(default=True)
-# Messages, choices, input, volume, mute and pause / fast forward with the HeadE2 look.
+# Messages, choices, input, volume, mute and pause / fast forward with the
+# HeadE2 look.
 cfg.dialogSkin = ConfigYesNo(default=True)
-# Other screens of the image (information, tuner, scans, network, devices, software...).
+# Other screens of the image (information, tuner, scans, network, devices,
+# software...).
 cfg.systemSkin = ConfigYesNo(default=True)
 # Leave keys assigned in ButtonSetup to the user.
 cfg.respectHotkeys = ConfigYesNo(default=True)
