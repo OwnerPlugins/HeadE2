@@ -26,13 +26,13 @@ msgid "%d seasons"
 msgstr "%d seizoenen"
 
 msgid "%d tracks"
-msgstr ""
+msgstr "%d nummers"
 
 msgid "1 season"
 msgstr "1 seizoen"
 
 msgid "A minute after the box starts, HeadE2 looks on GitHub for a newer version and asks whether to install it. You can also update from the About screen (GREEN)."
-msgstr ""
+msgstr "Een minuut nadat het venster is gestart, zoekt HeadE2 op GitHub naar een nieuwere versie en vraagt of deze moet worden geïnstalleerd. U kunt ook updaten via het scherm Over (GROEN)."
 
 msgid "A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n\n• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings)."
 msgstr "Een paneel aan de rechterkant, boven het beeld: audiotrack, ondertitels, beeldverhouding, slaaptimer, nu opnemen, video-instellingen, kanaalinformatie.\n\n• Open het vanaf de Quick-kaart of wijs het toe aan een toets in de sneltoetsen (HeadE2 snelle instellingen)."
@@ -44,7 +44,7 @@ msgid "About"
 msgstr "Over"
 
 msgid "About HeadE2"
-msgstr ""
+msgstr "Over HeadE2"
 
 msgid "About and credits"
 msgstr "Over en credits"
@@ -77,13 +77,13 @@ msgid "Aspect ratio"
 msgstr "Beeldverhouding"
 
 msgid "At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n\n• LEFT / RIGHT: move on the cards. OK: open.\n• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n• UP: back to the cards. INFO: details of the programme on now, or of the channel selected in a row. EPG: TV guide.\n• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
-msgstr ""
+msgstr "Bovenaan: de zender die nu aan staat met programma, voortgang, beschrijving, poster en achtergrond, vervolgens klok, datum en weer.\n\n• LINKS / RECHTS: beweeg over de kaarten. Oké: geopend.\n• OMLAAG: de rijen onder de kaarten, achter elkaar: Nu aan (de zenders van het boeket), Favorieten (de zenders waar je het meest naar kijkt), Verder kijken (opnames gestart en niet afgelopen). Het label aan de rechterkant geeft de volgende rij aan.\n• OK op een zender: bekijk deze. OK bij een opname: speel deze af vanaf het punt waar u bent gestopt.\n• UP: terug naar de kaarten. INFO: details van het huidige programma of van de achtereenvolgens geselecteerde zenders. EPG: tv-gids.\n• Favorieten vullen zichzelf in: een zender telt na een minuut kijken, recente kijkcijfers tellen zwaarder."
 
 msgid "Audio"
 msgstr "Audio"
 
 msgid "Audio tracks with HeadE2 look"
-msgstr ""
+msgstr "Audiotracks met HeadE2-look"
 
 msgid "Audio, subtitles, aspect, sleep timer"
 msgstr "Audio, ondertitels, aspect, slaaptimer"
@@ -107,7 +107,7 @@ msgid "Bouquet"
 msgstr "Boeket"
 
 msgid "Bouquets and channels as cards, with the programme on now, its progress bar and a panel on the right with poster and description.\n\n• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n• On the top level: All channels, Satellites and Providers.\n• EXIT: back to TV. RED (or the '..' card): up to the bouquets. In the HeadE2 settings EXIT can go up one level instead.\n• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details (TMDB). EPG: TV guide."
-msgstr ""
+msgstr "Boeketten en kanalen als kaarten, met het programma nu aan, de voortgangsbalk en rechts een paneel met poster en beschrijving.\n\n• OK: bekijk de zender of open een boeket. De '..'-kaart gaat een niveau hoger.\n• CH+ / CH−: volgend/vorig boeket. 0–9: typ een kanaalnummer.\n• BLAUW: van TV-zenders naar radio en terug. Met de radiokaart en de RADIO-sleutel wordt de radio direct geopend.\n• Op het hoogste niveau: alle kanalen, satellieten en providers.\n• EXIT: terug naar TV. ROOD (of de '..' kaart): tot aan de boeketten. In de HeadE2 instellingen kan EXIT in plaats daarvan één niveau omhoog gaan.\n• GEEL: klassieke OpenATV lijst, om boeketten te bewerken. INFO: programmadetails (TMDB). EPG: tv-gids."
 
 msgid "Cable"
 msgstr "Kabel"
@@ -125,7 +125,7 @@ msgid "Channel information"
 msgstr "Kanaalinformatie"
 
 msgid "Channel information, hotkey settings, input devices, language, tuner configuration, scans, signal finder, plugin management, software update, flashing, backups, multiboot, network, mounts, devices, passwords and scripts take the HeadE2 look. Made from the skin's own screens: if one looks wrong, turn this off."
-msgstr ""
+msgstr "Kanaalinformatie, sneltoetsinstellingen, invoerapparaten, taal, tunerconfiguratie, scans, signaalzoeker, plug-inbeheer, software-update, flashen, back-ups, multiboot, netwerk, mounts, apparaten, wachtwoorden en scripts zien er HeadE2 uit. Gemaakt van de eigen schermen van de skin: als je er verkeerd uitziet, schakel dit dan uit."
 
 msgid "Channel list as cards"
 msgstr "Kanaallijst als kaarten"
@@ -146,22 +146,22 @@ msgid "Channels by satellite, cable and terrestrial"
 msgstr "Kanalen via satelliet, kabel en terrestrisch"
 
 msgid "Channels in rows, programmes along two hours; the coloured line is now.\n\n• Arrows: move between programmes and channels. CH+ / CH−: page.\n• OK or INFO: programme details. GREEN: watch. RED: record.\n• YELLOW / BLUE: previous / next day.\n• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n• Genre colours can be turned off in the HeadE2 settings."
-msgstr ""
+msgstr "Kanalen in rijen, programma's van twee uur; de gekleurde lijn is nu.\n\n• Pijlen: beweeg tussen programma's en kanalen. CH+ / CH−: pagina.\n• OK of INFO: programmadetails. GROEN: let op. ROOD: record.\n• GEEL / BLAUW: vorige / volgende dag.\n• Genres: de gekleurde strook aan de linkerkant van een programma geeft het genre aan: paarse films, blauw nieuws, groene sport, gele kinderen, oranje shows, magenta muziek, blauwgroen cultuur. Het genre komt uit de EPG; wanneer de EPG er geen heeft, uit de titel (Tg, Calcio...).\n• 0: markeert één genre (de andere vervagen), druk opnieuw voor het volgende, totdat ze allemaal terug zijn.\n• Genrekleuren kunnen worden uitgeschakeld in de HeadE2 instellingen."
 
 msgid "Channels in the On now row"
 msgstr "Kanalen in de rij Nu actief"
 
 msgid "Check for updates"
-msgstr ""
+msgstr "Controleer op updates"
 
 msgid "Check for updates at startup"
-msgstr ""
+msgstr "Controleer op updates bij het opstarten"
 
 msgid "Checking for updates…"
-msgstr ""
+msgstr "Controleren op updates…"
 
 msgid "Christmas"
-msgstr ""
+msgstr "Kerstmis"
 
 msgid "City not set (BLUE key)"
 msgstr "Stad niet ingesteld (BLAUWE sleutel)"
@@ -170,10 +170,10 @@ msgid "Close"
 msgstr "Dichtbij"
 
 msgid "Close the list"
-msgstr ""
+msgstr "Sluit de lijst"
 
 msgid "Close the list: EXIT goes back to TV, RED or the Back card goes up to the bouquets. Go up one level: EXIT goes from the channels to the bouquets, then to TV."
-msgstr ""
+msgstr "Sluit de lijst: EXIT gaat terug naar TV, ROOD of de Terug-kaart gaat naar de boeketten. Ga één niveau omhoog: EXIT gaat van de zenders naar de boeketten en vervolgens naar de tv."
 
 msgid "Colour of the selection border, the progress bars and the highlighted details."
 msgstr "Kleur van het selectiekader, de voortgangsbalken en de gemarkeerde details."
@@ -209,7 +209,7 @@ msgid "Delete the timer '%s'?"
 msgstr "De timer '%s' verwijderen?"
 
 msgid "Dialogs with HeadE2 look"
-msgstr ""
+msgstr "Dialogen met het uiterlijk HeadE2"
 
 msgid "Directed by"
 msgstr "Geregisseerd door"
@@ -227,13 +227,13 @@ msgid "EPG opens the HeadE2 guide"
 msgstr "EPG opent de HeadE2-gids"
 
 msgid "EXIT in the channel list"
-msgstr ""
+msgstr "EXIT in de zenderlijst"
 
 msgid "Empty bouquet"
 msgstr "Leeg boeket"
 
 msgid "Encrypted"
-msgstr ""
+msgstr "Gecodeerd"
 
 msgid "Enlarge the selected tile"
 msgstr "Vergroot de geselecteerde tegel"
@@ -266,7 +266,7 @@ msgid "Forecast"
 msgstr "Voorspelling"
 
 msgid "Free to air"
-msgstr ""
+msgstr "Vrij te luchten"
 
 msgid "Fri"
 msgstr "Vr"
@@ -287,13 +287,13 @@ msgid "Getting started"
 msgstr "Aan de slag"
 
 msgid "GitHub can't be reached: try again later."
-msgstr ""
+msgstr "GitHub is niet bereikbaar: probeer het later opnieuw."
 
 msgid "Go up one level"
-msgstr ""
+msgstr "Ga een niveau omhoog"
 
 msgid "Gold"
-msgstr ""
+msgstr "Goud"
 
 msgid "Graphite"
 msgstr "Grafiet"
@@ -305,7 +305,7 @@ msgid "Hard disk or USB (kept after a restart)"
 msgstr "Harde schijf of USB (bewaard na opnieuw opstarten)"
 
 msgid "HeadE2 %s is available (installed: %s).\nUpdate now?"
-msgstr ""
+msgstr "HeadE2 %s is beschikbaar (geïnstalleerd: %s).\nNu bijwerken?"
 
 msgid "HeadE2 InfoBar (experimental)"
 msgstr "HeadE2 InfoBar (experimenteel)"
@@ -323,16 +323,16 @@ msgid "HeadE2 enabled"
 msgstr "HeadE2 ingeschakeld"
 
 msgid "HeadE2 has been updated. Restart the GUI now to use the new version?"
-msgstr ""
+msgstr "HeadE2 is bijgewerkt. Start de GUI nu opnieuw op om de nieuwe versie te gebruiken?"
 
 msgid "HeadE2 help"
 msgstr "HeadE2-hulp"
 
 msgid "HeadE2 home"
-msgstr ""
+msgstr "HeadE2 thuis"
 
 msgid "HeadE2 is up to date."
-msgstr ""
+msgstr "HeadE2 is up-to-date."
 
 msgid "HeadE2 opens its screens where OpenATV would open the classic ones, with the image's own keys.\n\n• MENU home, EPG guide, INFO details, PVR / VIDEO recordings, TIMER timers, plugin key apps, list keys channels, RADIO radio.\n• GREEN: without subservices it opens the HeadE2 timers or apps, as chosen in OpenATV (Setup › Usage › green key).\n• Hotkeys (Menu › Setup › System › Hotkeys): the list has HeadE2 home, guide, channels, radio, search, recordings, timers, apps, weather, programme details, quick settings, help. Hotkeys set to Plugin Browser or Timers open the HeadE2 version.\n• Each key can be given back to OpenATV in the HeadE2 settings."
 msgstr "HeadE2 opent zijn schermen waar OpenATV de klassieke zou openen, met de eigen sleutels van de afbeelding.\n\n• MENU home, EPG-gids, INFO-details, PVR / VIDEO-opnamen, TIMER-timers, plugin-key-apps, lijsttoetsenkanalen, RADIO-radio.\n• GROEN: zonder subservices opent het de HeadE2-timers of apps, zoals gekozen in OpenATV (Setup › Gebruik › groen toets).\n • Sneltoetsen (Menu › Instellingen › Systeem › Sneltoetsen): de lijst bevat HeadE2 home, gids, kanalen, radio, zoeken, opnamen, timers, apps, weer, programmadetails, snelle instellingen, help. Sneltoetsen ingesteld op Plugin Browser of Timers openen de HeadE2-versie.\n • Elke toets kan worden teruggegeven aan OpenATV in de HeadE2-instellingen."
@@ -356,7 +356,7 @@ msgid "HeadE2 settings"
 msgstr "HeadE2-instellingen"
 
 msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style: poster, programme now and next, progress, video format, audio track, tuner, signal, encryption, recording, weather and clock. Needs a GUI restart. If something looks wrong, turn it off there.\n• Audio tracks with HeadE2 look: the audio key opens the OpenATV audio and subtitle screen as a card on the right of the picture.\n• Dialogs with HeadE2 look: messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign.\n• System screens with HeadE2 look: channel information, hotkey settings, input devices, language, tuner configuration, automatic and manual scan, blind scan, signal finder, plugin management, software update, online flash, image backup, multiboot, settings backup, network, network mounts, passwords, devices and scripts. They are made from the screens of your skin, so every function stays the same; if one looks wrong, turn the option off.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
-msgstr ""
+msgstr "HeadE2 instellingen: de HeadE2 kaart in het huis of Menu › Instellingen › Systeem › HeadE2.\n\n• Thema (Nachtblauw, Grafiet, Paars, OLED zwart, Rood, Licht, Kerst met sneeuw, lichtjes en een boom in huis) en accentkleur.\n• Instellingen met HeadE2 uiterlijk: elke OpenATV instellingenpagina heeft de stijl HeadE2.\n• HeadE2 InfoBar (experimenteel): de balk die wordt weergegeven wanneer u van kanaal verandert, heeft de stijl HeadE2: poster, nu en volgend programma, voortgang, videoformaat, audiotrack, tuner, signaal, codering, opname, weer en klok. Vereist een GUI-herstart. Als er iets mis lijkt te zijn, schakel het dan daar uit.\n• Audiotracks met HeadE2 look: de audiotoets opent het OpenATV audio- en ondertitelingsscherm als een kaart aan de rechterkant van de afbeelding.\n• Dialogen met HeadE2 uiterlijk: berichten en vragen, keuzelijsten, tekstinvoer, volume, dempen en het pauze-/snel vooruit-teken.\n• Systeemschermen met HeadE2 look: kanaalinformatie, sneltoetsinstellingen, invoerapparaten, taal, tunerconfiguratie, automatische en handmatige scan, blinde scan, signaalzoeker, plug-inbeheer, software-update, online flash, beeldback-up, multiboot, back-up van instellingen, netwerk, netwerkkoppelingen, wachtwoorden, apparaten en scripts. Ze zijn gemaakt van de schermen van je huid, waardoor elke functie hetzelfde blijft; als iemand er verkeerd uitziet, schakelt u de optie uit.\n• Rijen van het huis, herinneringsminuten, TMDB sleutel, afbeeldingscache op harde schijf of USB.\n• In de instellingen: GEEL deze handleiding, BLAUW over en credits."
 
 msgid "HeadE2 timers"
 msgstr "HeadE2-timers"
@@ -389,7 +389,7 @@ msgid "Humidity"
 msgstr "Vochtigheid"
 
 msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• BLUE: the TMDB plot (with the tagline) in place of the EPG text, and back.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
-msgstr ""
+msgstr "INFO op de TV, in huis, in de zenders of OK in de gids.\n\n• Achtergrond en poster van het programma, van TMDB.\n• Onder de titel: jaartal, genres, stemming (★), seizoenen of lengte, originele titel (TMDB).\n• Rechts: regisseur, cast (TMDB) en de volgende uitzendingen met dezelfde titel op een willekeurige zender (EPG).\n• Knoppen: zender bekijken, opnemen, herinnering, timer/herinnering verwijderen. GROEN horloge, ROOD record, GEEL herinnering.\n• BLAUW: het plot TMDB (met de slogan) in plaats van de tekst EPG, en omgekeerd.\n• OMHOOG / OMLAAG: blader door een lange beschrijving.\n• TMDB zoekt films en series op titel: een nieuwsbericht of programma bevat mogelijk geen foto of cast."
 
 msgid "INFO opens the programme details"
 msgstr "INFO opent de programmadetails"
@@ -434,7 +434,7 @@ msgid "Kids"
 msgstr "Kinderen"
 
 msgid "Language of titles, plots and posters from TMDB. Same as the receiver follows the language set in OpenATV."
-msgstr ""
+msgstr "Taal van titels, plots en posters van TMDB. Hetzelfde als de ontvanger de taal volgt die is ingesteld in OpenATV."
 
 msgid "Later"
 msgstr "Later"
@@ -443,7 +443,7 @@ msgid "License: GNU GPL v3"
 msgstr "Licentie: GNU GPL v3"
 
 msgid "Light"
-msgstr ""
+msgstr "Licht"
 
 msgid "Live TV"
 msgstr "Live-tv"
@@ -452,7 +452,7 @@ msgid "Looks up each recording on TMDB and shows its poster on the card."
 msgstr "Zoekt elke opname op in TMDB en toont de bijbehorende poster op de kaart."
 
 msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. Needs an internet connection. It works with the key included in HeadE2; you can set your own key below."
-msgstr ""
+msgstr "Zoekt het programma op dat wordt uitgezonden op TMDB en toont de poster en achtergrond. Heeft een internetverbinding nodig. Het werkt met de sleutel die is opgenomen in HeadE2; Hieronder kunt u uw eigen sleutel instellen."
 
 msgid "MENU opens the HeadE2 home"
 msgstr "MENU opent het HeadE2-huis"
@@ -479,7 +479,7 @@ msgid "Menu Navigation Actions"
 msgstr "Menunavigatieacties"
 
 msgid "Messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign take the HeadE2 look. The screens stay the ones of the image."
-msgstr ""
+msgstr "Berichten en vragen, keuzelijsten, tekstinvoer, volume, dempen en het pauze-/snel vooruit-teken hebben de HeadE2-look. De schermen blijven die van het beeld."
 
 msgid "Mon"
 msgstr "ma"
@@ -524,7 +524,7 @@ msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: te
 msgstr "Vereist de OAWeather-plug-in (Plug-ins › Plug-ins downloaden).\n\n• Nu: temperatuur, omstandigheden, gevoel, vochtigheid, wind.\n• Zes dagen: LINKS / RECHTS kies de dag, daaronder de voorspelling van uur tot uur.\n• OK: de volledige OAWeather-plug-in. BLAUW: weerinstellingen (stad, dienst)."
 
 msgid "New version %s available: press GREEN to update."
-msgstr ""
+msgstr "Nieuwe versie %s beschikbaar: druk op GROEN om bij te werken."
 
 msgid "News"
 msgstr "Nieuws"
@@ -539,7 +539,7 @@ msgid "Night blue"
 msgstr "Nachtblauw"
 
 msgid "No TMDB plot for this programme."
-msgstr ""
+msgstr "Geen TMDB plot voor dit programma."
 
 msgid "No channels"
 msgstr "Geen kanalen"
@@ -578,10 +578,10 @@ msgid "OK open   ·   EXIT close"
 msgstr "OK openen · EXIT sluiten"
 
 msgid "OK open  ·  INFO details  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"
-msgstr ""
+msgstr "OK open · INFO details · EPG gids · BLAUW klassiek menu · EXIT TV"
 
 msgid "OK select  ·  AUDIO audio / subtitles  ·  MENU languages  ·  EXIT close"
-msgstr ""
+msgstr "OK selecteren · AUDIO audio / ondertitels · MENU talen · EXIT sluiten"
 
 msgid "OLED black"
 msgstr "OLED-zwart"
@@ -668,7 +668,7 @@ msgid "Recordings"
 msgstr "Opnames"
 
 msgid "Red"
-msgstr ""
+msgstr "Rood"
 
 msgid "Reminder"
 msgstr "Herinneringen"
@@ -692,10 +692,10 @@ msgid "SETUP opens the settings as cards"
 msgstr "SETUP opent de instellingen als kaarten"
 
 msgid "SUB"
-msgstr ""
+msgstr "ONDER"
 
 msgid "Same as the receiver"
-msgstr ""
+msgstr "Hetzelfde als de ontvanger"
 
 msgid "Sat"
 msgstr "Zat"
@@ -764,7 +764,7 @@ msgid "Starting now"
 msgstr "Vanaf nu"
 
 msgid "Stream"
-msgstr ""
+msgstr "Stroom"
 
 msgid "Subtitles"
 msgstr "Ondertitels"
@@ -773,7 +773,7 @@ msgid "Sun"
 msgstr "Zon"
 
 msgid "System screens with HeadE2 look"
-msgstr ""
+msgstr "Systeemschermen met HeadE2-look"
 
 msgid "TIMER opens the timers as cards"
 msgstr "TIMER opent de timers als kaarten"
@@ -785,7 +785,7 @@ msgid "TMDB images"
 msgstr "TMDB-afbeeldingen"
 
 msgid "TMDB is turned off in the HeadE2 settings."
-msgstr ""
+msgstr "TMDB is uitgeschakeld in de HeadE2 instellingen."
 
 msgid "TMDB language"
 msgstr "TMDB-taal"
@@ -794,7 +794,7 @@ msgid "TMDB plot"
 msgstr ""
 
 msgid "TMDB: still looking, try again in a moment."
-msgstr ""
+msgstr "TMDB: nog steeds aan het zoeken, probeer het later opnieuw."
 
 msgid "TV / Radio"
 msgstr "Televisie/Radio"
@@ -827,10 +827,10 @@ msgid "The SETUP key (on remotes that have it) opens the settings as a grid of c
 msgstr "De SETUP-toets (op afstandsbedieningen die deze hebben) opent de instellingen als een raster van kaarten."
 
 msgid "The audio key opens OpenATV's audio track and subtitle screen as a HeadE2 card on the right of the picture. Every function stays the same."
-msgstr ""
+msgstr "De audiotoets opent het audiotrack- en ondertitelingsscherm van OpenATV als een HeadE2-kaart aan de rechterkant van de afbeelding. Elke functie blijft hetzelfde."
 
 msgid "The channel info bar takes the HeadE2 look: programme poster, progress, next programme, and the channel data (video format, audio track, tuner, signal, encryption, recording) and the weather. A GUI restart is needed. If something goes wrong, turn it off here."
-msgstr ""
+msgstr "De kanaalinformatiebalk ziet er HeadE2 uit: programmaposter, voortgang, volgend programma en de kanaalgegevens (videoformaat, audiotrack, tuner, signaal, codering, opname) en het weer. Een GUI-herstart is nodig. Als er iets misgaat, kunt u dit hier uitschakelen."
 
 msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
 msgstr "De toetsen die de zenderlijst openen (omhoog/omlaag, OK, TV, boeket, lange CH) openen de HeadE2-boeketten en kanalen als kaarten. In de lijst opent GEEL de klassieke versie (om boeketten te bewerken)."
@@ -869,16 +869,16 @@ msgid "Turns the HeadE2 interface on or off. When off, every key works as in sta
 msgstr "Schakelt de HeadE2-interface in of uit. Wanneer uitgeschakeld, werkt elke toets zoals in standaard OpenATV."
 
 msgid "Update HeadE2 from %s to %s?"
-msgstr ""
+msgstr "HeadE2 updaten van %s naar %s?"
 
 msgid "Updating HeadE2"
-msgstr ""
+msgstr "HeadE2 bijwerken"
 
 msgid "Version %s"
 msgstr "Versie %s"
 
 msgid "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n• Updates: the About screen says whether a newer version is on GitHub; GREEN checks again or installs it, then restarts the GUI. A minute after the box starts, HeadE2 also asks by itself when there is a new version (setting Check for updates at startup).\n• HeadE2 is free software (GNU GPL v3).\n• If you like it, you can offer a coffee to the developer with the PayPal or Ko-fi QR code on that screen. Thank you!"
-msgstr ""
+msgstr "Versie, credits en licentie: de Over-kaart in huis of BLAUW in de HeadE2-instellingen.\n\n• Updates: het About-scherm geeft aan of er een nieuwere versie op GitHub staat; GREEN controleert het opnieuw of installeert het en start vervolgens de GUI opnieuw op. Een minuut nadat de box is gestart, vraagt ​​HeadE2 ook vanzelf of er een nieuwe versie is (instelling Controleren op updates bij opstarten).\n• HeadE2 is gratis software (GNU GPL v3).\n• Als je het leuk vindt, kun je de ontwikkelaar een kopje koffie aanbieden met de QR-code PayPal of Ko-fi op dat scherm. Bedankt!"
 
 msgid "Video settings"
 msgstr "Video-instellingen"
@@ -893,7 +893,7 @@ msgid "Weather"
 msgstr "Weer"
 
 msgid "Weather: OAWeather"
-msgstr ""
+msgstr "Weer: OAWeather"
 
 msgid "Wed"
 msgstr "wo"
@@ -920,7 +920,7 @@ msgid "bouquet"
 msgstr "boeket"
 
 msgid "bouquets"
-msgstr ""
+msgstr "boeketten"
 
 msgid "channel number"
 msgstr "kanaalnummer"

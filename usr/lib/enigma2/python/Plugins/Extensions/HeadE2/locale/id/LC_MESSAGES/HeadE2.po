@@ -26,7 +26,7 @@ msgid "%d seasons"
 msgstr "%d musim"
 
 msgid "%d tracks"
-msgstr ""
+msgstr "%d trek"
 
 msgid "1 season"
 msgstr "1 musim"
@@ -77,13 +77,13 @@ msgid "Aspect ratio"
 msgstr "Rasio aspek"
 
 msgid "At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n\n• LEFT / RIGHT: move on the cards. OK: open.\n• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n• UP: back to the cards. INFO: details of the programme on now, or of the channel selected in a row. EPG: TV guide.\n• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
-msgstr ""
+msgstr "Di atas: saluran yang sekarang aktif dengan program, kemajuan, deskripsi, poster dan latar belakang, lalu jam, tanggal dan cuaca.\n\n• KIRI / KANAN: berpindah kartu. Oke: buka.\n• BAWAH: baris di bawah kartu, satu demi satu: Aktif sekarang (saluran dalam buket), Favorit (saluran yang paling sering Anda tonton), Lanjutkan menonton (perekaman dimulai dan belum selesai). Label di sebelah kanan menunjukkan baris berikutnya.\n• OK pada suatu saluran: tontonlah. OK pada rekaman: putar dari tempat Anda berhenti.\n• ATAS: kembali ke kartu. INFO: rincian program yang sedang ditayangkan, atau saluran yang dipilih berturut-turut. EPG: panduan TV.\n• Favorit terisi dengan sendirinya: saluran dihitung setelah satu menit penayangan, penayangan terkini dihitung lebih banyak."
 
 msgid "Audio"
 msgstr ""
 
 msgid "Audio tracks with HeadE2 look"
-msgstr ""
+msgstr "Trek audio dengan tampilan HeadE2"
 
 msgid "Audio, subtitles, aspect, sleep timer"
 msgstr "Audio, subtitle, aspek, pengatur waktu tidur"
@@ -107,7 +107,7 @@ msgid "Bouquet"
 msgstr "karangan bunga"
 
 msgid "Bouquets and channels as cards, with the programme on now, its progress bar and a panel on the right with poster and description.\n\n• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n• On the top level: All channels, Satellites and Providers.\n• EXIT: back to TV. RED (or the '..' card): up to the bouquets. In the HeadE2 settings EXIT can go up one level instead.\n• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details (TMDB). EPG: TV guide."
-msgstr ""
+msgstr "Karangan bunga dan saluran sebagai kartu, dengan program yang sedang berjalan, bilah kemajuannya, dan panel di sebelah kanan dengan poster dan deskripsi.\n\n• OK: tonton salurannya, atau buka karangan bunga. Kartu '..' naik satu tingkat.\n• CH+ / CH−: buket berikutnya / sebelumnya. 0–9: ketikkan nomor saluran.\n• BIRU: dari saluran TV ke radio dan sebaliknya. Kartu Radio dan tombol RADIO membuka radio secara langsung.\n• Di tingkat atas: Semua saluran, Satelit dan Penyedia.\n• KELUAR: kembali ke TV. MERAH (atau kartu '..'): hingga karangan bunga. Dalam pengaturan HeadE2, EXIT bisa naik satu level.\n• KUNING: daftar OpenATV klasik, untuk mengedit karangan bunga. INFO: detail program (TMDB). EPG: panduan TV."
 
 msgid "Cable"
 msgstr "Kabel"
@@ -125,7 +125,7 @@ msgid "Channel information"
 msgstr "Informasi saluran"
 
 msgid "Channel information, hotkey settings, input devices, language, tuner configuration, scans, signal finder, plugin management, software update, flashing, backups, multiboot, network, mounts, devices, passwords and scripts take the HeadE2 look. Made from the skin's own screens: if one looks wrong, turn this off."
-msgstr ""
+msgstr "Informasi saluran, pengaturan hotkey, perangkat input, bahasa, konfigurasi tuner, pemindaian, pencari sinyal, manajemen plugin, pembaruan perangkat lunak, flashing, backup, multiboot, jaringan, mount, perangkat, kata sandi dan skrip mengambil tampilan HeadE2. Terbuat dari layar kulitnya sendiri: jika ada yang salah, matikan ini."
 
 msgid "Channel list as cards"
 msgstr "Daftar saluran sebagai kartu"
@@ -146,7 +146,7 @@ msgid "Channels by satellite, cable and terrestrial"
 msgstr "Saluran melalui satelit, kabel dan terestrial"
 
 msgid "Channels in rows, programmes along two hours; the coloured line is now.\n\n• Arrows: move between programmes and channels. CH+ / CH−: page.\n• OK or INFO: programme details. GREEN: watch. RED: record.\n• YELLOW / BLUE: previous / next day.\n• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n• Genre colours can be turned off in the HeadE2 settings."
-msgstr ""
+msgstr "Saluran dalam baris, program sepanjang dua jam; garis berwarna sekarang.\n\n• Panah: berpindah antar program dan saluran. CH+ / CH−: halaman.\n• OK atau INFO: rincian program. HIJAU: lihat. MERAH: rekor.\n• KUNING / BIRU : hari sebelumnya / berikutnya.\n• Genre: strip berwarna di sebelah kiri program menunjukkan genrenya: film ungu, berita biru, olahraga hijau, anak-anak kuning, pertunjukan oranye, musik magenta, budaya teal. Genre berasal dari EPG; bila EPG tidak ada, dari judulnya (Tg, Calcio...).\n• 0: menyorot satu genre (genre lainnya memudar), tekan lagi untuk genre berikutnya, hingga semuanya kembali.\n• Warna genre dapat dinonaktifkan di pengaturan HeadE2."
 
 msgid "Channels in the On now row"
 msgstr "Saluran di baris Aktif sekarang"
@@ -161,7 +161,7 @@ msgid "Checking for updates…"
 msgstr "Memeriksa pembaruan…"
 
 msgid "Christmas"
-msgstr ""
+msgstr "Natal"
 
 msgid "City not set (BLUE key)"
 msgstr "Kota tidak disetel (tombol BIRU)"
@@ -170,10 +170,10 @@ msgid "Close"
 msgstr "Tutup"
 
 msgid "Close the list"
-msgstr ""
+msgstr "Tutup daftarnya"
 
 msgid "Close the list: EXIT goes back to TV, RED or the Back card goes up to the bouquets. Go up one level: EXIT goes from the channels to the bouquets, then to TV."
-msgstr ""
+msgstr "Tutup daftar: EXIT kembali ke TV, RED atau kartu Belakang naik ke karangan bunga. Naik satu tingkat: EXIT berpindah dari saluran ke karangan bunga, lalu ke TV."
 
 msgid "Colour of the selection border, the progress bars and the highlighted details."
 msgstr "Warna batas pilihan, bilah kemajuan, dan detail yang disorot."
@@ -209,7 +209,7 @@ msgid "Delete the timer '%s'?"
 msgstr "Hapus pengatur waktu '%s'?"
 
 msgid "Dialogs with HeadE2 look"
-msgstr ""
+msgstr "Dialog dengan tampilan HeadE2"
 
 msgid "Directed by"
 msgstr "Disutradarai oleh"
@@ -227,13 +227,13 @@ msgid "EPG opens the HeadE2 guide"
 msgstr "EPG membuka panduan HeadE2"
 
 msgid "EXIT in the channel list"
-msgstr ""
+msgstr "KELUAR dalam daftar saluran"
 
 msgid "Empty bouquet"
 msgstr "Buket kosong"
 
 msgid "Encrypted"
-msgstr ""
+msgstr "Terenkripsi"
 
 msgid "Enlarge the selected tile"
 msgstr "Perbesar ubin yang dipilih"
@@ -266,7 +266,7 @@ msgid "Forecast"
 msgstr "Ramalan cuaca"
 
 msgid "Free to air"
-msgstr ""
+msgstr "Bebas mengudara"
 
 msgid "Fri"
 msgstr "Jumat"
@@ -290,10 +290,10 @@ msgid "GitHub can't be reached: try again later."
 msgstr "GitHub tidak dapat dihubungi: coba lagi nanti."
 
 msgid "Go up one level"
-msgstr ""
+msgstr "Naik satu tingkat"
 
 msgid "Gold"
-msgstr ""
+msgstr "Emas"
 
 msgid "Graphite"
 msgstr "Grafit"
@@ -356,7 +356,7 @@ msgid "HeadE2 settings"
 msgstr "HeadE2 pengaturan"
 
 msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style: poster, programme now and next, progress, video format, audio track, tuner, signal, encryption, recording, weather and clock. Needs a GUI restart. If something looks wrong, turn it off there.\n• Audio tracks with HeadE2 look: the audio key opens the OpenATV audio and subtitle screen as a card on the right of the picture.\n• Dialogs with HeadE2 look: messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign.\n• System screens with HeadE2 look: channel information, hotkey settings, input devices, language, tuner configuration, automatic and manual scan, blind scan, signal finder, plugin management, software update, online flash, image backup, multiboot, settings backup, network, network mounts, passwords, devices and scripts. They are made from the screens of your skin, so every function stays the same; if one looks wrong, turn the option off.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
-msgstr ""
+msgstr "Pengaturan HeadE2: kartu HeadE2 di beranda atau Menu › Pengaturan › Sistem › HeadE2.\n\n• Tema (Biru malam, Grafit, Ungu, OLED hitam, Merah, Terang, Natal dengan salju, lampu, dan pohon di rumah) dan warna aksen.\n• Setelan dengan tampilan HeadE2: setiap laman setelan OpenATV menggunakan gaya HeadE2.\n• HeadE2 InfoBar (eksperimental): bilah yang ditampilkan saat Anda mengganti saluran menggunakan gaya HeadE2: poster, program sekarang dan berikutnya, kemajuan, format video, trek audio, tuner, sinyal, enkripsi, rekaman, cuaca dan jam. Perlu restart GUI. Jika ada yang salah, matikan di sana.\n• Trek audio dengan tampilan HeadE2: tombol audio membuka layar audio dan subtitle OpenATV sebagai kartu di sebelah kanan gambar.\n• Dialog dengan HeadE2 tampilan: pesan dan pertanyaan, daftar pilihan, input teks, volume, mute dan tanda jeda/maju cepat.\n• Layar sistem dengan tampilan HeadE2: informasi saluran, pengaturan hotkey, perangkat input, bahasa, konfigurasi tuner, pemindaian otomatis dan manual, pemindaian buta, pencari sinyal, manajemen plugin, pembaruan perangkat lunak, flash online, cadangan gambar, multiboot, cadangan pengaturan, jaringan, pemasangan jaringan, kata sandi, perangkat dan skrip. Mereka terbuat dari layar kulit Anda, sehingga setiap fungsinya tetap sama; jika ada yang salah, matikan opsi tersebut.\n• Barisan beranda, menit pengingat, kunci TMDB, cache gambar di hard disk atau USB.\n• Dalam pengaturan: KUNING panduan ini, BIRU tentang dan kredit."
 
 msgid "HeadE2 timers"
 msgstr "HeadE2 pengatur waktu"
@@ -389,7 +389,7 @@ msgid "Humidity"
 msgstr "Kelembaban"
 
 msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• BLUE: the TMDB plot (with the tagline) in place of the EPG text, and back.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
-msgstr ""
+msgstr "INFO di TV, di rumah, di saluran atau OK di panduan.\n\n• Latar belakang dan poster program, dari TMDB.\n• Di bawah judul: tahun, genre, suara (★), musim atau durasi, judul asli (TMDB).\n• Di sebelah kanan: sutradara, pemeran (TMDB) dan siaran berikutnya dengan judul yang sama di saluran mana pun (EPG).\n• Tombol: Tonton saluran, Rekam, Pengingat, Hapus pengatur waktu/pengingat. Jam tangan HIJAU, catatan MERAH, pengingat KUNING.\n• BIRU: plot TMDB (dengan tagline) sebagai pengganti teks EPG, dan sebaliknya.\n• ATAS / BAWAH: menggulir deskripsi panjang.\n• TMDB menemukan film dan serial berdasarkan judul: berita atau acara mungkin tidak memiliki gambar atau pemeran."
 
 msgid "INFO opens the programme details"
 msgstr "INFO membuka rincian program"
@@ -434,7 +434,7 @@ msgid "Kids"
 msgstr "Anak-anak"
 
 msgid "Language of titles, plots and posters from TMDB. Same as the receiver follows the language set in OpenATV."
-msgstr ""
+msgstr "Bahasa judul, plot dan poster dari TMDB. Sama seperti penerima mengikuti bahasa yang diatur di OpenATV."
 
 msgid "Later"
 msgstr "Nanti"
@@ -443,7 +443,7 @@ msgid "License: GNU GPL v3"
 msgstr "Lisensi: GNU GPL v3"
 
 msgid "Light"
-msgstr ""
+msgstr "Ringan"
 
 msgid "Live TV"
 msgstr "siaran langsung"
@@ -452,7 +452,7 @@ msgid "Looks up each recording on TMDB and shows its poster on the card."
 msgstr "Cari setiap rekaman di TMDB dan tunjukkan posternya di kartu."
 
 msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. Needs an internet connection. It works with the key included in HeadE2; you can set your own key below."
-msgstr ""
+msgstr "Cari program yang disiarkan di TMDB dan tunjukkan poster serta latar belakangnya. Membutuhkan koneksi internet. Ini berfungsi dengan kunci yang disertakan dalam HeadE2; Anda dapat mengatur kunci Anda sendiri di bawah ini."
 
 msgid "MENU opens the HeadE2 home"
 msgstr "MENU membuka beranda HeadE2"
@@ -479,7 +479,7 @@ msgid "Menu Navigation Actions"
 msgstr "Tindakan Navigasi Menu"
 
 msgid "Messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign take the HeadE2 look. The screens stay the ones of the image."
-msgstr ""
+msgstr "Pesan dan pertanyaan, daftar pilihan, input teks, volume, mute dan tanda jeda/maju cepat terlihat HeadE2. Layarnya tetap seperti gambar."
 
 msgid "Mon"
 msgstr "Senin"
@@ -539,7 +539,7 @@ msgid "Night blue"
 msgstr "Biru malam"
 
 msgid "No TMDB plot for this programme."
-msgstr ""
+msgstr "Tidak ada TMDB plot untuk program ini."
 
 msgid "No channels"
 msgstr "Tidak ada saluran"
@@ -578,10 +578,10 @@ msgid "OK open   ·   EXIT close"
 msgstr "OK buka · KELUAR tutup"
 
 msgid "OK open  ·  INFO details  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"
-msgstr ""
+msgstr "OK buka · INFO detail · EPG panduan · Menu klasik BIRU · KELUAR TV"
 
 msgid "OK select  ·  AUDIO audio / subtitles  ·  MENU languages  ·  EXIT close"
-msgstr ""
+msgstr "OK pilih · AUDIO audio / subtitle · MENU bahasa · EXIT tutup"
 
 msgid "OLED black"
 msgstr "OLED hitam"
@@ -668,7 +668,7 @@ msgid "Recordings"
 msgstr "Rekaman"
 
 msgid "Red"
-msgstr ""
+msgstr "Merah"
 
 msgid "Reminder"
 msgstr "Pengingat"
@@ -695,7 +695,7 @@ msgid "SUB"
 msgstr ""
 
 msgid "Same as the receiver"
-msgstr ""
+msgstr "Sama seperti penerima"
 
 msgid "Sat"
 msgstr "Sabtu"
@@ -764,7 +764,7 @@ msgid "Starting now"
 msgstr "Mulai sekarang"
 
 msgid "Stream"
-msgstr ""
+msgstr "Aliran"
 
 msgid "Subtitles"
 msgstr "Subtitle"
@@ -773,7 +773,7 @@ msgid "Sun"
 msgstr "Matahari"
 
 msgid "System screens with HeadE2 look"
-msgstr ""
+msgstr "Layar sistem dengan tampilan HeadE2"
 
 msgid "TIMER opens the timers as cards"
 msgstr "TIMER membuka pengatur waktu sebagai kartu"
@@ -785,16 +785,16 @@ msgid "TMDB images"
 msgstr "TMDB gambar"
 
 msgid "TMDB is turned off in the HeadE2 settings."
-msgstr ""
+msgstr "TMDB dinonaktifkan di pengaturan HeadE2."
 
 msgid "TMDB language"
 msgstr "TMDB bahasa"
 
 msgid "TMDB plot"
-msgstr ""
+msgstr "TMDB alur cerita"
 
 msgid "TMDB: still looking, try again in a moment."
-msgstr ""
+msgstr "TMDB: masih mencari, coba lagi sebentar lagi."
 
 msgid "TV / Radio"
 msgstr "televisi/radio"
@@ -827,10 +827,10 @@ msgid "The SETUP key (on remotes that have it) opens the settings as a grid of c
 msgstr "Tombol SETUP (pada remote yang memilikinya) membuka pengaturan sebagai kisi-kisi kartu."
 
 msgid "The audio key opens OpenATV's audio track and subtitle screen as a HeadE2 card on the right of the picture. Every function stays the same."
-msgstr ""
+msgstr "Tombol audio membuka trek audio dan layar subtitle OpenATV sebagai kartu HeadE2 di sebelah kanan gambar. Setiap fungsi tetap sama."
 
 msgid "The channel info bar takes the HeadE2 look: programme poster, progress, next programme, and the channel data (video format, audio track, tuner, signal, encryption, recording) and the weather. A GUI restart is needed. If something goes wrong, turn it off here."
-msgstr ""
+msgstr "Bilah info saluran menampilkan tampilan HeadE2: poster program, kemajuan, program berikutnya, dan data saluran (format video, trek audio, tuner, sinyal, enkripsi, rekaman) dan cuaca. Diperlukan restart GUI. Jika terjadi kesalahan, matikan di sini."
 
 msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
 msgstr "Tombol yang membuka daftar saluran (atas/bawah, OK, TV, buket, CH panjang) membuka HeadE2 karangan bunga dan saluran sebagai kartu. Dalam daftar, KUNING membuka yang klasik (untuk mengedit karangan bunga)."
@@ -863,7 +863,7 @@ msgid "Tue"
 msgstr "Selasa"
 
 msgid "Tuner %s"
-msgstr ""
+msgstr "Penyetel %s"
 
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "Mengaktifkan atau menonaktifkan antarmuka HeadE2. Saat mati, setiap kunci berfungsi seperti pada standar OpenATV."
@@ -920,7 +920,7 @@ msgid "bouquet"
 msgstr "karangan bunga"
 
 msgid "bouquets"
-msgstr ""
+msgstr "karangan bunga"
 
 msgid "channel number"
 msgstr "nomor saluran"
@@ -953,7 +953,7 @@ msgid "details"
 msgstr "detail"
 
 msgid "details, cast, plot"
-msgstr ""
+msgstr "detail, pemeran, plot"
 
 msgid "download"
 msgstr "unduh"

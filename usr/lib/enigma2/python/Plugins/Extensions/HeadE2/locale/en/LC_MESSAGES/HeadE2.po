@@ -581,7 +581,7 @@ msgid "OK open  ·  INFO details  ·  EPG guide  ·  BLUE classic menu  ·  EXIT
 msgstr "OK open  ·  INFO details  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"
 
 msgid "OK select  ·  AUDIO audio / subtitles  ·  MENU languages  ·  EXIT close"
-msgstr ""
+msgstr "OK select · AUDIO audio / subtitles · MENU languages · EXIT close"
 
 msgid "OLED black"
 msgstr "OLED black"

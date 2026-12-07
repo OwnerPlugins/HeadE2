@@ -11,7 +11,7 @@ msgid "%d channels  ·  %d programmes"
 msgstr "%d 频道 · %d 程序"
 
 msgid "%d fps"
-msgstr ""
+msgstr "%d 每秒帧数"
 
 msgid "%d min"
 msgstr "%d 分钟"
@@ -26,7 +26,7 @@ msgid "%d seasons"
 msgstr "%d 季节"
 
 msgid "%d tracks"
-msgstr ""
+msgstr "%d 曲目"
 
 msgid "1 season"
 msgstr "1 季"
@@ -77,13 +77,13 @@ msgid "Aspect ratio"
 msgstr "纵横比"
 
 msgid "At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n\n• LEFT / RIGHT: move on the cards. OK: open.\n• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n• UP: back to the cards. INFO: details of the programme on now, or of the channel selected in a row. EPG: TV guide.\n• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
-msgstr ""
+msgstr "顶部：频道正在播放，包括节目、进度、描述、海报和背景，然后是时钟、日期和天气。\n\n• 左/右：在卡片上移动。好：打开。\n• 向下：卡片下方的行，依次为：现在播放（花束的频道）、收藏夹（您最常观看的频道）、继续观看（录制已开始但未结束）。右侧的标签指示下一行。\n• 在某个频道上确定：观看。确定录音：从停止处播放。\n• 向上：回到卡片。 INFO：当前节目的详细信息，或连续选择的频道的详细信息。 EPG：电视指南。\n• 收藏夹自行填写：观看一分钟后的频道才算数，最近的观看数更重要。"
 
 msgid "Audio"
 msgstr "音频"
 
 msgid "Audio tracks with HeadE2 look"
-msgstr ""
+msgstr "具有 HeadE2 外观的音轨"
 
 msgid "Audio, subtitles, aspect, sleep timer"
 msgstr "音频、字幕、宽高比、睡眠定时器"
@@ -107,7 +107,7 @@ msgid "Bouquet"
 msgstr "花束"
 
 msgid "Bouquets and channels as cards, with the programme on now, its progress bar and a panel on the right with poster and description.\n\n• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n• On the top level: All channels, Satellites and Providers.\n• EXIT: back to TV. RED (or the '..' card): up to the bouquets. In the HeadE2 settings EXIT can go up one level instead.\n• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details (TMDB). EPG: TV guide."
-msgstr ""
+msgstr "花束和频道作为卡片，现在正在播放节目，其进度条和右侧带有海报和说明的面板。\n\n• 确定：观看频道，或打开花束。 “..”卡上升一级。\n• CH+ / CH−：下一个/上一个花束。 0–9：输入频道编号。\n• 蓝色：从电视频道到广播频道再返回。收音机卡和RADIO键直接打开收音机。\n• 在顶层：所有频道、卫星和提供商。\n• 退出：返回电视。红色（或“..”卡）：直到花束。在 HeadE2 设置中，EXIT 可以上升一级。\n• 黄色：经典OpenATV 列表，用于编辑花束。信息：程序详细信息 (TMDB)。 EPG：电视指南。"
 
 msgid "Cable"
 msgstr "电缆"
@@ -125,7 +125,7 @@ msgid "Channel information"
 msgstr "频道信息"
 
 msgid "Channel information, hotkey settings, input devices, language, tuner configuration, scans, signal finder, plugin management, software update, flashing, backups, multiboot, network, mounts, devices, passwords and scripts take the HeadE2 look. Made from the skin's own screens: if one looks wrong, turn this off."
-msgstr ""
+msgstr "频道信息、热键设置、输入设备、语言、调谐器配置、扫描、信号查找器、插件管理、软件更新、刷新、备份、多重引导、网络、安装、设备、密码和脚本采用 HeadE2 外观。由皮肤自己的屏幕制成：如果看起来不对，请将其关闭。"
 
 msgid "Channel list as cards"
 msgstr "频道列表为卡片"
@@ -146,7 +146,7 @@ msgid "Channels by satellite, cable and terrestrial"
 msgstr "卫星、有线和地面频道"
 
 msgid "Channels in rows, programmes along two hours; the coloured line is now.\n\n• Arrows: move between programmes and channels. CH+ / CH−: page.\n• OK or INFO: programme details. GREEN: watch. RED: record.\n• YELLOW / BLUE: previous / next day.\n• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n• Genre colours can be turned off in the HeadE2 settings."
-msgstr ""
+msgstr "频道成排，节目沿两个小时排列；彩色线是现在。\n\n• 箭头：在节目和频道之间移动。 CH+ / CH−：页面。\n• OK 或INFO：程序详细信息。绿色：观看。红色：记录。\n• 黄色/蓝色：前一天/后一天。\n• 流派：节目左侧的彩色条显示其流派：紫色电影、蓝色新闻、绿色体育、黄色儿童、橙色节目、洋红色音乐、青色文化。该流派来自 EPG；当 EPG 没有时，从标题（Tg，Calcio ...）。\n• 0：突出显示一种流派（其他流派淡出），再次按下可显示下一种流派，直到全部恢复。\n• 可以在HeadE2 设置中关闭流派颜色。"
 
 msgid "Channels in the On now row"
 msgstr "“立即”行中的频道"
@@ -161,7 +161,7 @@ msgid "Checking for updates…"
 msgstr "正在检查更新..."
 
 msgid "Christmas"
-msgstr ""
+msgstr "圣诞节"
 
 msgid "City not set (BLUE key)"
 msgstr "城市未设置（蓝色键）"
@@ -170,10 +170,10 @@ msgid "Close"
 msgstr "关闭"
 
 msgid "Close the list"
-msgstr ""
+msgstr "关闭列表"
 
 msgid "Close the list: EXIT goes back to TV, RED or the Back card goes up to the bouquets. Go up one level: EXIT goes from the channels to the bouquets, then to TV."
-msgstr ""
+msgstr "关闭列表：退出返回电视，红色或后卡返回花束。上一层：EXIT 从频道转到花束，然后转到电视。"
 
 msgid "Colour of the selection border, the progress bars and the highlighted details."
 msgstr "选择边框、进度条和突出显示的细节的颜色。"
@@ -209,7 +209,7 @@ msgid "Delete the timer '%s'?"
 msgstr "删除计时器“%s”？"
 
 msgid "Dialogs with HeadE2 look"
-msgstr ""
+msgstr "具有 HeadE2 外观的对话框"
 
 msgid "Directed by"
 msgstr "导演："
@@ -227,13 +227,13 @@ msgid "EPG opens the HeadE2 guide"
 msgstr "EPG 打开 HeadE2 指南"
 
 msgid "EXIT in the channel list"
-msgstr ""
+msgstr "在频道列表中退出"
 
 msgid "Empty bouquet"
 msgstr "空花束"
 
 msgid "Encrypted"
-msgstr ""
+msgstr "加密的"
 
 msgid "Enlarge the selected tile"
 msgstr "放大所选图块"
@@ -266,7 +266,7 @@ msgid "Forecast"
 msgstr "预测"
 
 msgid "Free to air"
-msgstr ""
+msgstr "免费播出"
 
 msgid "Fri"
 msgstr "周五"
@@ -290,10 +290,10 @@ msgid "GitHub can't be reached: try again later."
 msgstr "无法访问 GitHub：请稍后重试。"
 
 msgid "Go up one level"
-msgstr ""
+msgstr "上升一级"
 
 msgid "Gold"
-msgstr ""
+msgstr "黄金"
 
 msgid "Graphite"
 msgstr "石墨"
@@ -356,7 +356,7 @@ msgid "HeadE2 settings"
 msgstr "HeadE2 设置"
 
 msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style: poster, programme now and next, progress, video format, audio track, tuner, signal, encryption, recording, weather and clock. Needs a GUI restart. If something looks wrong, turn it off there.\n• Audio tracks with HeadE2 look: the audio key opens the OpenATV audio and subtitle screen as a card on the right of the picture.\n• Dialogs with HeadE2 look: messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign.\n• System screens with HeadE2 look: channel information, hotkey settings, input devices, language, tuner configuration, automatic and manual scan, blind scan, signal finder, plugin management, software update, online flash, image backup, multiboot, settings backup, network, network mounts, passwords, devices and scripts. They are made from the screens of your skin, so every function stays the same; if one looks wrong, turn the option off.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
-msgstr ""
+msgstr "HeadE2 设置：主页或菜单 › 设置 › 系统 › HeadE2 中的 HeadE2 卡。\n\n• 主题（夜蓝色、石墨色、紫色、OLED 黑色、红色、浅色、带雪的圣诞节、灯光和家中的一棵树）和强调色。\n• 具有HeadE2 外观的设置：每个OpenATV 设置页面均采用HeadE2 样式。\n• HeadE2 InfoBar（实验性）：更改频道时显示的栏采用HeadE2 风格：海报、现在和下一个节目、进度、视频格式、音轨、调谐器、信号、加密、录音、天气和时钟。需要重新启动 GUI。如果看起来有问题，请将其关闭。\n• 具有HeadE2 外观的音轨：音频键可打开OpenATV 音频和字幕屏幕，作为图片右侧的卡片。\n• 具有HeadE2 外观的对话框：消息和问题、选项列表、文本输入、音量、静音和暂停/快进标志。\n• 具有 HeadE2 外观的系统屏幕：频道信息、热键设置、输入设备、语言、调谐器配置、自动和手动扫描、盲扫描、信号查找器、插件管理、软件更新、在线刷新、映像备份、多重启动、设置备份、网络、网络安装、密码、设备和脚本。它们是由您的皮肤屏幕制成的，因此每个功能都保持不变；如果看起来不对，请关闭该选项。\n• 家庭行、提醒分钟、TMDB 键、硬盘或 USB 上的图像缓存。\n• 在设置中：本指南为黄色，关于和制作人员名单为蓝色。"
 
 msgid "HeadE2 timers"
 msgstr "HeadE2 计时器"
@@ -389,7 +389,7 @@ msgid "Humidity"
 msgstr "湿度"
 
 msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• BLUE: the TMDB plot (with the tagline) in place of the EPG text, and back.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
-msgstr ""
+msgstr "电视上、家里、频道中的信息或指南中的 OK。\n\n• 节目背景和海报，来自TMDB。\n• 标题下：年份、类型、投票(★)、季节或长度、原始标题(TMDB)。\n• 右侧：导演、演员 (TMDB) 以及任何频道上相同标题的下一个广播 (EPG)。\n• 按钮：观看频道、录制、提醒、删除计时器/提醒。绿色手表，红色记录，黄色提醒。\n• 蓝色：TMDB 图（带有标语）代替EPG 文本，然后返回。\n• 向上/向下：滚动长描述。\n• TMDB 按标题查找电影和连续剧：新闻或节目可能没有图片或演员。"
 
 msgid "INFO opens the programme details"
 msgstr "INFO 打开程序详细信息"
@@ -434,7 +434,7 @@ msgid "Kids"
 msgstr "儿童"
 
 msgid "Language of titles, plots and posters from TMDB. Same as the receiver follows the language set in OpenATV."
-msgstr ""
+msgstr "标题、情节和海报的语言来自 TMDB。与接收方遵循 OpenATV 中设置的语言相同。"
 
 msgid "Later"
 msgstr "后来"
@@ -443,7 +443,7 @@ msgid "License: GNU GPL v3"
 msgstr "许可证：GNU GPL v3"
 
 msgid "Light"
-msgstr ""
+msgstr "光"
 
 msgid "Live TV"
 msgstr "电视直播"
@@ -452,7 +452,7 @@ msgid "Looks up each recording on TMDB and shows its poster on the card."
 msgstr "查找 TMDB 上的每条录音并在卡上显示其海报。"
 
 msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. Needs an internet connection. It works with the key included in HeadE2; you can set your own key below."
-msgstr ""
+msgstr "查找 TMDB 上播出的节目并显示其海报和背景。需要互联网连接。它与 HeadE2 中包含的密钥一起使用；您可以在下面设置您自己的密钥。"
 
 msgid "MENU opens the HeadE2 home"
 msgstr "MENU 打开 HeadE2 主页"
@@ -479,7 +479,7 @@ msgid "Menu Navigation Actions"
 msgstr "菜单导航操作"
 
 msgid "Messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign take the HeadE2 look. The screens stay the ones of the image."
-msgstr ""
+msgstr "消息和问题、选择列表、文本输入、音量、静音和暂停/快进标志采用 HeadE2 外观。屏幕保留图像的屏幕。"
 
 msgid "Mon"
 msgstr "周一"
@@ -539,7 +539,7 @@ msgid "Night blue"
 msgstr "夜蓝色"
 
 msgid "No TMDB plot for this programme."
-msgstr ""
+msgstr "该程序没有 TMDB 情节。"
 
 msgid "No channels"
 msgstr "无频道"
@@ -578,10 +578,10 @@ msgid "OK open   ·   EXIT close"
 msgstr "OK 打开 · EXIT 关闭"
 
 msgid "OK open  ·  INFO details  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"
-msgstr ""
+msgstr "确定打开 · INFO 详细信息 · EPG 指南 · 蓝色经典菜单 · 退出电视"
 
 msgid "OK select  ·  AUDIO audio / subtitles  ·  MENU languages  ·  EXIT close"
-msgstr ""
+msgstr "OK 选择·AUDIO 音频/字幕·MENU 语言·EXIT 关闭"
 
 msgid "OLED black"
 msgstr "OLED黑色"
@@ -668,7 +668,7 @@ msgid "Recordings"
 msgstr "录音"
 
 msgid "Red"
-msgstr ""
+msgstr "红色"
 
 msgid "Reminder"
 msgstr "提醒"
@@ -692,10 +692,10 @@ msgid "SETUP opens the settings as cards"
 msgstr "SETUP 以卡片形式打开设置"
 
 msgid "SUB"
-msgstr ""
+msgstr "子系统"
 
 msgid "Same as the receiver"
-msgstr ""
+msgstr "与接收器相同"
 
 msgid "Sat"
 msgstr "星期六"
@@ -764,7 +764,7 @@ msgid "Starting now"
 msgstr "现在开始"
 
 msgid "Stream"
-msgstr ""
+msgstr "串流"
 
 msgid "Subtitles"
 msgstr "字幕"
@@ -773,7 +773,7 @@ msgid "Sun"
 msgstr "太阳"
 
 msgid "System screens with HeadE2 look"
-msgstr ""
+msgstr "具有 HeadE2 外观的系统屏幕"
 
 msgid "TIMER opens the timers as cards"
 msgstr "TIMER 以卡片形式打开计时器"
@@ -785,16 +785,16 @@ msgid "TMDB images"
 msgstr "TMDB 图片"
 
 msgid "TMDB is turned off in the HeadE2 settings."
-msgstr ""
+msgstr "TMDB 在 HeadE2 设置中关闭。"
 
 msgid "TMDB language"
 msgstr "TMDB 语言"
 
 msgid "TMDB plot"
-msgstr ""
+msgstr "TMDB 情节"
 
 msgid "TMDB: still looking, try again in a moment."
-msgstr ""
+msgstr "TMDB：仍在寻找，稍后再试。"
 
 msgid "TV / Radio"
 msgstr "电视/广播"
@@ -827,10 +827,10 @@ msgid "The SETUP key (on remotes that have it) opens the settings as a grid of c
 msgstr "SETUP 键（在有该键的遥控器上）可打开卡片网格形式的设置。"
 
 msgid "The audio key opens OpenATV's audio track and subtitle screen as a HeadE2 card on the right of the picture. Every function stays the same."
-msgstr ""
+msgstr "音频键可打开 OpenATV 的音轨和字幕屏幕，作为图片右侧的 HeadE2 卡。每个功能都保持不变。"
 
 msgid "The channel info bar takes the HeadE2 look: programme poster, progress, next programme, and the channel data (video format, audio track, tuner, signal, encryption, recording) and the weather. A GUI restart is needed. If something goes wrong, turn it off here."
-msgstr ""
+msgstr "频道信息栏采用 HeadE2 外观：节目海报、进度、下一个节目以及频道数据（视频格式、音轨、调谐器、信号、加密、录制）和天气。需要重新启动 GUI。如果出现问题，请在此处将其关闭。"
 
 msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
 msgstr "打开频道列表的键（上/下、OK、TV、花束、长 CH）以卡片形式打开 HeadE2 花束和频道。在列表中，黄色打开经典列表（用于编辑花束）。"
@@ -863,7 +863,7 @@ msgid "Tue"
 msgstr "星期二"
 
 msgid "Tuner %s"
-msgstr ""
+msgstr "调音器 %s"
 
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "打开或关闭 HeadE2 接口。关闭时，每个键都按照标准 OpenATV 工作。"
@@ -920,7 +920,7 @@ msgid "bouquet"
 msgstr "花束"
 
 msgid "bouquets"
-msgstr ""
+msgstr "花束"
 
 msgid "channel number"
 msgstr "频道号"
@@ -953,7 +953,7 @@ msgid "details"
 msgstr "详情"
 
 msgid "details, cast, plot"
-msgstr ""
+msgstr "细节、演员、剧情"
 
 msgid "download"
 msgstr "下载"

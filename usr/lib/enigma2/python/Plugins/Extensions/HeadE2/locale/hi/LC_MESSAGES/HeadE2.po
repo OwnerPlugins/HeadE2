@@ -11,7 +11,7 @@ msgid "%d channels  ·  %d programmes"
 msgstr "%d चैनल · %d प्रोग्राम"
 
 msgid "%d fps"
-msgstr ""
+msgstr "%d एफपीएस"
 
 msgid "%d min"
 msgstr "%dmin"
@@ -26,7 +26,7 @@ msgid "%d seasons"
 msgstr "%d ऋतुएँ"
 
 msgid "%d tracks"
-msgstr ""
+msgstr "%d ट्रैक"
 
 msgid "1 season"
 msgstr "1 सीज़न"
@@ -77,13 +77,13 @@ msgid "Aspect ratio"
 msgstr "आस्पेक्ट अनुपात"
 
 msgid "At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n\n• LEFT / RIGHT: move on the cards. OK: open.\n• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n• UP: back to the cards. INFO: details of the programme on now, or of the channel selected in a row. EPG: TV guide.\n• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
-msgstr ""
+msgstr "शीर्ष पर: चैनल अब कार्यक्रम, प्रगति, विवरण, पोस्टर और पृष्ठभूमि, फिर घड़ी, तारीख और मौसम के साथ।\n\n• बाएँ/दाएँ: कार्डों पर आगे बढ़ें। ठीक है: खुला.\n• नीचे: कार्ड के नीचे पंक्तियाँ, एक के बाद एक: अभी (गुलदस्ता के चैनल), पसंदीदा (वे चैनल जो आप सबसे अधिक देखते हैं), देखना जारी रखें (रिकॉर्डिंग शुरू हुई और समाप्त नहीं हुई)। दाईं ओर का लेबल अगली पंक्ति बताता है।\n• किसी चैनल पर ठीक है: इसे देखें. रिकॉर्डिंग पर ठीक है: इसे वहीं से चलाएं जहां आपने रोका था।\n• यूपी: कार्ड पर वापस। जानकारी: अभी कार्यक्रम का विवरण, या पंक्ति में चयनित चैनल का विवरण। EPG: टीवी गाइड।\n• पसंदीदा अपने आप भर जाते हैं: एक मिनट देखने के बाद एक चैनल गिना जाता है, हाल ही में देखा गया चैनल अधिक गिना जाता है।"
 
 msgid "Audio"
 msgstr "ऑडियो"
 
 msgid "Audio tracks with HeadE2 look"
-msgstr ""
+msgstr "HeadE2 लुक वाले ऑडियो ट्रैक"
 
 msgid "Audio, subtitles, aspect, sleep timer"
 msgstr "ऑडियो, उपशीर्षक, पहलू, स्लीप टाइमर"
@@ -107,7 +107,7 @@ msgid "Bouquet"
 msgstr "पुष्प गुच्छ"
 
 msgid "Bouquets and channels as cards, with the programme on now, its progress bar and a panel on the right with poster and description.\n\n• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n• On the top level: All channels, Satellites and Providers.\n• EXIT: back to TV. RED (or the '..' card): up to the bouquets. In the HeadE2 settings EXIT can go up one level instead.\n• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details (TMDB). EPG: TV guide."
-msgstr ""
+msgstr "कार्ड के रूप में गुलदस्ते और चैनल, अभी कार्यक्रम के साथ, इसकी प्रगति पट्टी और पोस्टर और विवरण के साथ दाईं ओर एक पैनल।\n\n• ठीक है: चैनल देखें, या गुलदस्ता खोलें। '..' कार्ड एक स्तर ऊपर चला जाता है।\n• CH+ / CH−: अगला/पिछला गुलदस्ता। 0–9: एक चैनल नंबर टाइप करें।\n• नीला: टीवी चैनलों से लेकर रेडियो और वापस तक। रेडियो कार्ड और रेडियो कुंजी सीधे रेडियो खोलते हैं।\n• शीर्ष स्तर पर: सभी चैनल, उपग्रह और प्रदाता।\n• बाहर निकलें: टीवी पर वापस। लाल (या '..' कार्ड): गुलदस्ते तक। HeadE2 सेटिंग्स में EXIT इसके बजाय एक स्तर ऊपर जा सकता है।\n• पीला: गुलदस्ते संपादित करने के लिए क्लासिक OpenATV सूची। जानकारी: कार्यक्रम विवरण (TMDB)। EPG: टीवी गाइड।"
 
 msgid "Cable"
 msgstr "केबल"
@@ -125,7 +125,7 @@ msgid "Channel information"
 msgstr "चैनल की जानकारी"
 
 msgid "Channel information, hotkey settings, input devices, language, tuner configuration, scans, signal finder, plugin management, software update, flashing, backups, multiboot, network, mounts, devices, passwords and scripts take the HeadE2 look. Made from the skin's own screens: if one looks wrong, turn this off."
-msgstr ""
+msgstr "चैनल जानकारी, हॉटकी सेटिंग्स, इनपुट डिवाइस, भाषा, ट्यूनर कॉन्फ़िगरेशन, स्कैन, सिग्नल फाइंडर, प्लगइन प्रबंधन, सॉफ्टवेयर अपडेट, फ्लैशिंग, बैकअप, मल्टीबूट, नेटवर्क, माउंट, डिवाइस, पासवर्ड और स्क्रिप्ट HeadE2 लुक लेते हैं। त्वचा की अपनी स्क्रीन से निर्मित: यदि कोई गलत दिखता है, तो इसे बंद कर दें।"
 
 msgid "Channel list as cards"
 msgstr "कार्ड के रूप में चैनल सूची"
@@ -146,7 +146,7 @@ msgid "Channels by satellite, cable and terrestrial"
 msgstr "उपग्रह, केबल और स्थलीय द्वारा चैनल"
 
 msgid "Channels in rows, programmes along two hours; the coloured line is now.\n\n• Arrows: move between programmes and channels. CH+ / CH−: page.\n• OK or INFO: programme details. GREEN: watch. RED: record.\n• YELLOW / BLUE: previous / next day.\n• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n• Genre colours can be turned off in the HeadE2 settings."
-msgstr ""
+msgstr "पंक्तियों में चैनल, दो घंटे तक कार्यक्रम; रंगीन रेखा अब है.\n\n• तीर: प्रोग्राम और चैनल के बीच जाएँ। सीएच+ / सीएच−: पेज।\n• ठीक है या जानकारी: कार्यक्रम विवरण। हरा: देखो. लाल: रिकॉर्ड.\n• पीला / नीला: पिछला / अगला दिन।\n• शैलियाँ: किसी कार्यक्रम के बाईं ओर रंगीन पट्टी उसकी शैली बताती है: बैंगनी फ़िल्में, नीली ख़बरें, हरा खेल, पीले बच्चे, नारंगी शो, मैजेंटा संगीत, चैती संस्कृति। शैली EPG से आती है; जब EPG में शीर्षक (टीजी, कैल्सियो...) से कोई नहीं है।\n• 0: एक शैली को हाइलाइट करता है (अन्य फीकी पड़ जाती हैं), अगली के लिए फिर से दबाएँ, जब तक कि सभी वापस न आ जाएँ।\n• शैली के रंगों को HeadE2 सेटिंग्स में बंद किया जा सकता है।"
 
 msgid "Channels in the On now row"
 msgstr "अभी चालू पंक्ति में चैनल"
@@ -161,7 +161,7 @@ msgid "Checking for updates…"
 msgstr "अपडेट की जांच की जा रही है..."
 
 msgid "Christmas"
-msgstr ""
+msgstr "क्रिसमस"
 
 msgid "City not set (BLUE key)"
 msgstr "शहर सेट नहीं है (नीली कुंजी)"
@@ -170,10 +170,10 @@ msgid "Close"
 msgstr "बंद करना"
 
 msgid "Close the list"
-msgstr ""
+msgstr "सूची बंद करें"
 
 msgid "Close the list: EXIT goes back to TV, RED or the Back card goes up to the bouquets. Go up one level: EXIT goes from the channels to the bouquets, then to TV."
-msgstr ""
+msgstr "सूची बंद करें: EXIT टीवी पर वापस जाता है, RED या बैक कार्ड गुलदस्ते तक जाता है। एक स्तर ऊपर जाएं: EXIT चैनलों से बुके तक जाता है, फिर टीवी तक।"
 
 msgid "Colour of the selection border, the progress bars and the highlighted details."
 msgstr "चयन सीमा का रंग, प्रगति पट्टियाँ और हाइलाइट किए गए विवरण।"
@@ -209,7 +209,7 @@ msgid "Delete the timer '%s'?"
 msgstr "टाइमर '%s' हटाएँ?"
 
 msgid "Dialogs with HeadE2 look"
-msgstr ""
+msgstr "HeadE2 लुक वाले संवाद"
 
 msgid "Directed by"
 msgstr "निर्देशक"
@@ -227,13 +227,13 @@ msgid "EPG opens the HeadE2 guide"
 msgstr "EPG HeadE2 गाइड खोलता है"
 
 msgid "EXIT in the channel list"
-msgstr ""
+msgstr "चैनल सूची से बाहर निकलें"
 
 msgid "Empty bouquet"
 msgstr "ख़ाली गुलदस्ता"
 
 msgid "Encrypted"
-msgstr ""
+msgstr "एन्क्रिप्टेड"
 
 msgid "Enlarge the selected tile"
 msgstr "चयनित टाइल को बड़ा करें"
@@ -266,7 +266,7 @@ msgid "Forecast"
 msgstr "पूर्वानुमान"
 
 msgid "Free to air"
-msgstr ""
+msgstr "प्रसारण के लिए निःशुल्क"
 
 msgid "Fri"
 msgstr "शुक्र"
@@ -290,10 +290,10 @@ msgid "GitHub can't be reached: try again later."
 msgstr "GitHub तक नहीं पहुंचा जा सकता: बाद में पुनः प्रयास करें।"
 
 msgid "Go up one level"
-msgstr ""
+msgstr "एक स्तर ऊपर जाओ"
 
 msgid "Gold"
-msgstr ""
+msgstr "सोना"
 
 msgid "Graphite"
 msgstr "सीसा"
@@ -356,7 +356,7 @@ msgid "HeadE2 settings"
 msgstr "HeadE2 सेटिंग्स"
 
 msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style: poster, programme now and next, progress, video format, audio track, tuner, signal, encryption, recording, weather and clock. Needs a GUI restart. If something looks wrong, turn it off there.\n• Audio tracks with HeadE2 look: the audio key opens the OpenATV audio and subtitle screen as a card on the right of the picture.\n• Dialogs with HeadE2 look: messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign.\n• System screens with HeadE2 look: channel information, hotkey settings, input devices, language, tuner configuration, automatic and manual scan, blind scan, signal finder, plugin management, software update, online flash, image backup, multiboot, settings backup, network, network mounts, passwords, devices and scripts. They are made from the screens of your skin, so every function stays the same; if one looks wrong, turn the option off.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
-msgstr ""
+msgstr "HeadE2 सेटिंग्स: घर में HeadE2 कार्ड या मेनू › सेटअप › सिस्टम › HeadE2।\n\n• थीम (रात का नीला, ग्रेफाइट, बैंगनी, ओएलईडी काला, लाल, हल्का, बर्फ के साथ क्रिसमस, रोशनी और घर पर एक पेड़) और उच्चारण रंग।\n• HeadE2 लुक वाली सेटिंग्स: प्रत्येक OpenATV सेटिंग पृष्ठ HeadE2 शैली लेता है।\n• HeadE2 InfoBar (प्रायोगिक): जब आप चैनल बदलते हैं तो दिखाई जाने वाली बार HeadE2 शैली लेती है: पोस्टर, प्रोग्राम अभी और अगला, प्रगति, वीडियो प्रारूप, ऑडियो ट्रैक, ट्यूनर, सिग्नल, एन्क्रिप्शन, रिकॉर्डिंग, मौसम और घड़ी। GUI पुनरारंभ की आवश्यकता है. अगर कुछ ग़लत लगे तो उसे वहीं बंद कर दें.\n• HeadE2 लुक के साथ ऑडियो ट्रैक: ऑडियो कुंजी चित्र के दाईं ओर एक कार्ड के रूप में OpenATV ऑडियो और उपशीर्षक स्क्रीन को खोलती है।\n• HeadE2 लुक वाले संवाद: संदेश और प्रश्न, विकल्पों की सूची, टेक्स्ट इनपुट, वॉल्यूम, म्यूट और पॉज़/फ़ास्ट फ़ॉरवर्ड साइन।\n• HeadE2 लुक के साथ सिस्टम स्क्रीन: चैनल जानकारी, हॉटकी सेटिंग्स, इनपुट डिवाइस, भाषा, ट्यूनर कॉन्फ़िगरेशन, स्वचालित और मैन्युअल स्कैन, ब्लाइंड स्कैन, सिग्नल फाइंडर, प्लगइन प्रबंधन, सॉफ्टवेयर अपडेट, ऑनलाइन फ्लैश, इमेज बैकअप, मल्टीबूट, सेटिंग्स बैकअप, नेटवर्क, नेटवर्क माउंट, पासवर्ड, डिवाइस और स्क्रिप्ट। वे आपकी त्वचा की स्क्रीन से बने होते हैं, इसलिए प्रत्येक कार्य समान रहता है; यदि कोई गलत लगे तो विकल्प बंद कर दें।\n• होम की पंक्तियाँ, अनुस्मारक मिनट, TMDB कुंजी, हार्ड डिस्क या यूएसबी पर छवि कैश।\n• सेटिंग्स में: पीला यह गाइड, नीला इसके बारे में और क्रेडिट।"
 
 msgid "HeadE2 timers"
 msgstr "HeadE2 टाइमर"
@@ -389,7 +389,7 @@ msgid "Humidity"
 msgstr "नमी"
 
 msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• BLUE: the TMDB plot (with the tagline) in place of the EPG text, and back.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
-msgstr ""
+msgstr "टीवी पर, घर में, चैनलों में या गाइड में ओके की जानकारी।\n\n• कार्यक्रम की पृष्ठभूमि और पोस्टर, TMDB से।\n• शीर्षक के अंतर्गत: वर्ष, शैलियाँ, वोट (★), सीज़न या लंबाई, मूल शीर्षक (TMDB)।\n• दाईं ओर: निर्देशक, कलाकार (TMDB) और किसी भी चैनल पर उसी शीर्षक का अगला प्रसारण (EPG)।\n• बटन: चैनल देखें, रिकॉर्ड करें, रिमाइंडर, टाइमर/रिमाइंडर हटाएं। हरी घड़ी, लाल रिकॉर्ड, पीला अनुस्मारक।\n• नीला: EPG टेक्स्ट के स्थान पर TMDB प्लॉट (टैगलाइन के साथ), और पीछे।\n• ऊपर/नीचे: एक लंबा विवरण स्क्रॉल करें।\n• TMDB फिल्मों और श्रृंखलाओं को शीर्षक के आधार पर ढूंढता है: किसी समाचार या शो में कोई चित्र या कलाकार नहीं हो सकता है।"
 
 msgid "INFO opens the programme details"
 msgstr "INFO प्रोग्राम विवरण खोलता है"
@@ -434,7 +434,7 @@ msgid "Kids"
 msgstr "बच्चे"
 
 msgid "Language of titles, plots and posters from TMDB. Same as the receiver follows the language set in OpenATV."
-msgstr ""
+msgstr "TMDB से शीर्षक, कथानक और पोस्टर की भाषा। जैसा कि रिसीवर OpenATV में निर्धारित भाषा का अनुसरण करता है।"
 
 msgid "Later"
 msgstr "बाद में"
@@ -443,7 +443,7 @@ msgid "License: GNU GPL v3"
 msgstr "लाइसेंस: जीएनयू जीपीएल v3"
 
 msgid "Light"
-msgstr ""
+msgstr "रोशनी"
 
 msgid "Live TV"
 msgstr "लाइव टीवी"
@@ -452,7 +452,7 @@ msgid "Looks up each recording on TMDB and shows its poster on the card."
 msgstr "TMDB पर प्रत्येक रिकॉर्डिंग को देखता है और कार्ड पर उसका पोस्टर दिखाता है।"
 
 msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. Needs an internet connection. It works with the key included in HeadE2; you can set your own key below."
-msgstr ""
+msgstr "TMDB पर प्रसारित होने वाले कार्यक्रम को देखता है और उसका पोस्टर और पृष्ठभूमि दिखाता है। इंटरनेट कनेक्शन की आवश्यकता है. यह HeadE2 में शामिल कुंजी के साथ काम करता है; आप नीचे अपनी स्वयं की कुंजी सेट कर सकते हैं."
 
 msgid "MENU opens the HeadE2 home"
 msgstr "मेनू HeadE2 होम खोलता है"
@@ -479,7 +479,7 @@ msgid "Menu Navigation Actions"
 msgstr "मेनू नेविगेशन क्रियाएँ"
 
 msgid "Messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign take the HeadE2 look. The screens stay the ones of the image."
-msgstr ""
+msgstr "संदेश और प्रश्न, विकल्पों की सूची, टेक्स्ट इनपुट, वॉल्यूम, म्यूट और पॉज़/फ़ास्ट फ़ॉरवर्ड साइन HeadE2 लुक लेते हैं। स्क्रीन छवि वाली ही रहती हैं।"
 
 msgid "Mon"
 msgstr "सोम"
@@ -539,7 +539,7 @@ msgid "Night blue"
 msgstr "रात नीला"
 
 msgid "No TMDB plot for this programme."
-msgstr ""
+msgstr "इस कार्यक्रम के लिए कोई TMDB प्लॉट नहीं।"
 
 msgid "No channels"
 msgstr "कोई चैनल नहीं"
@@ -578,10 +578,10 @@ msgid "OK open   ·   EXIT close"
 msgstr "ठीक है खोलें · बाहर निकलें बंद करें"
 
 msgid "OK open  ·  INFO details  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"
-msgstr ""
+msgstr "ठीक है खोलें · जानकारी विवरण · EPG गाइड · नीला क्लासिक मेनू · टीवी से बाहर निकलें"
 
 msgid "OK select  ·  AUDIO audio / subtitles  ·  MENU languages  ·  EXIT close"
-msgstr ""
+msgstr "ठीक चुनें · ऑडियो ऑडियो / उपशीर्षक · मेनू भाषाएँ · बाहर निकलें बंद करें"
 
 msgid "OLED black"
 msgstr "ओएलईडी काला"
@@ -668,7 +668,7 @@ msgid "Recordings"
 msgstr "रिकॉर्डिंग"
 
 msgid "Red"
-msgstr ""
+msgstr "लाल"
 
 msgid "Reminder"
 msgstr "अनुस्मारक"
@@ -692,10 +692,10 @@ msgid "SETUP opens the settings as cards"
 msgstr "SETUP सेटिंग्स को कार्ड के रूप में खोलता है"
 
 msgid "SUB"
-msgstr ""
+msgstr "उप"
 
 msgid "Same as the receiver"
-msgstr ""
+msgstr "रिसीवर के समान"
 
 msgid "Sat"
 msgstr "बैठा"
@@ -764,7 +764,7 @@ msgid "Starting now"
 msgstr "अभी शुरू हो रहा है"
 
 msgid "Stream"
-msgstr ""
+msgstr "स्ट्रीम"
 
 msgid "Subtitles"
 msgstr "उपशीर्षक"
@@ -773,7 +773,7 @@ msgid "Sun"
 msgstr "सूरज"
 
 msgid "System screens with HeadE2 look"
-msgstr ""
+msgstr "HeadE2 लुक वाली सिस्टम स्क्रीन"
 
 msgid "TIMER opens the timers as cards"
 msgstr "TIMER टाइमर को कार्ड के रूप में खोलता है"
@@ -785,16 +785,16 @@ msgid "TMDB images"
 msgstr "TMDB छवियां"
 
 msgid "TMDB is turned off in the HeadE2 settings."
-msgstr ""
+msgstr "TMDB को HeadE2 सेटिंग में बंद कर दिया गया है।"
 
 msgid "TMDB language"
 msgstr "TMDB भाषा"
 
 msgid "TMDB plot"
-msgstr ""
+msgstr "TMDB प्लॉट"
 
 msgid "TMDB: still looking, try again in a moment."
-msgstr ""
+msgstr "TMDB: अभी भी देख रहा हूं, थोड़ी देर में पुनः प्रयास करें।"
 
 msgid "TV / Radio"
 msgstr "टीवी/रेडियो"
@@ -827,10 +827,10 @@ msgid "The SETUP key (on remotes that have it) opens the settings as a grid of c
 msgstr "सेटअप कुंजी (जिस रिमोट पर यह है) सेटिंग्स को कार्ड के ग्रिड के रूप में खोलती है।"
 
 msgid "The audio key opens OpenATV's audio track and subtitle screen as a HeadE2 card on the right of the picture. Every function stays the same."
-msgstr ""
+msgstr "ऑडियो कुंजी चित्र के दाईं ओर OpenATV के ऑडियो ट्रैक और उपशीर्षक स्क्रीन को HeadE2 कार्ड के रूप में खोलती है। प्रत्येक फ़ंक्शन वही रहता है."
 
 msgid "The channel info bar takes the HeadE2 look: programme poster, progress, next programme, and the channel data (video format, audio track, tuner, signal, encryption, recording) and the weather. A GUI restart is needed. If something goes wrong, turn it off here."
-msgstr ""
+msgstr "चैनल जानकारी बार HeadE2 लुक लेता है: प्रोग्राम पोस्टर, प्रगति, अगला प्रोग्राम, और चैनल डेटा (वीडियो प्रारूप, ऑडियो ट्रैक, ट्यूनर, सिग्नल, एन्क्रिप्शन, रिकॉर्डिंग) और मौसम। GUI पुनरारंभ की आवश्यकता है. अगर कुछ गलत होता है तो उसे यहीं बंद कर दें."
 
 msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
 msgstr "चैनल सूची खोलने वाली कुंजियाँ (ऊपर/नीचे, ओके, टीवी, गुलदस्ता, लंबा सीएच) HeadE2 गुलदस्ते और चैनलों को कार्ड के रूप में खोलती हैं। सूची में, पीला क्लासिक (गुलदस्ते संपादित करने के लिए) खोलता है।"
@@ -863,7 +863,7 @@ msgid "Tue"
 msgstr "मंगल"
 
 msgid "Tuner %s"
-msgstr ""
+msgstr "ट्यूनर %s"
 
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "HeadE2 इंटरफ़ेस को चालू या बंद करता है। बंद होने पर, प्रत्येक कुंजी मानक OpenATV के अनुसार कार्य करती है।"
@@ -920,7 +920,7 @@ msgid "bouquet"
 msgstr "पुष्प गुच्छ"
 
 msgid "bouquets"
-msgstr ""
+msgstr "गुलदस्ते"
 
 msgid "channel number"
 msgstr "चैनल संख्या"
@@ -953,7 +953,7 @@ msgid "details"
 msgstr "विवरण"
 
 msgid "details, cast, plot"
-msgstr ""
+msgstr "विवरण, कलाकार, कथानक"
 
 msgid "download"
 msgstr "डाउनलोड करना"
