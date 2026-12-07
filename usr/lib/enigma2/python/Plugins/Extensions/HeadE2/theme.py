@@ -38,8 +38,13 @@ ACCENTS = {
     "blue": "#3DA5FF",
     "orange": "#FF7A1A",
     "magenta": "#E040A0",
-    "green": "#2ED3A5"
+    "green": "#2ED3A5",
+    "red": "#FF4B5C",
+    "gold": "#E8B04A",
 }
+
+# Text colours of the dark themes; a theme can set its own (the light one does).
+DARK_TEXT = {"TEXT": "#FFFFFF", "TEXT_2": "#C9D6EC", "TEXT_3": "#A9B8D3", "MUTED": "#6E80A3"}
 
 # Colour themes.  BG: screen background, TOP: top of the header gradient, PANEL: side
 # panels and icon boxes, PANEL_SEL: icon box of the focused card, TRACK: empty part of
@@ -70,6 +75,38 @@ THEMES = {
         "PANEL": "#101216",
         "PANEL_SEL": "#23272E",
         "TRACK": "#2A2D33"},
+    # Deep red; cards and tiles in red gradients.
+    "red": {
+        "BG": "#1A0709",
+        "TOP": "#3A0F15",
+        "PANEL": "#2A0B10",
+        "PANEL_SEL": "#5C1A24",
+        "TRACK": "#4C1F26",
+        "TEXT_2": "#F1D2D5",
+        "TEXT_3": "#D7AEB3",
+        "MUTED": "#A27077"},
+    # Light: dark text on white panels.
+    "light": {
+        "BG": "#E9EDF3",
+        "TOP": "#FFFFFF",
+        "PANEL": "#FFFFFF",
+        "PANEL_SEL": "#CFD9E8",
+        "TRACK": "#C3CDDC",
+        "TEXT": "#0E1726",
+        "TEXT_2": "#2E3B50",
+        "TEXT_3": "#4F5D73",
+        "MUTED": "#7D8A9E"},
+    # Christmas: pine green with red cards, warm cream text and snow on the home.
+    "christmas": {
+        "BG": "#0A1D15",
+        "TOP": "#123323",
+        "PANEL": "#112D20",
+        "PANEL_SEL": "#1F5237",
+        "TRACK": "#24503A",
+        "TEXT": "#FFFBF2",
+        "TEXT_2": "#EBE3CF",
+        "TEXT_3": "#CDC3A8",
+        "MUTED": "#8E9C88"},
 }
 
 # Active palette (RGB hex, converted to enigma2 #AARRGGBB by e2()); set by
@@ -79,10 +116,10 @@ TOP = "#132241"
 PANEL = "#182340"
 PANEL_SEL = "#2C3F6A"
 TRACK = "#303C58"
-TEXT = "#FFFFFF"
-TEXT_2 = "#C9D6EC"
-TEXT_3 = "#A9B8D3"
-MUTED = "#6E80A3"
+TEXT = DARK_TEXT["TEXT"]
+TEXT_2 = DARK_TEXT["TEXT_2"]
+TEXT_3 = DARK_TEXT["TEXT_3"]
+MUTED = DARK_TEXT["MUTED"]
 
 _fontsRegistered = False
 _pixmapCache = {}
@@ -117,10 +154,15 @@ def themeName():
 
 def applyTheme():
     """Loads the palette of the configured theme into the module (call before building a skin)."""
-    global BG, TOP, PANEL, PANEL_SEL, TRACK
-    palette = THEMES[themeName()]
+    global BG, TOP, PANEL, PANEL_SEL, TRACK, TEXT, TEXT_2, TEXT_3, MUTED
+    palette = dict(DARK_TEXT, **THEMES[themeName()])
     BG, TOP, PANEL, PANEL_SEL, TRACK = palette["BG"], palette[
         "TOP"], palette["PANEL"], palette["PANEL_SEL"], palette["TRACK"]
+    TEXT, TEXT_2, TEXT_3, MUTED = palette["TEXT"], palette["TEXT_2"], palette["TEXT_3"], palette["MUTED"]
+
+
+def isLight():
+    return themeName() == "light"
 
 
 def themedImagePath(name):
@@ -142,8 +184,22 @@ def imagePath(name):
 
 
 def accentImagePath(name):
-    """Images that exist once per accent colour, e.g. 'tile_ring' -> images/tile_ring_blue.png."""
+    """Images that exist once per accent colour, e.g. 'tile_ring' -> images/tile_ring_blue.png.
+    The light theme takes a '_light' variant when there is one (the wordmark with a dark 'Head')."""
+    if isLight():
+        path = imagePath(f"{name}_{accentName()}_light.png")
+        if isfile(path):
+            return path
     return imagePath(f"{name}_{accentName()}.png")
+
+
+def weatherIconPath(name):
+    """Weather icon; the light theme has grey clouds (weather_<name>_light.png)."""
+    if isLight():
+        path = imagePath(f"weather_{name}_light.png")
+        if isfile(path):
+            return path
+    return imagePath(f"weather_{name}.png")
 
 
 def iconPath(key, folder="icons"):
@@ -169,3 +225,23 @@ def loadPixmap(path):
 
 def clearPixmapCache():
     _pixmapCache.clear()
+
+
+PROGRESS_STEP = 5
+
+
+def progressPixmap(percent):
+    """Filled part of a card progress bar (images/progress_<step>_<accent>.png), or None for no bar.
+
+    List templates can't take a <progress> value from the row, so the cards draw this image
+    over the track rectangle."""
+    try:
+        percent = int(percent)
+    except (TypeError, ValueError):
+        return None
+    if not 0 <= percent <= 100:
+        return None
+    step = int(round(percent / PROGRESS_STEP)) * PROGRESS_STEP
+    if percent > 0 and step == 0:
+        step = PROGRESS_STEP  # Just started: a dot rather than nothing.
+    return loadPixmap(accentImagePath(f"progress_{step:03d}"))

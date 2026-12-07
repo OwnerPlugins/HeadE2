@@ -10,6 +10,9 @@ msgstr "%dটি চ্যানেল"
 msgid "%d channels  ·  %d programmes"
 msgstr "%d চ্যানেল · %dটি প্রোগ্রাম"
 
+msgid "%d fps"
+msgstr ""
+
 msgid "%d min"
 msgstr "%dmin"
 
@@ -21,6 +24,9 @@ msgstr "%d প্লাগইনের মধ্যে %dটি"
 
 msgid "%d seasons"
 msgstr "%dটি ঋতু"
+
+msgid "%d tracks"
+msgstr ""
 
 msgid "1 season"
 msgstr "1 মৌসুম"
@@ -70,11 +76,14 @@ msgstr "এপ্রিল"
 msgid "Aspect ratio"
 msgstr "আকৃতির অনুপাত"
 
-msgid "At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n\n• LEFT / RIGHT: move on the cards. OK: open.\n• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n• UP: back to the cards. INFO: details of the programme on now. EPG: TV guide.\n• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
-msgstr "শীর্ষে: প্রোগ্রাম, অগ্রগতি, বর্ণনা, পোস্টার এবং ব্যাকড্রপ, তারপর ঘড়ি, তারিখ এবং আবহাওয়া সহ চ্যানেল এখন।\n\n• বাম/ডান: কার্ডের উপর সরান। ঠিক আছে: খুলুন।\n• নিচে: কার্ডের নিচে সারি, একের পর এক: এখন চালু (তোড়ার চ্যানেল), ফেভারিট (যে চ্যানেলগুলো আপনি সবচেয়ে বেশি দেখেন), দেখা চালিয়ে যান (রেকর্ডিং শুরু হয়েছে এবং শেষ হয়নি)। ডানদিকের লেবেলটি পরবর্তী সারিটি বলে।\n• একটি চ্যানেলে ঠিক আছে: এটি দেখুন। একটি রেকর্ডিংয়ে ঠিক আছে: আপনি যেখানে থামলেন সেখান থেকে এটি চালান।\n• UP: কার্ডগুলিতে ফিরে যান। তথ্য: এখন প্রোগ্রামের বিশদ বিবরণ। ইপিজি: টিভি গাইড।\n• পছন্দেরগুলি নিজেরাই পূরণ করুন: একটি চ্যানেল দেখার এক মিনিট পরে গণনা করা হয়, সাম্প্রতিক দেখার সংখ্যা আরও বেশি।"
+msgid "At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n\n• LEFT / RIGHT: move on the cards. OK: open.\n• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n• UP: back to the cards. INFO: details of the programme on now, or of the channel selected in a row. EPG: TV guide.\n• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
+msgstr ""
 
 msgid "Audio"
 msgstr "অডিও"
+
+msgid "Audio tracks with HeadE2 look"
+msgstr ""
 
 msgid "Audio, subtitles, aspect, sleep timer"
 msgstr "অডিও, সাবটাইটেল, দৃষ্টিভঙ্গি, ঘুমের টাইমার"
@@ -97,8 +106,8 @@ msgstr "নীল"
 msgid "Bouquet"
 msgstr "তোড়া"
 
-msgid "Bouquets and channels as cards, with the programme on now and a panel on the right with poster and description.\n\n• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n• On the top level: All channels, Satellites and Providers.\n• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details. EPG: TV guide. EXIT: level up."
-msgstr "কার্ড হিসাবে তোড়া এবং চ্যানেল, এখন প্রোগ্রাম সহ এবং পোস্টার এবং বিবরণ সহ ডানদিকে একটি প্যানেল।\n\n• ঠিক আছে: চ্যানেলটি দেখুন, বা একটি তোড়া খুলুন৷ '..' কার্ডটি এক স্তর উপরে যায়।\n• CH+ / CH−: পরবর্তী / আগের তোড়া। 0-9: একটি চ্যানেল নম্বর টাইপ করুন।\n• নীল: টিভি চ্যানেল থেকে রেডিও এবং পিছনে। রেডিও কার্ড এবং রেডিও কী সরাসরি রেডিও খোলে।\n• শীর্ষ স্তরে: সমস্ত চ্যানেল, উপগ্রহ এবং প্রদানকারী।\n• হলুদ: ক্লাসিক OpenATV তালিকা, bouquets সম্পাদনা করতে। তথ্য: প্রোগ্রামের বিবরণ। ইপিজি: টিভি গাইড। প্রস্থান করুন: স্তর উপরে।"
+msgid "Bouquets and channels as cards, with the programme on now, its progress bar and a panel on the right with poster and description.\n\n• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n• On the top level: All channels, Satellites and Providers.\n• EXIT: back to TV. RED (or the '..' card): up to the bouquets. In the HeadE2 settings EXIT can go up one level instead.\n• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details (TMDB). EPG: TV guide."
+msgstr ""
 
 msgid "Cable"
 msgstr "তারের"
@@ -114,6 +123,9 @@ msgstr "চ্যানেল %s…"
 
 msgid "Channel information"
 msgstr "চ্যানেলের তথ্য"
+
+msgid "Channel information, hotkey settings, input devices, language, tuner configuration, scans, signal finder, plugin management, software update, flashing, backups, multiboot, network, mounts, devices, passwords and scripts take the HeadE2 look. Made from the skin's own screens: if one looks wrong, turn this off."
+msgstr ""
 
 msgid "Channel list as cards"
 msgstr "কার্ড হিসাবে চ্যানেল তালিকা"
@@ -133,8 +145,8 @@ msgstr "প্রদানকারী দ্বারা চ্যানেল"
 msgid "Channels by satellite, cable and terrestrial"
 msgstr "স্যাটেলাইট, তারের এবং পার্থিব দ্বারা চ্যানেল"
 
-msgid "Channels in rows, programmes along two hours; the coloured line is now.\n\n• Arrows: move between programmes and channels. CH+ / CH−: page.\n• OK: programme details. GREEN: watch. RED: record.\n• YELLOW / BLUE: previous / next day.\n• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n• Genre colours can be turned off in the HeadE2 settings."
-msgstr "সারি সারি চ্যানেল, দুই ঘন্টা বরাবর প্রোগ্রাম; রঙিন লাইন এখন.\n\n• তীর: প্রোগ্রাম এবং চ্যানেলের মধ্যে সরানো। CH+ / CH−: পৃষ্ঠা।\n• ঠিক আছে: প্রোগ্রামের বিশদ বিবরণ। সবুজ: ঘড়ি। লাল: রেকর্ড।\n• হলুদ / নীল: আগের / পরের দিন।\n• ঘরানা: একটি প্রোগ্রামের বাম দিকে রঙিন স্ট্রিপ তার জেনারকে বলে: বেগুনি ছায়াছবি, নীল খবর, সবুজ খেলা, হলুদ বাচ্চা, কমলা শো, ম্যাজেন্টা সঙ্গীত, টিল সংস্কৃতি। ধারাটি EPG থেকে এসেছে; যখন EPG এর কোনটি নেই, শিরোনাম থেকে (Tg, Calcio...)।\n• 0: একটি জেনার হাইলাইট করে (অন্যগুলি বিবর্ণ), পরেরটির জন্য আবার টিপুন, যতক্ষণ না সব ফিরে আসে।\n• HeadE2 সেটিংসে জেনার রঙগুলি বন্ধ করা যেতে পারে৷"
+msgid "Channels in rows, programmes along two hours; the coloured line is now.\n\n• Arrows: move between programmes and channels. CH+ / CH−: page.\n• OK or INFO: programme details. GREEN: watch. RED: record.\n• YELLOW / BLUE: previous / next day.\n• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n• Genre colours can be turned off in the HeadE2 settings."
+msgstr ""
 
 msgid "Channels in the On now row"
 msgstr "চ্যানেলগুলি এখন চালু আছে"
@@ -148,11 +160,20 @@ msgstr "স্টার্টআপে আপডেটের জন্য চে
 msgid "Checking for updates…"
 msgstr "আপডেটের জন্য পরীক্ষা করা হচ্ছে..."
 
+msgid "Christmas"
+msgstr ""
+
 msgid "City not set (BLUE key)"
 msgstr "শহর সেট করা হয়নি (নীল কী)"
 
 msgid "Close"
 msgstr "বন্ধ"
+
+msgid "Close the list"
+msgstr ""
+
+msgid "Close the list: EXIT goes back to TV, RED or the Back card goes up to the bouquets. Go up one level: EXIT goes from the channels to the bouquets, then to TV."
+msgstr ""
 
 msgid "Colour of the selection border, the progress bars and the highlighted details."
 msgstr "নির্বাচন সীমানার রঙ, অগ্রগতি বার এবং হাইলাইট করা বিবরণ।"
@@ -187,6 +208,9 @@ msgstr "ডিসেম্বর"
 msgid "Delete the timer '%s'?"
 msgstr "টাইমার '%s' মুছবেন?"
 
+msgid "Dialogs with HeadE2 look"
+msgstr ""
+
 msgid "Directed by"
 msgstr "দ্বারা পরিচালিত"
 
@@ -202,8 +226,14 @@ msgstr "ই"
 msgid "EPG opens the HeadE2 guide"
 msgstr "EPG HeadE2 গাইড খোলে"
 
+msgid "EXIT in the channel list"
+msgstr ""
+
 msgid "Empty bouquet"
 msgstr "খালি তোড়া"
+
+msgid "Encrypted"
+msgstr ""
 
 msgid "Enlarge the selected tile"
 msgstr "নির্বাচিত টাইল বড় করুন"
@@ -235,6 +265,9 @@ msgstr "হরফ: রাসমাস অ্যান্ডারসন দ্�
 msgid "Forecast"
 msgstr "পূর্বাভাস"
 
+msgid "Free to air"
+msgstr ""
+
 msgid "Fri"
 msgstr "শুক্র"
 
@@ -255,6 +288,12 @@ msgstr "শুরু হচ্ছে"
 
 msgid "GitHub can't be reached: try again later."
 msgstr "GitHub এ পৌঁছানো যাবে না: পরে আবার চেষ্টা করুন।"
+
+msgid "Go up one level"
+msgstr ""
+
+msgid "Gold"
+msgstr ""
 
 msgid "Graphite"
 msgstr "গ্রাফাইট"
@@ -316,8 +355,8 @@ msgstr "HeadE2 অনুসন্ধান"
 msgid "HeadE2 settings"
 msgstr "HeadE2 সেটিংস"
 
-msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style (channel, programme now and next, progress). Needs a GUI restart. If something looks wrong, turn it off there.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
-msgstr "HeadE2 সেটিংস: বাড়িতে HeadE2 কার্ড বা মেনু › সেটআপ › সিস্টেম › HeadE2।\n\n• থিম (রাত্রি নীল, গ্রাফাইট, বেগুনি, OLED কালো) এবং অ্যাকসেন্ট রঙ।\n• HeadE2 চেহারা সহ সেটিংস: প্রতিটি OpenATV সেটিংস পৃষ্ঠা HeadE2 শৈলী নেয়।\n• HeadE2 ইনফোবার (পরীক্ষামূলক): আপনি চ্যানেল পরিবর্তন করার সময় দেখানো বারটি HeadE2 স্টাইল নেয় (চ্যানেল, এখন এবং পরবর্তী প্রোগ্রাম, অগ্রগতি)। একটি GUI রিস্টার্ট প্রয়োজন। যদি কিছু ভুল মনে হয়, সেখানে এটি বন্ধ করুন।\n• বাড়ির সারি, রিমাইন্ডার মিনিট, TMDB কী, হার্ড ডিস্ক বা ইউএসবি-তে ইমেজ ক্যাশে।\n• সেটিংসে: এই গাইডটি হলুদ, সম্পর্কে নীল এবং ক্রেডিট।"
+msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style: poster, programme now and next, progress, video format, audio track, tuner, signal, encryption, recording, weather and clock. Needs a GUI restart. If something looks wrong, turn it off there.\n• Audio tracks with HeadE2 look: the audio key opens the OpenATV audio and subtitle screen as a card on the right of the picture.\n• Dialogs with HeadE2 look: messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign.\n• System screens with HeadE2 look: channel information, hotkey settings, input devices, language, tuner configuration, automatic and manual scan, blind scan, signal finder, plugin management, software update, online flash, image backup, multiboot, settings backup, network, network mounts, passwords, devices and scripts. They are made from the screens of your skin, so every function stays the same; if one looks wrong, turn the option off.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
+msgstr ""
 
 msgid "HeadE2 timers"
 msgstr "HeadE2 টাইমার"
@@ -349,8 +388,8 @@ msgstr "একটি অনুস্মারক সহ একটি প্র�
 msgid "Humidity"
 msgstr "আর্দ্রতা"
 
-msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
-msgstr "টিভিতে, বাড়িতে, চ্যানেলগুলিতে বা গাইডে ঠিক আছে তথ্য।\n\n• প্রোগ্রামের পটভূমি এবং পোস্টার, TMDB থেকে।\n• শিরোনামের অধীনে: বছর, জেনার, ভোট (★), ঋতু বা দৈর্ঘ্য, আসল শিরোনাম (TMDB)।\n• ডানদিকে: ডিরেক্টর, কাস্ট (TMDB) এবং যেকোনো চ্যানেলে একই শিরোনামের পরবর্তী সম্প্রচার (EPG)।\n• বোতাম: চ্যানেল দেখুন, রেকর্ড করুন, অনুস্মারক, টাইমার / অনুস্মারক সরান। সবুজ ঘড়ি, লাল রেকর্ড, হলুদ অনুস্মারক।\n• উপরে / নিচে: একটি দীর্ঘ বিবরণ স্ক্রোল করুন।\n• TMDB শিরোনাম অনুসারে চলচ্চিত্র এবং সিরিজ খুঁজে পায়: একটি সংবাদ বা শোতে কোনো ছবি বা কাস্ট নাও থাকতে পারে।"
+msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• BLUE: the TMDB plot (with the tagline) in place of the EPG text, and back.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
+msgstr ""
 
 msgid "INFO opens the programme details"
 msgstr "INFO প্রোগ্রামের বিস্তারিত খোলে"
@@ -403,14 +442,17 @@ msgstr "পরে"
 msgid "License: GNU GPL v3"
 msgstr "লাইসেন্স: GNU GPL v3"
 
+msgid "Light"
+msgstr ""
+
 msgid "Live TV"
 msgstr "লাইভ টিভি"
 
 msgid "Looks up each recording on TMDB and shows its poster on the card."
 msgstr "TMDB-তে প্রতিটি রেকর্ডিং দেখে এবং কার্ডে তার পোস্টার দেখায়।"
 
-msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. An internet connection and a free TMDB API key are needed."
-msgstr "টিএমডিবি-তে অনুষ্ঠানটি সম্প্রচারে দেখায় এবং এর পোস্টার এবং ব্যাকড্রপ দেখায়। একটি ইন্টারনেট সংযোগ এবং একটি বিনামূল্যের TMDB API কী প্রয়োজন৷"
+msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. Needs an internet connection. It works with the key included in HeadE2; you can set your own key below."
+msgstr ""
 
 msgid "MENU opens the HeadE2 home"
 msgstr "MENU HeadE2 হোম খোলে"
@@ -435,6 +477,9 @@ msgstr "মেনু '%s' পাওয়া যায়নি।"
 
 msgid "Menu Navigation Actions"
 msgstr "মেনু নেভিগেশন অ্যাকশন"
+
+msgid "Messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign take the HeadE2 look. The screens stay the ones of the image."
+msgstr ""
 
 msgid "Mon"
 msgstr "সোম"
@@ -493,6 +538,9 @@ msgstr "পরবর্তী সম্প্রচার"
 msgid "Night blue"
 msgstr "রাতের নীল"
 
+msgid "No TMDB plot for this programme."
+msgstr ""
+
 msgid "No channels"
 msgstr "কোনো চ্যানেল নেই"
 
@@ -529,8 +577,11 @@ msgstr "OAWeather ইনস্টল করা নেই"
 msgid "OK open   ·   EXIT close"
 msgstr "ঠিক আছে খুলুন · বন্ধ প্রস্থান করুন"
 
-msgid "OK open  ·  INFO programme  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"
-msgstr "ঠিক আছে খুলুন · তথ্য প্রোগ্রাম · ইপিজি গাইড · নীল ক্লাসিক মেনু · টিভি থেকে বেরিয়ে যান"
+msgid "OK open  ·  INFO details  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"
+msgstr ""
+
+msgid "OK select  ·  AUDIO audio / subtitles  ·  MENU languages  ·  EXIT close"
+msgstr ""
 
 msgid "OLED black"
 msgstr "OLED কালো"
@@ -616,6 +667,9 @@ msgstr "রেকর্ডিং"
 msgid "Recordings"
 msgstr "রেকর্ডিং"
 
+msgid "Red"
+msgstr ""
+
 msgid "Reminder"
 msgstr "অনুস্মারক"
 
@@ -636,6 +690,9 @@ msgstr "হটকিকে সম্মান করুন"
 
 msgid "SETUP opens the settings as cards"
 msgstr "SETUP কার্ড হিসাবে সেটিংস খোলে"
+
+msgid "SUB"
+msgstr ""
 
 msgid "Sat"
 msgstr "শনি"
@@ -703,11 +760,17 @@ msgstr "%d মিনিটে শুরু হচ্ছে"
 msgid "Starting now"
 msgstr "এখন শুরু হচ্ছে"
 
+msgid "Stream"
+msgstr ""
+
 msgid "Subtitles"
 msgstr "সাবটাইটেল"
 
 msgid "Sun"
 msgstr "সূর্য"
+
+msgid "System screens with HeadE2 look"
+msgstr ""
 
 msgid "TIMER opens the timers as cards"
 msgstr "TIMER কার্ড হিসাবে টাইমার খোলে"
@@ -718,14 +781,26 @@ msgstr "TMDB API কী (v3)"
 msgid "TMDB images"
 msgstr "TMDB ছবি"
 
+msgid "TMDB is turned off in the HeadE2 settings."
+msgstr ""
+
 msgid "TMDB language"
 msgstr "TMDB ভাষা"
+
+msgid "TMDB plot"
+msgstr ""
+
+msgid "TMDB: still looking, try again in a moment."
+msgstr ""
 
 msgid "TV / Radio"
 msgstr "টিভি/রেডিও"
 
 msgid "TV guide"
 msgstr "টিভি গাইড"
+
+msgid "TXT"
+msgstr ""
 
 msgid "Terrestrial"
 msgstr "পার্থিব"
@@ -748,8 +823,11 @@ msgstr "PVR/VIDEO কী কার্ড হিসাবে HeadE2 রেকর�
 msgid "The SETUP key (on remotes that have it) opens the settings as a grid of cards."
 msgstr "SETUP কী (এটি থাকা রিমোটগুলিতে) কার্ডের গ্রিড হিসাবে সেটিংস খোলে।"
 
-msgid "The channel info bar takes the HeadE2 look. A GUI restart is needed. If something goes wrong, turn it off here."
-msgstr "চ্যানেল তথ্য বার HeadE2 চেহারা নেয়। একটি GUI রিস্টার্ট প্রয়োজন। কিছু ভুল হলে, এটি এখানে বন্ধ করুন."
+msgid "The audio key opens OpenATV's audio track and subtitle screen as a HeadE2 card on the right of the picture. Every function stays the same."
+msgstr ""
+
+msgid "The channel info bar takes the HeadE2 look: programme poster, progress, next programme, and the channel data (video format, audio track, tuner, signal, encryption, recording) and the weather. A GUI restart is needed. If something goes wrong, turn it off here."
+msgstr ""
 
 msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
 msgstr "যে কীগুলি চ্যানেল তালিকা খুলবে (উপর/নীচ, ঠিক আছে, টিভি, তোড়া, দীর্ঘ CH) HeadE2 তোড়া এবং চ্যানেলগুলিকে কার্ড হিসাবে খোলে। তালিকায়, হলুদ ক্লাসিকটি খোলে ( তোড়া সম্পাদনা করতে)।"
@@ -780,6 +858,9 @@ msgstr "আজ"
 
 msgid "Tue"
 msgstr "মঙ্গল"
+
+msgid "Tuner %s"
+msgstr ""
 
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "HeadE2 ইন্টারফেস চালু বা বন্ধ করে। বন্ধ থাকলে, প্রতিটি কী স্ট্যান্ডার্ড OpenATV-এর মতো কাজ করে।"
@@ -835,6 +916,9 @@ msgstr "ফিরে"
 msgid "bouquet"
 msgstr "তোড়া"
 
+msgid "bouquets"
+msgstr ""
+
 msgid "channel number"
 msgstr "চ্যানেল নম্বর"
 
@@ -864,6 +948,9 @@ msgstr "মুছে ফেলুন"
 
 msgid "details"
 msgstr "বিস্তারিত"
+
+msgid "details, cast, plot"
+msgstr ""
 
 msgid "download"
 msgstr "ডাউনলোড"

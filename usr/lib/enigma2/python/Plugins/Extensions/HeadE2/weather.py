@@ -29,7 +29,7 @@ from . import theme as T
 from .data import Weather, findPlugin
 from .ui import footer, header
 from .home import resolutionName
-from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, TEXT, TEXT_2, TEXT_3, accent, accentImagePath, e2, imagePath, loadPixmap, registerFonts, themedImagePath
+from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, e2, loadPixmap, registerFonts, themedImagePath, weatherIconPath
 
 
 def buildSkin():
@@ -42,30 +42,30 @@ def buildSkin():
         {header()}
         <widget name="city" position="96,180" size="1100,48" font="{FONT_SEMI};30" foregroundColor="{a}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
         <widget name="icon" position="96,236" size="150,150" alphaTest="blend" scale="centerScaled" zPosition="1" />
-        <widget name="temperature" position="270,220" size="500,130" font="{FONT_BOLD};104" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
-        <widget name="condition" position="276,350" size="700,40" font="{FONT_SEMI};30" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
-        <widget name="details" position="1000,250" size="820,150" font="{FONT_REGULAR};25" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" zPosition="1" />
-        <widget name="forecastLabel" position="96,416" size="800,40" font="{FONT_BOLD};28" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" zPosition="1" />
+        <widget name="temperature" position="270,220" size="500,130" font="{FONT_BOLD};104" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
+        <widget name="condition" position="276,350" size="700,40" font="{FONT_SEMI};30" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
+        <widget name="details" position="1000,250" size="820,150" font="{FONT_REGULAR};25" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" zPosition="1" />
+        <widget name="forecastLabel" position="96,416" size="800,40" font="{FONT_BOLD};28" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" zPosition="1" />
         <widget source="days" render="Listbox" position="80,460" size="1760,260" listOrientation="horizontal" itemWidth="290" itemHeight="250" backgroundColor="{e2(T.BG)}" backgroundColorSelected="{e2(T.BG)}" selectionPixmap="{accentImagePath(f'ring_day_{resolutionName()}')}" scrollbarMode="showNever" zPosition="1">
             <template name="Default" fonts="{FONT_SEMI};26,{FONT_BOLD};34,{FONT_REGULAR};21" itemWidth="290" itemHeight="250">
                 <mode name="default">
                     <pixmap index="Background" position="8,8" size="274,234" alpha="blend" scale="scale" />
-                    <text index="Day" position="20,22" size="250,36" font="0" horizontalAlignment="center" foregroundColor="{e2(TEXT)}" foregroundColorSelected="{e2(TEXT)}" />
+                    <text index="Day" position="20,22" size="250,36" font="0" horizontalAlignment="center" foregroundColor="{e2(T.TEXT)}" foregroundColorSelected="{e2(T.TEXT)}" />
                     <pixmap index="Icon" position="105,64" size="80,80" alpha="blend" scale="centerScaled" />
-                    <text index="Temperatures" position="20,150" size="250,44" font="1" horizontalAlignment="center" foregroundColor="{e2(TEXT)}" foregroundColorSelected="{e2(TEXT)}" />
-                    <text index="Rain" position="20,198" size="250,32" font="2" horizontalAlignment="center" foregroundColor="{e2(TEXT_3)}" foregroundColorSelected="{e2(TEXT_2)}" />
+                    <text index="Temperatures" position="20,150" size="250,44" font="1" horizontalAlignment="center" foregroundColor="{e2(T.TEXT)}" foregroundColorSelected="{e2(T.TEXT)}" />
+                    <text index="Rain" position="20,198" size="250,32" font="2" horizontalAlignment="center" foregroundColor="{e2(T.TEXT_3)}" foregroundColorSelected="{e2(T.TEXT_2)}" />
                 </mode>
             </template>
         </widget>
-        <widget name="hourLabel" position="96,734" size="1720,40" font="{FONT_BOLD};26" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
+        <widget name="hourLabel" position="96,734" size="1720,40" font="{FONT_BOLD};26" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
         <widget source="hours" render="Listbox" position="80,780" size="1760,240" listOrientation="horizontal" itemWidth="146" itemHeight="232" backgroundColor="{e2(T.BG)}" backgroundColorSelected="{e2(T.BG)}" scrollbarMode="showNever" selectionDisabled="1" zPosition="1">
             <template name="Default" fonts="{FONT_SEMI};22,{FONT_BOLD};30,{FONT_REGULAR};19" itemWidth="146" itemHeight="232">
                 <mode name="default">
                     <rectangle index="Time" position="6,6" size="134,220" backgroundColor="{e2(T.PANEL)}" backgroundColorSelected="{e2(T.PANEL)}" cornerRadius="18" />
-                    <text index="Time" position="6,20" size="134,32" font="0" horizontalAlignment="center" foregroundColor="{e2(TEXT_2)}" foregroundColorSelected="{e2(TEXT_2)}" />
+                    <text index="Time" position="6,20" size="134,32" font="0" horizontalAlignment="center" foregroundColor="{e2(T.TEXT_2)}" foregroundColorSelected="{e2(T.TEXT_2)}" />
                     <pixmap index="Icon" position="37,62" size="72,72" alpha="blend" scale="centerScaled" />
-                    <text index="Temperature" position="6,140" size="134,40" font="1" horizontalAlignment="center" foregroundColor="{e2(TEXT)}" foregroundColorSelected="{e2(TEXT)}" />
-                    <text index="Rain" position="6,184" size="134,30" font="2" horizontalAlignment="center" foregroundColor="{e2(TEXT_3)}" foregroundColorSelected="{e2(TEXT_3)}" />
+                    <text index="Temperature" position="6,140" size="134,40" font="1" horizontalAlignment="center" foregroundColor="{e2(T.TEXT)}" foregroundColorSelected="{e2(T.TEXT)}" />
+                    <text index="Rain" position="6,184" size="134,30" font="2" horizontalAlignment="center" foregroundColor="{e2(T.TEXT_3)}" foregroundColorSelected="{e2(T.TEXT_3)}" />
                 </mode>
             </template>
         </widget>
@@ -131,7 +131,7 @@ class HeadE2Weather(Screen):
             self["icon"].hide()
             return
         icon = loadPixmap(
-            imagePath(f"weather_{self.weather.iconName() or 'cloud'}.png"))
+            weatherIconPath(self.weather.iconName() or 'cloud'))
         if icon is not None:
             self["icon"].instance.setPixmap(icon)
         self["temperature"].setText(self.weather.temperature() or "--")
@@ -159,7 +159,7 @@ class HeadE2Weather(Screen):
                     continue
                 code = str(source.getYahooCode(day)).strip()
                 icon = loadPixmap(
-                    imagePath(f"weather_{Weather.YAHOO_ICONS.get(code, 'cloud')}.png"))
+                    weatherIconPath(Weather.YAHOO_ICONS.get(code, 'cloud')))
                 temperatures = f"{source.getMaxTemp(day)}  /  {source.getMinTemp(day)}".replace(
                     " °", "°")
                 text = str(source.getKeyforDay("text", day, "")).strip()
@@ -198,7 +198,7 @@ class HeadE2Weather(Screen):
         rows = [
             (time,
              loadPixmap(
-                 imagePath(f"weather_{icon}.png")),
+                 weatherIconPath(icon)),
                 f"{temperature}°",
                 _("rain %d%%") %
                 rain) for time,

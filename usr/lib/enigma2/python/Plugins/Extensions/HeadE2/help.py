@@ -24,7 +24,7 @@ from Screens.Screen import Screen
 
 from . import _
 from . import theme as T
-from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, TEXT, TEXT_2, accent, e2, iconPath, loadPixmap, registerFonts
+from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, e2, iconPath, loadPixmap, registerFonts
 from .ui import footer, header
 
 
@@ -43,19 +43,20 @@ def topics():
             "• LEFT / RIGHT: move on the cards. OK: open.\n"
             "• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n"
             "• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n"
-            "• UP: back to the cards. INFO: details of the programme on now. EPG: TV guide.\n"
+            "• UP: back to the cards. INFO: details of the programme on now, or of the channel selected in a row. EPG: TV guide.\n"
             "• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more.")),
         ("channels", _("Channels and radio"), _(
-            "Bouquets and channels as cards, with the programme on now and a panel on the right with poster and description.\n\n"
+            "Bouquets and channels as cards, with the programme on now, its progress bar and a panel on the right with poster and description.\n\n"
             "• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n"
             "• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n"
             "• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n"
             "• On the top level: All channels, Satellites and Providers.\n"
-            "• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details. EPG: TV guide. EXIT: level up.")),
+            "• EXIT: back to TV. RED (or the '..' card): up to the bouquets. In the HeadE2 settings EXIT can go up one level instead.\n"
+            "• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details (TMDB). EPG: TV guide.")),
         ("epg", _("TV guide"), _(
             "Channels in rows, programmes along two hours; the coloured line is now.\n\n"
             "• Arrows: move between programmes and channels. CH+ / CH−: page.\n"
-            "• OK: programme details. GREEN: watch. RED: record.\n"
+            "• OK or INFO: programme details. GREEN: watch. RED: record.\n"
             "• YELLOW / BLUE: previous / next day.\n"
             "• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n"
             "• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n"
@@ -66,6 +67,7 @@ def topics():
             "• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n"
             "• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n"
             "• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n"
+            "• BLUE: the TMDB plot (with the tagline) in place of the EPG text, and back.\n"
             "• UP / DOWN: scroll a long description.\n"
             "• TMDB finds films and series by title: a news or a show may have no picture or cast.")),
         ("movies", _("Recordings"), _(
@@ -101,9 +103,12 @@ def topics():
             "• Each key can be given back to OpenATV in the HeadE2 settings.")),
         ("setup", _("Settings and appearance"), _(
             "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n"
-            "• Theme (Night blue, Graphite, Purple, OLED black) and accent colour.\n"
+            "• Theme (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and accent colour.\n"
             "• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n"
-            "• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style (channel, programme now and next, progress). Needs a GUI restart. If something looks wrong, turn it off there.\n"
+            "• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style: poster, programme now and next, progress, video format, audio track, tuner, signal, encryption, recording, weather and clock. Needs a GUI restart. If something looks wrong, turn it off there.\n"
+            "• Audio tracks with HeadE2 look: the audio key opens the OpenATV audio and subtitle screen as a card on the right of the picture.\n"
+            "• Dialogs with HeadE2 look: messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign.\n"
+            "• System screens with HeadE2 look: channel information, hotkey settings, input devices, language, tuner configuration, automatic and manual scan, blind scan, signal finder, plugin management, software update, online flash, image backup, multiboot, settings backup, network, network mounts, passwords, devices and scripts. They are made from the screens of your skin, so every function stays the same; if one looks wrong, turn the option off.\n"
             "• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n"
             "• In the settings: YELLOW this guide, BLUE about and credits.")),
         ("about", _("About and credits"), _(
@@ -127,14 +132,14 @@ def buildSkin():
                 <mode name="default">
                     <rectangle index="Title" position="0,4" size="460,52" backgroundColor="{e2(T.BG)}" backgroundColorSelected="{e2(T.PANEL_SEL)}" cornerRadius="16" />
                     <pixmap index="Icon" position="12,10" size="40,40" alpha="blend" scale="scale" />
-                    <text index="Title" position="66,4" size="384,52" font="0" verticalAlignment="center" foregroundColor="{e2(TEXT_2)}" foregroundColorSelected="{e2(TEXT)}" />
+                    <text index="Title" position="66,4" size="384,52" font="0" verticalAlignment="center" foregroundColor="{e2(T.TEXT_2)}" foregroundColorSelected="{e2(T.TEXT)}" />
                 </mode>
             </template>
         </widget>
         <eLabel position="580,236" size="1260,786" backgroundColor="{e2(T.PANEL)}" cornerRadius="24" />
         <eLabel position="580,236" size="1260,6" backgroundColor="{a}" cornerRadius="3" zPosition="1" />
-        <widget name="topic" position="624,266" size="1170,56" font="{FONT_BOLD};38" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.PANEL)}" transparent="1" noWrap="1" zPosition="1" />
-        <widget name="text" position="624,340" size="1180,660" font="{FONT_REGULAR};25" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.PANEL)}" transparent="1" scrollbarMode="showOnDemand" zPosition="1" />
+        <widget name="topic" position="624,266" size="1170,56" font="{FONT_BOLD};38" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.PANEL)}" transparent="1" noWrap="1" zPosition="1" />
+        <widget name="text" position="624,340" size="1180,660" font="{FONT_REGULAR};25" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.PANEL)}" transparent="1" scrollbarMode="showOnDemand" zPosition="1" />
         {keys}
     </screen>"""
 

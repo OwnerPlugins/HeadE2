@@ -34,7 +34,7 @@ from Screens.Screen import Screen
 from . import _
 from . import theme as T
 from .settings import cfg, debug
-from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, TEXT, TEXT_2, TEXT_3, accent, accentImagePath, e2, registerFonts
+from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, e2, registerFonts
 
 CHECK_MS = 20000
 NOTICE_SECONDS = 90  # The notice closes by itself after this time.
@@ -160,12 +160,12 @@ def noticeSkin():
         <eLabel position="0,0" size="580,6" backgroundColor="{a}" cornerRadius="3" zPosition="1" />
         <ePixmap pixmap="{accentImagePath('logo')}" position="30,30" size="40,40" alphaTest="blend" scale="scale" zPosition="1" />
         <widget name="heading" position="84,28" size="470,44" font="{FONT_SEMI};24" foregroundColor="{a}" backgroundColor="{e2(T.PANEL)}" transparent="1" verticalAlignment="center" noWrap="1" zPosition="1" />
-        <widget name="title" position="30,88" size="520,84" font="{FONT_BOLD};34" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
-        <widget name="when" position="30,180" size="520,36" font="{FONT_REGULAR};24" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.PANEL)}" transparent="1" noWrap="1" zPosition="1" />
-        <eLabel text="OK" position="30,240" size="52,36" font="{FONT_SEMI};19" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.TRACK)}" cornerRadius="8" horizontalAlignment="center" verticalAlignment="center" zPosition="1" />
-        <widget name="okText" position="92,238" size="200,40" font="{FONT_REGULAR};21" foregroundColor="{e2(TEXT_3)}" backgroundColor="{e2(T.PANEL)}" transparent="1" verticalAlignment="center" noWrap="1" zPosition="1" />
-        <eLabel text="EXIT" position="300,240" size="72,36" font="{FONT_SEMI};19" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.TRACK)}" cornerRadius="8" horizontalAlignment="center" verticalAlignment="center" zPosition="1" />
-        <widget name="exitText" position="382,238" size="180,40" font="{FONT_REGULAR};21" foregroundColor="{e2(TEXT_3)}" backgroundColor="{e2(T.PANEL)}" transparent="1" verticalAlignment="center" noWrap="1" zPosition="1" />
+        <widget name="title" position="30,88" size="520,84" font="{FONT_BOLD};34" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
+        <widget name="when" position="30,180" size="520,36" font="{FONT_REGULAR};24" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.PANEL)}" transparent="1" noWrap="1" zPosition="1" />
+        <eLabel text="OK" position="30,240" size="52,36" font="{FONT_SEMI};19" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.TRACK)}" cornerRadius="8" horizontalAlignment="center" verticalAlignment="center" zPosition="1" />
+        <widget name="okText" position="92,238" size="200,40" font="{FONT_REGULAR};21" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.PANEL)}" transparent="1" verticalAlignment="center" noWrap="1" zPosition="1" />
+        <eLabel text="EXIT" position="300,240" size="72,36" font="{FONT_SEMI};19" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.TRACK)}" cornerRadius="8" horizontalAlignment="center" verticalAlignment="center" zPosition="1" />
+        <widget name="exitText" position="382,238" size="180,40" font="{FONT_REGULAR};21" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.PANEL)}" transparent="1" verticalAlignment="center" noWrap="1" zPosition="1" />
     </screen>"""
 
 

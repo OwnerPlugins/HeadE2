@@ -31,7 +31,7 @@ from . import _
 from .home import resolutionName
 from .ui import footer, header
 from . import theme as T
-from .theme import themedImagePath, FONT_BOLD, FONT_REGULAR, FONT_SEMI, TEXT, TEXT_2, TEXT_3, accent, accentImagePath, e2, iconPath, loadPixmap, registerFonts
+from .theme import themedImagePath, FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, e2, iconPath, loadPixmap, registerFonts
 
 
 def buildSkin():
@@ -47,14 +47,14 @@ def buildSkin():
                 <mode name="{mode}">
                     <pixmap index="8" position="8,8" size="320,232" alpha="blend" scale="scale" />
                     <pixmap index="Image" position="36,34" size="68,68" alpha="blend" scale="scale" />
-                    <text index="Text" position="36,120" size="268,64" font="0" verticalAlignment="top" wrap="on" foregroundColor="{e2(TEXT)}" foregroundColorSelected="{e2(TEXT)}" />
-                    <text index="Description" position="36,186" size="268,44" font="1" verticalAlignment="top" wrap="ellipsis" foregroundColor="{e2(TEXT_3)}" foregroundColorSelected="{e2(TEXT_2)}" />
+                    <text index="Text" position="36,120" size="268,64" font="0" verticalAlignment="top" wrap="on" foregroundColor="{e2(T.TEXT)}" foregroundColorSelected="{e2(T.TEXT)}" />
+                    <text index="Description" position="36,186" size="268,44" font="1" verticalAlignment="top" wrap="ellipsis" foregroundColor="{e2(T.TEXT_3)}" foregroundColorSelected="{e2(T.TEXT_2)}" />
                 </mode>"""
     return f"""
     <screen name="HeadE2MenuGrid" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{e2(T.BG)}" ignoreWidgets="menuimage" resolution="1920,1080">
         {header()}
-        <widget name="current" position="96,182" size="1100,56" font="{FONT_BOLD};44" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
-        <widget source="description" render="Label" position="96,238" size="1700,40" font="{FONT_REGULAR};24" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
+        <widget name="current" position="96,182" size="1100,56" font="{FONT_BOLD};44" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
+        <widget source="description" render="Label" position="96,238" size="1700,40" font="{FONT_REGULAR};24" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
         <widget source="menu" render="Listbox" position="80,292" size="1760,744" listOrientation="grid" itemWidth="336" itemHeight="248" backgroundColor="{e2(T.BG)}" backgroundColorSelected="{e2(T.BG)}" selectionPixmap="{ring}" scrollbarMode="showOnDemand" scrollbarWidth="6" scrollbarForegroundColor="{a}" scrollbarBackgroundColor="{e2(T.TRACK)}" scrollbarOffset="4" zPosition="1">
             <template name="Default" fonts="{FONT_SEMI};25,{FONT_REGULAR};19" itemWidth="336" itemHeight="248">{modes}
             </template>

@@ -38,10 +38,11 @@ from Tools.LoadPixmap import LoadPixmap
 
 from . import _, tmdb
 from .data import lookupEvents
+from .settings import cfg
 from .home import resolutionName
 from .ui import footer, header
 from . import theme as T
-from .theme import themedImagePath, FONT_BOLD, FONT_REGULAR, FONT_SEMI, TEXT, TEXT_2, TEXT_3, accent, accentImagePath, e2, iconPath, loadPixmap, registerFonts
+from .theme import themedImagePath, FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, e2, iconPath, loadPixmap, progressPixmap, registerFonts
 
 # Progress track colour for channels (replaced by the theme colour in
 # buildSkin).
@@ -49,9 +50,7 @@ TRACK_ON = 0x00303C58
 TRACK_OFF = 0xFF000000  # Fully transparent: bouquets have no progress bar.
 # Accent colour (set in buildSkin), kept in the rows for future use.
 BAR_ON = 0x003DA5FF
-# enigma2 draws no progress bar for values outside 0..100 (index colours
-# do not work on progress bars).
-NO_BAR = 101
+NO_BAR = None  # No progress image on the card.
 FILL_AHEAD = 20  # Rows around the focus that get picon and EPG data.
 UP = 0
 DIRECTORY = 1
@@ -150,7 +149,9 @@ def buildSkin():
                    ("0–9",
                     _("channel number")),
                    ("EXIT",
-                    _("level up")),
+                    _("level up") if cfg.channelsExit.value == "up" else _("close")),
+                   ("red",
+                    _("bouquets")),
                    ("yellow",
                     _("classic list")),
                    ("blue",
@@ -161,30 +162,32 @@ def buildSkin():
     return f"""
     <screen name="HeadE2Channels" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{e2(T.BG)}" resolution="1920,1080">
         {header()}
-        <widget name="position" position="1224,244" size="600,32" font="{FONT_REGULAR};21" foregroundColor="{e2(TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" horizontalAlignment="right" noWrap="1" zPosition="1" />
-        <widget name="current" position="96,182" size="1100,56" font="{FONT_BOLD};44" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
-        <widget source="description" render="Label" position="96,238" size="1100,40" font="{FONT_REGULAR};24" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
+        <widget name="position" position="1224,244" size="600,32" font="{FONT_REGULAR};21" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" horizontalAlignment="right" noWrap="1" zPosition="1" />
+        <widget name="current" position="96,182" size="1100,56" font="{FONT_BOLD};44" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
+        <widget source="description" render="Label" position="96,238" size="1100,40" font="{FONT_REGULAR};24" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
         <widget source="list" render="Listbox" position="80,292" size="1362,744" listOrientation="grid" itemWidth="336" itemHeight="248" backgroundColor="{e2(T.BG)}" backgroundColorSelected="{e2(T.BG)}" selectionPixmap="{ring}" scrollbarMode="showOnDemand" scrollbarWidth="6" scrollbarForegroundColor="{a}" scrollbarBackgroundColor="{e2(T.TRACK)}" scrollbarOffset="4" zPosition="1">
             <template name="Default" fonts="{FONT_SEMI};24,{FONT_REGULAR};20,{FONT_REGULAR};18,{FONT_BOLD};44" itemWidth="336" itemHeight="248">
                 <mode name="default">
                     <pixmap index="Background" position="8,8" size="320,232" alpha="blend" scale="scale" />
                     <pixmap index="Picon" position="36,28" size="160,92" alpha="blend" scale="leftCenter" />
-                    <text index="Initials" position="36,28" size="200,92" font="3" verticalAlignment="center" wrap="off" foregroundColor="{e2(TEXT_3)}" foregroundColorSelected="{e2(TEXT)}" />
-                    <text index="Name" position="36,130" size="268,34" font="0" verticalAlignment="center" wrap="ellipsis" foregroundColor="{e2(TEXT)}" foregroundColorSelected="{e2(TEXT)}" />
-                    <text index="Event" position="36,166" size="268,30" font="1" verticalAlignment="center" wrap="ellipsis" foregroundColor="{e2(TEXT_2)}" foregroundColorSelected="{e2(TEXT)}" />
-                    <text index="Time" position="36,196" size="268,24" font="2" verticalAlignment="center" wrap="ellipsis" foregroundColor="{e2(TEXT_3)}" foregroundColorSelected="{e2(TEXT_2)}" />
+                    <text index="Initials" position="36,28" size="200,92" font="3" verticalAlignment="center" wrap="off" foregroundColor="{e2(T.TEXT_3)}" foregroundColorSelected="{e2(T.TEXT)}" />
+                    <text index="Name" position="36,130" size="268,34" font="0" verticalAlignment="center" wrap="ellipsis" foregroundColor="{e2(T.TEXT)}" foregroundColorSelected="{e2(T.TEXT)}" />
+                    <text index="Event" position="36,166" size="268,30" font="1" verticalAlignment="center" wrap="ellipsis" foregroundColor="{e2(T.TEXT_2)}" foregroundColorSelected="{e2(T.TEXT)}" />
+                    <text index="Time" position="36,196" size="268,24" font="2" verticalAlignment="center" wrap="ellipsis" foregroundColor="{e2(T.TEXT_3)}" foregroundColorSelected="{e2(T.TEXT_2)}" />
                     <rectangle index="Track" position="36,224" size="264,6" backgroundColor="+Track" backgroundColorSelected="+Track" cornerRadius="3" />
-                    <progress index="Progress" position="36,224" size="264,6" foregroundColor="{a}" foregroundColorSelected="{a}" cornerRadius="3" />
+                    <pixmap index="Progress" position="36,224" size="264,6" alpha="blend" scale="scale" />
                 </mode>
             </template>
         </widget>
         <eLabel position="1460,296" size="376,728" backgroundColor="{e2(T.PANEL)}" cornerRadius="22" zPosition="0" />
         <widget name="panelPicon" position="1488,330" size="320,190" alphaTest="blend" scale="centerScaled" zPosition="1" />
         <widget name="poster" position="1548,318" size="200,300" zPosition="1" />
-        <widget name="panelTitle" position="1484,636" size="328,72" font="{FONT_SEMI};26" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
+        <widget name="panelTitle" position="1484,636" size="328,72" font="{FONT_SEMI};26" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
         <widget name="panelTime" position="1484,712" size="328,30" font="{FONT_REGULAR};20" foregroundColor="{a}" backgroundColor="{e2(T.PANEL)}" transparent="1" noWrap="1" zPosition="1" />
         <widget name="panelProgress" position="1484,750" size="328,6" foregroundColor="{a}" backgroundColor="{e2(T.TRACK)}" borderWidth="0" cornerRadius="3" zPosition="1" />
-        <widget name="panelDescription" position="1484,770" size="328,236" font="{FONT_REGULAR};19" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
+        <widget name="panelDescription" position="1484,770" size="328,196" font="{FONT_REGULAR};19" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
+        <eLabel text="INFO" position="1484,976" size="64,30" font="{FONT_SEMI};17" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.TRACK)}" cornerRadius="7" horizontalAlignment="center" verticalAlignment="center" zPosition="1" />
+        <widget name="panelHint" position="1556,976" size="256,30" font="{FONT_REGULAR};19" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.PANEL)}" transparent="1" verticalAlignment="center" noWrap="1" zPosition="1" />
         {keys}
     </screen>"""
 
@@ -230,6 +233,7 @@ class HeadE2Channels(Screen):
         self["panelTitle"] = Label("")
         self["panelTime"] = Label("")
         self["panelDescription"] = Label("")
+        self["panelHint"] = Label(_("details, cast, plot"))
         self["panelProgress"] = ProgressBar()
         self.posterLoad = ePicLoad()
         self.posterLoad.PictureData.get().append(self.posterDecoded)
@@ -264,6 +268,7 @@ class HeadE2Channels(Screen):
                                      "right": self.keyRight,
                                      "chplus": self.keyNextBouquet,
                                      "chminus": self.keyPreviousBouquet,
+                                     "red": self.keyLevelUp,
                                      "yellow": self.keyClassic,
                                      "blue": self.keyMode,
                                      },
@@ -529,7 +534,7 @@ class HeadE2Channels(Screen):
                             "  ·  " +
                             _("%d min left") %
                             event.remainingMinutes(),
-                            event.progress(),
+                            progressPixmap(event.progress()),
                             TRACK_ON,
                             BAR_ON,
                             "" if picon else initials(name))
@@ -658,7 +663,7 @@ class HeadE2Channels(Screen):
             return
         kind, ref, name, number = self.entries[index]
         if kind == UP:
-            self.keyBack()
+            self.keyLevelUp()
         elif kind in (DIRECTORY, SOURCE):
             self.path.append(ref)
             self.showDirectory()
@@ -696,6 +701,14 @@ class HeadE2Channels(Screen):
         self.switchBouquet(-1)
 
     def keyBack(self):
+        """EXIT: back to TV, or up one level when the setting says so."""
+        if cfg.channelsExit.value == "up":
+            self.keyLevelUp()
+        else:
+            self.close()
+
+    def keyLevelUp(self):
+        """RED (and EXIT in "up" mode): from the channels to the bouquets, then to TV."""
         if len(self.path) > 1:
             left = self.path.pop()
             self.showDirectory(select=left)

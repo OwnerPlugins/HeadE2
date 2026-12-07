@@ -27,7 +27,7 @@ from Screens.Screen import Screen
 from . import _
 from . import theme as T
 from .home import resolutionName
-from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, TEXT, TEXT_3, accent, accentImagePath, e2, iconPath, loadPixmap, registerFonts
+from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, e2, iconPath, loadPixmap, registerFonts
 
 ITEMS = (
     ("audio", _("Audio"), "audio_menu"),
@@ -47,14 +47,14 @@ def buildSkin():
     <screen name="HeadE2Quick" position="1300,0" size="620,1080" flags="wfNoBorder" backgroundColor="#FF000000" resolution="1920,1080">
         <eLabel position="0,24" size="596,1032" backgroundColor="{e2(T.BG)}" cornerRadius="28" />
         <eLabel position="0,24" size="596,6" backgroundColor="{a}" cornerRadius="3" />
-        <widget source="Title" render="Label" position="40,60" size="520,52" font="{FONT_BOLD};36" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
-        <widget name="hint" position="40,112" size="520,30" font="{FONT_REGULAR};20" foregroundColor="{e2(TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
+        <widget source="Title" render="Label" position="40,60" size="520,52" font="{FONT_BOLD};36" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
+        <widget name="hint" position="40,112" size="520,30" font="{FONT_REGULAR};20" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
         <widget source="list" render="Listbox" position="24,170" size="548,868" itemHeight="122" backgroundColor="{e2(T.BG)}" backgroundColorSelected="{e2(T.BG)}" selectionPixmap="{accentImagePath(f'ring_quick_{resolutionName()}')}" scrollbarMode="showNever" zPosition="1">
             <template name="Default" fonts="{FONT_SEMI};26,{FONT_REGULAR};20" itemWidth="548" itemHeight="122">
                 <mode name="default">
                     <rectangle index="Title" position="8,8" size="532,106" backgroundColor="{e2(T.PANEL_SEL)}" backgroundColorSelected="{e2(T.PANEL_SEL)}" cornerRadius="20" />
                     <pixmap index="Icon" position="26,23" size="76,76" alpha="blend" scale="scale" />
-                    <text index="Title" position="122,18" size="400,44" font="0" verticalAlignment="center" foregroundColor="{e2(TEXT)}" foregroundColorSelected="{e2(TEXT)}" />
+                    <text index="Title" position="122,18" size="400,44" font="0" verticalAlignment="center" foregroundColor="{e2(T.TEXT)}" foregroundColorSelected="{e2(T.TEXT)}" />
                     <text index="Value" position="122,62" size="400,36" font="1" verticalAlignment="center" foregroundColor="{a}" foregroundColorSelected="{a}" />
                 </mode>
             </template>

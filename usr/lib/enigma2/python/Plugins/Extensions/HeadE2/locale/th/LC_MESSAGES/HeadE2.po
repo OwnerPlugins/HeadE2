@@ -10,6 +10,9 @@ msgstr "%d ช่อง"
 msgid "%d channels  ·  %d programmes"
 msgstr "%d ช่อง · %d โปรแกรม"
 
+msgid "%d fps"
+msgstr ""
+
 msgid "%d min"
 msgstr "%d นาที"
 
@@ -21,6 +24,9 @@ msgstr "%d จาก %d ปลั๊กอิน"
 
 msgid "%d seasons"
 msgstr "%d ฤดูกาล"
+
+msgid "%d tracks"
+msgstr ""
 
 msgid "1 season"
 msgstr "1 ฤดูกาล"
@@ -70,11 +76,14 @@ msgstr "เม.ย"
 msgid "Aspect ratio"
 msgstr "อัตราส่วนภาพ"
 
-msgid "At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n\n• LEFT / RIGHT: move on the cards. OK: open.\n• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n• UP: back to the cards. INFO: details of the programme on now. EPG: TV guide.\n• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
-msgstr "ที่ด้านบน: ช่องที่แสดงตอนนี้ประกอบด้วยรายการ ความคืบหน้า คำอธิบาย โปสเตอร์และฉากหลัง จากนั้นเป็นนาฬิกา วันที่ และสภาพอากาศ\n\n• ซ้าย / ขวา: เลื่อนไปบนการ์ด โอเค: เปิด\n• ลง: แถวใต้การ์ด เรียงต่อกัน: เปิดตอนนี้ (ช่องของช่อดอกไม้) รายการโปรด (ช่องที่คุณดูมากที่สุด) ดูต่อ (เริ่มบันทึกแล้วยังไม่เสร็จ) ป้ายกำกับทางด้านขวาจะบอกแถวถัดไป\n• ตกลงในช่อง: ดูช่องนั้น ตกลงในการบันทึก: เล่นจากจุดที่คุณหยุด\n• ขึ้น: กลับไปที่การ์ด INFO: รายละเอียดโปรแกรมตอนนี้ EPG: คู่มือทีวี\n• รายการโปรดกรอกด้วยตัวเอง: ช่องจะนับหลังจากการดูหนึ่งนาที การดูล่าสุดจะนับมากกว่า"
+msgid "At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n\n• LEFT / RIGHT: move on the cards. OK: open.\n• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n• UP: back to the cards. INFO: details of the programme on now, or of the channel selected in a row. EPG: TV guide.\n• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
+msgstr ""
 
 msgid "Audio"
 msgstr "เสียง"
+
+msgid "Audio tracks with HeadE2 look"
+msgstr ""
 
 msgid "Audio, subtitles, aspect, sleep timer"
 msgstr "เสียง คำบรรยาย แง่มุม ตัวตั้งเวลาปิดเครื่อง"
@@ -97,8 +106,8 @@ msgstr "สีฟ้า"
 msgid "Bouquet"
 msgstr "ช่อดอกไม้"
 
-msgid "Bouquets and channels as cards, with the programme on now and a panel on the right with poster and description.\n\n• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n• On the top level: All channels, Satellites and Providers.\n• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details. EPG: TV guide. EXIT: level up."
-msgstr "ช่อดอกไม้และช่องทางเป็นการ์ด โดยมีโปรแกรมอยู่ในขณะนี้ และแผงทางด้านขวาพร้อมโปสเตอร์และคำอธิบาย\n\n• ตกลง: ดูช่องหรือเปิดช่อดอกไม้ การ์ด '..' จะเพิ่มขึ้นหนึ่งระดับ\n• CH+ / CH−: ช่อดอกไม้ถัดไป / ก่อนหน้า 0–9: พิมพ์หมายเลขช่อง\n• BLUE: จากช่องทีวีไปยังวิทยุและด้านหลัง การ์ดวิทยุและปุ่ม RADIO จะเปิดวิทยุโดยตรง\n• ในระดับบนสุด: ทุกช่อง ดาวเทียม และผู้ให้บริการ\n• สีเหลือง: รายการ OpenATV แบบคลาสสิกสำหรับแก้ไขช่อดอกไม้ INFO: รายละเอียดโปรแกรม EPG: คู่มือทีวี ออก: เพิ่มระดับ"
+msgid "Bouquets and channels as cards, with the programme on now, its progress bar and a panel on the right with poster and description.\n\n• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n• On the top level: All channels, Satellites and Providers.\n• EXIT: back to TV. RED (or the '..' card): up to the bouquets. In the HeadE2 settings EXIT can go up one level instead.\n• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details (TMDB). EPG: TV guide."
+msgstr ""
 
 msgid "Cable"
 msgstr "เคเบิล"
@@ -114,6 +123,9 @@ msgstr "ช่อง %s…"
 
 msgid "Channel information"
 msgstr "ข้อมูลช่อง"
+
+msgid "Channel information, hotkey settings, input devices, language, tuner configuration, scans, signal finder, plugin management, software update, flashing, backups, multiboot, network, mounts, devices, passwords and scripts take the HeadE2 look. Made from the skin's own screens: if one looks wrong, turn this off."
+msgstr ""
 
 msgid "Channel list as cards"
 msgstr "รายการช่องเป็นการ์ด"
@@ -133,8 +145,8 @@ msgstr "ช่องทางตามผู้ให้บริการ"
 msgid "Channels by satellite, cable and terrestrial"
 msgstr "ออกอากาศทางดาวเทียม เคเบิล และภาคพื้นดิน"
 
-msgid "Channels in rows, programmes along two hours; the coloured line is now.\n\n• Arrows: move between programmes and channels. CH+ / CH−: page.\n• OK: programme details. GREEN: watch. RED: record.\n• YELLOW / BLUE: previous / next day.\n• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n• Genre colours can be turned off in the HeadE2 settings."
-msgstr "ช่องเรียงกันเป็นแถว โปรแกรมตลอด 2 ชั่วโมง; เส้นสีอยู่ในขณะนี้\n\n• ลูกศร: ย้ายไปมาระหว่างโปรแกรมและช่อง CH+ / CH−: หน้า\n• ตกลง: รายละเอียดโปรแกรม สีเขียว: ดู สีแดง: บันทึก\n• สีเหลือง / สีฟ้า: วันก่อนหน้า / ถัดไป\n• แนวเพลง: แถบสีทางด้านซ้ายของรายการจะบอกประเภท: ภาพยนตร์สีม่วง ข่าวสีน้ำเงิน กีฬาสีเขียว เด็กสีเหลือง การแสดงสีส้ม ดนตรีสีม่วงแดง วัฒนธรรมน้าน ประเภทนี้มาจาก EPG; เมื่อ EPG ไม่มี จากหัวเรื่อง (Tg, Calcio...)\n• 0: ไฮไลต์ประเภทหนึ่ง (ประเภทอื่นจางลง) กดอีกครั้งสำหรับประเภทถัดไป จนกว่าทั้งหมดจะกลับมา\n• สีประเภทสามารถปิดได้ในการตั้งค่า HeadE2"
+msgid "Channels in rows, programmes along two hours; the coloured line is now.\n\n• Arrows: move between programmes and channels. CH+ / CH−: page.\n• OK or INFO: programme details. GREEN: watch. RED: record.\n• YELLOW / BLUE: previous / next day.\n• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n• Genre colours can be turned off in the HeadE2 settings."
+msgstr ""
 
 msgid "Channels in the On now row"
 msgstr "ช่องในแถวเปิดอยู่ตอนนี้"
@@ -148,11 +160,20 @@ msgstr "ตรวจสอบการอัปเดตเมื่อเริ
 msgid "Checking for updates…"
 msgstr "กำลังตรวจสอบการอัปเดต..."
 
+msgid "Christmas"
+msgstr ""
+
 msgid "City not set (BLUE key)"
 msgstr "ไม่ได้ตั้งค่าเมือง (ปุ่มสีน้ำเงิน)"
 
 msgid "Close"
 msgstr "ปิด"
+
+msgid "Close the list"
+msgstr ""
+
+msgid "Close the list: EXIT goes back to TV, RED or the Back card goes up to the bouquets. Go up one level: EXIT goes from the channels to the bouquets, then to TV."
+msgstr ""
 
 msgid "Colour of the selection border, the progress bars and the highlighted details."
 msgstr "สีของเส้นขอบการเลือก แถบความคืบหน้า และรายละเอียดที่ไฮไลต์"
@@ -187,6 +208,9 @@ msgstr "ธ.ค"
 msgid "Delete the timer '%s'?"
 msgstr "ลบตัวจับเวลา '%s' หรือไม่"
 
+msgid "Dialogs with HeadE2 look"
+msgstr ""
+
 msgid "Directed by"
 msgstr "กำกับโดย"
 
@@ -202,8 +226,14 @@ msgstr "อี"
 msgid "EPG opens the HeadE2 guide"
 msgstr "EPG เปิดคำแนะนำ HeadE2"
 
+msgid "EXIT in the channel list"
+msgstr ""
+
 msgid "Empty bouquet"
 msgstr "ช่อดอกไม้เปล่า"
+
+msgid "Encrypted"
+msgstr ""
 
 msgid "Enlarge the selected tile"
 msgstr "ขยายไทล์ที่เลือก"
@@ -235,6 +265,9 @@ msgstr "แบบอักษร: Inter โดย Rasmus Andersson (SIL Open Fon
 msgid "Forecast"
 msgstr "พยากรณ์"
 
+msgid "Free to air"
+msgstr ""
+
 msgid "Fri"
 msgstr "ศุกร์"
 
@@ -255,6 +288,12 @@ msgstr "เริ่มต้นใช้งาน"
 
 msgid "GitHub can't be reached: try again later."
 msgstr "ไม่สามารถเข้าถึง GitHub โปรดลองอีกครั้งในภายหลัง"
+
+msgid "Go up one level"
+msgstr ""
+
+msgid "Gold"
+msgstr ""
 
 msgid "Graphite"
 msgstr "กราไฟท์"
@@ -316,8 +355,8 @@ msgstr "HeadE2 ค้นหา"
 msgid "HeadE2 settings"
 msgstr "HeadE2 การตั้งค่า"
 
-msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style (channel, programme now and next, progress). Needs a GUI restart. If something looks wrong, turn it off there.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
-msgstr "การตั้งค่า HeadE2: การ์ด HeadE2 ในบ้านหรือเมนู > ตั้งค่า > ระบบ > HeadE2\n\n• ธีม (ไนท์บลู, กราไฟท์, สีม่วง, สีดำ OLED) และสีเฉพาะจุด\n• การตั้งค่าด้วยรูปลักษณ์ HeadE2: ทุกหน้าการตั้งค่า OpenATV ใช้สไตล์ HeadE2\n• HeadE2 InfoBar (ทดลอง): แถบที่แสดงเมื่อคุณเปลี่ยนช่องจะใช้รูปแบบ HeadE2 (ช่อง โปรแกรมตอนนี้และถัดไป ความคืบหน้า) จำเป็นต้องรีสตาร์ท GUI หากมีสิ่งผิดปกติเกิดขึ้น ให้ปิดที่นั่น\n• แถวบ้าน นาทีเตือนความจำ ปุ่ม TMDB แคชรูปภาพบนฮาร์ดดิสก์หรือ USB\n• ในการตั้งค่า: สีเหลือง คู่มือนี้, สีฟ้าเกี่ยวกับและเครดิต"
+msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style: poster, programme now and next, progress, video format, audio track, tuner, signal, encryption, recording, weather and clock. Needs a GUI restart. If something looks wrong, turn it off there.\n• Audio tracks with HeadE2 look: the audio key opens the OpenATV audio and subtitle screen as a card on the right of the picture.\n• Dialogs with HeadE2 look: messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign.\n• System screens with HeadE2 look: channel information, hotkey settings, input devices, language, tuner configuration, automatic and manual scan, blind scan, signal finder, plugin management, software update, online flash, image backup, multiboot, settings backup, network, network mounts, passwords, devices and scripts. They are made from the screens of your skin, so every function stays the same; if one looks wrong, turn the option off.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
+msgstr ""
 
 msgid "HeadE2 timers"
 msgstr "HeadE2 ตัวจับเวลา"
@@ -349,8 +388,8 @@ msgstr "กี่นาทีก่อนเริ่มโปรแกรมพ
 msgid "Humidity"
 msgstr "ความชื้น"
 
-msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
-msgstr "ข้อมูลบนทีวี ในบ้าน ในช่อง หรือตกลงในคำแนะนำ\n\n• ฉากหลังและโปสเตอร์ของรายการ จาก TMDB\n• ใต้ชื่อเรื่อง: ปี ประเภท โหวต (★) ฤดูกาลหรือความยาว ชื่อดั้งเดิม (TMDB)\n• ทางด้านขวา: ผู้กำกับ นักแสดง (TMDB) และการออกอากาศครั้งต่อไปในชื่อเดียวกันในช่องใดก็ได้ (EPG)\n• ปุ่ม: ดูช่อง บันทึก เตือนความจำ ลบตัวจับเวลา / เตือนความจำ นาฬิกาสีเขียว บันทึกสีแดง เตือนสีเหลือง\n• ขึ้น / ลง: เลื่อนคำอธิบายแบบยาว\n• TMDB ค้นหาภาพยนตร์และซีรีส์ตามชื่อเรื่อง: ข่าวหรือรายการอาจไม่มีภาพหรือนักแสดง"
+msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• BLUE: the TMDB plot (with the tagline) in place of the EPG text, and back.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
+msgstr ""
 
 msgid "INFO opens the programme details"
 msgstr "INFO จะเปิดรายละเอียดโปรแกรม"
@@ -403,14 +442,17 @@ msgstr "ต่อมา"
 msgid "License: GNU GPL v3"
 msgstr "ใบอนุญาต: GNU GPL v3"
 
+msgid "Light"
+msgstr ""
+
 msgid "Live TV"
 msgstr "รายการสดทางทีวี"
 
 msgid "Looks up each recording on TMDB and shows its poster on the card."
 msgstr "ค้นหาการบันทึกแต่ละรายการใน TMDB และแสดงโปสเตอร์บนการ์ด"
 
-msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. An internet connection and a free TMDB API key are needed."
-msgstr "ค้นหารายการที่ออนแอร์ทาง TMDB และแสดงโปสเตอร์และฉากหลัง จำเป็นต้องมีการเชื่อมต่ออินเทอร์เน็ตและคีย์ TMDB API ฟรี"
+msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. Needs an internet connection. It works with the key included in HeadE2; you can set your own key below."
+msgstr ""
 
 msgid "MENU opens the HeadE2 home"
 msgstr "MENU เปิดหน้าแรก HeadE2"
@@ -435,6 +477,9 @@ msgstr "ไม่พบเมนู '%s'"
 
 msgid "Menu Navigation Actions"
 msgstr "การดำเนินการนำทางเมนู"
+
+msgid "Messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign take the HeadE2 look. The screens stay the ones of the image."
+msgstr ""
 
 msgid "Mon"
 msgstr "จันทร์"
@@ -493,6 +538,9 @@ msgstr "ออกอากาศครั้งต่อไป"
 msgid "Night blue"
 msgstr "ฟ้ากลางคืน"
 
+msgid "No TMDB plot for this programme."
+msgstr ""
+
 msgid "No channels"
 msgstr "ไม่มีช่อง"
 
@@ -529,8 +577,11 @@ msgstr "OAWeather ไม่ได้ติดตั้ง"
 msgid "OK open   ·   EXIT close"
 msgstr "ตกลง เปิด · ปิดทางออก"
 
-msgid "OK open  ·  INFO programme  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"
-msgstr "ตกลงเปิด · โปรแกรม INFO · EPG คำแนะนำ · เมนูคลาสสิก BLUE · EXIT TV"
+msgid "OK open  ·  INFO details  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"
+msgstr ""
+
+msgid "OK select  ·  AUDIO audio / subtitles  ·  MENU languages  ·  EXIT close"
+msgstr ""
 
 msgid "OLED black"
 msgstr "โอแอลอีดีสีดำ"
@@ -616,6 +667,9 @@ msgstr "การบันทึก"
 msgid "Recordings"
 msgstr "การบันทึก"
 
+msgid "Red"
+msgstr ""
+
 msgid "Reminder"
 msgstr "คำเตือน"
 
@@ -636,6 +690,9 @@ msgstr "เคารพปุ่มลัด"
 
 msgid "SETUP opens the settings as cards"
 msgstr "SETUP จะเปิดการตั้งค่าเป็นการ์ด"
+
+msgid "SUB"
+msgstr ""
 
 msgid "Sat"
 msgstr "ส"
@@ -703,11 +760,17 @@ msgstr "เริ่มใน %d นาที"
 msgid "Starting now"
 msgstr "เริ่มแล้ว"
 
+msgid "Stream"
+msgstr ""
+
 msgid "Subtitles"
 msgstr "คำบรรยาย"
 
 msgid "Sun"
 msgstr "อาทิตย์"
+
+msgid "System screens with HeadE2 look"
+msgstr ""
 
 msgid "TIMER opens the timers as cards"
 msgstr "TIMER เปิดตัวจับเวลาเป็นการ์ด"
@@ -718,14 +781,26 @@ msgstr "TMDB คีย์ API (v3)"
 msgid "TMDB images"
 msgstr "TMDB รูปภาพ"
 
+msgid "TMDB is turned off in the HeadE2 settings."
+msgstr ""
+
 msgid "TMDB language"
 msgstr "TMDB ภาษา"
+
+msgid "TMDB plot"
+msgstr ""
+
+msgid "TMDB: still looking, try again in a moment."
+msgstr ""
 
 msgid "TV / Radio"
 msgstr "ทีวี/วิทยุ"
 
 msgid "TV guide"
 msgstr "คู่มือทีวี"
+
+msgid "TXT"
+msgstr ""
 
 msgid "Terrestrial"
 msgstr "ภาคพื้นดิน"
@@ -748,8 +823,11 @@ msgstr "ปุ่ม PVR / VIDEO จะเปิดการบันทึก H
 msgid "The SETUP key (on remotes that have it) opens the settings as a grid of cards."
 msgstr "ปุ่ม SETUP (บนรีโมทที่มี) จะเปิดการตั้งค่าเป็นตารางการ์ด"
 
-msgid "The channel info bar takes the HeadE2 look. A GUI restart is needed. If something goes wrong, turn it off here."
-msgstr "แถบข้อมูลช่องจะมีรูปลักษณ์ HeadE2 จำเป็นต้องรีสตาร์ท GUI หากมีสิ่งผิดปกติเกิดขึ้น ให้ปิดที่นี่"
+msgid "The audio key opens OpenATV's audio track and subtitle screen as a HeadE2 card on the right of the picture. Every function stays the same."
+msgstr ""
+
+msgid "The channel info bar takes the HeadE2 look: programme poster, progress, next programme, and the channel data (video format, audio track, tuner, signal, encryption, recording) and the weather. A GUI restart is needed. If something goes wrong, turn it off here."
+msgstr ""
 
 msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
 msgstr "ปุ่มที่ใช้เปิดรายการช่อง (ขึ้น/ลง, ตกลง, ทีวี, ช่อดอกไม้, CH แบบยาว) จะเปิดช่อดอกไม้และช่อง HeadE2 ในรูปแบบการ์ด ในรายการ YELLOW จะเปิดรายการคลาสสิก (เพื่อแก้ไขช่อดอกไม้)"
@@ -780,6 +858,9 @@ msgstr "วันนี้"
 
 msgid "Tue"
 msgstr "อ"
+
+msgid "Tuner %s"
+msgstr ""
 
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "เปิดหรือปิดอินเทอร์เฟซ HeadE2 เมื่อปิด ทุกคีย์จะทำงานตามปกติใน OpenATV"
@@ -835,6 +916,9 @@ msgstr "กลับ"
 msgid "bouquet"
 msgstr "ช่อดอกไม้"
 
+msgid "bouquets"
+msgstr ""
+
 msgid "channel number"
 msgstr "หมายเลขช่อง"
 
@@ -864,6 +948,9 @@ msgstr "ลบ"
 
 msgid "details"
 msgstr "รายละเอียด"
+
+msgid "details, cast, plot"
+msgstr ""
 
 msgid "download"
 msgstr "ดาวน์โหลด"

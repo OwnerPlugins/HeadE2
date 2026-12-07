@@ -728,7 +728,7 @@ def update_pot_file(xml_strings, py_strings):
 
 DEFAULT_KEEP_LANGS = [
     "en", "it", "fr", "de", "es", "pt", "ru", "zh", "ja", "ar",
-    "hi", "bn", "id", "tr", "ko", "vi", "pl", "uk", "fa", "th",
+    "hi", "bn", "id", "tr", "ko", "vi", "pl", "uk", "fa", "th", "nl",
 ]
 
 _env_langs = environ.get("KEEP_LANGS", "").strip()

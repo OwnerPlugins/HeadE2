@@ -35,7 +35,7 @@ from . import PLUGIN_PATH, _
 from .data import Weather, bouquetChannels, bouquetRoot, currentEvents, currentService, dateText, lookupEvents
 from .settings import cfg, debug
 from . import theme as T
-from .theme import themedImagePath, FONT_BOLD, FONT_REGULAR, FONT_SEMI, MUTED, TEXT, TEXT_2, TEXT_3, accent, accentImagePath, e2, iconPath, imagePath, loadPixmap, registerFonts
+from .theme import themedImagePath, FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, e2, iconPath, loadPixmap, progressPixmap, registerFonts, imagePath, weatherIconPath
 from . import tmdb
 
 # Tile key, label.  Keys match menu.xml where a menu exists for them.
@@ -102,6 +102,18 @@ def ringPath(kind):
     return accentImagePath(f"ring_{kind}_{resolutionName()}")
 
 
+LIGHTS_BLINK = 800  # ms
+
+
+def christmasDecorations():
+    """Christmas theme: a string of lights along the top (it blinks) and a small tree by the logo."""
+    if T.themeName() != "christmas":
+        return ""
+    return f"""
+        <widget name="lights" position="0,0" size="1920,64" alphaTest="blend" scale="scale" zPosition="4" />
+        <ePixmap pixmap="{imagePath('tree_christmas.png')}" position="410,14" size="96,128" alphaTest="blend" scale="scale" zPosition="3" />"""
+
+
 def buildSkin():
     T.applyTheme()
     a = e2(accent())
@@ -113,47 +125,47 @@ def buildSkin():
         <ePixmap pixmap="{themedImagePath('fade_bottom')}" position="0,520" size="1920,560" alphaTest="blend" scale="scale" zPosition="1" />
         <ePixmap pixmap="{themedImagePath('fade_top')}" position="580,0" size="1340,260" alphaTest="blend" scale="scale" zPosition="1" />
         <ePixmap pixmap="{accentImagePath('logo')}" position="96,53" size="46,46" alphaTest="blend" scale="scale" zPosition="2" />
-        <ePixmap pixmap="{accentImagePath('wordmark')}" position="156,52" size="220,52" alphaTest="blend" scale="leftCenter" zPosition="2" />
-        <widget source="global.CurrentTime" render="Label" position="1560,38" size="264,48" font="{FONT_SEMI};38" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" horizontalAlignment="right" zPosition="2">
+        <ePixmap pixmap="{accentImagePath('wordmark')}" position="156,52" size="220,52" alphaTest="blend" scale="leftCenter" zPosition="2" />{christmasDecorations()}
+        <widget source="global.CurrentTime" render="Label" position="1560,38" size="264,48" font="{FONT_SEMI};38" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" horizontalAlignment="right" zPosition="2">
             <convert type="ClockToText">Format:%H:%M</convert>
         </widget>
         <widget name="weatherIcon" position="1056,44" size="64,64" alphaTest="blend" scale="centerScaled" zPosition="2" />
-        <widget name="temperature" position="1128,40" size="400,42" font="{FONT_SEMI};34" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="2" />
-        <widget name="weatherText" position="1128,82" size="430,28" font="{FONT_REGULAR};19" foregroundColor="{e2(TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="2" />
-        <widget name="date" position="1560,88" size="264,30" font="{FONT_REGULAR};21" foregroundColor="{e2(TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" horizontalAlignment="right" noWrap="1" zPosition="2" />
+        <widget name="temperature" position="1128,40" size="400,42" font="{FONT_SEMI};34" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="2" />
+        <widget name="weatherText" position="1128,82" size="430,28" font="{FONT_REGULAR};19" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="2" />
+        <widget name="date" position="1560,88" size="264,30" font="{FONT_REGULAR};21" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" horizontalAlignment="right" noWrap="1" zPosition="2" />
         <widget name="picon" position="96,166" size="110,66" alphaTest="blend" scale="centerScaled" zPosition="2" />
         <widget name="channel" position="226,176" size="1000,44" font="{FONT_SEMI};23" foregroundColor="{a}" backgroundColor="{e2(T.BG)}" transparent="1" verticalAlignment="center" noWrap="1" zPosition="2" />
-        <widget name="title" position="96,244" size="1300,86" font="{FONT_BOLD};64" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="2" />
-        <widget name="timeinfo" position="96,342" size="290,36" font="{FONT_SEMI};25" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" verticalAlignment="center" noWrap="1" zPosition="2" />
+        <widget name="title" position="96,244" size="1300,86" font="{FONT_BOLD};64" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="2" />
+        <widget name="timeinfo" position="96,342" size="290,36" font="{FONT_SEMI};25" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" verticalAlignment="center" noWrap="1" zPosition="2" />
         <widget name="progress" position="396,356" size="260,8" foregroundColor="{a}" backgroundColor="{e2(T.TRACK)}" borderWidth="0" cornerRadius="4" zPosition="2" />
-        <widget name="remaining" position="680,342" size="500,36" font="{FONT_REGULAR};23" foregroundColor="{e2(TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" verticalAlignment="center" noWrap="1" zPosition="2" />
-        <widget name="description" position="96,394" size="1150,150" font="{FONT_REGULAR};26" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" zPosition="2" />
-        <widget name="next" position="96,556" size="1300,36" font="{FONT_REGULAR};23" foregroundColor="{e2(TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="2" />
+        <widget name="remaining" position="680,342" size="500,36" font="{FONT_REGULAR};23" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" verticalAlignment="center" noWrap="1" zPosition="2" />
+        <widget name="description" position="96,394" size="1150,150" font="{FONT_REGULAR};26" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" zPosition="2" />
+        <widget name="next" position="96,556" size="1300,36" font="{FONT_REGULAR};23" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="2" />
         <widget name="poster" position="1520,140" size="300,450" zPosition="2" />
         <widget source="tiles" render="Listbox" position="80,632" size="1760,200" listOrientation="horizontal" itemWidth="196" itemHeight="186" backgroundColor="{e2(T.BG)}" backgroundColorSelected="{e2(T.BG)}" selectionPixmap="{ringPath('tile')}" scrollbarMode="showNever"{zoom} zPosition="3">
             <template name="Default" fonts="{FONT_SEMI};21" itemWidth="196" itemHeight="186">
                 <mode name="default">
                     <pixmap index="Background" position="8,8" size="180,170" alpha="blend" scale="scale" />
                     <pixmap index="Icon" position="62,32" size="72,72" alpha="blend" scale="scale" />
-                    <text index="Title" position="12,112" size="172,56" font="0" horizontalAlignment="center" verticalAlignment="center" wrap="on" foregroundColor="{e2(TEXT)}" foregroundColorSelected="{e2(TEXT)}" />
+                    <text index="Title" position="12,112" size="172,56" font="0" horizontalAlignment="center" verticalAlignment="center" wrap="on" foregroundColor="{e2(T.TEXT)}" foregroundColorSelected="{e2(T.TEXT)}" />
                 </mode>
             </template>
         </widget>
-        <widget name="liveLabel" position="96,846" size="800,40" font="{FONT_BOLD};28" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" zPosition="3" />
+        <widget name="liveLabel" position="96,846" size="800,40" font="{FONT_BOLD};28" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" zPosition="3" />
         <widget source="live" render="Listbox" position="80,892" size="1760,166" listOrientation="horizontal" itemWidth="340" itemHeight="150" backgroundColor="{e2(T.BG)}" backgroundColorSelected="{e2(T.BG)}" selectionPixmap="{ringPath('live')}" scrollbarMode="showNever" zPosition="3">
             <template name="Default" fonts="{FONT_SEMI};21,{FONT_REGULAR};19" itemWidth="340" itemHeight="150">
                 <mode name="default">
                     <pixmap index="Background" position="8,8" size="324,134" alpha="blend" scale="scale" />
                     <pixmap index="Picon" position="26,22" size="110,62" alpha="blend" scale="centerScaled" />
-                    <text index="Name" position="150,20" size="170,66" font="0" verticalAlignment="center" wrap="on" foregroundColor="{e2(TEXT)}" foregroundColorSelected="{e2(TEXT)}" />
-                    <text index="Event" position="26,92" size="290,30" font="1" verticalAlignment="center" wrap="ellipsis" foregroundColor="{e2(TEXT_2)}" foregroundColorSelected="{e2(TEXT)}" />
+                    <text index="Name" position="150,20" size="170,66" font="0" verticalAlignment="center" wrap="on" foregroundColor="{e2(T.TEXT)}" foregroundColorSelected="{e2(T.TEXT)}" />
+                    <text index="Event" position="26,92" size="290,30" font="1" verticalAlignment="center" wrap="ellipsis" foregroundColor="{e2(T.TEXT_2)}" foregroundColorSelected="{e2(T.TEXT)}" />
                     <rectangle index="Track" position="26,126" size="290,6" backgroundColor="+Track" backgroundColorSelected="+Track" cornerRadius="3" />
-                    <progress index="Progress" position="26,126" size="290,6" foregroundColor="{a}" foregroundColorSelected="{a}" cornerRadius="3" />
+                    <pixmap index="Progress" position="26,126" size="290,6" alpha="blend" scale="scale" />
                 </mode>
             </template>
         </widget>
-        <widget name="shelfHint" position="924,846" size="900,40" font="{FONT_SEMI};21" foregroundColor="{e2(TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" horizontalAlignment="right" verticalAlignment="center" noWrap="1" zPosition="3" />
-        <widget name="hint" position="924,600" size="900,30" font="{FONT_REGULAR};20" foregroundColor="{e2(MUTED)}" backgroundColor="{e2(T.BG)}" transparent="1" horizontalAlignment="right" verticalAlignment="center" noWrap="1" zPosition="3" />
+        <widget name="shelfHint" position="924,846" size="900,40" font="{FONT_SEMI};21" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" horizontalAlignment="right" verticalAlignment="center" noWrap="1" zPosition="3" />
+        <widget name="hint" position="924,600" size="900,30" font="{FONT_REGULAR};20" foregroundColor="{e2(T.MUTED)}" backgroundColor="{e2(T.BG)}" transparent="1" horizontalAlignment="right" verticalAlignment="center" noWrap="1" zPosition="3" />
     </screen>"""
 
 
@@ -187,7 +199,7 @@ class HeadE2Home(Screen):
             self[name] = Label("")
         self["liveLabel"].setText(_("On now"))
         self["hint"].setText(
-            _("OK open  ·  INFO programme  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"))
+            _("OK open  ·  INFO details  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"))
         self["backdrop"] = Pixmap()
         self["poster"] = Pixmap()
         self["picon"] = Pixmap()
@@ -238,6 +250,12 @@ class HeadE2Home(Screen):
         self.backdropLoad.PictureData.get().append(self.backdropDecoded)
         self.refreshTimer = eTimer()
         self.refreshTimer.callback.append(self.refreshHero)
+        # Christmas theme: the string of lights blinks (two images, swapped).
+        self["lights"] = Pixmap()
+        self.lightFrames = []
+        self.lightFrame = 0
+        self.lightsTimer = eTimer()
+        self.lightsTimer.callback.append(self.blinkLights)
         self.onLayoutFinish.append(self.layoutFinished)
         self.onExecBegin.append(self.backOnTop)
         self.onClose.append(self.cleanup)
@@ -254,6 +272,11 @@ class HeadE2Home(Screen):
         self.refreshHero()
         self.setRow(0)
         self.refreshTimer.start(30000)
+        if self["lights"].instance:
+            self.lightFrames = [loadPixmap(imagePath(f"lights_{frame}_christmas.png")) for frame in (0, 1)]
+            if all(self.lightFrames):
+                self.blinkLights()
+                self.lightsTimer.start(LIGHTS_BLINK)
 
     def backOnTop(self):
         """Back from a tile (guide, recordings, menus...): the channel may have changed."""
@@ -267,6 +290,13 @@ class HeadE2Home(Screen):
     def cleanup(self):
         self.closing = True
         self.refreshTimer.stop()
+        self.lightsTimer.stop()
+
+    def blinkLights(self):
+        if not getattr(self, "shown", True):
+            return  # Covered by another screen: nothing to draw.
+        self.lightFrame = 1 - self.lightFrame
+        self["lights"].instance.setPixmap(self.lightFrames[self.lightFrame])
 
     # Content.
     #
@@ -318,7 +348,7 @@ class HeadE2Home(Screen):
                  None,
                  item[2],
                     "",
-                    101,
+                    None,
                     NO_COLOR,
                     NO_COLOR) for item in items]
             self.shelves.append({"key": key,
@@ -390,9 +420,9 @@ class HeadE2Home(Screen):
             picon,
             label,
             eventText,
-            event.progress() if event else 101,
+            progressPixmap(event.progress()) if event else None,
             track,
-            bar)  # 101: no bar drawn.
+            bar)
 
     def recordingRow(self, item):
         _kind, ref, title, percent, left = item
@@ -413,7 +443,7 @@ class HeadE2Home(Screen):
             title,
             _("%d min left") %
             left,
-            percent,
+            progressPixmap(percent),
             track,
             bar)
 
@@ -477,7 +507,7 @@ class HeadE2Home(Screen):
     def refreshWeather(self):
         temperature = self.weather.temperature()
         icon = loadPixmap(
-            imagePath(f"weather_{self.weather.iconName()}.png")) if temperature else None
+            weatherIconPath(self.weather.iconName())) if temperature else None
         if icon is not None:
             self["weatherIcon"].instance.setPixmap(icon)
             self["weatherIcon"].show()
@@ -643,6 +673,19 @@ class HeadE2Home(Screen):
             self.subClosed, HeadE2Guide, self.infobar)
 
     def keyInfo(self):
+        """INFO: details (TMDB) of the programme on the focused channel of a row, else of the channel on air."""
+        if self.row >= 1:
+            shelf = self.shelf()
+            index = self["live"].getIndex()
+            if shelf is not None and 0 <= index < len(shelf["items"]):
+                kind, ref = shelf["items"][index][:2]
+                if kind == "service":
+                    events = lookupEvents(ref.toString(), 1)
+                    if events:
+                        from .eventview import HeadE2Event
+                        self.session.openWithCallback(
+                            self.subClosed, HeadE2Event, self.infobar, ref.toString(), events[0])
+                    return
         ref, refString, name, number = currentService(self.session)
         now, nextEvent = currentEvents(self.session)
         if now is not None and refString:

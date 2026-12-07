@@ -36,14 +36,14 @@ from . import _, tmdb
 from . import theme as T
 from .actions import addTimer, removeTimer, timerFor, zapToService
 from .ui import footer
-from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, TEXT, TEXT_2, TEXT_3, accent, accentImagePath, e2, loadPixmap, registerFonts, themedImagePath
+from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, e2, loadPixmap, registerFonts, themedImagePath
 
 
 def buildSkin():
     T.applyTheme()
     a = e2(accent())
     keys = footer([("OK", _("confirm")), ("green", _("watch")), ("red", _(
-        "record")), ("yellow", _("reminder")), ("▲▼", _("scroll text")), ("EXIT", _("back"))])
+        "record")), ("yellow", _("reminder")), ("blue", _("TMDB plot")), ("▲▼", _("scroll text")), ("EXIT", _("back"))])
     return f"""
     <screen name="HeadE2Event" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{e2(T.BG)}" resolution="1920,1080">
         <widget name="backdrop" position="580,0" size="1340,760" zPosition="0" />
@@ -52,24 +52,24 @@ def buildSkin():
         <ePixmap pixmap="{themedImagePath('fade_top')}" position="580,0" size="1340,260" alphaTest="blend" scale="scale" zPosition="1" />
         <ePixmap pixmap="{accentImagePath('logo')}" position="96,53" size="46,46" alphaTest="blend" scale="scale" zPosition="2" />
         <ePixmap pixmap="{accentImagePath('wordmark')}" position="156,52" size="220,52" alphaTest="blend" scale="leftCenter" zPosition="2" />
-        <widget source="global.CurrentTime" render="Label" position="1560,38" size="264,48" font="{FONT_SEMI};38" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" horizontalAlignment="right" zPosition="2">
+        <widget source="global.CurrentTime" render="Label" position="1560,38" size="264,48" font="{FONT_SEMI};38" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" horizontalAlignment="right" zPosition="2">
             <convert type="ClockToText">Format:%H:%M</convert>
         </widget>
         <widget name="picon" position="96,166" size="110,66" alphaTest="blend" scale="centerScaled" zPosition="2" />
         <widget name="channel" position="226,176" size="1100,44" font="{FONT_SEMI};23" foregroundColor="{a}" backgroundColor="{e2(T.BG)}" transparent="1" verticalAlignment="center" noWrap="1" zPosition="2" />
-        <widget name="title" position="96,240" size="1320,90" font="{FONT_BOLD};60" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="2" />
-        <widget name="info" position="96,336" size="900,36" font="{FONT_SEMI};25" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="2" />
+        <widget name="title" position="96,240" size="1320,90" font="{FONT_BOLD};60" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="2" />
+        <widget name="info" position="96,336" size="900,36" font="{FONT_SEMI};25" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="2" />
         <widget name="progress" position="96,382" size="400,8" foregroundColor="{a}" backgroundColor="{e2(T.TRACK)}" borderWidth="0" cornerRadius="4" zPosition="2" />
-        <widget name="state" position="520,370" size="800,32" font="{FONT_REGULAR};22" foregroundColor="{e2(TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="2" />
+        <widget name="state" position="520,370" size="800,32" font="{FONT_REGULAR};22" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="2" />
         <widget name="facts" position="96,414" size="1320,36" font="{FONT_SEMI};23" foregroundColor="{a}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="2" />
-        <widget name="description" position="96,462" size="860,370" font="{FONT_REGULAR};25" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" zPosition="2" />
-        <widget name="side" position="996,462" size="460,370" font="{FONT_REGULAR};21" foregroundColor="{e2(TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" zPosition="2" />
+        <widget name="description" position="96,462" size="860,370" font="{FONT_REGULAR};25" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" zPosition="2" />
+        <widget name="side" position="996,462" size="460,370" font="{FONT_REGULAR};21" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" zPosition="2" />
         <widget name="poster" position="1520,140" size="300,450" zPosition="2" />
         <widget source="buttons" render="Listbox" position="86,860" size="1500,110" listOrientation="horizontal" itemWidth="280" itemHeight="96" backgroundColor="{e2(T.BG)}" backgroundColorSelected="{e2(T.BG)}" scrollbarMode="showNever" zPosition="3">
             <template name="Default" fonts="{FONT_SEMI};24" itemWidth="280" itemHeight="96">
                 <mode name="default">
                     <rectangle index="Text" position="10,10" size="260,76" backgroundColor="{e2(T.PANEL_SEL)}" backgroundColorSelected="{a}" cornerRadius="38" />
-                    <text index="Text" position="10,10" size="260,76" font="0" horizontalAlignment="center" verticalAlignment="center" foregroundColor="{e2(TEXT)}" foregroundColorSelected="{e2(T.BG)}" />
+                    <text index="Text" position="10,10" size="260,76" font="0" horizontalAlignment="center" verticalAlignment="center" foregroundColor="{e2(T.TEXT)}" foregroundColorSelected="{e2(T.BG)}" />
                 </mode>
             </template>
         </widget>
@@ -110,7 +110,9 @@ class HeadE2Event(Screen):
             "green": lambda: self.run("watch"),
             "red": lambda: self.run("record"),
             "yellow": lambda: self.run("remind"),
+            "blue": self.keyPlot,
         }, prio=-1)
+        self.showingPlot = False
         self.posterLoad = ePicLoad()
         self.posterLoad.PictureData.get().append(
             lambda info=None: self.showDecoded(
@@ -188,7 +190,10 @@ class HeadE2Event(Screen):
         self["buttons"].setList(buttons)
 
     def infoReady(self, info):
-        if self.closing or not info:
+        if self.closing:
+            return
+        if not info:
+            self.details = {}  # Not found on TMDB: BLUE says so.
             return
         self.details = info.get("details") or {}
         details = self.details
@@ -211,7 +216,8 @@ class HeadE2Event(Screen):
         self["facts"].setText("   ·   ".join(facts))
         if not self.event.description() and details.get("overview"):
             # No EPG text: the TMDB plot.
-            self["description"].setText(details["overview"])
+            self.showingPlot = True
+            self["description"].setText(self.plotText())
         self.updateSide()
         self.artReady(
             info.get("poster"),
@@ -219,6 +225,28 @@ class HeadE2Event(Screen):
             info.get(
                 "vote",
                 0))
+
+    def plotText(self):
+        details = self.details or {}
+        text = details.get("overview") or ""
+        if details.get("tagline"):
+            text = f"\u201c{details['tagline']}\u201d\n\n{text}"
+        return text
+
+    def keyPlot(self):
+        """BLUE: the TMDB plot in place of the EPG text, and back."""
+        if self.showingPlot:
+            self.showingPlot = False
+            self["description"].setText(self.event.description() or _("No description available."))
+        elif not tmdb.enabled():
+            self["state"].setText(_("TMDB is turned off in the HeadE2 settings."))
+        elif self.details is None:
+            self["state"].setText(_("TMDB: still looking, try again in a moment."))
+        elif not self.plotText():
+            self["state"].setText(_("No TMDB plot for this programme."))
+        else:
+            self.showingPlot = True
+            self["description"].setText(self.plotText())
 
     def updateSide(self):
         """Right of the description: director, cast and the next broadcasts of the same title."""

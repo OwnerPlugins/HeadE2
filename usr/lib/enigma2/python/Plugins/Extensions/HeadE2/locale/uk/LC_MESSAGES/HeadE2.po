@@ -10,6 +10,9 @@ msgstr "%d каналів"
 msgid "%d channels  ·  %d programmes"
 msgstr "%d каналів · %d програм"
 
+msgid "%d fps"
+msgstr ""
+
 msgid "%d min"
 msgstr "%d хв"
 
@@ -21,6 +24,9 @@ msgstr "%d з %d плагінів"
 
 msgid "%d seasons"
 msgstr "%d сезонів"
+
+msgid "%d tracks"
+msgstr ""
 
 msgid "1 season"
 msgstr "1 сезон"
@@ -70,11 +76,14 @@ msgstr "квіт"
 msgid "Aspect ratio"
 msgstr "Співвідношення сторін"
 
-msgid "At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n\n• LEFT / RIGHT: move on the cards. OK: open.\n• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n• UP: back to the cards. INFO: details of the programme on now. EPG: TV guide.\n• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
-msgstr "Угорі: поточний канал із програмою, прогресом, описом, афішою та фоном, потім годинником, датою та погодою.\n\n• ВЛІВО / ВПРАВО: рухайтеся по картках. Добре: відкрити.\n• ВНИЗ: рядки під картками, один за одним: Зараз (канали букету), Вибране (канали, які ви дивитесь найчастіше), Продовжити перегляд (записи розпочаті та незавершені). Мітка праворуч вказує наступний рядок.\n• OK на каналі: дивіться. OK із записом: відтворіть його з того місця, де ви зупинилися.\n• ВГОРУ: назад до карток. ІНФО: деталі програми вже зараз. EPG: телегід.\n• Вибране заповнюється самостійно: канал зараховується після хвилини перегляду, останній перегляд зараховується більше."
+msgid "At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n\n• LEFT / RIGHT: move on the cards. OK: open.\n• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n• UP: back to the cards. INFO: details of the programme on now, or of the channel selected in a row. EPG: TV guide.\n• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
+msgstr ""
 
 msgid "Audio"
 msgstr "Аудіо"
+
+msgid "Audio tracks with HeadE2 look"
+msgstr ""
 
 msgid "Audio, subtitles, aspect, sleep timer"
 msgstr "Аудіо, субтитри, формат, таймер сну"
@@ -97,8 +106,8 @@ msgstr "Синій"
 msgid "Bouquet"
 msgstr "Букет"
 
-msgid "Bouquets and channels as cards, with the programme on now and a panel on the right with poster and description.\n\n• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n• On the top level: All channels, Satellites and Providers.\n• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details. EPG: TV guide. EXIT: level up."
-msgstr "Букети та канали як картки, з програмою зараз і панеллю праворуч з афішею та описом.\n\n• ОК: дивіться канал або відкрийте букет. Картка «..» піднімається на один рівень вище.\n• CH+ / CH−: наступний / попередній букет. 0–9: введіть номер каналу.\n• СИНІЙ: від телеканалів до радіо і назад. Радіокарта та клавіша RADIO безпосередньо відкривають радіо.\n• На верхньому рівні: усі канали, супутники та провайдери.\n• ЖОВТИЙ: класичний список OpenATV, для редагування букетів. ІНФО: деталі програми. EPG: телегід. ВИХІД: підвищення рівня."
+msgid "Bouquets and channels as cards, with the programme on now, its progress bar and a panel on the right with poster and description.\n\n• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n• On the top level: All channels, Satellites and Providers.\n• EXIT: back to TV. RED (or the '..' card): up to the bouquets. In the HeadE2 settings EXIT can go up one level instead.\n• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details (TMDB). EPG: TV guide."
+msgstr ""
 
 msgid "Cable"
 msgstr "Кабель"
@@ -114,6 +123,9 @@ msgstr "Канал %s…"
 
 msgid "Channel information"
 msgstr "Інформація про канал"
+
+msgid "Channel information, hotkey settings, input devices, language, tuner configuration, scans, signal finder, plugin management, software update, flashing, backups, multiboot, network, mounts, devices, passwords and scripts take the HeadE2 look. Made from the skin's own screens: if one looks wrong, turn this off."
+msgstr ""
 
 msgid "Channel list as cards"
 msgstr "Список каналів у вигляді карток"
@@ -133,8 +145,8 @@ msgstr "Канали за провайдером"
 msgid "Channels by satellite, cable and terrestrial"
 msgstr "Канали супутникові, кабельні та ефірні"
 
-msgid "Channels in rows, programmes along two hours; the coloured line is now.\n\n• Arrows: move between programmes and channels. CH+ / CH−: page.\n• OK: programme details. GREEN: watch. RED: record.\n• YELLOW / BLUE: previous / next day.\n• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n• Genre colours can be turned off in the HeadE2 settings."
-msgstr "Канали рядами, програми по дві години; кольорова лінія зараз.\n\n• Стрілки: перехід між програмами та каналами. CH+ / CH−: сторінка.\n• OK: деталі програми. ЗЕЛЕНИЙ: годинник. ЧЕРВОНИЙ: запис.\n• ЖОВТИЙ / СИНІЙ: попередній / наступний день.\n• Жанри: кольорова смужка ліворуч від програми вказує на її жанр: фіолетові фільми, сині новини, зелений спорт, жовті діти, помаранчеві шоу, пурпурова музика, блакитна культура. Жанр походить від EPG; коли EPG не має, з назви (Tg, Calcio...).\n• 0: виділяє один жанр (інші зникають), натисніть знову для наступного, доки всі не повернуться.\n• Кольори жанру можна вимкнути в налаштуваннях HeadE2."
+msgid "Channels in rows, programmes along two hours; the coloured line is now.\n\n• Arrows: move between programmes and channels. CH+ / CH−: page.\n• OK or INFO: programme details. GREEN: watch. RED: record.\n• YELLOW / BLUE: previous / next day.\n• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n• Genre colours can be turned off in the HeadE2 settings."
+msgstr ""
 
 msgid "Channels in the On now row"
 msgstr "Канали в рядку Увімкнено"
@@ -148,11 +160,20 @@ msgstr "Перевірте наявність оновлень під час з�
 msgid "Checking for updates…"
 msgstr "Перевірка оновлень…"
 
+msgid "Christmas"
+msgstr ""
+
 msgid "City not set (BLUE key)"
 msgstr "Місто не встановлено (СИНЯ клавіша)"
 
 msgid "Close"
 msgstr "Закрити"
+
+msgid "Close the list"
+msgstr ""
+
+msgid "Close the list: EXIT goes back to TV, RED or the Back card goes up to the bouquets. Go up one level: EXIT goes from the channels to the bouquets, then to TV."
+msgstr ""
 
 msgid "Colour of the selection border, the progress bars and the highlighted details."
 msgstr "Колір межі виділення, індикаторів виконання та виділених деталей."
@@ -187,6 +208,9 @@ msgstr "груд"
 msgid "Delete the timer '%s'?"
 msgstr "Видалити таймер \"%s\"?"
 
+msgid "Dialogs with HeadE2 look"
+msgstr ""
+
 msgid "Directed by"
 msgstr "Режисер"
 
@@ -202,8 +226,14 @@ msgstr ""
 msgid "EPG opens the HeadE2 guide"
 msgstr "EPG відкриває посібник HeadE2"
 
+msgid "EXIT in the channel list"
+msgstr ""
+
 msgid "Empty bouquet"
 msgstr "Порожній букет"
+
+msgid "Encrypted"
+msgstr ""
 
 msgid "Enlarge the selected tile"
 msgstr "Збільшити вибрану плитку"
@@ -235,6 +265,9 @@ msgstr "Шрифт: Inter від Rasmus Andersson (SIL Open Font License)"
 msgid "Forecast"
 msgstr "Прогноз"
 
+msgid "Free to air"
+msgstr ""
+
 msgid "Fri"
 msgstr "пт"
 
@@ -255,6 +288,12 @@ msgstr "Початок роботи"
 
 msgid "GitHub can't be reached: try again later."
 msgstr "GitHub недоступний: спробуйте пізніше."
+
+msgid "Go up one level"
+msgstr ""
+
+msgid "Gold"
+msgstr ""
 
 msgid "Graphite"
 msgstr "Графіт"
@@ -316,8 +355,8 @@ msgstr "HeadE2 пошук"
 msgid "HeadE2 settings"
 msgstr "Налаштування HeadE2"
 
-msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style (channel, programme now and next, progress). Needs a GUI restart. If something looks wrong, turn it off there.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
-msgstr "Налаштування HeadE2: картка HeadE2 на головній сторінці або Меню › Налаштування › Система › HeadE2.\n\n• Тема (синій, графітовий, фіолетовий, чорний OLED) і акцентний колір.\n• Налаштування з виглядом HeadE2: кожна сторінка налаштувань OpenATV має стиль HeadE2.\n• HeadE2 InfoBar (експериментальний): панель, яка відображається, коли ви змінюєте канал, має стиль HeadE2 (канал, програма зараз і далі, прогрес). Потрібен перезапуск GUI. Якщо щось виглядає не так, вимкніть це там.\n• Рядки будинку, хвилини нагадування, ключ TMDB, кеш зображень на жорсткому диску або USB.\n• У налаштуваннях: ЖОВТИЙ цей посібник, СИНІЙ про та кредити."
+msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style: poster, programme now and next, progress, video format, audio track, tuner, signal, encryption, recording, weather and clock. Needs a GUI restart. If something looks wrong, turn it off there.\n• Audio tracks with HeadE2 look: the audio key opens the OpenATV audio and subtitle screen as a card on the right of the picture.\n• Dialogs with HeadE2 look: messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign.\n• System screens with HeadE2 look: channel information, hotkey settings, input devices, language, tuner configuration, automatic and manual scan, blind scan, signal finder, plugin management, software update, online flash, image backup, multiboot, settings backup, network, network mounts, passwords, devices and scripts. They are made from the screens of your skin, so every function stays the same; if one looks wrong, turn the option off.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
+msgstr ""
 
 msgid "HeadE2 timers"
 msgstr "HeadE2 таймерів"
@@ -349,8 +388,8 @@ msgstr "За скільки хвилин до початку програми з
 msgid "Humidity"
 msgstr "Вологість"
 
-msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
-msgstr "ІНФОРМАЦІЯ на телевізорі, удома, у каналах або OK у довіднику.\n\n• Фон і афіша програми, від TMDB.\n• Під назвою: рік, жанри, голосування (★), сезони або тривалість, оригінальна назва (TMDB).\n• Праворуч: режисер, акторський склад (TMDB) і наступні трансляції з такою ж назвою на будь-якому каналі (EPG).\n• Кнопки: Перегляд каналу, Запис, Нагадування, Видалити таймер/нагадування. ЗЕЛЕНИЙ годинник, ЧЕРВОНИЙ запис, ЖОВТИЙ нагадування.\n• ВГОРУ / ВНИЗ: прокручування довгого опису.\n• TMDB знаходить фільми та серіали за назвою: новини чи шоу можуть не мати зображення чи акторського складу."
+msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• BLUE: the TMDB plot (with the tagline) in place of the EPG text, and back.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
+msgstr ""
 
 msgid "INFO opens the programme details"
 msgstr "INFO відкриває деталі програми"
@@ -403,14 +442,17 @@ msgstr "Пізніше"
 msgid "License: GNU GPL v3"
 msgstr "Ліцензія: GNU GPL v3"
 
+msgid "Light"
+msgstr ""
+
 msgid "Live TV"
 msgstr "Пряме телебачення"
 
 msgid "Looks up each recording on TMDB and shows its poster on the card."
 msgstr "Шукає кожен запис на TMDB та показує його плакат на картці."
 
-msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. An internet connection and a free TMDB API key are needed."
-msgstr "Шукає програму в ефірі на TMDB та показує її плакат і фон. Потрібне підключення до Інтернету та безкоштовний ключ API TMDB."
+msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. Needs an internet connection. It works with the key included in HeadE2; you can set your own key below."
+msgstr ""
 
 msgid "MENU opens the HeadE2 home"
 msgstr "МЕНЮ відкриває дім HeadE2"
@@ -435,6 +477,9 @@ msgstr "Меню \"%s\" не знайдено."
 
 msgid "Menu Navigation Actions"
 msgstr "Дії навігації по меню"
+
+msgid "Messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign take the HeadE2 look. The screens stay the ones of the image."
+msgstr ""
 
 msgid "Mon"
 msgstr "Пн"
@@ -493,6 +538,9 @@ msgstr "Наступні ефіри"
 msgid "Night blue"
 msgstr "Нічна синя"
 
+msgid "No TMDB plot for this programme."
+msgstr ""
+
 msgid "No channels"
 msgstr "Немає каналів"
 
@@ -529,8 +577,11 @@ msgstr "OAWeather не встановлено"
 msgid "OK open   ·   EXIT close"
 msgstr "OK відкрити · EXIT закрити"
 
-msgid "OK open  ·  INFO programme  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"
-msgstr "OK відкрити · ІНФО-програма · EPG путівник · СИНЄ класичне меню · ВИХІД з TV"
+msgid "OK open  ·  INFO details  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"
+msgstr ""
+
+msgid "OK select  ·  AUDIO audio / subtitles  ·  MENU languages  ·  EXIT close"
+msgstr ""
 
 msgid "OLED black"
 msgstr "Чорний OLED"
@@ -616,6 +667,9 @@ msgstr "Запис"
 msgid "Recordings"
 msgstr "Записи"
 
+msgid "Red"
+msgstr ""
+
 msgid "Reminder"
 msgstr "Нагадування"
 
@@ -636,6 +690,9 @@ msgstr "Поважайте гарячі клавіші"
 
 msgid "SETUP opens the settings as cards"
 msgstr "SETUP відкриває налаштування у вигляді карток"
+
+msgid "SUB"
+msgstr ""
 
 msgid "Sat"
 msgstr "сб"
@@ -703,11 +760,17 @@ msgstr "Початок через %d хв"
 msgid "Starting now"
 msgstr "Починаючи зараз"
 
+msgid "Stream"
+msgstr ""
+
 msgid "Subtitles"
 msgstr "Субтитри"
 
 msgid "Sun"
 msgstr "сонце"
+
+msgid "System screens with HeadE2 look"
+msgstr ""
 
 msgid "TIMER opens the timers as cards"
 msgstr "TIMER відкриває таймери як картки"
@@ -718,14 +781,26 @@ msgstr "Ключ API TMDB (v3)"
 msgid "TMDB images"
 msgstr "TMDB зображень"
 
+msgid "TMDB is turned off in the HeadE2 settings."
+msgstr ""
+
 msgid "TMDB language"
 msgstr "TMDB мова"
+
+msgid "TMDB plot"
+msgstr ""
+
+msgid "TMDB: still looking, try again in a moment."
+msgstr ""
 
 msgid "TV / Radio"
 msgstr "ТБ / Радіо"
 
 msgid "TV guide"
 msgstr "Телегід"
+
+msgid "TXT"
+msgstr ""
 
 msgid "Terrestrial"
 msgstr "Наземний"
@@ -748,8 +823,11 @@ msgstr "Клавіша PVR / VIDEO відкриває записи HeadE2 як �
 msgid "The SETUP key (on remotes that have it) opens the settings as a grid of cards."
 msgstr "Клавіша SETUP (на пультах дистанційного керування, які її мають) відкриває налаштування у вигляді сітки карток."
 
-msgid "The channel info bar takes the HeadE2 look. A GUI restart is needed. If something goes wrong, turn it off here."
-msgstr "Інформаційна панель каналу має вигляд HeadE2. Необхідно перезапустити GUI. Якщо щось піде не так, вимкніть це тут."
+msgid "The audio key opens OpenATV's audio track and subtitle screen as a HeadE2 card on the right of the picture. Every function stays the same."
+msgstr ""
+
+msgid "The channel info bar takes the HeadE2 look: programme poster, progress, next programme, and the channel data (video format, audio track, tuner, signal, encryption, recording) and the weather. A GUI restart is needed. If something goes wrong, turn it off here."
+msgstr ""
 
 msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
 msgstr "Клавіші, які відкривають список каналів (вгору/вниз, OK, TV, букет, довгий канал), відкривають букети HeadE2 і канали як картки. У списку ЖОВТИЙ відкриває класичний (для редагування букетів)."
@@ -780,6 +858,9 @@ msgstr "Сьогодні"
 
 msgid "Tue"
 msgstr "Вт"
+
+msgid "Tuner %s"
+msgstr ""
 
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "Вмикає або вимикає інтерфейс HeadE2. Коли вимкнено, кожна клавіша працює як у стандартному OpenATV."
@@ -835,6 +916,9 @@ msgstr "назад"
 msgid "bouquet"
 msgstr "букет"
 
+msgid "bouquets"
+msgstr ""
+
 msgid "channel number"
 msgstr "номер каналу"
 
@@ -864,6 +948,9 @@ msgstr "видалити"
 
 msgid "details"
 msgstr "деталі"
+
+msgid "details, cast, plot"
+msgstr ""
 
 msgid "download"
 msgstr "завантажити"

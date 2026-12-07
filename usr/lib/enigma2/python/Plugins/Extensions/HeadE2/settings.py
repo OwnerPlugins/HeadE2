@@ -23,7 +23,9 @@ ACCENT_CHOICES = [
     ("blue", _("Blue")),
     ("orange", _("Orange")),
     ("magenta", _("Magenta")),
-    ("green", _("Green"))
+    ("green", _("Green")),
+    ("red", _("Red")),
+    ("gold", _("Gold")),
 ]
 
 config.plugins.HeadE2 = ConfigSubsection()
@@ -33,6 +35,10 @@ cfg.menuKey = ConfigYesNo(default=True)  # MENU opens the HeadE2 home.
 cfg.setupKey = ConfigYesNo(default=True)  # SETUP opens the settings as cards.
 # Every channel list key opens the HeadE2 channel browser.
 cfg.channelKey = ConfigYesNo(default=True)
+# EXIT in the channel list: back to TV, or up one level (bouquets) as before.
+cfg.channelsExit = ConfigSelection(
+    default="close", choices=[
+        ("close", _("Close the list")), ("up", _("Go up one level"))])
 cfg.pluginKey = ConfigYesNo(default=True)
 cfg.guideKey = ConfigYesNo(default=True)  # EPG opens the HeadE2 guide.
 # INFO opens the HeadE2 programme details.
@@ -44,9 +50,14 @@ cfg.timersKey = ConfigYesNo(default=True)  # TIMER opens the HeadE2 timers.
 cfg.greenKey = ConfigYesNo(default=True)
 # Settings pages with the HeadE2 look.
 cfg.setupSkin = ConfigYesNo(default=True)
-# InfoBar with the HeadE2 look (experimental, needs a GUI restart).  #
-# DIRECTORY / plugin key opens the HeadE2 app grid.
+# InfoBar with the HeadE2 look (experimental, needs a GUI restart).
 cfg.infobarSkin = ConfigYesNo(default=False)
+# Audio track / subtitle screen (audio key) with the HeadE2 look.
+cfg.audioSkin = ConfigYesNo(default=True)
+# Messages, choices, input, volume, mute and pause / fast forward with the HeadE2 look.
+cfg.dialogSkin = ConfigYesNo(default=True)
+# Other screens of the image (information, tuner, scans, network, devices, software...).
+cfg.systemSkin = ConfigYesNo(default=True)
 # Leave keys assigned in ButtonSetup to the user.
 cfg.respectHotkeys = ConfigYesNo(default=True)
 cfg.accent = ConfigSelection(default="blue", choices=ACCENT_CHOICES)
@@ -60,13 +71,19 @@ cfg.theme = ConfigSelection(
         ("purple",
          _("Purple")),
         ("oled",
-         _("OLED black"))])
+         _("OLED black")),
+        ("red",
+         _("Red")),
+        ("light",
+         _("Light")),
+        ("christmas",
+         _("Christmas"))])
 cfg.selectionZoom = ConfigYesNo(default=True)
 cfg.showLiveRow = ConfigYesNo(default=True)
 cfg.liveRowCount = ConfigSelection(
     default="0", choices=[
         ("0", _("All")), ("20", "20"), ("50", "50"), ("100", "100")])
-# Works only once an API key is set (settings or key file).
+# Uses the included key, or your own (settings or key file).
 cfg.tmdbEnabled = ConfigYesNo(default=True)
 cfg.tmdbApiKey = ConfigText(default="", fixed_size=False)
 cfg.tmdbLanguage = ConfigSelection(

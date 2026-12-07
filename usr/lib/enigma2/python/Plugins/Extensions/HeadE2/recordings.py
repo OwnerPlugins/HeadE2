@@ -37,7 +37,7 @@ from . import theme as T
 from .home import resolutionName
 from .settings import cfg
 from .ui import footer, header
-from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, TEXT, TEXT_2, TEXT_3, accent, accentImagePath, e2, iconPath, loadPixmap, registerFonts, themedImagePath
+from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, e2, iconPath, loadPixmap, progressPixmap, registerFonts, themedImagePath
 
 try:
     from enigma import eServiceReferenceFS
@@ -45,7 +45,7 @@ try:
 except (ImportError, AttributeError):
     DIRECTORY_TYPE = 1  # eServiceReferenceFS.directory
 
-NO_BAR = 101  # No progress bar drawn (values outside 0..100).
+NO_BAR = None  # No progress image on the card.
 TRANSPARENT = 0xFF000000
 UP, FOLDER, MOVIE = 0, 1, 2
 
@@ -119,29 +119,29 @@ def buildSkin():
     return f"""
     <screen name="HeadE2Recordings" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{e2(T.BG)}" resolution="1920,1080">
         {header()}
-        <widget name="position" position="1224,244" size="600,32" font="{FONT_REGULAR};21" foregroundColor="{e2(TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" horizontalAlignment="right" noWrap="1" zPosition="1" />
-        <widget name="current" position="96,182" size="1100,56" font="{FONT_BOLD};44" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
-        <widget source="description" render="Label" position="96,238" size="1100,40" font="{FONT_REGULAR};24" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
+        <widget name="position" position="1224,244" size="600,32" font="{FONT_REGULAR};21" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" horizontalAlignment="right" noWrap="1" zPosition="1" />
+        <widget name="current" position="96,182" size="1100,56" font="{FONT_BOLD};44" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
+        <widget source="description" render="Label" position="96,238" size="1100,40" font="{FONT_REGULAR};24" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
         <widget source="list" render="Listbox" position="80,292" size="1362,744" listOrientation="grid" itemWidth="336" itemHeight="248" backgroundColor="{e2(T.BG)}" backgroundColorSelected="{e2(T.BG)}" selectionPixmap="{ring}" scrollbarMode="showOnDemand" scrollbarWidth="6" scrollbarForegroundColor="{a}" scrollbarBackgroundColor="{e2(T.TRACK)}" scrollbarOffset="4" zPosition="1">
             <template name="Default" fonts="{FONT_SEMI};23,{FONT_REGULAR};19" itemWidth="336" itemHeight="248">
                 <mode name="default">
                     <pixmap index="Background" position="8,8" size="320,232" alpha="blend" scale="scale" />
                     <pixmap index="Icon" position="36,30" size="68,68" alpha="blend" scale="scale" />
                     <pixmap index="Poster" position="36,20" size="60,88" scale="scale" />
-                    <text index="Name" position="36,112" size="268,62" font="0" verticalAlignment="top" wrap="on" foregroundColor="{e2(TEXT)}" foregroundColorSelected="{e2(TEXT)}" />
-                    <text index="Info" position="36,180" size="268,30" font="1" verticalAlignment="center" wrap="ellipsis" foregroundColor="{e2(TEXT_3)}" foregroundColorSelected="{e2(TEXT_2)}" />
+                    <text index="Name" position="36,112" size="268,62" font="0" verticalAlignment="top" wrap="on" foregroundColor="{e2(T.TEXT)}" foregroundColorSelected="{e2(T.TEXT)}" />
+                    <text index="Info" position="36,180" size="268,30" font="1" verticalAlignment="center" wrap="ellipsis" foregroundColor="{e2(T.TEXT_3)}" foregroundColorSelected="{e2(T.TEXT_2)}" />
                     <rectangle index="Track" position="36,220" size="264,6" backgroundColor="+Track" backgroundColorSelected="+Track" cornerRadius="3" />
-                    <progress index="Progress" position="36,220" size="264,6" foregroundColor="{a}" foregroundColorSelected="{a}" cornerRadius="3" />
+                    <pixmap index="Progress" position="36,220" size="264,6" alpha="blend" scale="scale" />
                 </mode>
             </template>
         </widget>
         <eLabel position="1460,296" size="376,728" backgroundColor="{e2(T.PANEL)}" cornerRadius="22" zPosition="0" />
         <widget name="panelIcon" position="1588,380" size="120,120" alphaTest="blend" scale="centerScaled" zPosition="1" />
         <widget name="poster" position="1548,318" size="200,300" zPosition="1" />
-        <widget name="panelTitle" position="1484,636" size="328,72" font="{FONT_SEMI};26" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
+        <widget name="panelTitle" position="1484,636" size="328,72" font="{FONT_SEMI};26" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
         <widget name="panelTime" position="1484,712" size="328,30" font="{FONT_REGULAR};20" foregroundColor="{a}" backgroundColor="{e2(T.PANEL)}" transparent="1" noWrap="1" zPosition="1" />
         <widget name="panelProgress" position="1484,750" size="328,6" foregroundColor="{a}" backgroundColor="{e2(T.TRACK)}" borderWidth="0" cornerRadius="3" zPosition="1" />
-        <widget name="panelDescription" position="1484,770" size="328,236" font="{FONT_REGULAR};19" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
+        <widget name="panelDescription" position="1484,770" size="328,236" font="{FONT_REGULAR};19" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
         {keys}
     </screen>"""
 
@@ -272,7 +272,7 @@ class HeadE2Recordings(Screen):
                      self.movieImage,
                      name,
                      info,
-                     percent if percent is not None else NO_BAR,
+                     progressPixmap(percent) if percent is not None else NO_BAR,
                      self.track if percent is not None else TRANSPARENT,
                      None))
             if select and ref is not None and ref.getPath() == select:

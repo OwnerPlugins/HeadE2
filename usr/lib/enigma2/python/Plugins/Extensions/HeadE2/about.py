@@ -23,7 +23,7 @@ from Screens.Screen import Screen
 from . import PLUGIN_VERSION, _
 from . import theme as T
 from .home import resolutionName
-from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, TEXT, TEXT_2, TEXT_3, accent, accentImagePath, e2, imagePath, registerFonts
+from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, e2, imagePath, registerFonts
 from .ui import footer, header
 from .update import GITHUB_REPO, checkVersion, isNewer, startUpdate
 
@@ -41,7 +41,7 @@ def buildSkin():
         x = 1162 + index * 330
         qrs += f"""
         <ePixmap pixmap="{imagePath(f'{image}_{res}.png')}" position="{x},430" size="290,290" alphaTest="blend" scale="scale" zPosition="1" />
-        <widget name="qr{index}" position="{x},730" size="290,40" font="{FONT_SEMI};26" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.PANEL)}" transparent="1" horizontalAlignment="center" zPosition="1" />"""
+        <widget name="qr{index}" position="{x},730" size="290,40" font="{FONT_SEMI};26" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.PANEL)}" transparent="1" horizontalAlignment="center" zPosition="1" />"""
     return f"""
     <screen name="HeadE2About" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{e2(T.BG)}" resolution="1920,1080">
         {header()}
@@ -49,17 +49,17 @@ def buildSkin():
         <ePixmap pixmap="{accentImagePath('logo')}" position="120,276" size="92,92" alphaTest="blend" scale="scale" zPosition="1" />
         <ePixmap pixmap="{accentImagePath('wordmark')}" position="232,280" size="400,84" alphaTest="blend" scale="leftCenter" zPosition="1" />
         <widget name="version" position="120,390" size="920,40" font="{FONT_SEMI};28" foregroundColor="{a}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
-        <widget name="features" position="120,446" size="920,130" font="{FONT_REGULAR};25" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
-        <widget name="update" position="120,584" size="920,44" font="{FONT_SEMI};25" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
+        <widget name="features" position="120,446" size="920,130" font="{FONT_REGULAR};25" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
+        <widget name="update" position="120,584" size="920,44" font="{FONT_SEMI};25" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
         <eLabel position="120,640" size="920,2" backgroundColor="{e2(T.TRACK)}" zPosition="1" />
-        <widget name="creditsTitle" position="120,660" size="920,40" font="{FONT_BOLD};26" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
-        <widget name="credits" position="120,706" size="920,240" font="{FONT_REGULAR};22" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
+        <widget name="creditsTitle" position="120,660" size="920,40" font="{FONT_BOLD};26" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
+        <widget name="credits" position="120,706" size="920,240" font="{FONT_REGULAR};22" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
         <widget name="repo" position="120,952" size="920,36" font="{FONT_SEMI};22" foregroundColor="{a}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
         <eLabel position="1120,236" size="720,770" backgroundColor="{e2(T.PANEL)}" cornerRadius="24" />
         <eLabel position="1120,236" size="720,6" backgroundColor="{a}" cornerRadius="3" zPosition="1" />
-        <widget name="donate" position="1160,280" size="640,110" font="{FONT_BOLD};30" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.PANEL)}" transparent="1" horizontalAlignment="center" verticalAlignment="center" zPosition="1" />
+        <widget name="donate" position="1160,280" size="640,110" font="{FONT_BOLD};30" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.PANEL)}" transparent="1" horizontalAlignment="center" verticalAlignment="center" zPosition="1" />
         {qrs}
-        <widget name="scan" position="1160,800" size="640,80" font="{FONT_REGULAR};23" foregroundColor="{e2(TEXT_3)}" backgroundColor="{e2(T.PANEL)}" transparent="1" horizontalAlignment="center" zPosition="1" />
+        <widget name="scan" position="1160,800" size="640,80" font="{FONT_REGULAR};23" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.PANEL)}" transparent="1" horizontalAlignment="center" zPosition="1" />
         <widget name="thanks" position="1160,900" size="640,60" font="{FONT_BOLD};34" foregroundColor="{a}" backgroundColor="{e2(T.PANEL)}" transparent="1" horizontalAlignment="center" zPosition="1" />
         {keys}
     </screen>"""

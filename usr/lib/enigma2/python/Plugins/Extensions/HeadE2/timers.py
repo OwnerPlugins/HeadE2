@@ -32,7 +32,7 @@ from . import theme as T
 from .actions import removeTimer
 from .home import resolutionName
 from .ui import footer, header
-from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, TEXT, TEXT_2, TEXT_3, accent, accentImagePath, e2, iconPath, loadPixmap, registerFonts, themedImagePath
+from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, e2, iconPath, loadPixmap, registerFonts, themedImagePath
 
 
 def timerState(timer):
@@ -56,17 +56,17 @@ def buildSkin():
     return f"""
     <screen name="HeadE2Timers" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{e2(T.BG)}" resolution="1920,1080">
         {header()}
-        <widget name="position" position="1224,244" size="600,32" font="{FONT_REGULAR};21" foregroundColor="{e2(TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" horizontalAlignment="right" noWrap="1" zPosition="1" />
-        <widget name="current" position="96,182" size="1100,56" font="{FONT_BOLD};44" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
-        <widget source="description" render="Label" position="96,238" size="1100,40" font="{FONT_REGULAR};24" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
+        <widget name="position" position="1224,244" size="600,32" font="{FONT_REGULAR};21" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" horizontalAlignment="right" noWrap="1" zPosition="1" />
+        <widget name="current" position="96,182" size="1100,56" font="{FONT_BOLD};44" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
+        <widget source="description" render="Label" position="96,238" size="1100,40" font="{FONT_REGULAR};24" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
         <widget source="list" render="Listbox" position="80,292" size="1760,744" listOrientation="grid" itemWidth="336" itemHeight="248" backgroundColor="{e2(T.BG)}" backgroundColorSelected="{e2(T.BG)}" selectionPixmap="{ring}" scrollbarMode="showOnDemand" scrollbarWidth="6" scrollbarForegroundColor="{a}" scrollbarBackgroundColor="{e2(T.TRACK)}" scrollbarOffset="4" zPosition="1">
             <template name="Default" fonts="{FONT_SEMI};23,{FONT_REGULAR};19,{FONT_SEMI};18" itemWidth="336" itemHeight="248">
                 <mode name="default">
                     <pixmap index="Background" position="8,8" size="320,232" alpha="blend" scale="scale" />
                     <pixmap index="Picon" position="36,28" size="150,80" alpha="blend" scale="leftCenter" />
                     <text index="State" position="196,34" size="112,32" font="2" horizontalAlignment="center" verticalAlignment="center" foregroundColor="{e2(T.BG)}" foregroundColorSelected="{e2(T.BG)}" backgroundColor="+StateColor" backgroundColorSelected="+StateColor" cornerRadius="16" />
-                    <text index="Name" position="36,118" size="268,62" font="0" verticalAlignment="top" wrap="on" foregroundColor="{e2(TEXT)}" foregroundColorSelected="{e2(TEXT)}" />
-                    <text index="When" position="36,186" size="268,44" font="1" verticalAlignment="top" wrap="on" foregroundColor="{e2(TEXT_3)}" foregroundColorSelected="{e2(TEXT_2)}" />
+                    <text index="Name" position="36,118" size="268,62" font="0" verticalAlignment="top" wrap="on" foregroundColor="{e2(T.TEXT)}" foregroundColorSelected="{e2(T.TEXT)}" />
+                    <text index="When" position="36,186" size="268,44" font="1" verticalAlignment="top" wrap="on" foregroundColor="{e2(T.TEXT_3)}" foregroundColorSelected="{e2(T.TEXT_2)}" />
                 </mode>
             </template>
         </widget>

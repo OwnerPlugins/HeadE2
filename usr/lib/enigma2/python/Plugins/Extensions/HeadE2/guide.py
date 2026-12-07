@@ -42,7 +42,7 @@ from .actions import addTimer, zapToService
 from .data import bouquetChannels, dateText, eventsInRange
 from .settings import cfg
 from .ui import footer, header
-from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, MUTED, TEXT, TEXT_2, TEXT_3, accent, e2, registerFonts
+from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, e2, registerFonts
 
 try:
     from enigma import RT_ELLIPSIS
@@ -91,7 +91,7 @@ def color(rgb, alpha=0):
 def buildSkin():
     T.applyTheme()
     a = e2(accent())
-    keys = footer([("OK",
+    keys = footer([("OK/INFO",
                     _("details")),
                    ("green",
                     _("watch")),
@@ -105,14 +105,14 @@ def buildSkin():
                     _("page"))] + ([("0",
                                      _("genre"))] if cfg.guideGenres.value else [("EXIT",
                                                                                   _("close"))]))
-    ruler = "".join(f'<widget name="time{i}" position="{GRID_X + EVENTS_X + i * EVENTS_W // 4 + 6},{GRID_Y - 42}" size="200,34" font="{FONT_SEMI};21" foregroundColor="{e2(TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />' for i in range(4))
+    ruler = "".join(f'<widget name="time{i}" position="{GRID_X + EVENTS_X + i * EVENTS_W // 4 + 6},{GRID_Y - 42}" size="200,34" font="{FONT_SEMI};21" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />' for i in range(4))
     ticks = "".join(
         f'<eLabel position="{GRID_X + EVENTS_X + i * EVENTS_W // 4},{GRID_Y - 40}" size="2,30" backgroundColor="{e2(T.TRACK)}" />' for i in range(4))
     return f"""
     <screen name="HeadE2Guide" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{e2(T.BG)}" resolution="1920,1080">
         {header()}
-        <widget name="current" position="96,182" size="1100,56" font="{FONT_BOLD};44" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
-        <widget source="description" render="Label" position="96,238" size="1100,40" font="{FONT_REGULAR};24" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
+        <widget name="current" position="96,182" size="1100,56" font="{FONT_BOLD};44" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
+        <widget source="description" render="Label" position="96,238" size="1100,40" font="{FONT_REGULAR};24" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
         <widget name="filter" position="1224,244" size="600,32" font="{FONT_SEMI};22" foregroundColor="{a}" backgroundColor="{e2(T.BG)}" transparent="1" horizontalAlignment="right" noWrap="1" zPosition="1" />
         <widget name="day" position="96,{GRID_Y - 42}" size="{EVENTS_X - 10},34" font="{FONT_SEMI};21" foregroundColor="{a}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
         {ticks}
@@ -122,10 +122,10 @@ def buildSkin():
         <eLabel position="1460,296" size="376,728" backgroundColor="{e2(T.PANEL)}" cornerRadius="22" zPosition="0" />
         <widget name="panelPicon" position="1488,330" size="320,190" alphaTest="blend" scale="centerScaled" zPosition="1" />
         <widget name="poster" position="1548,318" size="200,300" zPosition="1" />
-        <widget name="panelTitle" position="1484,636" size="328,72" font="{FONT_SEMI};26" foregroundColor="{e2(TEXT)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
+        <widget name="panelTitle" position="1484,636" size="328,72" font="{FONT_SEMI};26" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
         <widget name="panelTime" position="1484,712" size="328,30" font="{FONT_REGULAR};20" foregroundColor="{a}" backgroundColor="{e2(T.PANEL)}" transparent="1" noWrap="1" zPosition="1" />
         <widget name="panelProgress" position="1484,750" size="328,6" foregroundColor="{a}" backgroundColor="{e2(T.TRACK)}" borderWidth="0" cornerRadius="3" zPosition="1" />
-        <widget name="panelDescription" position="1484,770" size="328,236" font="{FONT_REGULAR};19" foregroundColor="{e2(TEXT_2)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
+        <widget name="panelDescription" position="1484,770" size="328,236" font="{FONT_REGULAR};19" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />
         {keys}
     </screen>"""
 
@@ -203,6 +203,9 @@ class HeadE2Guide(Screen):
         self["numberActions"] = ActionMap(
             ["NumberActions"], {
                 "0": self.nextFilter}, prio=-1)
+        # INFO opens the programme details too (same as OK).
+        self["infoActions"] = ActionMap(
+            ["InfobarEPGActions"], {"InfoPressed": self.keyOk}, prio=-1)
         self.onLayoutFinish.append(self.layoutFinished)
         self.onClose.append(self.cleanup)
 
@@ -295,9 +298,9 @@ class HeadE2Guide(Screen):
         radius = int(12 * s)
         panel, panelNow, text, text3, focusBg = color(
             T.PANEL_SEL), color(
-            T.TRACK), color(TEXT), color(TEXT_3), color(
+            T.TRACK), color(T.TEXT), color(T.TEXT_3), color(
             accent())
-        dimPanel, muted = color(T.PANEL), color(MUTED)
+        dimPanel, muted = color(T.PANEL), color(T.MUTED)
         genreColors = {genre: color(rgb)
                        for genre, rgb in GENRE_COLORS.items()}
         showGenres = cfg.guideGenres.value

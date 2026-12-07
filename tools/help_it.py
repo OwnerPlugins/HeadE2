@@ -25,19 +25,20 @@ TEXTS = [
     "• SINISTRA / DESTRA: ti sposti sulle card. OK: apri.\n"
     "• GIÙ: le righe sotto le card, una dopo l'altra: Ora in diretta (i canali del bouquet), Preferiti (i canali che guardi di più), Continua a guardare (registrazioni iniziate e non finite). L'etichetta a destra indica la riga successiva.\n"
     "• OK su un canale: lo guardi. OK su una registrazione: riparte da dove eri.\n"
-    "• SU: torni alle card. INFO: dettagli del programma in onda. EPG: guida TV.\n"
+    "• SU: torni alle card. INFO: dettagli del programma in onda, o del canale selezionato in una riga. EPG: guida TV.\n"
     "• I Preferiti si riempiono da soli: un canale conta dopo un minuto di visione, e la visione recente pesa di più.",
 
-    "Bouquet e canali a card, con il programma in onda e un pannello a destra con locandina e descrizione.\n\n"
+    "Bouquet e canali a card, con il programma in onda, la sua barra di avanzamento e un pannello a destra con locandina e descrizione.\n\n"
     "• OK: guardi il canale, oppure apri un bouquet. La card '..' sale di un livello.\n"
     "• CH+ / CH−: bouquet successivo / precedente. 0–9: scrivi il numero del canale.\n"
     "• BLU: passi dai canali TV alla radio e ritorno. La card Radio e il tasto RADIO aprono direttamente la radio.\n"
     "• Al primo livello: Tutti i canali, Satelliti e Provider.\n"
-    "• GIALLO: lista classica di OpenATV, per modificare i bouquet. INFO: dettagli programma. EPG: guida TV. EXIT: livello su.",
+    "• EXIT: torni alla TV. ROSSO (o la card '..'): sali ai bouquet. Nelle impostazioni di HeadE2 EXIT può invece salire di un livello.\n"
+    "• GIALLO: lista classica di OpenATV, per modificare i bouquet. INFO: dettagli programma (TMDB). EPG: guida TV.",
 
     "I canali in righe, i programmi lungo due ore; la linea colorata è adesso.\n\n"
     "• Frecce: ti sposti tra programmi e canali. CH+ / CH−: pagina.\n"
-    "• OK: dettagli del programma. VERDE: guarda. ROSSO: registra.\n"
+    "• OK o INFO: dettagli del programma. VERDE: guarda. ROSSO: registra.\n"
     "• GIALLO / BLU: giorno precedente / successivo.\n"
     "• Generi: la striscia colorata a sinistra di un programma ne indica il genere: viola film, blu notizie, verde sport, giallo bambini, arancio spettacoli, magenta musica, turchese cultura. Il genere arriva dall'EPG; se l'EPG non lo indica, dal titolo (Tg, Calcio...).\n"
     "• 0: evidenzia un genere (gli altri si attenuano); premi di nuovo per il genere successivo, fino a tornare a tutti.\n"
@@ -48,6 +49,7 @@ TEXTS = [
     "• Sotto il titolo: anno, generi, voto (★), stagioni o durata, titolo originale (TMDB).\n"
     "• A destra: regia, interpreti (TMDB) e i prossimi passaggi dello stesso titolo su qualunque canale (EPG).\n"
     "• Pulsanti: Guarda il canale, Registra, Promemoria, Rimuovi timer / promemoria. VERDE guarda, ROSSO registra, GIALLO promemoria.\n"
+    "• BLU: la trama di TMDB (con lo slogan) al posto del testo EPG, e ritorno.\n"
     "• SU / GIÙ: scorri una descrizione lunga.\n"
     "• TMDB trova film e serie dal titolo: un telegiornale o uno spettacolo possono non avere immagini né cast.",
 
@@ -83,9 +85,12 @@ TEXTS = [
     "• Ogni tasto si può restituire a OpenATV nelle impostazioni di HeadE2.",
 
     "Impostazioni HeadE2: la card HeadE2 nella home oppure Menu › Impostazioni › Sistema › HeadE2.\n\n"
-    "• Tema (Notte blu, Grafite, Viola, Nero OLED) e colore di accento.\n"
+    "• Tema (Notte blu, Grafite, Viola, Nero OLED, Rosso, Chiaro, Natale con neve, lucine e alberello nella home) e colore di accento.\n"
     "• Impostazioni con grafica HeadE2: tutte le pagine di impostazioni di OpenATV prendono lo stile HeadE2.\n"
-    "• InfoBar HeadE2 (sperimentale): la barra che compare quando cambi canale prende lo stile HeadE2 (canale, programma in onda e successivo, avanzamento). Serve riavviare la GUI. Se qualcosa non va, spegnila da lì.\n"
+    "• InfoBar HeadE2 (sperimentale): la barra che compare quando cambi canale prende lo stile HeadE2: locandina, programma in onda e successivo, avanzamento, formato video, traccia audio, tuner, segnale, codifica, registrazione, meteo e orologio. Serve riavviare la GUI. Se qualcosa non va, spegnila da lì.\n"
+    "• Tracce audio con grafica HeadE2: il tasto audio apre la schermata audio e sottotitoli di OpenATV come una card a destra dell'immagine.\n"
+    "• Finestre di dialogo con grafica HeadE2: messaggi e domande, liste di scelta, inserimento testo, volume, muto e l'indicatore di pausa / avanti veloce.\n"
+    "• Schermate di sistema con grafica HeadE2: informazioni canale, tasti rapidi, dispositivi di input, lingua, configurazione tuner, scansione automatica e manuale, blind scan, misuratore di segnale, gestione plugin, aggiornamento software, flash in linea, backup immagine, multiboot, backup impostazioni, rete, montaggi di rete, password, dispositivi e script. Sono ricavate dalle schermate della tua skin, quindi ogni funzione resta la stessa; se una non va bene, spegni l'opzione.\n"
     "• Righe della home, minuti del promemoria, chiave TMDB, cache delle immagini su hard disk o USB.\n"
     "• Nelle impostazioni: GIALLO questa guida, BLU info e crediti.",
 
