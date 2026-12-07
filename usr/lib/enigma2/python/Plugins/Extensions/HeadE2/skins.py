@@ -62,7 +62,15 @@ def screenHas(moduleName, className, widget):
     return False
 
 
-def setupSkin(name="Setup", blue=False, extraKeys=(), widgets=("description", "footnote", "HelpWindow"), preview=False):
+def setupSkin(
+        name="Setup",
+        blue=False,
+        extraKeys=(),
+        widgets=(
+            "description",
+            "footnote",
+            "HelpWindow"),
+        preview=False):
     """Skin for 'Setup': all settings pages that use the generic setup screen.  With blue=True
     (the HeadE2 settings) a BLUE key opens the About screen.  extraKeys: 'key_yellow' and / or
     'key_blue' of a settings screen that has them."""
@@ -70,19 +78,43 @@ def setupSkin(name="Setup", blue=False, extraKeys=(), widgets=("description", "f
     a = e2(accent())
     BACK = _("back")
     dots = ""
-    keys = [(96, "key_red", "#E5484D"), (420, "key_green", "#30A46C")] + \
-        ([(1110, "key_yellow", "#F5C343"), (1440, "key_blue", "#3E7BFA")] if blue else
-         [(x, key, colour) for x, key, colour in ((1110, "key_yellow", "#F5C343"), (1440, "key_blue", "#3E7BFA")) if key in extraKeys])
+    keys = [(96,
+             "key_red",
+             "#E5484D"),
+            (420,
+             "key_green",
+             "#30A46C")] + ([(1110,
+                              "key_yellow",
+                              "#F5C343"),
+                             (1440,
+                              "key_blue",
+                              "#3E7BFA")] if blue else [(x,
+                                                         key,
+                                                         colour) for x,
+                                                        key,
+                                                        colour in ((1110,
+                                                                    "key_yellow",
+                                                                    "#F5C343"),
+                                                                   (1440,
+                                                                    "key_blue",
+                                                                    "#3E7BFA")) if key in extraKeys])
     for x, key, colour in keys:
         dots += f"""
         <eLabel position="{x},1043" size="18,18" backgroundColor="{e2(colour)}" cornerRadius="9" />
         <widget source="{key}" render="Label" position="{x + 28},1032" size="280,40" font="{FONT_REGULAR};21" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" verticalAlignment="center" noWrap="1" zPosition="1" />"""
-    optional = "".join(line for widget, line in (
-        ("preview", '<widget name="preview" position="1332,272" size="476,268" alphaTest="blend" scale="1" zPosition="2" />'),
-        ("description", f'<widget name="description" position="1332,{560 if preview else 272}" size="476,{312 if preview else 600}" font="{FONT_REGULAR};25" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />'),
-        ("footnote", f'<widget name="footnote" position="1332,890" size="476,110" font="{FONT_REGULAR};20" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />'),
-        ("HelpWindow", '<widget name="HelpWindow" position="1700,900" size="100,60" transparent="1" alphaTest="on" zPosition="5" />'),
-    ) if widget in widgets or (widget == "preview" and preview))
+    optional = "".join(
+        line for widget,
+        line in (
+            ("preview",
+             '<widget name="preview" position="1332,272" size="476,268" alphaTest="blend" scale="1" zPosition="2" />'),
+            ("description",
+             f'<widget name="description" position="1332,{560 if preview else 272}" size="476,{312 if preview else 600}" font="{FONT_REGULAR};25" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />'),
+            ("footnote",
+             f'<widget name="footnote" position="1332,890" size="476,110" font="{FONT_REGULAR};20" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />'),
+            ("HelpWindow",
+             '<widget name="HelpWindow" position="1700,900" size="100,60" transparent="1" alphaTest="on" zPosition="5" />'),
+        ) if widget in widgets or (
+            widget == "preview" and preview))
     return f"""
     <screen name="{name}" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{e2(T.BG)}" resolution="1920,1080">
         {header()}
@@ -223,7 +255,13 @@ def audioSkin():
     # OpenViX, OpenBH and teamblue have no 'switchdescription'.
     switch = f'<widget name="switchdescription" position="60,108" size="700,32" font="{FONT_REGULAR};20" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{bg}" transparent="1" noWrap="1" zPosition="1" />' \
         if screenHas("Screens.AudioSelection", "AudioSelection", "switchdescription") else ""
-    hint = _("OK select  ·  AUDIO audio / subtitles  ·  MENU languages  ·  EXIT close").replace("&", "&amp;").replace("<", "&lt;").replace('"', "&quot;")
+    hint = _("OK select  ·  AUDIO audio / subtitles  ·  MENU languages  ·  EXIT close").replace(
+        "&",
+        "&amp;").replace(
+        "<",
+        "&lt;").replace(
+            '"',
+        "&quot;")
     return f"""
     <screen name="AudioSelection" position="1100,0" size="820,1080" flags="wfNoBorder" backgroundColor="#FF000000" resolution="1920,1080">
         <eLabel position="20,20" size="780,1040" backgroundColor="{bg}" cornerRadius="28" />
@@ -278,7 +316,13 @@ def messageSkin(name="MessageBox"):
     """Messages and questions (Yes / No): a card in the middle that takes the size of the text."""
     T.applyTheme()
     a, bg = e2(accent()), e2(T.BG)
-    applet = MESSAGE_APPLET.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+    applet = MESSAGE_APPLET.replace(
+        "&",
+        "&amp;").replace(
+        "<",
+        "&lt;").replace(
+            ">",
+        "&gt;")
     return f"""
     <screen name="{name}" position="center,center" size="1100,1000" flags="wfNoBorder" backgroundColor="{bg}" cornerRadius="26" resolution="1920,1080">{_card(1100, bg, a)}
         <widget source="Title" render="Label" position="48,30" size="1004,50" font="{FONT_SEMI};30" foregroundColor="{a}" backgroundColor="{bg}" transparent="1" noWrap="1" zPosition="1" />
@@ -353,7 +397,8 @@ def stateSkin(name="PVRState", module="Screens.PVRState"):
 
 
 # Settings screens of the image (Setup subclasses): HeadE2 settings look.
-# name: (module, class).  Yellow / blue keys are shown when the screen has them.
+# name: (module, class).  Yellow / blue keys are shown when the screen has
+# them.
 SETUP_SCREENS = {
     "InputDeviceSetup": ("Screens.InputDeviceSetup", "InputDeviceSetup"),
     "KeyboardSelection": ("Screens.InputDeviceSetup", "KeyboardSelection"),
@@ -383,10 +428,12 @@ SETUP_SCREENS = {
 # Skin Settings: settings with the preview picture of the chosen skin.
 PREVIEW_SCREENS = {"SkinSelection": ("Screens.SkinSelection", "SkinSelection")}
 
-SETUP_SCREENS = dict(SETUP_SCREENS, **SETTINGS_SCREENS)  # The catalog first: no module run at boot.
+# The catalog first: no module run at boot.
+SETUP_SCREENS = dict(SETUP_SCREENS, **SETTINGS_SCREENS)
 
 # Other screens of the image: made from their own skin by restyle.py.
-# name: (other skin names to start from, module, class with the skin in its code).
+# name: (other skin names to start from, module, class with the skin in
+# its code).
 RESTYLED_SCREENS = {
     "InformationService": (("ServiceInformation", "Information"), "Screens.Information", "InformationService"),
     "ButtonSetup": ((), "Screens.ButtonSetup", "ButtonSetup"),
@@ -430,7 +477,8 @@ RESTYLED_SCREENS = {
     "SoftcamSetup": (("Setup",), "Screens.SoftcamSetup", "SoftcamSetup"),
     "CardserverSetup": (("SoftcamSetup", "Setup"), "Screens.SoftcamSetup", "CardserverSetup"),
 }
-RESTYLED_SCREENS.update({name: (("Information",), module, className) for name, (module, className) in INFORMATION_SCREENS.items()})
+RESTYLED_SCREENS.update({name: (("Information",), module, className)
+                        for name, (module, className) in INFORMATION_SCREENS.items()})
 
 
 def moduleExists(module):
@@ -452,10 +500,25 @@ def settingsScreenSkin(name):
             return None  # Not in this image: the skin's look stays.
         has = set(entry[2])
     else:
-        has = {widget for widget in ("description", "footnote", "HelpWindow", "key_yellow", "key_blue") if screenHas(module, className, widget)}
+        has = {
+            widget for widget in (
+                "description",
+                "footnote",
+                "HelpWindow",
+                "key_yellow",
+                "key_blue") if screenHas(
+                module,
+                className,
+                widget)}
         if not screenHas(module, className, "config"):
             return None
-    return setupSkin(name, extraKeys=sorted(has & {"key_yellow", "key_blue"}), widgets=has)
+    return setupSkin(
+        name,
+        extraKeys=sorted(
+            has & {
+                "key_yellow",
+                "key_blue"}),
+        widgets=has)
 
 
 def originalScreens(name, alternatives, module, className):
@@ -464,7 +527,8 @@ def originalScreens(name, alternatives, module, className):
     try:
         import skin
         for candidate in (name,) + tuple(alternatives):
-            found = _originals.get(candidate) if candidate in _originals else skin.domScreens.get(candidate)
+            found = _originals.get(
+                candidate) if candidate in _originals else skin.domScreens.get(candidate)
             if found is not None:
                 yield found[0], found[1]
     except Exception:
@@ -490,8 +554,10 @@ def restyledSkin(name):
     from .restyle import restyle
     alternatives, module, className = RESTYLED_SCREENS[name]
     T.applyTheme()
-    for element, path in originalScreens(name, alternatives, module, className):
-        element = fromstring(tostring(element))  # A copy: the original stays as it is.
+    for element, path in originalScreens(
+            name, alternatives, module, className):
+        # A copy: the original stays as it is.
+        element = fromstring(tostring(element))
         element.set("name", name)
         xml = restyle(element, header())
         if xml:
@@ -512,9 +578,12 @@ SKINS = {
     "PVRState": ("dialogSkin", stateSkin),
     "TimeshiftState": ("dialogSkin", lambda: stateSkin("TimeshiftState")),
 }
-SKINS.update({name: ("systemSkin", lambda name=name: settingsScreenSkin(name)) for name in SETUP_SCREENS})
-SKINS.update({name: ("systemSkin", lambda name=name: restyledSkin(name)) for name in RESTYLED_SCREENS})
-SKINS.update({name: ("systemSkin", lambda name=name: setupSkin(name, preview=True)) for name in PREVIEW_SCREENS if moduleExists(PREVIEW_SCREENS[name][0])})
+SKINS.update({name: ("systemSkin", lambda name=name: settingsScreenSkin(name))
+             for name in SETUP_SCREENS})
+SKINS.update({name: ("systemSkin", lambda name=name: restyledSkin(name))
+             for name in RESTYLED_SCREENS})
+SKINS.update({name: ("systemSkin", lambda name=name: setupSkin(name, preview=True))
+             for name in PREVIEW_SCREENS if moduleExists(PREVIEW_SCREENS[name][0])})
 
 
 def apply():
@@ -534,7 +603,8 @@ def apply():
                     _originals[name] = skin.domScreens.get(name)
                 built = builder()
                 if built is None:
-                    # Not in this image, or could not be made: the screen keeps the skin's look.
+                    # Not in this image, or could not be made: the screen keeps
+                    # the skin's look.
                     original = _originals.pop(name)
                     if original is None:
                         skin.domScreens.pop(name, None)
@@ -542,7 +612,9 @@ def apply():
                         skin.domScreens[name] = original
                     skipped.append(name)
                     continue
-                xml, path = built if isinstance(built, tuple) else (built, f"{PLUGIN_PATH}/")
+                xml, path = built if isinstance(
+                    built, tuple) else (
+                    built, f"{PLUGIN_PATH}/")
                 skin.domScreens[name] = (fromstring(xml), path)
                 done += 1
             elif name in _originals:
@@ -555,8 +627,10 @@ def apply():
             print(
                 f"[HeadE2] Error: Unable to apply the HeadE2 look to '{name}'.")
             print_exc()
-    # One line in the log: which screens have the HeadE2 look and which kept the skin's.
-    print(f"[HeadE2] HeadE2 look on {done} screens; kept the skin's look (not in this image or not convertible): {', '.join(sorted(skipped)) or 'none'}.")
+    # One line in the log: which screens have the HeadE2 look and which kept
+    # the skin's.
+    print(
+        f"[HeadE2] HeadE2 look on {done} screens; kept the skin's look (not in this image or not convertible): {', '.join(sorted(skipped)) or 'none'}.")
 
 
 def ensureApplied():
@@ -564,8 +638,8 @@ def ensureApplied():
     HeadE2 started, as some images do with WQHD skins).  Cheap when nothing changed."""
     try:
         import skin
-        lost = any(name in _originals and skin.domScreens.get(name, (None, None))[1] != f"{PLUGIN_PATH}/"
-                   for name in ("Setup", "MessageBox"))
+        lost = any(name in _originals and skin.domScreens.get(name, (None, None))[
+                   1] != f"{PLUGIN_PATH}/" for name in ("Setup", "MessageBox"))
     except Exception:
         return
     if lost:
