@@ -22,7 +22,7 @@ its ActionMaps when it is built.  HeadE2 swaps single entries of those
 dictionaries (and keeps the originals), so nothing in enigma2 is patched and
 everything can be put back at any time.
 """
-from traceback import print_exc
+from .log import log, print_exc
 
 from enigma import eTimer
 
@@ -135,7 +135,7 @@ class HookManager:
         self.install()
         redirected = ", ".join(
             [f"{m}.{a}" for m, a in self.saved] + [f"{m}()" for m in self.savedMethods]) or "none"
-        print(f"[HeadE2] Keys redirected: {redirected}.")
+        log(f"[HeadE2] Keys redirected: {redirected}.")
         try:
             hotkey = config.misc.ButtonSetup.green.value
         except Exception:
@@ -143,7 +143,7 @@ class HookManager:
                 hotkey = config.misc.hotkey.green.value  # Screens/Hotkey.py
             except Exception:
                 hotkey = "?"
-        print(
+        log(
             f"[HeadE2] GREEN: hotkey '{hotkey or '-'}', green key setting {getattr(getattr(config.usage, 'subservice', None), 'value', '?')}.")
 
     def detach(self):
@@ -215,7 +215,7 @@ class HookManager:
             try:
                 return handler(*args, **kwargs) if passArgs else handler()
             except Exception:
-                print(
+                log(
                     f"[HeadE2] Error: Handler for method '{name}' failed, using the original function.")
                 print_exc()
                 return original(*args, **kwargs)
@@ -258,7 +258,7 @@ class HookManager:
     def replace(self, mapName, action, handler):
         actions = self.getActions(mapName)
         if actions is None or action not in actions:
-            print(
+            log(
                 f"[HeadE2] Warning: InfoBar action '{mapName}.{action}' not found, key not redirected.")
             return
         key = (mapName, action)
@@ -272,7 +272,7 @@ class HookManager:
             try:
                 return handler()
             except Exception:
-                print(
+                log(
                     f"[HeadE2] Error: Handler for '{key[0]}.{key[1]}' failed, using the original function.")
                 print_exc()
                 return self.callOriginal(*key)
@@ -291,6 +291,8 @@ class HookManager:
     #
     def onMenu(self):
         from .home import HeadE2Home, runAfterHome
+        from .skins import ensureApplied
+        ensureApplied()  # Screens the skin took back after start-up.
 
         def closed(result=None):
             self.home = None
@@ -422,7 +424,24 @@ class HookManager:
     # Original InfoBar functions used by the home tiles.
     #
     def openClassicMenu(self):
-        return self.callOriginal("MenuActions", "showMenu")
+        """The image's main menu.  With 'Classic menu with the skin's look' on, the menu and
+        every screen opened from it keep the skin's look until the menu closes."""
+        from .settings import cfg
+        from .skins import resume, suspend
+        if not cfg.classicMenuOriginal.value:
+            return self.callOriginal("MenuActions", "showMenu")
+        suspend()
+        try:
+            result = self.callOriginal("MenuActions", "showMenu")
+        except Exception:
+            resume()
+            raise
+        dialog = getattr(self.session, "current_dialog", None)
+        if dialog is None or dialog is self.infobar or not hasattr(dialog, "onClose"):
+            resume()  # Nothing opened (protected by a PIN that was not given...).
+        else:
+            dialog.onClose.append(resume)
+        return result
 
     def openPluginBrowser(self):
         return self.callOriginalMethod("showPluginBrowser")

@@ -21,7 +21,7 @@ The grid rows are drawn in Python (eListboxPythonMultiContent), so every coordin
 multiplied by the skin scale (desktop width / 1920) by hand.
 """
 from time import localtime, mktime, strftime, time
-from traceback import print_exc
+from .log import print_exc
 
 from enigma import BT_HALIGN_CENTER, BT_KEEP_ASPECT_RATIO, BT_SCALE, BT_VALIGN_CENTER, RT_HALIGN_LEFT, RT_VALIGN_CENTER, RT_WRAP, ePicLoad, ePoint, eListboxPythonMultiContent, eTimer, gFont, getDesktop
 

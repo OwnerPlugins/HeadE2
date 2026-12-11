@@ -22,10 +22,13 @@ items, conditions, plugin entries, PIN protection, sorting) and changes only
 the look.  Sub-menus are opened by Menu with self.__class__, so every level
 below the first one is a card grid too.
 """
-from traceback import print_exc
+from .log import print_exc
 
 from Components.ActionMap import HelpableActionMap
-from Screens.Menu import MENU_DESCRIPTION, MENU_IMAGE, MENU_KEY, MENU_MODULE, MENU_TEXT, MENU_WEIGHT, MenuHorizontal, WIDGET_DESCRIPTION, WIDGET_TEXT, findMenu
+try:
+    from Screens.Menu import MENU_DESCRIPTION, MENU_IMAGE, MENU_KEY, MENU_MODULE, MENU_TEXT, MENU_WEIGHT, MenuHorizontal, WIDGET_DESCRIPTION, WIDGET_TEXT, findMenu
+except ImportError:  # Older images (OpenATV 7.x...): the classic menus are used instead.
+    MenuHorizontal = None
 
 from . import _
 from .home import resolutionName
@@ -63,7 +66,7 @@ def buildSkin():
     </screen>"""
 
 
-class HeadE2MenuGrid(MenuHorizontal):
+class HeadE2MenuGrid(MenuHorizontal or object):
     def __init__(self, session, parentMenu, PluginLanguageDomain=None):
         from Components.Label import Label
         registerFonts()
@@ -148,6 +151,8 @@ class HeadE2MenuGrid(MenuHorizontal):
 
 def openMenuGrid(session, key):
     """Opens the menu.xml menu 'key' as a card grid.  Returns False if it does not exist."""
+    if MenuHorizontal is None:
+        return False
     try:
         menu = findMenu(key)
         if menu is None:

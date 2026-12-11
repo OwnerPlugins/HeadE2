@@ -28,6 +28,7 @@ from enigma import addFont
 from Tools.LoadPixmap import LoadPixmap
 
 from . import PLUGIN_PATH
+from .log import log
 from .settings import cfg
 
 FONT_REGULAR = "HeadE2Regular"
@@ -43,13 +44,8 @@ ACCENTS = {
     "gold": "#E8B04A",
 }
 
-# Text colours of the dark themes; a theme can set its own (the light one
-# does).
-DARK_TEXT = {
-    "TEXT": "#FFFFFF",
-    "TEXT_2": "#C9D6EC",
-    "TEXT_3": "#A9B8D3",
-    "MUTED": "#6E80A3"}
+# Text colours of the dark themes; a theme can set its own (the light one does).
+DARK_TEXT = {"TEXT": "#FFFFFF", "TEXT_2": "#C9D6EC", "TEXT_3": "#A9B8D3", "MUTED": "#6E80A3"}
 
 # Colour themes.  BG: screen background, TOP: top of the header gradient, PANEL: side
 # panels and icon boxes, PANEL_SEL: icon box of the focused card, TRACK: empty part of
@@ -101,8 +97,7 @@ THEMES = {
         "TEXT_2": "#2E3B50",
         "TEXT_3": "#4F5D73",
         "MUTED": "#7D8A9E"},
-    # Christmas: pine green with red cards, warm cream text and snow on the
-    # home.
+    # Christmas: pine green with red cards, warm cream text and snow on the home.
     "christmas": {
         "BG": "#0A1D15",
         "TOP": "#123323",
@@ -143,7 +138,7 @@ def registerFonts(force=False):
             try:
                 addFont(path, name, 100, False, 0)
             except Exception as err:
-                print(
+                log(
                     f"[HeadE2] Error: Unable to register font '{path}'!  ({err})")
     _fontsRegistered = True
 
@@ -222,7 +217,7 @@ def loadPixmap(path):
         try:
             pixmap = LoadPixmap(path, cached=False)
         except Exception as err:
-            print(f"[HeadE2] Error: Unable to load image '{path}'!  ({err})")
+            log(f"[HeadE2] Error: Unable to load image '{path}'!  ({err})")
             pixmap = None
         if pixmap is not None:
             _pixmapCache[path] = pixmap

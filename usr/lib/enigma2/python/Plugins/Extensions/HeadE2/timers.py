@@ -17,7 +17,7 @@
 #########################################################
 """Record timers and reminders as cards."""
 from time import localtime, strftime, time
-from traceback import print_exc
+from .log import print_exc
 
 from Components.ActionMap import ActionMap
 from Components.Label import Label

@@ -18,7 +18,7 @@
 """Recordings (movie folder) as cards, with resume progress and a detail panel with poster."""
 from os.path import basename, dirname, normpath
 from time import localtime, strftime
-from traceback import print_exc
+from .log import print_exc
 
 from enigma import ePicLoad, eServiceCenter, eServiceReference, eTimer, iServiceInformation
 

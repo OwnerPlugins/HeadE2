@@ -16,7 +16,7 @@
 #  please maintain this credit header.                  #
 #########################################################
 """Weather: current conditions and 5-day forecast from OAWeather, in the HeadE2 style."""
-from traceback import print_exc
+from .log import print_exc
 
 from Components.ActionMap import ActionMap
 from Components.Label import Label

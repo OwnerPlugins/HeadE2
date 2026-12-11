@@ -17,7 +17,7 @@
 #########################################################
 """HeadE2 home: opened with the MENU key on top of the channel being watched."""
 from os.path import join
-from traceback import print_exc
+from .log import print_exc
 
 from enigma import ePicLoad, eTimer, getDesktop
 
@@ -273,10 +273,7 @@ class HeadE2Home(Screen):
         self.setRow(0)
         self.refreshTimer.start(30000)
         if self["lights"].instance:
-            self.lightFrames = [
-                loadPixmap(
-                    imagePath(f"lights_{frame}_christmas.png")) for frame in (
-                    0, 1)]
+            self.lightFrames = [loadPixmap(imagePath(f"lights_{frame}_christmas.png")) for frame in (0, 1)]
             if all(self.lightFrames):
                 self.blinkLights()
                 self.lightsTimer.start(LIGHTS_BLINK)
@@ -665,7 +662,10 @@ class HeadE2Home(Screen):
             from .plugin import openSettings
             openSettings(self.session)
         elif key in ("setup", "information", "mainmenu", "shutdown"):
-            if not openMenuGrid(self.session, key):
+            from . import menugrid
+            if menugrid.MenuHorizontal is None:
+                self.close("classic")  # Image without the menu screen HeadE2 builds on: its own menu.
+            elif not openMenuGrid(self.session, key):
                 self.session.open(
                     MessageBox, _("Menu '%s' not found.") %
                     key, MessageBox.TYPE_ERROR, timeout=5)

@@ -91,6 +91,9 @@ msgstr "ऑडियो, उपशीर्षक, पहलू, स्लीप
 msgid "Aug"
 msgstr "अगस्त"
 
+msgid "BLUE in the HeadE2 home opens the classic menu of the image: with this on, the classic menu and every screen opened from it keep the look of the skin."
+msgstr ""
+
 msgid "Back"
 msgstr "पीछे"
 
@@ -123,9 +126,6 @@ msgstr "चैनल %s…"
 
 msgid "Channel information"
 msgstr "चैनल की जानकारी"
-
-msgid "Channel information, hotkey settings, input devices, language, tuner configuration, scans, signal finder, plugin management, software update, flashing, backups, multiboot, network, mounts, devices, passwords and scripts take the HeadE2 look. Made from the skin's own screens: if one looks wrong, turn this off."
-msgstr ""
 
 msgid "Channel list as cards"
 msgstr "कार्ड के रूप में चैनल सूची"
@@ -165,6 +165,9 @@ msgstr ""
 
 msgid "City not set (BLUE key)"
 msgstr "शहर सेट नहीं है (नीली कुंजी)"
+
+msgid "Classic menu with the skin's look"
+msgstr ""
 
 msgid "Close"
 msgstr "बंद करना"
@@ -207,6 +210,12 @@ msgstr "दिसम्बर"
 
 msgid "Delete the timer '%s'?"
 msgstr "टाइमर '%s' हटाएँ?"
+
+msgid "Device manager, hard disks, swap, flash expander and input devices."
+msgstr ""
+
+msgid "Devices"
+msgstr ""
 
 msgid "Dialogs with HeadE2 look"
 msgstr ""
@@ -313,6 +322,9 @@ msgstr "HeadE2 InfoBar (प्रायोगिक)"
 msgid "HeadE2 TV guide"
 msgstr "HeadE2 टीवी गाइड"
 
+msgid "HeadE2 always writes its own log in /tmp/HeadE2.log (also in the enigma2 log). With this on it writes every detail too: which screens take the HeadE2 look and from which source, keys, menus. Send that file when something looks wrong."
+msgstr ""
+
 msgid "HeadE2 apps and plugins"
 msgstr "HeadE2 ऐप्स और प्लगइन्स"
 
@@ -355,7 +367,7 @@ msgstr "HeadE2 खोजें"
 msgid "HeadE2 settings"
 msgstr "HeadE2 सेटिंग्स"
 
-msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style: poster, programme now and next, progress, video format, audio track, tuner, signal, encryption, recording, weather and clock. Needs a GUI restart. If something looks wrong, turn it off there.\n• Audio tracks with HeadE2 look: the audio key opens the OpenATV audio and subtitle screen as a card on the right of the picture.\n• Dialogs with HeadE2 look: messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign.\n• System screens with HeadE2 look: channel information, hotkey settings, input devices, language, tuner configuration, automatic and manual scan, blind scan, signal finder, plugin management, software update, online flash, image backup, multiboot, settings backup, network, network mounts, passwords, devices and scripts. They are made from the screens of your skin, so every function stays the same; if one looks wrong, turn the option off.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
+msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style: poster, programme now and next, progress, video format, audio track, tuner, signal, encryption, recording, weather and clock. Needs a GUI restart. If something looks wrong, turn it off there.\n• Audio tracks with HeadE2 look: the audio key opens the OpenATV audio and subtitle screen as a card on the right of the picture.\n• Dialogs with HeadE2 look: messages and questions, lists of choices (also the extensions list on long BLUE), text input and the 'please wait' bar. Volume, mute and the pause / fast forward sign have their own option.\n• System screens with HeadE2 look: information, hotkeys, input devices, language, tuners and scans, plugin management, software update, flashing, backups, multiboot, network and mounts, devices, timers, softcam, scripts. They are made from the screens of your skin, so every function stays the same; each group (settings pages, information, network, devices, software, tuners, timers, softcam, plugins, other) can keep the skin's look. Classic menu with the skin's look: BLUE in the home opens the image's menu and its screens as the skin draws them.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
 msgstr ""
 
 msgid "HeadE2 timers"
@@ -375,6 +387,9 @@ msgstr "छिपाना"
 
 msgid "Home"
 msgstr "घर"
+
+msgid "Hotkeys, language, quick launch menu, scripts, console and the other screens."
+msgstr ""
 
 msgid "Hour by hour"
 msgstr "घंटे दर घंटे"
@@ -411,6 +426,12 @@ msgstr "टीवी गाइड में एक रंगीन पट्ट�
 
 msgid "Information"
 msgstr "जानकारी"
+
+msgid "Information menu: receiver, image, memory, storage, network, tuner, channel information..."
+msgstr ""
+
+msgid "Information pages"
+msgstr ""
 
 msgid "Install OAWeather from Plugins > Download plugins to see the weather."
 msgstr "प्लगइन्स से OAWeather इंस्टॉल करें > मौसम देखने के लिए प्लगइन्स डाउनलोड करें।"
@@ -478,7 +499,7 @@ msgstr "मेनू '%s' नहीं मिला."
 msgid "Menu Navigation Actions"
 msgstr "मेनू नेविगेशन क्रियाएँ"
 
-msgid "Messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign take the HeadE2 look. The screens stay the ones of the image."
+msgid "Messages and questions, lists of choices (also the extensions list on long BLUE), text input and the 'please wait' bar take the HeadE2 look. The screens stay the ones of the image."
 msgstr ""
 
 msgid "Mon"
@@ -522,6 +543,12 @@ msgstr "संगीत"
 
 msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
 msgstr "OAWeather प्लगइन की आवश्यकता है (प्लगइन्स › प्लगइन्स डाउनलोड करें)।\n\n• अब: तापमान, स्थितियाँ, अहसास, नमी, हवा।\n• छह दिन: बाएं/दाएं दिन चुनें, इसके तहत घंटे दर घंटे पूर्वानुमान लगाएं।\n• ठीक है: पूर्ण OAWeather प्लगइन। नीला: मौसम सेटिंग्स (शहर, सेवा)।"
+
+msgid "Network"
+msgstr ""
+
+msgid "Network overview, adapters, WiFi, mounts, shares, network services and passwords."
+msgstr ""
 
 msgid "New version %s available: press GREEN to update."
 msgstr "नया संस्करण %s उपलब्ध: अद्यतन करने के लिए हरा दबाएँ।"
@@ -613,11 +640,23 @@ msgstr "HeadE2 होम खोलें"
 msgid "Orange"
 msgstr "नारंगी"
 
+msgid "Other screens"
+msgstr ""
+
+msgid "Other settings pages"
+msgstr ""
+
 msgid "PVR opens the recordings as cards"
 msgstr "पीवीआर रिकॉर्डिंग को कार्ड के रूप में खोलता है"
 
+msgid "Plugin and package management, software update, flashing, image backup, multiboot, settings backup and restore, logs."
+msgstr ""
+
 msgid "Plugin key opens the app grid"
 msgstr "प्लगइन कुंजी ऐप ग्रिड खोलती है"
+
+msgid "Plugin screens"
+msgstr ""
 
 msgid "Poster and backdrop from TMDB"
 msgstr "TMDB से पोस्टर और पृष्ठभूमि"
@@ -709,6 +748,12 @@ msgstr "अपने फोन कैमरे से कोड को स्क
 msgid "Scheduled"
 msgstr "अनुसूचित"
 
+msgid "Screens of plugins HeadE2 knows (EPG import sources and log, media player and picture player settings, File Commander...)."
+msgstr ""
+
+msgid "Screens of the image (information, tuner, scans, plugin management, software update, flashing, backups, network, devices, timers, softcam...) take the HeadE2 look. Made from the skin's own screens: below you can leave each group with the skin's look."
+msgstr ""
+
 msgid "Search"
 msgstr "खोज"
 
@@ -720,6 +765,9 @@ msgstr "सेटिंग्स"
 
 msgid "Settings and appearance"
 msgstr "सेटिंग्स और दिखावट"
+
+msgid "Settings pages of the image and of plugins with their own screen (video, input devices, parental control, network adapter, plugin browser settings...)."
+msgstr ""
 
 msgid "Settings with HeadE2 look"
 msgstr "HeadE2 लुक वाली सेटिंग्स"
@@ -753,6 +801,15 @@ msgstr "सोने का टाइमर"
 
 msgid "Smart TV interface - settings"
 msgstr "स्मार्ट टीवी इंटरफ़ेस - सेटिंग्स"
+
+msgid "Softcam"
+msgstr ""
+
+msgid "Softcam and cardserver settings with the ECM information, CCcam and OSCam information."
+msgstr ""
+
+msgid "Software, flashing and backups"
+msgstr ""
 
 msgid "Sport"
 msgstr "खेल"
@@ -850,6 +907,9 @@ msgstr "विषय"
 msgid "Thu"
 msgstr "गुरु"
 
+msgid "Timer lists and their settings: recordings, power timers, cron timers, AutoTimer, sleep timer."
+msgstr ""
+
 msgid "Timers"
 msgstr "टाइमर"
 
@@ -863,6 +923,12 @@ msgid "Tue"
 msgstr "मंगल"
 
 msgid "Tuner %s"
+msgstr ""
+
+msgid "Tuner configuration, automatic and manual scans, signal finder, blind scan, fast scan."
+msgstr ""
+
+msgid "Tuners and scans"
 msgstr ""
 
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
@@ -882,6 +948,12 @@ msgstr "संस्करण, क्रेडिट और लाइसें�
 
 msgid "Video settings"
 msgstr "वीडियो सेटिंग"
+
+msgid "Volume and pause signs with HeadE2 look"
+msgstr ""
+
+msgid "Volume, mute and the pause / fast forward sign take the HeadE2 look."
+msgstr ""
 
 msgid "W"
 msgstr "डब्ल्यू"
@@ -909,9 +981,6 @@ msgstr "हवा"
 
 msgid "Without subservices the GREEN key opens the screen chosen in OpenATV (Settings › Usage › green key: timers or plugin browser) in its HeadE2 version. With subservices it stays OpenATV's."
 msgstr "उपसेवाओं के बिना हरी कुंजी अपने HeadE2 संस्करण में OpenATV (सेटिंग्स › उपयोग › हरी कुंजी: टाइमर या प्लगइन ब्राउज़र) में चुनी गई स्क्रीन को खोलती है। उपसेवाओं के साथ यह OpenATV रहता है।"
-
-msgid "Writes extra HeadE2 lines in the enigma2 log."
-msgstr "enigma2 लॉग में अतिरिक्त HeadE2 पंक्तियाँ लिखता है।"
 
 msgid "back"
 msgstr "पीछे"
@@ -1035,6 +1104,9 @@ msgstr "%d%% देखा"
 
 msgid "weather settings (city)"
 msgstr "मौसम सेटिंग (शहर)"
+
+#~ msgid "Writes extra HeadE2 lines in the enigma2 log."
+#~ msgstr "enigma2 लॉग में अतिरिक्त HeadE2 पंक्तियाँ लिखता है।"
 
 #~ msgid "Language used for titles and images."
 #~ msgstr "शीर्षकों और छवियों के लिए प्रयुक्त भाषा."

@@ -17,7 +17,7 @@
 #########################################################
 """Read-only data for the HeadE2 screens: current event, bouquet, plugins, weather."""
 from time import localtime, strftime, time
-from traceback import print_exc
+from .log import print_exc
 
 from enigma import eEPGCache, eServiceCenter, eServiceReference
 

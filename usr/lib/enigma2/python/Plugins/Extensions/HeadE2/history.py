@@ -26,7 +26,7 @@ from json import dump, load
 from os import makedirs, replace
 from os.path import basename, exists, splitext
 from time import time
-from traceback import print_exc
+from .log import print_exc
 
 from enigma import eServiceCenter, eServiceReference, iPlayableService
 

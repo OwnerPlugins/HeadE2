@@ -91,6 +91,9 @@ msgstr "音频、字幕、宽高比、睡眠定时器"
 msgid "Aug"
 msgstr "八月"
 
+msgid "BLUE in the HeadE2 home opens the classic menu of the image: with this on, the classic menu and every screen opened from it keep the look of the skin."
+msgstr ""
+
 msgid "Back"
 msgstr "返回"
 
@@ -123,9 +126,6 @@ msgstr "频道 %s…"
 
 msgid "Channel information"
 msgstr "频道信息"
-
-msgid "Channel information, hotkey settings, input devices, language, tuner configuration, scans, signal finder, plugin management, software update, flashing, backups, multiboot, network, mounts, devices, passwords and scripts take the HeadE2 look. Made from the skin's own screens: if one looks wrong, turn this off."
-msgstr ""
 
 msgid "Channel list as cards"
 msgstr "频道列表为卡片"
@@ -165,6 +165,9 @@ msgstr ""
 
 msgid "City not set (BLUE key)"
 msgstr "城市未设置（蓝色键）"
+
+msgid "Classic menu with the skin's look"
+msgstr ""
 
 msgid "Close"
 msgstr "关闭"
@@ -207,6 +210,12 @@ msgstr "十二月"
 
 msgid "Delete the timer '%s'?"
 msgstr "删除计时器“%s”？"
+
+msgid "Device manager, hard disks, swap, flash expander and input devices."
+msgstr ""
+
+msgid "Devices"
+msgstr ""
 
 msgid "Dialogs with HeadE2 look"
 msgstr ""
@@ -313,6 +322,9 @@ msgstr "HeadE2 InfoBar （实验）"
 msgid "HeadE2 TV guide"
 msgstr "HeadE2 电视指南"
 
+msgid "HeadE2 always writes its own log in /tmp/HeadE2.log (also in the enigma2 log). With this on it writes every detail too: which screens take the HeadE2 look and from which source, keys, menus. Send that file when something looks wrong."
+msgstr ""
+
 msgid "HeadE2 apps and plugins"
 msgstr "HeadE2 应用程序和插件"
 
@@ -355,7 +367,7 @@ msgstr "HeadE2 搜索"
 msgid "HeadE2 settings"
 msgstr "HeadE2 设置"
 
-msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style: poster, programme now and next, progress, video format, audio track, tuner, signal, encryption, recording, weather and clock. Needs a GUI restart. If something looks wrong, turn it off there.\n• Audio tracks with HeadE2 look: the audio key opens the OpenATV audio and subtitle screen as a card on the right of the picture.\n• Dialogs with HeadE2 look: messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign.\n• System screens with HeadE2 look: channel information, hotkey settings, input devices, language, tuner configuration, automatic and manual scan, blind scan, signal finder, plugin management, software update, online flash, image backup, multiboot, settings backup, network, network mounts, passwords, devices and scripts. They are made from the screens of your skin, so every function stays the same; if one looks wrong, turn the option off.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
+msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style: poster, programme now and next, progress, video format, audio track, tuner, signal, encryption, recording, weather and clock. Needs a GUI restart. If something looks wrong, turn it off there.\n• Audio tracks with HeadE2 look: the audio key opens the OpenATV audio and subtitle screen as a card on the right of the picture.\n• Dialogs with HeadE2 look: messages and questions, lists of choices (also the extensions list on long BLUE), text input and the 'please wait' bar. Volume, mute and the pause / fast forward sign have their own option.\n• System screens with HeadE2 look: information, hotkeys, input devices, language, tuners and scans, plugin management, software update, flashing, backups, multiboot, network and mounts, devices, timers, softcam, scripts. They are made from the screens of your skin, so every function stays the same; each group (settings pages, information, network, devices, software, tuners, timers, softcam, plugins, other) can keep the skin's look. Classic menu with the skin's look: BLUE in the home opens the image's menu and its screens as the skin draws them.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
 msgstr ""
 
 msgid "HeadE2 timers"
@@ -375,6 +387,9 @@ msgstr "隐藏"
 
 msgid "Home"
 msgstr "首页"
+
+msgid "Hotkeys, language, quick launch menu, scripts, console and the other screens."
+msgstr ""
 
 msgid "Hour by hour"
 msgstr "每小时"
@@ -411,6 +426,12 @@ msgstr "在电视指南中，彩色条显示每个节目的类型（电影、新
 
 msgid "Information"
 msgstr "信息"
+
+msgid "Information menu: receiver, image, memory, storage, network, tuner, channel information..."
+msgstr ""
+
+msgid "Information pages"
+msgstr ""
 
 msgid "Install OAWeather from Plugins > Download plugins to see the weather."
 msgstr "从插件 > 下载插件安装 OAWeather 以查看天气。"
@@ -478,7 +499,7 @@ msgstr "未找到菜单“%s”。"
 msgid "Menu Navigation Actions"
 msgstr "菜单导航操作"
 
-msgid "Messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign take the HeadE2 look. The screens stay the ones of the image."
+msgid "Messages and questions, lists of choices (also the extensions list on long BLUE), text input and the 'please wait' bar take the HeadE2 look. The screens stay the ones of the image."
 msgstr ""
 
 msgid "Mon"
@@ -522,6 +543,12 @@ msgstr "音乐"
 
 msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
 msgstr "需要 OAWeather 插件（插件 › 下载插件）。\n\n• 现在：温度、条件、感觉、湿度、风。\n• 六天：向左/向右选择日期，在其下方显示每小时的预报。\n• 好的：完整的OAWeather 插件。蓝色：天气设置（城市、服务）。"
+
+msgid "Network"
+msgstr ""
+
+msgid "Network overview, adapters, WiFi, mounts, shares, network services and passwords."
+msgstr ""
 
 msgid "New version %s available: press GREEN to update."
 msgstr "新版本 %s 可用：按绿色进行更新。"
@@ -613,11 +640,23 @@ msgstr "打开 HeadE2 主目录"
 msgid "Orange"
 msgstr "橙色"
 
+msgid "Other screens"
+msgstr ""
+
+msgid "Other settings pages"
+msgstr ""
+
 msgid "PVR opens the recordings as cards"
 msgstr "PVR 以卡片形式打开录音"
 
+msgid "Plugin and package management, software update, flashing, image backup, multiboot, settings backup and restore, logs."
+msgstr ""
+
 msgid "Plugin key opens the app grid"
 msgstr "插件键打开应用程序网格"
+
+msgid "Plugin screens"
+msgstr ""
 
 msgid "Poster and backdrop from TMDB"
 msgstr "海报和背景来自TMDB"
@@ -709,6 +748,12 @@ msgstr "使用手机摄像头扫描代码"
 msgid "Scheduled"
 msgstr "预定"
 
+msgid "Screens of plugins HeadE2 knows (EPG import sources and log, media player and picture player settings, File Commander...)."
+msgstr ""
+
+msgid "Screens of the image (information, tuner, scans, plugin management, software update, flashing, backups, network, devices, timers, softcam...) take the HeadE2 look. Made from the skin's own screens: below you can leave each group with the skin's look."
+msgstr ""
+
 msgid "Search"
 msgstr "搜索"
 
@@ -720,6 +765,9 @@ msgstr "设置"
 
 msgid "Settings and appearance"
 msgstr "设置和外观"
+
+msgid "Settings pages of the image and of plugins with their own screen (video, input devices, parental control, network adapter, plugin browser settings...)."
+msgstr ""
 
 msgid "Settings with HeadE2 look"
 msgstr "具有 HeadE2 外观的设置"
@@ -753,6 +801,15 @@ msgstr "睡眠定时器"
 
 msgid "Smart TV interface - settings"
 msgstr "智能电视界面-设置"
+
+msgid "Softcam"
+msgstr ""
+
+msgid "Softcam and cardserver settings with the ECM information, CCcam and OSCam information."
+msgstr ""
+
+msgid "Software, flashing and backups"
+msgstr ""
 
 msgid "Sport"
 msgstr "运动"
@@ -850,6 +907,9 @@ msgstr "主题"
 msgid "Thu"
 msgstr "星期四"
 
+msgid "Timer lists and their settings: recordings, power timers, cron timers, AutoTimer, sleep timer."
+msgstr ""
+
 msgid "Timers"
 msgstr "定时器"
 
@@ -863,6 +923,12 @@ msgid "Tue"
 msgstr "星期二"
 
 msgid "Tuner %s"
+msgstr ""
+
+msgid "Tuner configuration, automatic and manual scans, signal finder, blind scan, fast scan."
+msgstr ""
+
+msgid "Tuners and scans"
 msgstr ""
 
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
@@ -882,6 +948,12 @@ msgstr "版本、制作人员和许可证：主页中的“关于”卡或 HeadE
 
 msgid "Video settings"
 msgstr "视频设置"
+
+msgid "Volume and pause signs with HeadE2 look"
+msgstr ""
+
+msgid "Volume, mute and the pause / fast forward sign take the HeadE2 look."
+msgstr ""
 
 msgid "W"
 msgstr "瓦"
@@ -909,9 +981,6 @@ msgstr "风"
 
 msgid "Without subservices the GREEN key opens the screen chosen in OpenATV (Settings › Usage › green key: timers or plugin browser) in its HeadE2 version. With subservices it stays OpenATV's."
 msgstr "如果没有子服务，绿键将打开其 HeadE2 版本中 OpenATV（设置 › 用法 › 绿键：计时器或插件浏览器）中选择的屏幕。对于子服务，它仍然是 OpenATV 的。"
-
-msgid "Writes extra HeadE2 lines in the enigma2 log."
-msgstr "在 enigma2 日志中写入额外的 HeadE2 行。"
 
 msgid "back"
 msgstr "回来"
@@ -1035,6 +1104,9 @@ msgstr "观看了 %d%%"
 
 msgid "weather settings (city)"
 msgstr "天气设置（城市）"
+
+#~ msgid "Writes extra HeadE2 lines in the enigma2 log."
+#~ msgstr "在 enigma2 日志中写入额外的 HeadE2 行。"
 
 #~ msgid "Language used for titles and images."
 #~ msgstr "用于标题和图像的语言。"

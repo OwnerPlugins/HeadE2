@@ -23,7 +23,7 @@ config.plugins.HeadE2.reminders (JSON) and checked every 20 seconds.
 """
 from json import dumps, loads
 from time import localtime, strftime, time
-from traceback import print_exc
+from .log import print_exc
 
 from enigma import eTimer
 

@@ -23,7 +23,7 @@ from Tools.Directories import SCOPE_PLUGINS, resolveFilename
 
 __author__ = "Lululla"
 __license__ = "GPLv3"
-__version__ = "0.1.2"  # read by the release workflow: keep it a plain string
+__version__ = "0.1.3"  # read by the release workflow: keep it a plain string
 
 PLUGIN_NAME = "HeadE2"
 PLUGIN_PATH = dirname(__file__)

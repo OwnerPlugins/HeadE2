@@ -29,7 +29,7 @@ installer.sh in a Console, then offers a GUI restart.
 """
 from re import search
 from time import time
-from traceback import print_exc
+from .log import print_exc
 from urllib.request import Request, urlopen
 
 from enigma import eTimer

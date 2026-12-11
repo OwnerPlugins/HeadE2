@@ -91,6 +91,9 @@ msgstr "오디오, 자막, 화면비, 취침 타이머"
 msgid "Aug"
 msgstr "8월"
 
+msgid "BLUE in the HeadE2 home opens the classic menu of the image: with this on, the classic menu and every screen opened from it keep the look of the skin."
+msgstr ""
+
 msgid "Back"
 msgstr "뒤로"
 
@@ -123,9 +126,6 @@ msgstr "채널 %s…"
 
 msgid "Channel information"
 msgstr "채널정보"
-
-msgid "Channel information, hotkey settings, input devices, language, tuner configuration, scans, signal finder, plugin management, software update, flashing, backups, multiboot, network, mounts, devices, passwords and scripts take the HeadE2 look. Made from the skin's own screens: if one looks wrong, turn this off."
-msgstr ""
 
 msgid "Channel list as cards"
 msgstr "카드로 채널 목록"
@@ -165,6 +165,9 @@ msgstr ""
 
 msgid "City not set (BLUE key)"
 msgstr "도시가 설정되지 않음(파란색 키)"
+
+msgid "Classic menu with the skin's look"
+msgstr ""
 
 msgid "Close"
 msgstr "닫기"
@@ -207,6 +210,12 @@ msgstr "12월"
 
 msgid "Delete the timer '%s'?"
 msgstr "'%s' 타이머를 삭제하시겠습니까?"
+
+msgid "Device manager, hard disks, swap, flash expander and input devices."
+msgstr ""
+
+msgid "Devices"
+msgstr ""
 
 msgid "Dialogs with HeadE2 look"
 msgstr ""
@@ -313,6 +322,9 @@ msgstr "HeadE2 InfoBar(실험적)"
 msgid "HeadE2 TV guide"
 msgstr "HeadE2 TV 가이드"
 
+msgid "HeadE2 always writes its own log in /tmp/HeadE2.log (also in the enigma2 log). With this on it writes every detail too: which screens take the HeadE2 look and from which source, keys, menus. Send that file when something looks wrong."
+msgstr ""
+
 msgid "HeadE2 apps and plugins"
 msgstr "HeadE2 앱 및 플러그인"
 
@@ -355,7 +367,7 @@ msgstr "HeadE2 검색"
 msgid "HeadE2 settings"
 msgstr "HeadE2 설정"
 
-msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style: poster, programme now and next, progress, video format, audio track, tuner, signal, encryption, recording, weather and clock. Needs a GUI restart. If something looks wrong, turn it off there.\n• Audio tracks with HeadE2 look: the audio key opens the OpenATV audio and subtitle screen as a card on the right of the picture.\n• Dialogs with HeadE2 look: messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign.\n• System screens with HeadE2 look: channel information, hotkey settings, input devices, language, tuner configuration, automatic and manual scan, blind scan, signal finder, plugin management, software update, online flash, image backup, multiboot, settings backup, network, network mounts, passwords, devices and scripts. They are made from the screens of your skin, so every function stays the same; if one looks wrong, turn the option off.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
+msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style: poster, programme now and next, progress, video format, audio track, tuner, signal, encryption, recording, weather and clock. Needs a GUI restart. If something looks wrong, turn it off there.\n• Audio tracks with HeadE2 look: the audio key opens the OpenATV audio and subtitle screen as a card on the right of the picture.\n• Dialogs with HeadE2 look: messages and questions, lists of choices (also the extensions list on long BLUE), text input and the 'please wait' bar. Volume, mute and the pause / fast forward sign have their own option.\n• System screens with HeadE2 look: information, hotkeys, input devices, language, tuners and scans, plugin management, software update, flashing, backups, multiboot, network and mounts, devices, timers, softcam, scripts. They are made from the screens of your skin, so every function stays the same; each group (settings pages, information, network, devices, software, tuners, timers, softcam, plugins, other) can keep the skin's look. Classic menu with the skin's look: BLUE in the home opens the image's menu and its screens as the skin draws them.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
 msgstr ""
 
 msgid "HeadE2 timers"
@@ -375,6 +387,9 @@ msgstr "숨기기"
 
 msgid "Home"
 msgstr "홈"
+
+msgid "Hotkeys, language, quick launch menu, scripts, console and the other screens."
+msgstr ""
 
 msgid "Hour by hour"
 msgstr "시간 단위"
@@ -411,6 +426,12 @@ msgstr "TV 가이드에서 컬러 스트립은 각 프로그램의 장르(영화
 
 msgid "Information"
 msgstr "정보"
+
+msgid "Information menu: receiver, image, memory, storage, network, tuner, channel information..."
+msgstr ""
+
+msgid "Information pages"
+msgstr ""
 
 msgid "Install OAWeather from Plugins > Download plugins to see the weather."
 msgstr "날씨를 보려면 플러그인 > 플러그인 다운로드에서 OAWeather을(를) 설치하세요."
@@ -478,7 +499,7 @@ msgstr "메뉴 '%s'을(를) 찾을 수 없습니다."
 msgid "Menu Navigation Actions"
 msgstr "메뉴 탐색 작업"
 
-msgid "Messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign take the HeadE2 look. The screens stay the ones of the image."
+msgid "Messages and questions, lists of choices (also the extensions list on long BLUE), text input and the 'please wait' bar take the HeadE2 look. The screens stay the ones of the image."
 msgstr ""
 
 msgid "Mon"
@@ -522,6 +543,12 @@ msgstr "음악"
 
 msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
 msgstr "OAWeather 플러그인이 필요합니다(플러그인 › 플러그인 다운로드).\n\n• 현재: 온도, 조건, 느낌, 습도, 바람.\n• 6일: 왼쪽/오른쪽으로 날짜를 선택하고 그 아래에 시간별 예측이 표시됩니다.\n• 확인: 전체 OAWeather 플러그인. 파란색: 날씨 설정(도시, 서비스)."
+
+msgid "Network"
+msgstr ""
+
+msgid "Network overview, adapters, WiFi, mounts, shares, network services and passwords."
+msgstr ""
 
 msgid "New version %s available: press GREEN to update."
 msgstr "새 버전 %s 사용 가능: 업데이트하려면 녹색을 누르세요."
@@ -613,11 +640,23 @@ msgstr "HeadE2 집 열기"
 msgid "Orange"
 msgstr "오렌지"
 
+msgid "Other screens"
+msgstr ""
+
+msgid "Other settings pages"
+msgstr ""
+
 msgid "PVR opens the recordings as cards"
 msgstr "PVR은 녹음 내용을 카드로 엽니다."
 
+msgid "Plugin and package management, software update, flashing, image backup, multiboot, settings backup and restore, logs."
+msgstr ""
+
 msgid "Plugin key opens the app grid"
 msgstr "플러그인 키가 앱 그리드를 엽니다"
+
+msgid "Plugin screens"
+msgstr ""
 
 msgid "Poster and backdrop from TMDB"
 msgstr "TMDB의 포스터와 배경화면"
@@ -709,6 +748,12 @@ msgstr "휴대폰 카메라로 코드를 스캔하세요"
 msgid "Scheduled"
 msgstr "예정됨"
 
+msgid "Screens of plugins HeadE2 knows (EPG import sources and log, media player and picture player settings, File Commander...)."
+msgstr ""
+
+msgid "Screens of the image (information, tuner, scans, plugin management, software update, flashing, backups, network, devices, timers, softcam...) take the HeadE2 look. Made from the skin's own screens: below you can leave each group with the skin's look."
+msgstr ""
+
 msgid "Search"
 msgstr "검색"
 
@@ -720,6 +765,9 @@ msgstr "설정"
 
 msgid "Settings and appearance"
 msgstr "설정 및 외관"
+
+msgid "Settings pages of the image and of plugins with their own screen (video, input devices, parental control, network adapter, plugin browser settings...)."
+msgstr ""
 
 msgid "Settings with HeadE2 look"
 msgstr "HeadE2 모양의 설정"
@@ -753,6 +801,15 @@ msgstr "취침 타이머"
 
 msgid "Smart TV interface - settings"
 msgstr "스마트 TV 인터페이스 - 설정"
+
+msgid "Softcam"
+msgstr ""
+
+msgid "Softcam and cardserver settings with the ECM information, CCcam and OSCam information."
+msgstr ""
+
+msgid "Software, flashing and backups"
+msgstr ""
 
 msgid "Sport"
 msgstr "스포츠"
@@ -850,6 +907,9 @@ msgstr "테마"
 msgid "Thu"
 msgstr "목"
 
+msgid "Timer lists and their settings: recordings, power timers, cron timers, AutoTimer, sleep timer."
+msgstr ""
+
 msgid "Timers"
 msgstr "타이머"
 
@@ -863,6 +923,12 @@ msgid "Tue"
 msgstr "화요일"
 
 msgid "Tuner %s"
+msgstr ""
+
+msgid "Tuner configuration, automatic and manual scans, signal finder, blind scan, fast scan."
+msgstr ""
+
+msgid "Tuners and scans"
 msgstr ""
 
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
@@ -882,6 +948,12 @@ msgstr "버전, 크레딧 및 라이센스: 집의 정보 카드 또는 HeadE2 �
 
 msgid "Video settings"
 msgstr "비디오 설정"
+
+msgid "Volume and pause signs with HeadE2 look"
+msgstr ""
+
+msgid "Volume, mute and the pause / fast forward sign take the HeadE2 look."
+msgstr ""
 
 msgid "W"
 msgstr "여"
@@ -909,9 +981,6 @@ msgstr "바람"
 
 msgid "Without subservices the GREEN key opens the screen chosen in OpenATV (Settings › Usage › green key: timers or plugin browser) in its HeadE2 version. With subservices it stays OpenATV's."
 msgstr "하위 서비스가 없으면 녹색 키를 누르면 OpenATV(설정 › 사용 › 녹색 키: 타이머 또는 플러그인 브라우저)에서 선택한 화면이 HeadE2 버전으로 열립니다. 하위 서비스를 사용하면 OpenATV로 유지됩니다."
-
-msgid "Writes extra HeadE2 lines in the enigma2 log."
-msgstr "enigma2 로그에 추가 HeadE2 줄을 씁니다."
 
 msgid "back"
 msgstr "뒤로"
@@ -1035,6 +1104,9 @@ msgstr "%d%% 시청함"
 
 msgid "weather settings (city)"
 msgstr "날씨 설정(도시)"
+
+#~ msgid "Writes extra HeadE2 lines in the enigma2 log."
+#~ msgstr "enigma2 로그에 추가 HeadE2 줄을 씁니다."
 
 #~ msgid "Language used for titles and images."
 #~ msgstr "제목과 이미지에 사용되는 언어입니다."

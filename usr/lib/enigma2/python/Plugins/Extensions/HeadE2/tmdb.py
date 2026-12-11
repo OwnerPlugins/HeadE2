@@ -28,7 +28,7 @@ from os import listdir, makedirs, remove, stat, utime
 from os.path import getsize, isfile, ismount, join
 from re import IGNORECASE, sub
 from time import time
-from traceback import print_exc
+from .log import log, print_exc
 from urllib.parse import quote
 from urllib.request import Request, urlopen
 
@@ -286,7 +286,7 @@ def _lookup(title, key, language, withDetails, withThumb=False):
             info["details"] = _details(info["kind"], info["id"], key, language)
             _writeJson(infoFile, info)
         except Exception as err:
-            print(f"[HeadE2] TMDB details for '{title}' failed: {err}")
+            log(f"[HeadE2] TMDB details for '{title}' failed: {err}")
     result = dict(info)
     result["poster"] = _download(info["posterPath"], "w500", join(
         folder, f"{name}_p.jpg")) if info.get("posterPath") else None
@@ -317,10 +317,8 @@ def tmdbLanguage():
     codes = [choice for choice, name in TMDB_LANGUAGES]
     if code in codes:
         return code
-    # Same language, other country (e.g. 'de-LU' -> 'de-DE'), else the bare
-    # language.
-    return next((choice for choice in codes if choice.split(
-        "-")[0] == code.split("-")[0]), code.split("-")[0] or "en-US")
+    # Same language, other country (e.g. 'de-LU' -> 'de-DE'), else the bare language.
+    return next((choice for choice in codes if choice.split("-")[0] == code.split("-")[0]), code.split("-")[0] or "en-US")
 
 
 def requestInfo(title, callback, details=False, thumb=False):
@@ -359,7 +357,7 @@ def requestInfo(title, callback, details=False, thumb=False):
         _maybeTrim()
 
     def failed(failure):
-        print(
+        log(
             f"[HeadE2] TMDB lookup for '{title}' failed: {failure.getErrorMessage()}")
         for function in _pending.pop(key, []):
             try:

@@ -4,7 +4,7 @@
 Home screen, channels, TV guide, recordings, weather and settings, all as cards, on top of the image you already use.</p>
 
 <p align="center">
-  <a href="https://github.com/OwnerPlugins/HeadE2"><img src="https://img.shields.io/badge/Version-0.1.2-blue.svg" alt="Version"></a>
+  <a href="https://github.com/OwnerPlugins/HeadE2"><img src="https://img.shields.io/badge/Version-0.1.3-blue.svg" alt="Version"></a>
   <a href="https://www.opena.tv"><img src="https://img.shields.io/badge/OpenATV-7.x%20%7C%208.x-ff6600.svg" alt="OpenATV"></a>
   <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3-blue.svg" alt="Python 3"></a>
   <a href="https://www.gnu.org/licenses/gpl-3.0.html"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="GPLv3"></a>
@@ -32,12 +32,25 @@ HeadE2 is not a skin. It works with the skin you have and opens its own screens 
 - **Weather** (OAWeather): now, six days and the forecast hour by hour, for MSN, Open-Meteo and OpenWeatherMap.
 - **Apps and plugins** as a grid, **quick settings** panel (audio, subtitles, aspect, sleep timer, record now), every **settings page** of the image as cards.
 - **HeadE2 InfoBar** (experimental): poster, programme now and next with progress, video format, audio, tuner, signal, encryption, recording badge, weather and clock.
-- **HeadE2 look for the screens of the image**: settings pages, audio tracks and subtitles, messages and questions, choice lists, volume, mute, pause / fast forward, and the system screens (information, tuner, scans, network, devices, software update, backups, multiboot, timers...).
+- **HeadE2 look for the screens of the image**: settings pages (also the skin settings), audio tracks and subtitles, messages and questions, choice lists, the 'please wait' bar, volume, mute, pause / fast forward, and the system screens (information, tuner, scans, signal finder, network, devices, plugin management, software update, flashing, backups, multiboot, timers, softcam, quick launch menu, EPG import...). It works with any skin: each group of screens can be left with the skin's look.
 - **Online update**: the About screen checks GitHub and installs the new version (GREEN); a minute after boot HeadE2 also asks by itself when there is one.
 - **Help** card with the whole user guide, **About** with credits.
 - Themes (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and six accent colours (blue, orange, magenta, green, red, gold).
 - HD, FHD and WQHD: screens are drawn at 1920×1080 and scaled by Enigma2.
 - Languages: English, Italian, German, French, Spanish, Portuguese and more (gettext).
+
+## What's new in 0.1.3
+
+- System screens with the HeadE2 look on any skin: they are made from OpenATV's own screens, with all coloured keys and labels; fonts sized like the HeadE2 pages.
+- More screens: plugin browser and plugin / package management, quick launch menu, skin settings (`<skin> - Setup`), extensions list (long BLUE), 'please wait' bar, softcam settings with ECM info, EPG import sources and log, logs, task list and more.
+- Messages with the type icon (question, info, warning, error).
+- Settings: each group of system screens (settings pages, information, network, devices, software, tuners, timers, softcam, plugins, other) can keep the skin's look; volume and pause signs have their own switch.
+- BLUE in the home opens the classic menu with the skin's look.
+- Settings pages show the yellow and blue keys too (for example EPG import › BLUE sources).
+- Plugin management: screen no longer black after the 'please wait' bar.
+- Information pages: the two columns no longer overlap.
+- Works on OpenATV 7.x too (no 'plugin not available' message).
+- HeadE2 log in `/tmp/HeadE2.log` (see [Log](#log)).
 
 ## What's new in 0.1.2
 
@@ -141,10 +154,20 @@ Every HeadE2 screen shows its keys at the bottom, and the **Help** card explains
 - Theme, accent colour, settings pages with the HeadE2 look, audio track / subtitle screen with the HeadE2 look.
 - Experimental HeadE2 InfoBar: poster, programme now and next, progress, video format (resolution, fps, aspect, codec, HDR), audio track, tuner and transponder, signal (SNR, dB, AGC), encryption (CA system and CAID), recording badge.
 - EXIT in the channel list: back to TV (default) or up one level.
-- Dialogs with the HeadE2 look: messages and questions, choice lists, text input, volume, mute, pause / fast forward.
-- System screens with the HeadE2 look, made from your skin's own screens: channel information, hotkeys, input devices, language, tuner, scans, blind scan, signal finder, plugin management, software update, online flash, image backup, multiboot, settings backup, network and mounts, passwords, devices, scripts.
+- Dialogs with the HeadE2 look: messages and questions, choice lists (also the extensions list on long BLUE), text input, the 'please wait' bar. Volume, mute and pause / fast forward signs: own switch.
+- System screens with the HeadE2 look: information, hotkeys, input devices, language, tuner, scans, signal finder, plugin management, software update, online flash, image backup, multiboot, settings backup, network and mounts, devices, timers, softcam, scripts. Each group can keep the skin's look.
+- Classic menu with the skin's look: BLUE in the home opens the image's menu and its screens as the skin draws them.
+- Debug log (see [Log](#log)).
 - Home rows (On now, Favourites, Continue watching), genre colours in the guide, reminder notice time.
 - TMDB: posters and backdrops, posters on recordings, language, your own API key (see [TMDB key](#tmdb-key)), image cache on hard disk / USB with a size limit.
+
+## Log
+
+HeadE2 always writes its own log in `/tmp/HeadE2.log` (also in the enigma2 log): start line with version, image and skin, the screens with the HeadE2 look, errors. With **HeadE2 settings › Debug log** on it also writes every screen that opens (name, module, look). When something looks wrong, send that file:
+
+```sh
+cat /tmp/HeadE2.log
+```
 
 ## Translations
 

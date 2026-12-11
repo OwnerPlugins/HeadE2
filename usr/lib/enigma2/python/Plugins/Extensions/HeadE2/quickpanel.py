@@ -16,7 +16,7 @@
 #  please maintain this credit header.                  #
 #########################################################
 """Quick settings panel on the right side, over the TV picture (like a smart TV)."""
-from traceback import print_exc
+from .log import print_exc
 
 from Components.ActionMap import ActionMap
 from Components.config import config

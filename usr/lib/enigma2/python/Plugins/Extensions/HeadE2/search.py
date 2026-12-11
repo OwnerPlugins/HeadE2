@@ -17,7 +17,7 @@
 #########################################################
 """Search: channels by name and programmes in the EPG, typed with the virtual keyboard."""
 from time import localtime, strftime, time
-from traceback import print_exc
+from .log import print_exc
 
 from enigma import eEPGCache, eServiceCenter
 

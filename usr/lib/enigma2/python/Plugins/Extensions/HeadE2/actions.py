@@ -16,7 +16,7 @@
 #  please maintain this credit header.                  #
 #########################################################
 """Actions shared by the HeadE2 screens: timers and zapping."""
-from traceback import print_exc
+from .log import print_exc
 
 from enigma import eServiceReference
 

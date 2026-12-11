@@ -16,7 +16,7 @@
 #  please maintain this credit header.                  #
 #########################################################
 """Installed plugins as a grid of app cards."""
-from traceback import print_exc
+from .log import print_exc
 
 from Components.ActionMap import ActionMap
 from Components.Label import Label

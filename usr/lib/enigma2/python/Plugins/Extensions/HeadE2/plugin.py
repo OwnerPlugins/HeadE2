@@ -22,7 +22,7 @@
 - WHERE_MENU: 'HeadE2' entry in the classic Setup menu, so the settings are
   reachable even with every key redirected.
 """
-from traceback import print_exc
+from .log import log, print_exc
 
 from Plugins.Plugin import PluginDescriptor
 
@@ -57,7 +57,7 @@ def infobarLoaded(
         else:
             hookManager.detach()
     except Exception:
-        print(
+        log(
             "[HeadE2] Error: Unable to attach to the InfoBar, keys are left unchanged.")
         print_exc()
 
@@ -175,13 +175,59 @@ def menuEntry(menuid, **kwargs):
     return []
 
 
+_waitTimer = []
+
+
+def sessionStart(reason, session=None, **kwargs):
+    """Images without WHERE_INFOBARLOADED (OpenATV 7.x and older, other images): waits for the
+    InfoBar to exist, then attaches as infobarLoaded would."""
+    if reason != 0 or session is None:
+        return
+    try:
+        from enigma import eTimer
+        timer = eTimer()
+        tries = [0]
+
+        def check():
+            tries[0] += 1
+            try:
+                from Screens.InfoBar import InfoBar
+                instance = InfoBar.instance
+            except Exception:
+                instance = None
+            if instance is not None:
+                timer.stop()
+                infobarLoaded(1, session=session, instance=instance, typeInfoBar="InfoBar")
+            elif tries[0] > 120:  # One minute: no InfoBar, keys stay as they are.
+                timer.stop()
+        timer.callback.append(check)
+        timer.start(500, False)
+        _waitTimer[:] = [timer]  # Keeps the timer alive.
+    except Exception:
+        print_exc()
+
+
 def Plugins(**kwargs):
-    descriptors = [
-        PluginDescriptor(
+    descriptors = []
+    # Not every image (or version) has every hook: only the ones it knows are used.
+    if hasattr(PluginDescriptor, "WHERE_INFOBARLOADED"):
+        descriptors.append(PluginDescriptor(
             name="HeadE2",
             where=PluginDescriptor.WHERE_INFOBARLOADED,
             fnc=infobarLoaded,
-            needsRestart=True),
+            needsRestart=True))
+    else:
+        descriptors.append(PluginDescriptor(
+            name="HeadE2",
+            where=PluginDescriptor.WHERE_SESSIONSTART,
+            fnc=sessionStart,
+            needsRestart=True))
+    if hasattr(PluginDescriptor, "WHERE_SKINCHANGE"):
+        descriptors.append(PluginDescriptor(
+            name="HeadE2",
+            where=PluginDescriptor.WHERE_SKINCHANGE,
+            fnc=skinChanged))
+    descriptors += [
         PluginDescriptor(
             name="HeadE2",
             description=_("Smart TV interface - settings") +
@@ -204,10 +250,6 @@ def Plugins(**kwargs):
             description=_("HeadE2 settings"),
             where=PluginDescriptor.WHERE_MENU,
             fnc=menuEntry),
-        PluginDescriptor(
-            name="HeadE2",
-            where=PluginDescriptor.WHERE_SKINCHANGE,
-            fnc=skinChanged),
     ]
     # OpenATV's hotkey list (Impostazioni > Tasti rapidi) already shows the home and the quick panel
     # (extensions menu entries) and the settings (plugin menu); these add the other screens.

@@ -21,7 +21,7 @@ The InfoBar's own ChannelSelection ('servicelist') stays the engine: the
 browser only reads bouquets, and zaps by setting the servicelist path and
 calling its zap(), so CH+/CH-, history and numbering keep working.
 """
-from traceback import print_exc
+from .log import log, print_exc
 
 from enigma import ePicLoad, eServiceCenter, eServiceReference, eTimer
 
@@ -791,7 +791,7 @@ def zapTo(infobar, ref, path, radio=False):
         servicelist.startRoot = None
         return True
     except Exception:
-        print("[HeadE2] Error: Zap from the channel browser failed, falling back to selectAndStartService.")
+        log("[HeadE2] Error: Zap from the channel browser failed, falling back to selectAndStartService.")
         print_exc()
         try:
             infobar.selectAndStartService(ref, path[-1])
