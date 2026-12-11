@@ -437,8 +437,10 @@ class HookManager:
             resume()
             raise
         dialog = getattr(self.session, "current_dialog", None)
-        if dialog is None or dialog is self.infobar or not hasattr(dialog, "onClose"):
-            resume()  # Nothing opened (protected by a PIN that was not given...).
+        if dialog is None or dialog is self.infobar or not hasattr(
+                dialog, "onClose"):
+            # Nothing opened (protected by a PIN that was not given...).
+            resume()
         else:
             dialog.onClose.append(resume)
         return result

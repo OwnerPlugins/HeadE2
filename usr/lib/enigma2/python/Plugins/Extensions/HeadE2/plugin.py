@@ -197,8 +197,13 @@ def sessionStart(reason, session=None, **kwargs):
                 instance = None
             if instance is not None:
                 timer.stop()
-                infobarLoaded(1, session=session, instance=instance, typeInfoBar="InfoBar")
-            elif tries[0] > 120:  # One minute: no InfoBar, keys stay as they are.
+                infobarLoaded(
+                    1,
+                    session=session,
+                    instance=instance,
+                    typeInfoBar="InfoBar")
+            # One minute: no InfoBar, keys stay as they are.
+            elif tries[0] > 120:
                 timer.stop()
         timer.callback.append(check)
         timer.start(500, False)
@@ -209,7 +214,8 @@ def sessionStart(reason, session=None, **kwargs):
 
 def Plugins(**kwargs):
     descriptors = []
-    # Not every image (or version) has every hook: only the ones it knows are used.
+    # Not every image (or version) has every hook: only the ones it knows are
+    # used.
     if hasattr(PluginDescriptor, "WHERE_INFOBARLOADED"):
         descriptors.append(PluginDescriptor(
             name="HeadE2",

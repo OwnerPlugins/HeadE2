@@ -35,7 +35,8 @@ from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, 
 _originals = {}
 _built = {}  # name -> (element, path) that HeadE2 put into the skin engine.
 _suspended = [False]
-_skipped = set()  # Screens apply() could not make: tried again once the plugins are loaded.
+# Screens apply() could not make: tried again once the plugins are loaded.
+_skipped = set()
 
 
 _names = {}
@@ -63,7 +64,9 @@ def screenNames(moduleName, className):
                         found.update(strings(code))
             _names[key] = found
         except Exception:
-            return None  # Not readable now (a plugin not loaded yet): asked again next time.
+            # Not readable now (a plugin not loaded yet): asked again next
+            # time.
+            return None
     return _names[key]
 
 
@@ -94,7 +97,16 @@ def screenHas(moduleName, className, widget):
     return False
 
 
-def setupSkin(name="Setup", blue=False, extraKeys=(), widgets=("description", "footnote", "HelpWindow"), preview=False, keyWidget="source"):
+def setupSkin(
+        name="Setup",
+        blue=False,
+        extraKeys=(),
+        widgets=(
+            "description",
+            "footnote",
+            "HelpWindow"),
+    preview=False,
+        keyWidget="source"):
     """Skin for 'Setup': all settings pages that use the generic setup screen.  With blue=True
     (the HeadE2 settings) a BLUE key opens the About screen.  extraKeys: 'key_yellow' and / or
     'key_blue' of a settings screen that has them.  widgets: the optional widgets the screen has
@@ -107,7 +119,8 @@ def setupSkin(name="Setup", blue=False, extraKeys=(), widgets=("description", "f
     # shows the one the screen has, none for a key it does not have).  A StaticText key shows
     # its dot only when it has a text, so a settings page with a yellow or blue key (EPG import:
     # BLUE sources) shows it and the others don't.
-    for x, key, colour in ((96, "key_red", "#E5484D"), (420, "key_green", "#30A46C"), (1110, "key_yellow", "#F5C343"), (1440, "key_blue", "#3E7BFA")):
+    for x, key, colour in ((96, "key_red", "#E5484D"), (420, "key_green", "#30A46C"),
+                           (1110, "key_yellow", "#F5C343"), (1440, "key_blue", "#3E7BFA")):
         label = f'position="{x + 28},1032" size="280,40" font="{FONT_REGULAR};21" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" verticalAlignment="center" noWrap="1" zPosition="1"'
         dots += f"""
         <widget source="{key}" render="Pixmap" pixmap="{PLUGIN_PATH}/images/dot_{key[4:]}.png" position="{x},1043" size="18,18" alphaTest="blend" zPosition="1" objectTypes="{key},StaticText">
@@ -139,16 +152,32 @@ def setupSkin(name="Setup", blue=False, extraKeys=(), widgets=("description", "f
 def aglareSetupSkin():
     """The settings of the Aglare skin (its own plugin): HeadE2 settings look, with its preview
     and colour sample on the right.  Its keys are Labels (name), not StaticText."""
-    xml = setupSkin("AglareSetup", blue=True, widgets=("description", "HelpWindow"), preview=True, keyWidget="name")
-    extra = (f'<widget name="ColorPreview" position="1708,896" size="100,100" zPosition="3" />'
-             f'<widget name="update_status" position="1332,900" size="360,90" font="{FONT_REGULAR};20" foregroundColor="{e2(accent())}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />')
-    return xml.replace('name="preview"', 'name="Preview"').replace("</screen>", extra + "\n    </screen>")
+    xml = setupSkin(
+        "AglareSetup",
+        blue=True,
+        widgets=(
+            "description",
+            "HelpWindow"),
+        preview=True,
+        keyWidget="name")
+    extra = (
+        f'<widget name="ColorPreview" position="1708,896" size="100,100" zPosition="3" />'
+        f'<widget name="update_status" position="1332,900" size="360,90" font="{FONT_REGULAR};20" foregroundColor="{e2(accent())}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />')
+    return xml.replace(
+        'name="preview"',
+        'name="Preview"').replace(
+        "</screen>",
+        extra + "\n    </screen>")
 
 
 def atileSetupSkin():
     """'<skin> - Setup' (OpenATV's AtileHD_Config, the settings of skins like Aglare): HeadE2
     settings look with the skin's preview ('Picture') on the right."""
-    return setupSkin("AtileHD_Config", preview=True).replace('name="preview"', 'name="Picture"')
+    return setupSkin(
+        "AtileHD_Config",
+        preview=True).replace(
+        'name="preview"',
+        'name="Picture"')
 
 
 def infobarSkin():
@@ -278,7 +307,13 @@ def audioSkin():
     # OpenViX, OpenBH and teamblue have no 'switchdescription'.
     switch = f'<widget name="switchdescription" position="60,108" size="700,32" font="{FONT_REGULAR};20" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{bg}" transparent="1" noWrap="1" zPosition="1" />' \
         if screenHas("Screens.AudioSelection", "AudioSelection", "switchdescription") else ""
-    hint = _("OK select  ·  AUDIO audio / subtitles  ·  MENU languages  ·  EXIT close").replace("&", "&amp;").replace("<", "&lt;").replace('"', "&quot;")
+    hint = _("OK select  ·  AUDIO audio / subtitles  ·  MENU languages  ·  EXIT close").replace(
+        "&",
+        "&amp;").replace(
+        "<",
+        "&lt;").replace(
+            '"',
+        "&quot;")
     return f"""
     <screen name="AudioSelection" position="1100,0" size="820,1080" flags="wfNoBorder" backgroundColor="#FF000000" resolution="1920,1080">
         <eLabel position="20,20" size="780,1040" backgroundColor="{bg}" cornerRadius="28" />
@@ -329,7 +364,8 @@ self.instance.move(ePoint((desktop.width() - width) // 2, (desktop.height() - he
 """
 
 
-# Icons of the message types, in the order of MessageBox.TYPE_YESNO ... TYPE_MESSAGE.
+# Icons of the message types, in the order of MessageBox.TYPE_YESNO ...
+# TYPE_MESSAGE.
 MESSAGE_ICONS = ("question", "info", "warning", "error", "message")
 
 
@@ -338,8 +374,15 @@ def messageSkin(name="MessageBox"):
     'icon', 'list' and 'text' are there: OpenATV rejects a MessageBox skin without them."""
     T.applyTheme()
     a, bg = e2(accent()), e2(T.BG)
-    applet = MESSAGE_APPLET.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-    pixmaps = ",".join(f"{PLUGIN_PATH}/images/message_{icon}.png" for icon in MESSAGE_ICONS)
+    applet = MESSAGE_APPLET.replace(
+        "&",
+        "&amp;").replace(
+        "<",
+        "&lt;").replace(
+            ">",
+        "&gt;")
+    pixmaps = ",".join(
+        f"{PLUGIN_PATH}/images/message_{icon}.png" for icon in MESSAGE_ICONS)
     return f"""
     <screen name="{name}" position="center,center" size="1100,1000" flags="wfNoBorder" backgroundColor="{bg}" cornerRadius="26" resolution="1920,1080">{_card(1100, bg, a)}
         <widget source="Title" render="Label" position="48,30" size="1004,50" font="{FONT_SEMI};30" foregroundColor="{a}" backgroundColor="{bg}" transparent="1" noWrap="1" zPosition="1" />
@@ -428,7 +471,8 @@ def stateSkin(name="PVRState", module="Screens.PVRState"):
 
 
 # Settings screens of the image (Setup subclasses): HeadE2 settings look.
-# name: (module, class).  Yellow / blue keys are shown when the screen has them.
+# name: (module, class).  Yellow / blue keys are shown when the screen has
+# them.
 SETUP_SCREENS = {
     "InputDeviceSetup": ("Screens.InputDeviceSetup", "InputDeviceSetup"),
     "KeyboardSelection": ("Screens.InputDeviceSetup", "KeyboardSelection"),
@@ -458,10 +502,12 @@ SETUP_SCREENS = {
 # Skin Settings: settings with the preview picture of the chosen skin.
 PREVIEW_SCREENS = {"SkinSelection": ("Screens.SkinSelection", "SkinSelection")}
 
-SETUP_SCREENS = dict(SETUP_SCREENS, **SETTINGS_SCREENS)  # The catalog first: no module run at boot.
+# The catalog first: no module run at boot.
+SETUP_SCREENS = dict(SETUP_SCREENS, **SETTINGS_SCREENS)
 
 # Other screens of the image: made from their own skin by restyle.py.
-# name: (other skin names to start from, module, class with the skin in its code).
+# name: (other skin names to start from, module, class with the skin in
+# its code).
 RESTYLED_SCREENS = {
     "InformationService": (("ServiceInformation", "Information"), "Screens.Information", "InformationService"),
     "ButtonSetup": ((), "Screens.ButtonSetup", "ButtonSetup"),
@@ -530,7 +576,8 @@ RESTYLED_SCREENS = {
     "EPGImportLog": ((), "Plugins.Extensions.EPGImport.plugin", "EPGImportLog"),
     "filtersServicesSetup": ((), "Plugins.Extensions.EPGImport.filtersServices", "filtersServicesSetup"),
 }
-RESTYLED_SCREENS.update({name: (("Information",), module, className) for name, (module, className) in INFORMATION_SCREENS.items()})
+RESTYLED_SCREENS.update({name: (("Information",), module, className)
+                        for name, (module, className) in INFORMATION_SCREENS.items()})
 
 # Softcam / cardserver settings: Setup look with the yellow (restart) key, and for the softcam
 # the blue (info) key and the ECM information under the description.
@@ -540,30 +587,85 @@ SOFTCAM_SCREENS = {
 }
 
 # Choice lists that some images and plugins open with their own skin name.
-CHOICE_SCREENS = ("ExtensionsList", "EPGExtensionsList", "RecordTimerQuestion", "EventViewContextMenuChoiceBox")
+CHOICE_SCREENS = (
+    "ExtensionsList",
+    "EPGExtensionsList",
+    "RecordTimerQuestion",
+    "EventViewContextMenuChoiceBox")
 
 # Groups of screens the user can leave with the skin's look (HeadE2 settings, under
 # "System screens with HeadE2 look").  Found from the screen's module.
 GROUP_MODULES = {
-    "information": ("Screens.Information",),
-    "network": ("Screens.NetworkSetup", "Screens.NetworkMounts", "Screens.NetworkServices", "Screens.RestartNetwork"),
-    "devices": ("Screens.DeviceManager", "Screens.HarddiskSetup", "Screens.SDswap", "Screens.SwapManager", "Screens.FlashExpander", "Screens.InputDeviceSetup"),
-    "software": ("Screens.PluginBrowser", "Screens.SoftwareUpdate", "Screens.FlashManager", "Screens.ImageBackup", "Screens.MultiBootManager",
-                 "Screens.BackupRestore", "Screens.Opkg", "Screens.FactoryReset", "Screens.TaskList", "Screens.LogManager"),
-    "tuner": ("Screens.Satconfig", "Screens.ScanSetup", "Screens.ServiceScan", "Screens.SetupFallbacktuner", "Plugins.SystemPlugins.Satfinder",
-              "Plugins.SystemPlugins.Blindscan", "Plugins.SystemPlugins.FastScan", "Plugins.SystemPlugins.LCNScanner",
-              "Plugins.SystemPlugins.SatelliteEquipmentControl", "Plugins.SystemPlugins.DiseqcTester"),
-    "timers": ("Screens.Timers", "Screens.CronTimer", "Screens.TimerEntry", "Screens.DateTimeInput", "RecordTimer", "Scheduler",
-               "Plugins.Extensions.AutoTimer"),
-    "softcam": ("Screens.SoftcamSetup", "Screens.CCcamInfo", "Screens.OScamInfo"),
-    "plugins": ("Plugins.",),
+    "information": (
+        "Screens.Information",
+    ),
+    "network": (
+        "Screens.NetworkSetup",
+        "Screens.NetworkMounts",
+        "Screens.NetworkServices",
+        "Screens.RestartNetwork"),
+    "devices": (
+        "Screens.DeviceManager",
+        "Screens.HarddiskSetup",
+        "Screens.SDswap",
+        "Screens.SwapManager",
+        "Screens.FlashExpander",
+        "Screens.InputDeviceSetup"),
+    "software": (
+        "Screens.PluginBrowser",
+        "Screens.SoftwareUpdate",
+        "Screens.FlashManager",
+        "Screens.ImageBackup",
+        "Screens.MultiBootManager",
+        "Screens.BackupRestore",
+        "Screens.Opkg",
+        "Screens.FactoryReset",
+        "Screens.TaskList",
+        "Screens.LogManager"),
+    "tuner": (
+        "Screens.Satconfig",
+        "Screens.ScanSetup",
+        "Screens.ServiceScan",
+        "Screens.SetupFallbacktuner",
+        "Plugins.SystemPlugins.Satfinder",
+        "Plugins.SystemPlugins.Blindscan",
+        "Plugins.SystemPlugins.FastScan",
+        "Plugins.SystemPlugins.LCNScanner",
+        "Plugins.SystemPlugins.SatelliteEquipmentControl",
+        "Plugins.SystemPlugins.DiseqcTester"),
+    "timers": (
+        "Screens.Timers",
+        "Screens.CronTimer",
+        "Screens.TimerEntry",
+        "Screens.DateTimeInput",
+        "RecordTimer",
+        "Scheduler",
+        "Plugins.Extensions.AutoTimer"),
+    "softcam": (
+        "Screens.SoftcamSetup",
+        "Screens.CCcamInfo",
+        "Screens.OScamInfo"),
+    "plugins": (
+        "Plugins.",
+    ),
 }
-GROUPS = ("settings", "information", "network", "devices", "software", "tuner", "timers", "softcam", "plugins", "other")
+GROUPS = (
+    "settings",
+    "information",
+    "network",
+    "devices",
+    "software",
+    "tuner",
+    "timers",
+    "softcam",
+    "plugins",
+    "other")
 
 
 def screenGroup(name):
     """The group of a system screen: 'settings' for other settings pages, 'other' for the rest."""
-    module = (SETUP_SCREENS.get(name) or PREVIEW_SCREENS.get(name) or RESTYLED_SCREENS.get(name, (None, ""))[1:] or ("",))[0]
+    module = (SETUP_SCREENS.get(name) or PREVIEW_SCREENS.get(name)
+              or RESTYLED_SCREENS.get(name, (None, ""))[1:] or ("",))[0]
     if name in SOFTCAM_SCREENS:
         module = "Screens.SoftcamSetup"
     if name == "AglareSetup":
@@ -571,7 +673,10 @@ def screenGroup(name):
     if name == "AtileHD_Config":
         return "settings"
     for group, modules in GROUP_MODULES.items():
-        if any(module == prefix or module.startswith(prefix if prefix.endswith(".") else prefix + ".") for prefix in modules):
+        if any(
+            module == prefix or module.startswith(
+                prefix if prefix.endswith(".") else prefix +
+                ".") for prefix in modules):
             return group
     return "settings" if name in SETUP_SCREENS or name in PREVIEW_SCREENS else "other"
 
@@ -588,10 +693,26 @@ def moduleExists(module):
         from os.path import abspath, exists, join
         root = abspath(join(PLUGIN_PATH, "..", "..", ".."))
         base = join(root, *module.split("."))
-        if any(exists(base + ending) for ending in (".py", ".pyc", ".so", "/__init__.py", "/__init__.pyc")):
+        if any(
+            exists(
+                base +
+                ending) for ending in (
+                ".py",
+                ".pyc",
+                ".so",
+                "/__init__.py",
+                "/__init__.pyc")):
             return True
-        if module.startswith(("Plugins.", "Screens.", "Components.")) and exists(join(root, module.split(".")[0])):
-            return False  # enigma2's own folders are there and the file is not: not installed.
+        if module.startswith(
+            ("Plugins.",
+             "Screens.",
+             "Components.")) and exists(
+            join(
+                root,
+                module.split(".")[0])):
+            # enigma2's own folders are there and the file is not: not
+            # installed.
+            return False
     except Exception:
         pass
     try:
@@ -611,10 +732,25 @@ def settingsScreenSkin(name):
             return None  # Not in this image: the skin's look stays.
         has = set(entry[2])
     else:
-        has = {widget for widget in ("description", "footnote", "HelpWindow", "key_yellow", "key_blue") if screenHas(module, className, widget)}
+        has = {
+            widget for widget in (
+                "description",
+                "footnote",
+                "HelpWindow",
+                "key_yellow",
+                "key_blue") if screenHas(
+                module,
+                className,
+                widget)}
         if not screenHas(module, className, "config"):
             return None
-    return setupSkin(name, extraKeys=sorted(has & {"key_yellow", "key_blue"}), widgets=has)
+    return setupSkin(
+        name,
+        extraKeys=sorted(
+            has & {
+                "key_yellow",
+                "key_blue"}),
+        widgets=has)
 
 
 _defaultScreens = {}
@@ -626,7 +762,10 @@ def defaultScreens():
         try:
             from Tools.Directories import SCOPE_SKINS, resolveFilename
             from xml.etree.ElementTree import parse
-            root = parse(resolveFilename(SCOPE_SKINS, "skin_default.xml")).getroot()
+            root = parse(
+                resolveFilename(
+                    SCOPE_SKINS,
+                    "skin_default.xml")).getroot()
             for screen in root.iter("screen"):
                 if screen.get("name"):
                     _defaultScreens.setdefault(screen.get("name"), screen)
@@ -660,14 +799,20 @@ def originalScreens(name, alternatives, module, className):
     try:
         import skin
         for candidate in (name,) + tuple(alternatives):
-            found = _originals.get(candidate) if candidate in _originals else skin.domScreens.get(candidate)
+            found = _originals.get(
+                candidate) if candidate in _originals else skin.domScreens.get(candidate)
             if found is not None:
                 yield found[0], found[1], "skin"
     except Exception:
         print_exc()
 
 
-NO_ANIMATION = ("PackageAction", "PluginAction", "PluginBrowser", "PluginBrowserList", "PluginBrowserGrid")
+NO_ANIMATION = (
+    "PackageAction",
+    "PluginAction",
+    "PluginBrowser",
+    "PluginBrowserList",
+    "PluginBrowserGrid")
 
 
 def restyledSkin(name):
@@ -679,32 +824,53 @@ def restyledSkin(name):
     T.applyTheme()
     names = screenNames(module, className)
     best, bestScore = None, (-1, False, -1)
-    for element, path, kind in originalScreens(name, alternatives, module, className):
-        element = fromstring(tostring(element))  # A copy: the original stays as it is.
+    for element, path, kind in originalScreens(
+            name, alternatives, module, className):
+        # A copy: the original stays as it is.
+        element = fromstring(tostring(element))
         element.set("name", name)
         xml = restyle(element, header(), names)
         if not xml:
             continue
         if names is None:
-            return xml, path  # The screen can't be read: the first that converts.
+            # The screen can't be read: the first that converts.
+            return xml, path
         page = fromstring(xml)
-        shown = [widget.get("name") or widget.get("source") for widget in page.iter("widget") if not widget.get("objectTypes")]
-        labels = sum(1 for label in page.iter("eLabel") if label.get("text") and not label.get("objectTypes"))
+        shown = [widget.get("name") or widget.get("source") for widget in page.iter(
+            "widget") if not widget.get("objectTypes")]
+        labels = sum(1 for label in page.iter("eLabel") if label.get(
+            "text") and not label.get("objectTypes"))
         # What the screen has first; with the same, OpenATV's own skin in the code (the same on
-        # every box); then how much of it (several bars of one source, text labels).
-        score = (len({item for item in shown if item in names}), kind == "code", len(shown) + labels)
-        debug(f"{name}: source {kind} ({path}) shows {score[0]} of the screen's widgets, {score[2]} items")
+        # every box); then how much of it (several bars of one source, text
+        # labels).
+        score = (len({item for item in shown if item in names}),
+                 kind == "code", len(shown) + labels)
+        debug(
+            f"{name}: source {kind} ({path}) shows {score[0]} of the screen's widgets, {score[2]} items")
         if score > bestScore:
             best, bestScore = (xml, path), score
     if best and name in NO_ANIMATION:
-        # They show the 'please wait' bar while they open: no opening animation under it.
-        best = (best[0].replace(f'<screen name="{name}"', f'<screen name="{name}" animationMode="disable"', 1), best[1])
+        # They show the 'please wait' bar while they open: no opening animation
+        # under it.
+        best = (
+            best[0].replace(
+                f'<screen name="{name}"',
+                f'<screen name="{name}" animationMode="disable"',
+                1),
+            best[1])
     return best
 
 
 # Screens left with the skin's look while the classic menu (BLUE in the HeadE2 home) is open:
-# the TV overlays stay HeadE2's, everything opened from the classic menu is the image's.
-OVERLAYS = ("InfoBar", "AudioSelection", "Volume", "Mute", "PVRState", "TimeshiftState")
+# the TV overlays stay HeadE2's, everything opened from the classic menu
+# is the image's.
+OVERLAYS = (
+    "InfoBar",
+    "AudioSelection",
+    "Volume",
+    "Mute",
+    "PVRState",
+    "TimeshiftState")
 
 SKINS = {
     "Setup": ("setupSkin", setupSkin),
@@ -721,15 +887,26 @@ SKINS = {
     "PVRState": ("osdSkin", stateSkin),
     "TimeshiftState": ("osdSkin", lambda: stateSkin("TimeshiftState")),
 }
-SKINS.update({name: ("dialogSkin", lambda name=name: choiceSkin(name)) for name in CHOICE_SCREENS})
-SKINS.update({name: ("systemSkin", lambda name=name: settingsScreenSkin(name)) for name in SETUP_SCREENS})
-SKINS.update({name: ("systemSkin", lambda name=name: restyledSkin(name)) for name in RESTYLED_SCREENS})
-SKINS.update({name: ("systemSkin", lambda name=name: setupSkin(name, preview=True)) for name in PREVIEW_SCREENS if moduleExists(PREVIEW_SCREENS[name][0])})
+SKINS.update({name: ("dialogSkin", lambda name=name: choiceSkin(name))
+             for name in CHOICE_SCREENS})
+SKINS.update({name: ("systemSkin", lambda name=name: settingsScreenSkin(name))
+             for name in SETUP_SCREENS})
+SKINS.update({name: ("systemSkin", lambda name=name: restyledSkin(name))
+             for name in RESTYLED_SCREENS})
+SKINS.update({name: ("systemSkin", lambda name=name: setupSkin(name, preview=True))
+             for name in PREVIEW_SCREENS if moduleExists(PREVIEW_SCREENS[name][0])})
 if moduleExists("Plugins.Extensions.AtileHD.plugin"):
     SKINS["AtileHD_Config"] = ("systemSkin", atileSetupSkin)
 if moduleExists("Plugins.Extensions.Aglare.plugin"):
     SKINS["AglareSetup"] = ("systemSkin", aglareSetupSkin)
-SKINS.update({name: ("systemSkin", lambda name=name, has=has: setupSkin(name, extraKeys=has[:-1] if "info" in has else has, widgets=("description", "footnote", "HelpWindow") + has)) for name, has in SOFTCAM_SCREENS.items()})
+SKINS.update({name: ("systemSkin",
+                     lambda name=name,
+                     has=has: setupSkin(name,
+                                        extraKeys=has[:-1] if "info" in has else has,
+                                        widgets=("description",
+                                                 "footnote",
+                                                 "HelpWindow") + has)) for name,
+              has in SOFTCAM_SCREENS.items()})
 
 
 def wanted(name, switch):
@@ -766,7 +943,8 @@ def logStart():
         details = [f"HeadE2 {PLUGIN_VERSION}"]
         try:
             from Components.SystemInfo import BoxInfo
-            details.append(f"image {BoxInfo.getItem('distro', '?')} {BoxInfo.getItem('imageversion', '')} {BoxInfo.getItem('imagebuild', '')}".rstrip())
+            details.append(
+                f"image {BoxInfo.getItem('distro', '?')} {BoxInfo.getItem('imageversion', '')} {BoxInfo.getItem('imagebuild', '')}".rstrip())
             details.append(f"box {BoxInfo.getItem('machinebuild', '?')}")
         except Exception:
             pass
@@ -806,12 +984,18 @@ def repaintBehindProcessing():
             dialog = getattr(session, "current_dialog", None)
 
             def repaint():
-                for screen in (dialog, getattr(session, "current_dialog", None)):
+                for screen in (
+                    dialog,
+                    getattr(
+                        session,
+                        "current_dialog",
+                        None)):
                     instance = getattr(screen, "instance", None)
                     if instance is not None:
                         instance.invalidate()
             repaint()
-            debug(f"'Please wait' bar hidden: {dialog.__class__.__name__ if dialog else 'no screen'} painted again")
+            debug(
+                f"'Please wait' bar hidden: {dialog.__class__.__name__ if dialog else 'no screen'} painted again")
             from enigma import eTimer
             timer = eTimer()
             timer.callback.append(repaint)
@@ -842,9 +1026,12 @@ def logOpenedScreens():
             if debugEnabled() and not getattr(self, "headE2Logged", False):
                 self.headE2Logged = True
                 import skin
-                names = self.skinName if isinstance(self.skinName, list) else [self.skinName]
-                used = next((name for name in names if name in skin.domScreens), None)
-                look = "HeadE2" if used and skin.domScreens[used] is _built.get(used) else ("skin's" if used else "skin in the code")
+                names = self.skinName if isinstance(
+                    self.skinName, list) else [self.skinName]
+                used = next(
+                    (name for name in names if name in skin.domScreens), None)
+                look = "HeadE2" if used and skin.domScreens[used] is _built.get(
+                    used) else ("skin's" if used else "skin in the code")
                 log(f"Screen opened: {self.__class__.__name__} ({self.__class__.__module__}), skin names {names}, look: {look}{f' ({used})' if used else ''}")
         except Exception:
             print_exc()
@@ -873,14 +1060,18 @@ def apply():
                     _originals[name] = skin.domScreens.get(name)
                 built = builder()
                 if built is None:
-                    # Not in this image, or could not be made: the screen keeps the skin's look.
+                    # Not in this image, or could not be made: the screen keeps
+                    # the skin's look.
                     _restore(skin, name)
                     _built.pop(name, None)
                     skipped.append(name)
                     _skipped.add(name)
-                    debug(f"{name}: skin's look kept (not in this image, or no source could be converted)")
+                    debug(
+                        f"{name}: skin's look kept (not in this image, or no source could be converted)")
                     continue
-                xml, path = built if isinstance(built, tuple) else (built, f"{PLUGIN_PATH}/")
+                xml, path = built if isinstance(
+                    built, tuple) else (
+                    built, f"{PLUGIN_PATH}/")
                 _built[name] = skin.domScreens[name] = (fromstring(xml), path)
                 dump(name, xml, path)
                 debug(f"{name}: HeadE2 look ({switch})")
@@ -892,11 +1083,13 @@ def apply():
             log(
                 f"[HeadE2] Error: Unable to apply the HeadE2 look to '{name}'.")
             print_exc()
-    # One line in the log: which screens have the HeadE2 look and which kept the skin's.
+    # One line in the log: which screens have the HeadE2 look and which kept
+    # the skin's.
     log(f"[HeadE2] HeadE2 look on {done} screens; kept the skin's look (not in this image or not convertible): {', '.join(sorted(skipped)) or 'none'}.")
 
 
-DUMP_FLAG = "/tmp/headE2_dump"  # touch it and restart the GUI to get the screens HeadE2 made.
+# touch it and restart the GUI to get the screens HeadE2 made.
+DUMP_FLAG = "/tmp/headE2_dump"
 DUMP_PATH = "/tmp/HeadE2_screens"
 
 
@@ -923,7 +1116,8 @@ def ensureApplied():
     retrySkipped()
     try:
         import skin
-        lost = [name for name, entry in _built.items() if skin.domScreens.get(name) is not entry]
+        lost = [name for name, entry in _built.items(
+        ) if skin.domScreens.get(name) is not entry]
         for name in lost:
             _originals[name] = skin.domScreens.get(name)
             skin.domScreens[name] = _built[name]
@@ -952,7 +1146,9 @@ def retrySkipped():
             built = builder()
             if built is None:
                 continue
-            xml, path = built if isinstance(built, tuple) else (built, f"{PLUGIN_PATH}/")
+            xml, path = built if isinstance(
+                built, tuple) else (
+                built, f"{PLUGIN_PATH}/")
             if name not in _originals:
                 _originals[name] = skin.domScreens.get(name)
             _built[name] = skin.domScreens[name] = (fromstring(xml), path)
@@ -961,7 +1157,8 @@ def retrySkipped():
         except Exception:
             print_exc()
     _skipped.difference_update(made)
-    _skipped.clear()  # One more try only: what is still left keeps the skin's look.
+    # One more try only: what is still left keeps the skin's look.
+    _skipped.clear()
     if made:
         log(f"HeadE2 look on {len(made)} more screens now that the plugins are loaded: {', '.join(made)}.")
 
