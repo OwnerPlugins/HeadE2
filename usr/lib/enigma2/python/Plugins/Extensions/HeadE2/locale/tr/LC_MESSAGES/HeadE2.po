@@ -1,17 +1,8 @@
-# tr translations
+# HeadE2 translations
 # Copyright (C) 2026 Lululla Team
-#
+# This file is distributed under the same license as the package.
 msgid ""
-msgstr ""
-"Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: \n"
-"PO-Revision-Date: \n"
-"Last-Translator: \n"
-"Language-Team: tr <ekekaz@gmail.com>\n"
-"Language: tr\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
+msgstr "Project-Id-Version: HeadE2\nPOT-Creation-Date: \nPO-Revision-Date: 2026-12-06 16:30+0000\nLast-Translator: root <EMAIL@ADDRESS>\nLanguage-Team: Turkish <gnu-tr-u12a@lists.sourceforge.net>\nLanguage: tr\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
 
 msgid "%d channels"
 msgstr "%d kanallar"
@@ -20,7 +11,7 @@ msgid "%d channels  ·  %d programmes"
 msgstr "%d kanalları · %d programları"
 
 msgid "%d fps"
-msgstr "%d fps"
+msgstr ""
 
 msgid "%d min"
 msgstr "%d dk."
@@ -35,7 +26,7 @@ msgid "%d seasons"
 msgstr "%d sezonlar"
 
 msgid "%d tracks"
-msgstr "%d parça"
+msgstr "%d parçalar"
 
 msgid "1 season"
 msgstr "1 sezon"
@@ -52,11 +43,11 @@ msgstr "Enigma2 için akıllı TV tarzı arayüz: tamamı kart şeklinde canlı 
 msgid "About"
 msgstr "Hakkında"
 
-msgid "About and credits"
-msgstr "Hakkında ve krediler"
-
 msgid "About HeadE2"
 msgstr "HeadE2 hakkında"
+
+msgid "About and credits"
+msgstr "Hakkında ve krediler"
 
 msgid "Accent colour"
 msgstr "Vurgu rengi"
@@ -86,22 +77,19 @@ msgid "Aspect ratio"
 msgstr "En boy oranı"
 
 msgid "At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n\n• LEFT / RIGHT: move on the cards. OK: open.\n• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n• UP: back to the cards. INFO: details of the programme on now, or of the channel selected in a row. EPG: TV guide.\n• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
-msgstr "Üstte: program, ilerleme, açıklama, poster ve arka planın yer aldığı kanal, ardından saat, tarih ve hava durumu.\n\n• SOL / SAĞ: kartların üzerinde ilerleyin. OK: aç.\n• DOWN: kartların altındaki satırlar, birbiri ardına: Şimdi açık (buketin kanalları), Favoriler (en çok izlediğiniz kanallar), İzlemeye devam et (kayıtlar başladı ve bitmedi). Sağdaki etiket sonraki satırı belirtir.\n• Kanalda tamam: izleyin. Bir kayıtta OK: durdurduğunuz yerden oynatın.\n• UP: kartlara geri dönün. BİLGİ: şu anki programın veya arka arkaya seçilen kanalın ayrıntıları. EPG: TV rehberi.\n• Favoriler kendiliğinden doldurulur: bir kanal bir dakikalık izlenme süresinden sonra sayılır, son izlenenler daha fazla sayılır."
+msgstr "Üstte: program, ilerleme, açıklama, poster ve arka plan ile şu anda açık olan kanal, ardından saat, tarih ve hava durumu.\n\n• SOL / SAĞ: kartlar üzerinde hareket edin. Tamam: aç.\n• AŞAĞI: kartların altındaki sıralar, birbiri ardına: Şimdi açık (buketin kanalları), Favoriler (en çok izlediğiniz kanallar), İzlemeye devam et (kayıtlar başladı ve bitmedi). Sağdaki etiket bir sonraki satırı belirtir.\n• Bir kanalda tamam: izleyin. Bir kayıtta tamam: Durduğunuz yerden oynatın.\n• YUKARI: kartlara geri dön. BİLGİ: şu andaki programın veya arka arkaya seçilen kanalın ayrıntıları. EPG: TV rehberi.\n• Favoriler kendiliğinden doldurulur: bir kanal bir dakikalık izlenme süresinden sonra sayılır, son izlenenler ise daha fazla sayılır."
 
 msgid "Audio"
 msgstr "Ses"
 
 msgid "Audio tracks with HeadE2 look"
-msgstr "HeadE2 görünümlü ses parçaları"
+msgstr "HeadE2 görünüme sahip ses parçaları"
 
 msgid "Audio, subtitles, aspect, sleep timer"
 msgstr "Ses, altyazılar, en boy oranı, uyku zamanlayıcısı"
 
 msgid "Aug"
 msgstr "Ağustos"
-
-msgid "back"
-msgstr "geri"
 
 msgid "Back"
 msgstr "Geri"
@@ -115,20 +103,11 @@ msgstr "Her HeadE2 ekranın arka plan renkleri: Gece mavisi, Grafit, Mor veya OL
 msgid "Blue"
 msgstr "Mavi"
 
-msgid "BLUE in the HeadE2 home opens the classic menu of the image: with this on, the classic menu and every screen opened from it keep the look of the skin."
-msgstr "HeadE2 ana sayfasındaki BLUE, görüntünün klasik menüsünü açar: bu açıkken klasik menü ve ondan açılan her ekran, görünümün görünümünü korur."
-
-msgid "bouquet"
-msgstr "buket"
-
 msgid "Bouquet"
 msgstr "Buket"
 
-msgid "bouquets"
-msgstr "buketler"
-
 msgid "Bouquets and channels as cards, with the programme on now, its progress bar and a panel on the right with poster and description.\n\n• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n• On the top level: All channels, Satellites and Providers.\n• EXIT: back to TV. RED (or the '..' card): up to the bouquets. In the HeadE2 settings EXIT can go up one level instead.\n• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details (TMDB). EPG: TV guide."
-msgstr "Buketler ve kanallar kartlar halindedir; program şu anda açıktır, ilerleme çubuğu ve sağda poster ve açıklamanın bulunduğu bir panel.\n\n• Tamam: kanalı izleyin veya bir buket açın. '..' kartı bir seviye yukarı çıkar. \n• CH+ / CH−: sonraki / önceki buket. 0–9: bir kanal numarası yazın. \n• MAVİ: TV kanallarından radyoya ve geriye. Radyo kartı ve RADYO tuşu radyoyu doğrudan açar.\n• Üst düzeyde: Tüm kanallar, Uydular ve Sağlayıcılar.\n• EXIT: TV'ye geri döner. KIRMIZI (veya '..' kartı): buketlere kadar. HeadE2 ayarlarında EXIT bunun yerine bir seviye yukarı çıkabilir. \n• SARI: buketleri düzenlemek için klasik OpenATV listesi. BİLGİ: program ayrıntıları (TMDB). EPG: TV rehberi."
+msgstr "Kartlar halinde buketler ve kanallar, şu anda program açık, ilerleme çubuğu ve sağda poster ve açıklamaların bulunduğu bir panel.\n\n• Tamam: kanalı izleyin veya bir buket açın. '..' kartı bir seviye yukarı çıkar.\n• CH+ / CH−: sonraki / önceki buket. 0–9: bir kanal numarası yazın.\n• MAVİ: TV kanallarından radyoya ve geriye. Radyo kartı ve RADYO tuşu radyoyu doğrudan açar.\n• En üst düzeyde: Tüm kanallar, Uydular ve Sağlayıcılar.\n• ÇIKIŞ: TV'ye geri dönmenizi sağlar. KIRMIZI (veya '..' kartı): buketlere kadar. HeadE2 ayarlarında EXIT bunun yerine bir seviye yukarı çıkabilir.\n• SARI: buketleri düzenlemek için klasik OpenATV listesi. BİLGİ: program ayrıntıları (TMDB). EPG: TV rehberi."
 
 msgid "Cable"
 msgstr "Kablo"
@@ -145,14 +124,14 @@ msgstr "Kanal %s…"
 msgid "Channel information"
 msgstr "Kanal bilgileri"
 
+msgid "Channel information, hotkey settings, input devices, language, tuner configuration, scans, signal finder, plugin management, software update, flashing, backups, multiboot, network, mounts, devices, passwords and scripts take the HeadE2 look. Made from the skin's own screens: if one looks wrong, turn this off."
+msgstr "Kanal bilgileri, kısayol tuşu ayarları, giriş aygıtları, dil, tuner yapılandırması, taramalar, sinyal bulucu, eklenti yönetimi, yazılım güncellemesi, yanıp sönme, yedeklemeler, çoklu önyükleme, ağ, montajlar, cihazlar, şifreler ve komut dosyaları HeadE2 görünümünü alır. Cildin kendi ekranlarından yapılmıştır: Yanlış görünüyorsa bunu kapatın."
+
 msgid "Channel list as cards"
 msgstr "Kart olarak kanal listesi"
 
 msgid "Channel name or programme title"
 msgstr "Kanal adı veya program başlığı"
-
-msgid "channel number"
-msgstr "kanal numarası"
 
 msgid "Channels"
 msgstr "Kanallar"
@@ -167,7 +146,7 @@ msgid "Channels by satellite, cable and terrestrial"
 msgstr "Uydu, kablo ve karasal kanallar"
 
 msgid "Channels in rows, programmes along two hours; the coloured line is now.\n\n• Arrows: move between programmes and channels. CH+ / CH−: page.\n• OK or INFO: programme details. GREEN: watch. RED: record.\n• YELLOW / BLUE: previous / next day.\n• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n• Genre colours can be turned off in the HeadE2 settings."
-msgstr "Sıra halindeki kanallar, iki saatlik programlar; renkli çizgi artık şu şekildedir.\n\n• Oklar: programlar ve kanallar arasında geçiş yapın. CH+ / CH−: sayfa.\n• OK veya INFO: program ayrıntıları. YEŞİL: izle. KIRMIZI: kayıt.\n• SARI / MAVİ: önceki / sonraki gün.\n• Türler: Bir programın solundaki renkli şerit, onun türünü belirtir: mor filmler, mavi haberler, yeşil spor, sarı çocuklar, turuncu gösteriler, eflatun müzik, deniz mavisi kültür. Tür EPG'den geliyor; EPG'de hiçbir şey yoksa, başlıktan (Tg, Calcio...).\n• 0: bir türü vurgular (diğerleri kaybolur), tümü geri gelene kadar bir sonraki tür için tekrar basın.\n• Tür renkleri HeadE2 ayarlarından kapatılabilir."
+msgstr "Sıra halindeki kanallar, iki saatlik programlar; renkli çizgi şimdi.\n\n• Oklar: programlar ve kanallar arasında geçiş yapmanızı sağlar. CH+ / CH−: sayfa.\n• OK veya INFO: program ayrıntıları. YEŞİL: izle. KIRMIZI: kayıt.\n• SARI / MAVİ: önceki / sonraki gün.\n• Türler: Bir programın solundaki renkli şerit, türünü belirtir: mor filmler, mavi haberler, yeşil spor, sarı çocuklar, turuncu gösteriler, eflatun müzik, deniz mavisi kültür. Tür EPG'den gelir; EPG'de başlıktan hiçbiri bulunmadığında (Tg, Calcio...).\n• 0: bir türü vurgular (diğerleri kaybolur), tümü geri gelene kadar bir sonraki tür için tekrar basın.\n• Tür renkleri HeadE2 ayarlarından kapatılabilir."
 
 msgid "Channels in the On now row"
 msgstr "Şimdi Açık satırındaki kanallar"
@@ -187,24 +166,6 @@ msgstr "Noel"
 msgid "City not set (BLUE key)"
 msgstr "Şehir ayarlanmadı (MAVİ tuş)"
 
-msgid "classic browser"
-msgstr "klasik tarayıcı"
-
-msgid "classic list"
-msgstr "klasik liste"
-
-msgid "classic list (delete, move)"
-msgstr "klasik liste (sil, taşı)"
-
-msgid "Classic menu with the skin's look"
-msgstr "Ten görünümüne sahip klasik menü"
-
-msgid "classic timers (new, log)"
-msgstr "klasik zamanlayıcılar (yeni, günlük)"
-
-msgid "close"
-msgstr "kapat"
-
 msgid "Close"
 msgstr "Kapat"
 
@@ -219,9 +180,6 @@ msgstr "Seçim kenarlığının, ilerleme çubuklarının ve vurgulanan ayrınt�
 
 msgid "Completed"
 msgstr "Tamamlandı"
-
-msgid "confirm"
-msgstr "onayla"
 
 msgid "Continue watching"
 msgstr "İzlemeye devam et"
@@ -241,32 +199,14 @@ msgstr "Kredi"
 msgid "Culture"
 msgstr "Kültür"
 
-msgid "day"
-msgstr "gün"
-
 msgid "Debug log"
 msgstr "Hata ayıklama günlüğü"
 
 msgid "Dec"
 msgstr "Aralık"
 
-msgid "delete"
-msgstr "sil"
-
 msgid "Delete the timer '%s'?"
 msgstr "'%s' zamanlayıcısı silinsin mi?"
-
-msgid "details"
-msgstr "ayrıntılar"
-
-msgid "details, cast, plot"
-msgstr "ayrıntılar, oyuncu kadrosu, olay örgüsü"
-
-msgid "Device manager, hard disks, swap, flash expander and input devices."
-msgstr "Cihaz yöneticisi, sabit diskler, takas, flaş genişletici ve giriş cihazları."
-
-msgid "Devices"
-msgstr "Cihazlar"
 
 msgid "Dialogs with HeadE2 look"
 msgstr "HeadE2 görünümüne sahip diyaloglar"
@@ -280,14 +220,14 @@ msgstr "Devre dışı"
 msgid "Do you like HeadE2? Offer a coffee to the developer!"
 msgstr "HeadE2 hoşunuza gitti mi? Geliştiriciye bir kahve ikram edin!"
 
-msgid "download"
-msgstr "indir"
-
 msgid "E"
 msgstr "e"
 
-msgid "edit"
-msgstr "düzenle"
+msgid "EPG opens the HeadE2 guide"
+msgstr "EPG HeadE2 kılavuzunu açar"
+
+msgid "EXIT in the channel list"
+msgstr "Kanal listesinden ÇIKIŞ"
 
 msgid "Empty bouquet"
 msgstr "Boş buket"
@@ -298,14 +238,8 @@ msgstr "Şifreli"
 msgid "Enlarge the selected tile"
 msgstr "Seçilen döşemeyi büyüt"
 
-msgid "EPG opens the HeadE2 guide"
-msgstr "EPG HeadE2 kılavuzunu açar"
-
 msgid "Every settings page (Video, Audio, Recording...) takes the HeadE2 look."
 msgstr "Her ayar sayfası (Video, Ses, Kayıt...) HeadE2 görünümünü alır."
-
-msgid "EXIT in the channel list"
-msgstr "Kanal listesinden ÇIKIŞ"
 
 msgid "Experimental: enlarges the focused tile in the home."
 msgstr "Deneysel: Evdeki odaklanmış döşemeyi büyütür."
@@ -325,9 +259,6 @@ msgstr "EPG'da ada göre bir kanal veya program bulun.\n\n• Sanal klavyeyle ya
 msgid "Folder"
 msgstr "Klasör"
 
-msgid "folder up"
-msgstr "klasör yukarı"
-
 msgid "Font: Inter by Rasmus Andersson (SIL Open Font License)"
 msgstr "Yazı Tipi: Inter by Rasmus Andersson (SIL Açık Yazı Tipi Lisansı)"
 
@@ -343,11 +274,8 @@ msgstr "Cuma"
 msgid "Full menu"
 msgstr "Tam menü"
 
-msgid "full weather plugin"
-msgstr "tam hava durumu eklentisi"
-
-msgid "genre"
-msgstr "tür"
+msgid "GREEN opens the HeadE2 timers or apps"
+msgstr "YEŞİL HeadE2 zamanlayıcıları veya uygulamaları açar"
 
 msgid "Genre colours in the guide"
 msgstr "Kılavuzdaki tür renkleri"
@@ -361,9 +289,6 @@ msgstr "Başlarken"
 msgid "GitHub can't be reached: try again later."
 msgstr "GitHub'a ulaşılamıyor: daha sonra tekrar deneyin."
 
-msgid "go to entry"
-msgstr "girişe git"
-
 msgid "Go up one level"
 msgstr "Bir seviye yukarı çık"
 
@@ -376,20 +301,17 @@ msgstr "Grafit"
 msgid "Green"
 msgstr "Yeşil"
 
-msgid "GREEN opens the HeadE2 timers or apps"
-msgstr "YEŞİL HeadE2 zamanlayıcıları veya uygulamaları açar"
-
-msgid "guide"
-msgstr "rehber"
-
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "Sabit disk veya USB (yeniden başlatmanın ardından saklanır)"
 
 msgid "HeadE2 %s is available (installed: %s).\nUpdate now?"
 msgstr "HeadE2 %s mevcut (kurulu: %s).\nŞimdi güncellensin mi?"
 
-msgid "HeadE2 always writes its own log in /tmp/HeadE2.log (also in the enigma2 log). With this on it writes every detail too: which screens take the HeadE2 look and from which source, keys, menus. Send that file when something looks wrong."
-msgstr "HeadE2 her zaman kendi günlüğünü /tmp/HeadE2.log dosyasına yazar (aynı zamanda enigma2 günlüğüne de). Bununla birlikte her ayrıntıyı da yazıyor: Hangi ekranların HeadE2 görünümünü aldığı, hangi kaynaktan, tuşlardan, menülerden. Bir şeyler ters göründüğünde bu dosyayı gönderin."
+msgid "HeadE2 InfoBar (experimental)"
+msgstr "HeadE2 InfoBar (deneysel)"
+
+msgid "HeadE2 TV guide"
+msgstr "HeadE2 TV rehberi"
 
 msgid "HeadE2 apps and plugins"
 msgstr "HeadE2 uygulamalar ve eklentiler"
@@ -408,9 +330,6 @@ msgstr "HeadE2 yardım"
 
 msgid "HeadE2 home"
 msgstr "HeadE2 ana sayfa"
-
-msgid "HeadE2 InfoBar (experimental)"
-msgstr "HeadE2 InfoBar (deneysel)"
 
 msgid "HeadE2 is up to date."
 msgstr "HeadE2 güncel."
@@ -436,17 +355,14 @@ msgstr "HeadE2 arama"
 msgid "HeadE2 settings"
 msgstr "HeadE2 ayarları"
 
-msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style: poster, programme now and next, progress, video format, audio track, tuner, signal, encryption, recording, weather and clock. Needs a GUI restart. If something looks wrong, turn it off there.\n• Audio tracks with HeadE2 look: the audio key opens the OpenATV audio and subtitle screen as a card on the right of the picture.\n• Dialogs with HeadE2 look: messages and questions, lists of choices (also the extensions list on long BLUE), text input and the 'please wait' bar. Volume, mute and the pause / fast forward sign have their own option.\n• System screens with HeadE2 look: information, hotkeys, input devices, language, tuners and scans, plugin management, software update, flashing, backups, multiboot, network and mounts, devices, timers, softcam, scripts. They are made from the screens of your skin, so every function stays the same; each group (settings pages, information, network, devices, software, tuners, timers, softcam, plugins, other) can keep the skin's look. Classic menu with the skin's look: BLUE in the home opens the image's menu and its screens as the skin draws them.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
-msgstr "HeadE2 ayarları: evdeki HeadE2 kartı veya Menü › Kurulum › Sistem › HeadE2.\n\n• Tema (Gece mavisi, Grafit, Mor, OLED siyah, Kırmızı, Işık, karla, ışıklarla ve evdeki ağaçla Noel) ve vurgu rengi.\n• HeadE2 görünümüyle ayarlar: her OpenATV ayarları sayfası HeadE2 stilini alır.\n• HeadE2 Bilgi Çubuğu (deneysel): gösterilen çubuk Kanalı değiştirdiğinizde HeadE2 stilini alır: poster, şimdiki ve sonraki program, ilerleme, video formatı, ses parçası, tuner, sinyal, şifreleme, kayıt, hava durumu ve saat. GUI'nin yeniden başlatılması gerekiyor. Bir şeyler ters görünüyorsa, burayı kapatın.\n• HeadE2 görünümlü ses parçaları: ses tuşu, OpenATV ses ve altyazı ekranını resmin sağ tarafında bir kart olarak açar.\n• HeadE2 görünümlü diyaloglar: mesajlar ve sorular, seçim listeleri (ayrıca uzun MAVİ renkte uzantı listesi), metin girişi ve 'lütfen bekleyin' çubuğu. Ses seviyesi, sessize alma ve duraklatma/hızlı ileri sarma işaretinin kendi seçenekleri vardır.\n• HeadE2 görünümlü sistem ekranları: bilgi, kısayol tuşları, giriş aygıtları, dil, ayarlayıcılar ve taramalar, eklenti yönetimi, yazılım güncellemesi, yanıp sönme, yedeklemeler, çoklu önyükleme, ağ ve bağlantılar, cihazlar, zamanlayıcılar, yazılım kamerası, komut dosyaları. Bunlar cildinizin ekranlarından yapılmıştır, dolayısıyla her işlev aynı kalır; her grup (ayarlar sayfaları, bilgiler, ağ, cihazlar, yazılım, ayarlayıcılar, zamanlayıcılar, softcam, eklentiler, diğer) cildin görünümünü koruyabilir. Dış görünüm görünümüne sahip klasik menü: Evdeki MAVİ, dış görünüm onları çizdikçe görüntünün menüsünü ve ekranlarını açar.\n• Evin satırları, hatırlatma dakikaları, TMDB anahtarı, sabit disk veya USB'deki görüntü önbelleği.\n• Ayarlarda: Bu kılavuzda SARI, hakkında MAVİ ve krediler."
+msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style: poster, programme now and next, progress, video format, audio track, tuner, signal, encryption, recording, weather and clock. Needs a GUI restart. If something looks wrong, turn it off there.\n• Audio tracks with HeadE2 look: the audio key opens the OpenATV audio and subtitle screen as a card on the right of the picture.\n• Dialogs with HeadE2 look: messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign.\n• System screens with HeadE2 look: channel information, hotkey settings, input devices, language, tuner configuration, automatic and manual scan, blind scan, signal finder, plugin management, software update, online flash, image backup, multiboot, settings backup, network, network mounts, passwords, devices and scripts. They are made from the screens of your skin, so every function stays the same; if one looks wrong, turn the option off.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
+msgstr "HeadE2 ayarları: evdeki HeadE2 kartı veya Menü › Kurulum › Sistem › HeadE2.\n\n• Tema (Gece ​​mavisi, Grafit, Mor, OLED siyah, Kırmızı, Açık, karlı Noel, ışıklar ve evdeki ağaç) ve vurgu rengi.\n• HeadE2 görünümlü ayarlar: her OpenATV ayar sayfası HeadE2 stilini alır.\n• HeadE2 InfoBar (deneysel): Kanalı değiştirdiğinizde gösterilen çubuk HeadE2 stilini alır: poster, şimdiki ve sonraki program, ilerleme, video formatı, ses parçası, ayarlayıcı, sinyal, şifreleme, kayıt, hava durumu ve saat. GUI'nin yeniden başlatılması gerekiyor. Bir şeyler ters görünüyorsa oradan kapatın.\n• HeadE2 görünüme sahip ses parçaları: ses tuşu, resmin sağında OpenATV ses ve altyazı ekranını bir kart olarak açar.\n• HeadE2 görünümüne sahip diyaloglar: mesajlar ve sorular, seçenek listeleri, metin girişi, ses seviyesi, sessize alma ve duraklatma / ileri sarma işareti.\n• HeadE2 görünümlü sistem ekranları: kanal bilgisi, kısayol tuşu ayarları, giriş cihazları, dil, tuner yapılandırması, otomatik ve manuel tarama, kör tarama, sinyal bulucu, eklenti yönetimi, yazılım güncellemesi, çevrimiçi flash, görüntü yedekleme, çoklu önyükleme, ayarları yedekleme, ağ, ağ bağlantıları, şifreler, cihazlar ve komut dosyaları. Bunlar cildinizin ekranlarından yapılmıştır, dolayısıyla her işlev aynı kalır; biri yanlış görünüyorsa seçeneği kapatın.\n• Evin satırları, hatırlatma dakikaları, TMDB anahtarı, sabit disk veya USB'deki görüntü önbelleği.\n• Ayarlarda: Bu kılavuz SARI, hakkında MAVİ ve krediler."
 
 msgid "HeadE2 timers"
 msgstr "HeadE2 zamanlayıcılar"
 
 msgid "HeadE2 turns the box into a smart TV: the TV starts as always, and MENU opens the HeadE2 home.\n\n• MENU: HeadE2 home. EXIT: back to TV.\n• In the home, BLUE opens the classic OpenATV menu.\n• Every HeadE2 screen has its keys written at the bottom.\n• Settings: the HeadE2 card in the home, or Menu › Setup › System › HeadE2. There you can turn HeadE2 off: every key then works as in standard OpenATV.\n• Programme pictures, cast and votes come from TMDB and need an internet connection."
 msgstr "HeadE2 kutuyu akıllı bir TV'ye dönüştürür: TV her zamanki gibi başlar ve MENÜ HeadE2 ana sayfasını açar.\n\n• MENÜ: HeadE2 ana sayfa. ÇIKIŞ: TV'ye geri dönün.\n• Evde, MAVİ klasik OpenATV menüsünü açar.\n• Her HeadE2 ekranının tuşları alt kısımda yazılıdır.\n• Ayarlar: evdeki HeadE2 kartı veya Menü › Kurulum › Sistem › HeadE2. Orada HeadE2'yi kapatabilirsiniz: böylece her tuş standart OpenATV'deki gibi çalışır.\n• Program resimleri, oyuncular ve oylar TMDB adresinden gelir ve internet bağlantısı gerektirir."
-
-msgid "HeadE2 TV guide"
-msgstr "HeadE2 TV rehberi"
 
 msgid "HeadE2 weather"
 msgstr "HeadE2 hava durumu"
@@ -460,9 +376,6 @@ msgstr "Gizle"
 msgid "Home"
 msgstr "Ana sayfa"
 
-msgid "Hotkeys, language, quick launch menu, scripts, console and the other screens."
-msgstr "Kısayol tuşları, dil, hızlı başlatma menüsü, komut dosyaları, konsol ve diğer ekranlar."
-
 msgid "Hour by hour"
 msgstr "Saat saat"
 
@@ -474,6 +387,12 @@ msgstr "Bir programın başlamasına kaç dakika kala bir hatırlatma ile HeadE2
 
 msgid "Humidity"
 msgstr "Nem"
+
+msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• BLUE: the TMDB plot (with the tagline) in place of the EPG text, and back.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
+msgstr "TV'de, evde, kanallarda INFO veya rehberde OK.\n\n• Programın arka planı ve posteri, TMDB'den.\n• Başlık altında: yıl, türler, oy (★), sezonlar veya uzunluk, orijinal başlık (TMDB).\n• Sağda: yönetmen, oyuncular (TMDB) ve herhangi bir kanaldaki aynı başlığın sonraki yayınları (EPG).\n• Düğmeler: Kanalı izle, Kaydet, Hatırlatıcı, Zamanlayıcıyı/hatırlatıcıyı kaldır. YEŞİL saat, KIRMIZI kayıt, SARI hatırlatma.\n• MAVİ: EPG metninin yerine TMDB grafiği (etiketle birlikte) ve gerisi.\n• YUKARI / AŞAĞI: uzun bir açıklamayı kaydırmanızı sağlar.\n• TMDB filmleri ve dizileri başlığa göre bulur: bir haber veya programda resim veya oyuncu kadrosu olmayabilir."
+
+msgid "INFO opens the programme details"
+msgstr "INFO program ayrıntılarını açar"
 
 msgid "If a key already has a function in the hotkey settings, HeadE2 leaves it alone."
 msgstr "Bir tuşun kısayol tuşu ayarlarında zaten bir işlevi varsa, HeadE2 onu olduğu gibi bırakır."
@@ -490,20 +409,8 @@ msgstr "%d dk içinde"
 msgid "In the TV guide a coloured strip shows the genre of each programme (films, news, sport...) and key 0 highlights one genre."
 msgstr "TV rehberinde renkli bir şerit her programın türünü gösterir (filmler, haberler, spor...) ve tuş 0 bir türü vurgular."
 
-msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• BLUE: the TMDB plot (with the tagline) in place of the EPG text, and back.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
-msgstr "TV'de, evde, kanallarda veya rehberde BİLGİ.\n\n• Programın arka planı ve posteri, TMDB'den.\n• Başlık altında: yıl, türler, oylama (★), sezonlar veya uzunluk, orijinal başlık (TMDB).\n• Sağda: yönetmen, oyuncular (TMDB) ve herhangi bir kanaldaki aynı başlığın sonraki yayınları (EPG).\n• Düğmeler: Kanalı izle, Kaydet, Hatırlatma, Zamanlayıcıyı / hatırlatıcıyı kaldır. YEŞİL izle, KIRMIZI kayıt, SARI hatırlatma.\n• MAVİ: EPG metni yerine TMDB grafiği (sloganla birlikte) ve geri.\n• YUKARI / AŞAĞI: uzun bir açıklamayı kaydırın.\n• TMDB filmleri ve dizileri başlığa göre bulur: bir haber veya programda resim veya oyuncu kadrosu olmayabilir."
-
-msgid "INFO opens the programme details"
-msgstr "INFO program ayrıntılarını açar"
-
 msgid "Information"
 msgstr "Bilgi"
-
-msgid "Information menu: receiver, image, memory, storage, network, tuner, channel information..."
-msgstr "Bilgi menüsü: alıcı, görüntü, hafıza, depolama, ağ, tuner, kanal bilgisi..."
-
-msgid "Information pages"
-msgstr "Bilgi sayfaları"
 
 msgid "Install OAWeather from Plugins > Download plugins to see the weather."
 msgstr "Hava durumunu görmek için Eklentiler > Eklentileri indir bölümünden OAWeather uygulamasını yükleyin."
@@ -527,13 +434,10 @@ msgid "Kids"
 msgstr "Çocuklar"
 
 msgid "Language of titles, plots and posters from TMDB. Same as the receiver follows the language set in OpenATV."
-msgstr "TMDB'den başlıkların, konuların ve posterlerin dili. Alıcının OpenATV'de ayarlanan dili takip etmesiyle aynı."
+msgstr "TMDB başlıklı başlıkların, konuların ve posterlerin dili. Alıcının OpenATV'de ayarlanan dili izlemesiyle aynıdır."
 
 msgid "Later"
 msgstr "Daha sonra"
-
-msgid "level up"
-msgstr "seviye atlamak"
 
 msgid "License: GNU GPL v3"
 msgstr "Lisans: GNU GPL v3"
@@ -548,7 +452,10 @@ msgid "Looks up each recording on TMDB and shows its poster on the card."
 msgstr "TMDB adresindeki her kaydı arar ve kartta posterini gösterir."
 
 msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. Needs an internet connection. It works with the key included in HeadE2; you can set your own key below."
-msgstr "TMDB'de yayınlanan programa bakar ve posterini ve arka planını gösterir. İnternet bağlantısı gerekiyor. HeadE2'de bulunan anahtarla çalışır; Aşağıda kendi anahtarınızı ayarlayabilirsiniz."
+msgstr "TMDB kanalında yayınlanan programa bakar ve posterini ve arka planını gösterir. İnternet bağlantısı gerekiyor. HeadE2'de bulunan anahtarla çalışır; Aşağıda kendi anahtarınızı ayarlayabilirsiniz."
+
+msgid "MENU opens the HeadE2 home"
+msgstr "MENÜ HeadE2 ana sayfasını açar"
 
 msgid "Magenta"
 msgstr "Macenta"
@@ -571,11 +478,8 @@ msgstr "'%s' menüsü bulunamadı."
 msgid "Menu Navigation Actions"
 msgstr "Menü Gezinme Eylemleri"
 
-msgid "MENU opens the HeadE2 home"
-msgstr "MENÜ HeadE2 ana sayfasını açar"
-
-msgid "Messages and questions, lists of choices (also the extensions list on long BLUE), text input and the 'please wait' bar take the HeadE2 look. The screens stay the ones of the image."
-msgstr "Mesajlar ve sorular, seçim listeleri (ayrıca uzun MAVİ renkli uzantı listesi), metin girişi ve 'lütfen bekleyin' çubuğu HeadE2 görünümünü alır. Ekranlar görüntününkiyle aynı kalır."
+msgid "Messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign take the HeadE2 look. The screens stay the ones of the image."
+msgstr "Mesajlar ve sorular, seçenek listeleri, metin girişi, ses seviyesi, sessize alma ve duraklatma/hızlı ileri sarma işareti HeadE2 görünümünü alır. Ekranlar görüntününkiyle aynı kalır."
 
 msgid "Mon"
 msgstr "Pazartesi"
@@ -616,20 +520,8 @@ msgstr "Filmler"
 msgid "Music"
 msgstr "Müzik"
 
-msgid "n/a"
-msgstr "yok"
-
 msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
 msgstr "OAWeather eklentisi gerekiyor (Eklentiler › Eklentileri indirin).\n\n• Şimdi: sıcaklık, koşullar, his, nem, rüzgar.\n• Altı gün: SOL / SAĞ günü seçin, altında saatlik tahminler bulunur.\n• Tamam: tam OAWeather eklentisi. MAVİ: hava durumu ayarları (şehir, servis)."
-
-msgid "Network"
-msgstr "Ağ"
-
-msgid "Network overview, adapters, WiFi, mounts, shares, network services and passwords."
-msgstr "Ağa genel bakış, bağdaştırıcılar, WiFi, bağlantılar, paylaşımlar, ağ hizmetleri ve parolalar."
-
-msgid "new search"
-msgstr "yeni arama"
 
 msgid "New version %s available: press GREEN to update."
 msgstr "Yeni sürüm %s mevcut: güncellemek için YEŞİL tuşuna basın."
@@ -643,11 +535,11 @@ msgstr "Sonraki"
 msgid "Next broadcasts"
 msgstr "Sonraki yayınlar"
 
-msgid "next day"
-msgstr "ertesi gün"
-
 msgid "Night blue"
 msgstr "Gece mavisi"
+
+msgid "No TMDB plot for this programme."
+msgstr "Bu program için TMDB grafiği yok."
 
 msgid "No channels"
 msgstr "Kanal yok"
@@ -673,9 +565,6 @@ msgstr "Kayıt yok"
 msgid "No timers"
 msgstr "Zamanlayıcı yok"
 
-msgid "No TMDB plot for this programme."
-msgstr "Bu program için TMDB grafiği yok."
-
 msgid "Nothing found. GREEN for a new search."
 msgstr "Hiçbir şey bulunamadı. Yeni bir arama için YEŞİL."
 
@@ -684,12 +573,6 @@ msgstr "Kasım"
 
 msgid "OAWeather not installed"
 msgstr "OAWeather yüklü değil"
-
-msgid "Oct"
-msgstr "Ekim"
-
-msgid "Off"
-msgstr "Kapalı"
 
 msgid "OK open   ·   EXIT close"
 msgstr "Tamam aç · ÇIKIŞ kapat"
@@ -703,6 +586,15 @@ msgstr "Tamam seç · SES ses / altyazılar · MENÜ dilleri · ÇIKIŞ kapat"
 msgid "OLED black"
 msgstr "OLED siyah"
 
+msgid "OSD settings"
+msgstr "OSD ayarları"
+
+msgid "Oct"
+msgstr "Ekim"
+
+msgid "Off"
+msgstr "Kapalı"
+
 msgid "On"
 msgstr "Açık"
 
@@ -715,35 +607,17 @@ msgstr "Yayında · %d dk kaldı"
 msgid "On now"
 msgstr "şu anda"
 
-msgid "open"
-msgstr "açık"
-
 msgid "Open the HeadE2 home"
 msgstr "HeadE2 evini aç"
 
 msgid "Orange"
 msgstr "Turuncu"
 
-msgid "OSD settings"
-msgstr "OSD ayarları"
-
-msgid "Other screens"
-msgstr "Diğer ekranlar"
-
-msgid "Other settings pages"
-msgstr "Diğer ayarlar sayfaları"
-
-msgid "page"
-msgstr "sayfa"
-
-msgid "Plugin and package management, software update, flashing, image backup, multiboot, settings backup and restore, logs."
-msgstr "Eklenti ve paket yönetimi, yazılım güncelleme, flashlama, görüntü yedekleme, çoklu önyükleme, ayarları yedekleme ve geri yükleme, günlükler."
+msgid "PVR opens the recordings as cards"
+msgstr "PVR kayıtları kart olarak açar"
 
 msgid "Plugin key opens the app grid"
 msgstr "Eklenti anahtarı uygulama ızgarasını açar"
-
-msgid "Plugin screens"
-msgstr "Eklenti ekranları"
 
 msgid "Poster and backdrop from TMDB"
 msgstr "TMDB posteri ve arka planı"
@@ -753,9 +627,6 @@ msgstr "Kayıtlarla ilgili posterler"
 
 msgid "Power"
 msgstr "Güç"
-
-msgid "previous day"
-msgstr "önceki gün"
 
 msgid "Programme details"
 msgstr "Program ayrıntıları"
@@ -772,9 +643,6 @@ msgstr "Sağlayıcılar"
 msgid "Purple"
 msgstr "Mor"
 
-msgid "PVR opens the recordings as cards"
-msgstr "PVR kayıtları kart olarak açar"
-
 msgid "Quick"
 msgstr "Hızlı"
 
@@ -783,12 +651,6 @@ msgstr "Hızlı ayarlar"
 
 msgid "Radio"
 msgstr "Radyo"
-
-msgid "rain %d%%"
-msgstr "yağmur %d%%"
-
-msgid "record"
-msgstr "kayıt"
 
 msgid "Record"
 msgstr "Kayıt"
@@ -808,9 +670,6 @@ msgstr "Kayıtlar"
 msgid "Red"
 msgstr "Kırmızı"
 
-msgid "reminder"
-msgstr "hatırlatma"
-
 msgid "Reminder"
 msgstr "Hatırlatma"
 
@@ -820,9 +679,6 @@ msgstr "Hatırlatma bildirimi (dakikalar önce)"
 msgid "Reminders"
 msgstr "Hatırlatıcılar"
 
-msgid "remove"
-msgstr "kaldır"
-
 msgid "Remove reminder"
 msgstr "Hatırlatıcıyı kaldır"
 
@@ -831,6 +687,12 @@ msgstr "Zamanlayıcıyı kaldır"
 
 msgid "Respect hotkeys"
 msgstr "Kısayol tuşlarına saygı gösterin"
+
+msgid "SETUP opens the settings as cards"
+msgstr "KURULUM ayarları kartlar halinde açar"
+
+msgid "SUB"
+msgstr "ALT"
 
 msgid "Same as the receiver"
 msgstr "Alıcıyla aynı"
@@ -847,15 +709,6 @@ msgstr "Kodu telefonunuzun kamerasıyla tarayın"
 msgid "Scheduled"
 msgstr "planlanmış"
 
-msgid "Screens of plugins HeadE2 knows (EPG import sources and log, media player and picture player settings, File Commander...)."
-msgstr "HeadE2'nin bildiği eklentilerin ekranları (EPG içe aktarma kaynakları ve günlüğü, medya oynatıcı ve resim oynatıcı ayarları, Dosya Komutanı...)."
-
-msgid "Screens of the image (information, tuner, scans, plugin management, software update, flashing, backups, network, devices, timers, softcam...) take the HeadE2 look. Made from the skin's own screens: below you can leave each group with the skin's look."
-msgstr "Görüntünün ekranları (bilgi, tuner, taramalar, eklenti yönetimi, yazılım güncellemesi, flashlama, yedeklemeler, ağ, cihazlar, zamanlayıcılar, softcam...) HeadE2 görünümünü alır. Cildin kendi ekranlarından yapılmıştır: Aşağıda her gruba cildin görünümünü bırakabilirsiniz."
-
-msgid "scroll text"
-msgstr "metni kaydır"
-
 msgid "Search"
 msgstr "Ara"
 
@@ -868,14 +721,8 @@ msgstr "Ayarlar"
 msgid "Settings and appearance"
 msgstr "Ayarlar ve görünüm"
 
-msgid "Settings pages of the image and of plugins with their own screen (video, input devices, parental control, network adapter, plugin browser settings...)."
-msgstr "Görüntünün ve eklentilerin kendi ekranlarına sahip ayar sayfaları (video, giriş cihazları, ebeveyn kontrolü, ağ bağdaştırıcısı, eklenti tarayıcı ayarları...)."
-
 msgid "Settings with HeadE2 look"
 msgstr "HeadE2 görünüme sahip ayarlar"
-
-msgid "SETUP opens the settings as cards"
-msgstr "KURULUM ayarları kartlar halinde açar"
 
 msgid "Show"
 msgstr "Göster"
@@ -907,18 +754,6 @@ msgstr "Uyku zamanlayıcısı"
 msgid "Smart TV interface - settings"
 msgstr "Akıllı TV arayüzü - ayarlar"
 
-msgid "Softcam"
-msgstr "Yazılım kamerası"
-
-msgid "Softcam and cardserver settings with the ECM information, CCcam and OSCam information."
-msgstr "ECM bilgileri, CCcam ve OSCam bilgileri ile Softcam ve kart sunucusu ayarları."
-
-msgid "Software, flashing and backups"
-msgstr "Yazılım, flashlama ve yedeklemeler"
-
-msgid "sort"
-msgstr "sıralama"
-
 msgid "Sport"
 msgstr "Spor"
 
@@ -929,10 +764,7 @@ msgid "Starting now"
 msgstr "Şimdi başlıyor"
 
 msgid "Stream"
-msgstr "Aktarım"
-
-msgid "SUB"
-msgstr "ALT"
+msgstr "Akış"
 
 msgid "Subtitles"
 msgstr "Altyazılar"
@@ -943,17 +775,41 @@ msgstr "Güneş"
 msgid "System screens with HeadE2 look"
 msgstr "HeadE2 görünümlü sistem ekranları"
 
+msgid "TIMER opens the timers as cards"
+msgstr "TIMER zamanlayıcıları kart olarak açar"
+
+msgid "TMDB API key (v3)"
+msgstr "TMDB API anahtarı (v3)"
+
+msgid "TMDB images"
+msgstr "TMDB görseller"
+
+msgid "TMDB is turned off in the HeadE2 settings."
+msgstr "TMDB, HeadE2 ayarlarında kapatıldı."
+
+msgid "TMDB language"
+msgstr "TMDB dil"
+
+msgid "TMDB plot"
+msgstr "TMDB grafiği"
+
+msgid "TMDB: still looking, try again in a moment."
+msgstr "TMDB: hâlâ bakıyorum, birazdan tekrar deneyin."
+
+msgid "TV / Radio"
+msgstr "TV / Radyo"
+
+msgid "TV guide"
+msgstr "TV rehberi"
+
+msgid "TXT"
+msgstr ""
+
 msgid "Terrestrial"
 msgstr "Karasal"
 
 msgid "Thank you!"
 msgstr "Teşekkür ederim!"
-
-msgid "The audio key opens OpenATV's audio track and subtitle screen as a HeadE2 card on the right of the picture. Every function stays the same."
-msgstr "Ses tuşu OpenATV'nin ses kaydı ve altyazı ekranını resmin sağ tarafında HeadE2 kartı olarak açar. Her fonksiyon aynı kalır."
-
-msgid "The channel info bar takes the HeadE2 look: programme poster, progress, next programme, and the channel data (video format, audio track, tuner, signal, encryption, recording) and the weather. A GUI restart is needed. If something goes wrong, turn it off here."
-msgstr "Kanal bilgi çubuğu HeadE2 görünümünü alır: program posteri, ilerleme, sonraki program ve kanal verileri (video formatı, ses parçası, tuner, sinyal, şifreleme, kayıt) ve hava durumu. GUI'nin yeniden başlatılması gerekiyor. Bir şeyler ters giderse buradan kapatın."
 
 msgid "The EPG key opens the HeadE2 grid TV guide."
 msgstr "EPG tuşu HeadE2 ızgara TV rehberini açar."
@@ -961,23 +817,29 @@ msgstr "EPG tuşu HeadE2 ızgara TV rehberini açar."
 msgid "The INFO key opens the details of the programme on air, with poster, plot and Record."
 msgstr "INFO tuşu, poster, olay örgüsü ve Kayıt ile birlikte programın yayındaki ayrıntılarını açar."
 
-msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
-msgstr "Kanal listesini açan tuşlar (yukarı/aşağı, OK, TV, buket, uzun CH) HeadE2 buketlerini ve kanalları kart olarak açar. Listede SARI klasik olanı açar (buketleri düzenlemek için)."
-
 msgid "The MENU key opens the HeadE2 home instead of the classic main menu. In the home, the BLUE key opens the classic menu."
 msgstr "MENU tuşu klasik ana menü yerine HeadE2 ana sayfasını açar. Evde MAVİ tuş klasik menüyü açar."
-
-msgid "The plugin / directory key opens the HeadE2 app grid instead of the classic plugin browser."
-msgstr "Eklenti/dizin anahtarı, klasik eklenti tarayıcısı yerine HeadE2 uygulama ızgarasını açar."
 
 msgid "The PVR / VIDEO key opens the HeadE2 recordings as cards."
 msgstr "PVR / VIDEO tuşu HeadE2 kayıtlarını kart olarak açar."
 
-msgid "The recordings folder as cards, with TMDB posters and how much you watched.\n\n• OK: play (from where you stopped) or open a folder. EXIT: folder up.\n• YELLOW: sort by date or by name.\n• BLUE: classic OpenATV list, to delete, move or rename.\n• Recordings started and not finished also appear in the home, in Continue watching."
-msgstr "TMDB posterlerini ve ne kadar izlediğinizi gösteren kartlar halindeki kayıtlar klasörü.\n\n• Tamam: oynatın (durduğunuz yerden) veya bir klasörü açın. ÇIKIŞ: klasör yukarı.\n• SARI: tarihe veya ada göre sıralayın.\n• MAVİ: silmek, taşımak veya yeniden adlandırmak için klasik OpenATV listesi.\n• Başlatılan ve bitmeyen kayıtlar da evde İzlemeye devam et bölümünde görüntülenir."
-
 msgid "The SETUP key (on remotes that have it) opens the settings as a grid of cards."
 msgstr "SETUP tuşu (bu tuşa sahip uzaktan kumandalarda) ayarları bir kart ızgarası olarak açar."
+
+msgid "The audio key opens OpenATV's audio track and subtitle screen as a HeadE2 card on the right of the picture. Every function stays the same."
+msgstr "Ses tuşu, OpenATV'nin ses parçası ve altyazı ekranını resmin sağ tarafında bir HeadE2 kartı olarak açar. Her işlev aynı kalır."
+
+msgid "The channel info bar takes the HeadE2 look: programme poster, progress, next programme, and the channel data (video format, audio track, tuner, signal, encryption, recording) and the weather. A GUI restart is needed. If something goes wrong, turn it off here."
+msgstr "Kanal bilgi çubuğu HeadE2 görünümünü alır: program posteri, ilerleme, sonraki program ve kanal verileri (video formatı, ses parçası, ayarlayıcı, sinyal, şifreleme, kayıt) ve hava durumu. GUI'nin yeniden başlatılması gerekiyor. Bir şeyler ters giderse buradan kapatın."
+
+msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
+msgstr "Kanal listesini açan tuşlar (yukarı/aşağı, OK, TV, buket, uzun CH) HeadE2 buketlerini ve kanalları kart olarak açar. Listede SARI klasik olanı açar (buketleri düzenlemek için)."
+
+msgid "The plugin / directory key opens the HeadE2 app grid instead of the classic plugin browser."
+msgstr "Eklenti/dizin anahtarı, klasik eklenti tarayıcısı yerine HeadE2 uygulama ızgarasını açar."
+
+msgid "The recordings folder as cards, with TMDB posters and how much you watched.\n\n• OK: play (from where you stopped) or open a folder. EXIT: folder up.\n• YELLOW: sort by date or by name.\n• BLUE: classic OpenATV list, to delete, move or rename.\n• Recordings started and not finished also appear in the home, in Continue watching."
+msgstr "TMDB posterlerini ve ne kadar izlediğinizi gösteren kartlar halindeki kayıtlar klasörü.\n\n• Tamam: oynatın (durduğunuz yerden) veya bir klasörü açın. ÇIKIŞ: klasör yukarı.\n• SARI: tarihe veya ada göre sıralayın.\n• MAVİ: silmek, taşımak veya yeniden adlandırmak için klasik OpenATV listesi.\n• Başlatılan ve bitmeyen kayıtlar da evde İzlemeye devam et bölümünde görüntülenir."
 
 msgid "The timer key opens the HeadE2 timers as cards."
 msgstr "Zamanlayıcı tuşu HeadE2 zamanlayıcılarını kart olarak açar."
@@ -988,41 +850,14 @@ msgstr "Tema"
 msgid "Thu"
 msgstr "Per"
 
-msgid "Timer lists and their settings: recordings, power timers, cron timers, AutoTimer, sleep timer."
-msgstr "Zamanlayıcı listeleri ve ayarları: kayıtlar, güç zamanlayıcıları, cron zamanlayıcıları, Otomatik Zamanlayıcı, uyku zamanlayıcısı."
-
-msgid "TIMER opens the timers as cards"
-msgstr "TIMER zamanlayıcıları kart olarak açar"
-
 msgid "Timers"
 msgstr "Zamanlayıcılar"
 
 msgid "Timers and reminders"
 msgstr "Zamanlayıcılar ve hatırlatıcılar"
 
-msgid "TMDB API key (v3)"
-msgstr "TMDB API anahtarı (v3)"
-
-msgid "TMDB images"
-msgstr "TMDB görseller"
-
-msgid "TMDB is turned off in the HeadE2 settings."
-msgstr "HeadE2 ayarlarında TMDB kapatılmıştır."
-
-msgid "TMDB language"
-msgstr "TMDB dil"
-
-msgid "TMDB plot"
-msgstr "TMDB grafiği"
-
-msgid "TMDB: still looking, try again in a moment."
-msgstr "TMDB: hâlâ arıyorum, birazdan tekrar deneyin."
-
 msgid "Today"
 msgstr "Bugün"
-
-msgid "topic"
-msgstr "konu"
 
 msgid "Tue"
 msgstr "Salı"
@@ -1030,26 +865,8 @@ msgstr "Salı"
 msgid "Tuner %s"
 msgstr "Ayarlayıcı %s"
 
-msgid "Tuner configuration, automatic and manual scans, signal finder, blind scan, fast scan."
-msgstr "Ayarlayıcı yapılandırması, otomatik ve manuel taramalar, sinyal bulucu, kör tarama, hızlı tarama."
-
-msgid "Tuners and scans"
-msgstr "Ayarlayıcılar ve taramalar"
-
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "HeadE2 arayüzünü açar veya kapatır. Kapalıyken her tuş standart OpenATV'deki gibi çalışır."
-
-msgid "TV / Radio"
-msgstr "TV / Radyo"
-
-msgid "TV guide"
-msgstr "TV rehberi"
-
-msgid "TXT"
-msgstr "TXT"
-
-msgid "update"
-msgstr "güncelleme"
 
 msgid "Update HeadE2 from %s to %s?"
 msgstr "HeadE2, %s'den %s'ye güncellensin mi?"
@@ -1066,35 +883,14 @@ msgstr "Sürüm, krediler ve lisans: Ana sayfadaki Hakkında kartı veya HeadE2 
 msgid "Video settings"
 msgstr "Video ayarları"
 
-msgid "Volume and pause signs with HeadE2 look"
-msgstr "HeadE2 görünümüyle ses seviyesi ve duraklatma işaretleri"
-
-msgid "Volume, mute and the pause / fast forward sign take the HeadE2 look."
-msgstr "Ses seviyesi, sessize alma ve duraklatma/hızlı ileri sarma işareti HeadE2 görünümünü alır."
-
 msgid "W"
 msgstr "K"
-
-msgid "watch"
-msgstr "izle"
-
-msgid "watch / details"
-msgstr "izle / ayrıntılar"
-
-msgid "watch / open"
-msgstr "izle / aç"
 
 msgid "Watch the channel"
 msgstr "Kanalı izle"
 
-msgid "watched %d%%"
-msgstr "%d%% izledim"
-
 msgid "Weather"
 msgstr "Hava Durumu"
-
-msgid "weather settings (city)"
-msgstr "hava durumu ayarları (şehir)"
 
 msgid "Weather: OAWeather"
 msgstr "Hava Durumu: OAWeather"
@@ -1114,3 +910,131 @@ msgstr "Rüzgar"
 msgid "Without subservices the GREEN key opens the screen chosen in OpenATV (Settings › Usage › green key: timers or plugin browser) in its HeadE2 version. With subservices it stays OpenATV's."
 msgstr "Alt hizmetler olmadan YEŞİL tuş, OpenATV (Ayarlar › Kullanım › yeşil tuş: zamanlayıcılar veya eklenti tarayıcısı) içinde seçilen ekranı HeadE2 sürümünde açar. Alt hizmetlerle birlikte OpenATV olarak kalır."
 
+msgid "Writes extra HeadE2 lines in the enigma2 log."
+msgstr "enigma2 günlüğüne fazladan HeadE2 satır yazar."
+
+msgid "back"
+msgstr "geri"
+
+msgid "bouquet"
+msgstr "buket"
+
+msgid "bouquets"
+msgstr "buketler"
+
+msgid "channel number"
+msgstr "kanal numarası"
+
+msgid "classic browser"
+msgstr "klasik tarayıcı"
+
+msgid "classic list"
+msgstr "klasik liste"
+
+msgid "classic list (delete, move)"
+msgstr "klasik liste (sil, taşı)"
+
+msgid "classic timers (new, log)"
+msgstr "klasik zamanlayıcılar (yeni, günlük)"
+
+msgid "close"
+msgstr "kapat"
+
+msgid "confirm"
+msgstr "onayla"
+
+msgid "day"
+msgstr "gün"
+
+msgid "delete"
+msgstr "sil"
+
+msgid "details"
+msgstr "ayrıntılar"
+
+msgid "details, cast, plot"
+msgstr "ayrıntılar, oyuncu kadrosu, olay örgüsü"
+
+msgid "download"
+msgstr "indir"
+
+msgid "edit"
+msgstr "düzenle"
+
+msgid "folder up"
+msgstr "klasör yukarı"
+
+msgid "full weather plugin"
+msgstr "tam hava durumu eklentisi"
+
+msgid "genre"
+msgstr "tür"
+
+msgid "go to entry"
+msgstr "girişe git"
+
+msgid "guide"
+msgstr "rehber"
+
+msgid "level up"
+msgstr "seviye atlamak"
+
+msgid "n/a"
+msgstr "yok"
+
+msgid "new search"
+msgstr "yeni arama"
+
+msgid "next day"
+msgstr "ertesi gün"
+
+msgid "open"
+msgstr "açık"
+
+msgid "page"
+msgstr "sayfa"
+
+msgid "previous day"
+msgstr "önceki gün"
+
+msgid "rain %d%%"
+msgstr "yağmur %d%%"
+
+msgid "record"
+msgstr "kayıt"
+
+msgid "reminder"
+msgstr "hatırlatma"
+
+msgid "remove"
+msgstr "kaldır"
+
+msgid "scroll text"
+msgstr "metni kaydır"
+
+msgid "sort"
+msgstr "sıralama"
+
+msgid "topic"
+msgstr "konu"
+
+msgid "update"
+msgstr "güncelleme"
+
+msgid "watch"
+msgstr "izle"
+
+msgid "watch / details"
+msgstr "izle / ayrıntılar"
+
+msgid "watch / open"
+msgstr "izle / aç"
+
+msgid "watched %d%%"
+msgstr "%d%% izledim"
+
+msgid "weather settings (city)"
+msgstr "hava durumu ayarları (şehir)"
+
+#~ msgid "Language used for titles and images."
+#~ msgstr "Başlıklar ve görseller için kullanılan dil."

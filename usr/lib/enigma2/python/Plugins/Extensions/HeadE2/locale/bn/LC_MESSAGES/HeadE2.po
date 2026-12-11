@@ -26,7 +26,7 @@ msgid "%d seasons"
 msgstr "%dটি ঋতু"
 
 msgid "%d tracks"
-msgstr ""
+msgstr "%d ট্র্যাক"
 
 msgid "1 season"
 msgstr "1 মৌসুম"
@@ -77,22 +77,19 @@ msgid "Aspect ratio"
 msgstr "আকৃতির অনুপাত"
 
 msgid "At the top: the channel on now with programme, progress, description, poster and backdrop, then clock, date and weather.\n\n• LEFT / RIGHT: move on the cards. OK: open.\n• DOWN: the rows under the cards, one after the other: On now (the channels of the bouquet), Favourites (the channels you watch the most), Continue watching (recordings started and not finished). The label on the right tells the next row.\n• OK on a channel: watch it. OK on a recording: play it from where you stopped.\n• UP: back to the cards. INFO: details of the programme on now, or of the channel selected in a row. EPG: TV guide.\n• Favourites fill in by themselves: a channel counts after a minute of viewing, recent viewing counts more."
-msgstr ""
+msgstr "শীর্ষে: প্রোগ্রাম, অগ্রগতি, বর্ণনা, পোস্টার এবং ব্যাকড্রপ, তারপর ঘড়ি, তারিখ এবং আবহাওয়া সহ চ্যানেল এখন।\n\n• বাম/ডান: কার্ডের উপর সরান। ঠিক আছে: খুলুন।\n• নিচে: কার্ডের নিচে সারি, একের পর এক: এখন চালু (তোড়ার চ্যানেল), ফেভারিট (যে চ্যানেলগুলো আপনি সবচেয়ে বেশি দেখেন), দেখা চালিয়ে যান (রেকর্ডিং শুরু হয়েছে এবং শেষ হয়নি)। ডানদিকের লেবেলটি পরবর্তী সারিটি বলে।\n• একটি চ্যানেলে ঠিক আছে: এটি দেখুন। একটি রেকর্ডিংয়ে ঠিক আছে: আপনি যেখানে থামলেন সেখান থেকে এটি চালান।\n• UP: কার্ডগুলিতে ফিরে যান। INFO: এখন প্রোগ্রামের বিশদ বিবরণ, বা একটি সারিতে নির্বাচিত চ্যানেলের। EPG: টিভি গাইড।\n• পছন্দেরগুলি নিজেরাই পূরণ করুন: একটি চ্যানেল দেখার এক মিনিট পরে গণনা করা হয়, সাম্প্রতিক দেখার সংখ্যা আরও বেশি।"
 
 msgid "Audio"
 msgstr "অডিও"
 
 msgid "Audio tracks with HeadE2 look"
-msgstr ""
+msgstr "HeadE2 চেহারা সহ অডিও ট্র্যাক"
 
 msgid "Audio, subtitles, aspect, sleep timer"
 msgstr "অডিও, সাবটাইটেল, দৃষ্টিভঙ্গি, ঘুমের টাইমার"
 
 msgid "Aug"
 msgstr "অগাস্ট"
-
-msgid "BLUE in the HeadE2 home opens the classic menu of the image: with this on, the classic menu and every screen opened from it keep the look of the skin."
-msgstr ""
 
 msgid "Back"
 msgstr "ফিরে"
@@ -110,7 +107,7 @@ msgid "Bouquet"
 msgstr "তোড়া"
 
 msgid "Bouquets and channels as cards, with the programme on now, its progress bar and a panel on the right with poster and description.\n\n• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n• On the top level: All channels, Satellites and Providers.\n• EXIT: back to TV. RED (or the '..' card): up to the bouquets. In the HeadE2 settings EXIT can go up one level instead.\n• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details (TMDB). EPG: TV guide."
-msgstr ""
+msgstr "কার্ড হিসাবে তোড়া এবং চ্যানেল, এখন প্রোগ্রাম সহ, এর অগ্রগতি বার এবং পোস্টার এবং বিবরণ সহ ডানদিকে একটি প্যানেল।\n\n• ঠিক আছে: চ্যানেলটি দেখুন, বা একটি তোড়া খুলুন৷ '..' কার্ডটি এক স্তর উপরে যায়।\n• CH+ / CH−: পরবর্তী / আগের তোড়া। 0-9: একটি চ্যানেল নম্বর টাইপ করুন।\n• নীল: টিভি চ্যানেল থেকে রেডিও এবং পিছনে। রেডিও কার্ড এবং রেডিও কী সরাসরি রেডিও খোলে।\n• শীর্ষ স্তরে: সমস্ত চ্যানেল, উপগ্রহ এবং প্রদানকারী।\n• প্রস্থান করুন: টিভিতে ফিরে যান। লাল (বা '..' কার্ড): তোড়া পর্যন্ত। HeadE2 সেটিংসে EXIT এর পরিবর্তে এক স্তর উপরে যেতে পারে।\n• হলুদ: ক্লাসিক OpenATV তালিকা, তোড়া সম্পাদনা করতে। তথ্য: প্রোগ্রামের বিশদ বিবরণ (TMDB)। EPG: টিভি গাইড।"
 
 msgid "Cable"
 msgstr "তারের"
@@ -126,6 +123,9 @@ msgstr "চ্যানেল %s…"
 
 msgid "Channel information"
 msgstr "চ্যানেলের তথ্য"
+
+msgid "Channel information, hotkey settings, input devices, language, tuner configuration, scans, signal finder, plugin management, software update, flashing, backups, multiboot, network, mounts, devices, passwords and scripts take the HeadE2 look. Made from the skin's own screens: if one looks wrong, turn this off."
+msgstr "চ্যানেলের তথ্য, হটকি সেটিংস, ইনপুট ডিভাইস, ভাষা, টিউনার কনফিগারেশন, স্ক্যান, সিগন্যাল ফাইন্ডার, প্লাগইন পরিচালনা, সফ্টওয়্যার আপডেট, ফ্ল্যাশিং, ব্যাকআপ, মাল্টিবুট, নেটওয়ার্ক, মাউন্ট, ডিভাইস, পাসওয়ার্ড এবং স্ক্রিপ্টগুলি HeadE2 চেহারা নেয়৷ ত্বকের নিজস্ব পর্দা থেকে তৈরি: যদি কেউ ভুল দেখায় তবে এটি বন্ধ করুন।"
 
 msgid "Channel list as cards"
 msgstr "কার্ড হিসাবে চ্যানেল তালিকা"
@@ -146,7 +146,7 @@ msgid "Channels by satellite, cable and terrestrial"
 msgstr "স্যাটেলাইট, তারের এবং পার্থিব দ্বারা চ্যানেল"
 
 msgid "Channels in rows, programmes along two hours; the coloured line is now.\n\n• Arrows: move between programmes and channels. CH+ / CH−: page.\n• OK or INFO: programme details. GREEN: watch. RED: record.\n• YELLOW / BLUE: previous / next day.\n• Genres: the coloured strip at the left of a programme tells its genre: purple films, blue news, green sport, yellow kids, orange shows, magenta music, teal culture. The genre comes from the EPG; when the EPG has none, from the title (Tg, Calcio...).\n• 0: highlights one genre (the others fade), press again for the next one, until all are back.\n• Genre colours can be turned off in the HeadE2 settings."
-msgstr ""
+msgstr "সারি সারি চ্যানেল, দুই ঘন্টা বরাবর প্রোগ্রাম; রঙিন লাইন এখন.\n\n• তীর: প্রোগ্রাম এবং চ্যানেলের মধ্যে সরানো। CH+ / CH−: পৃষ্ঠা।\n• ঠিক আছে বা তথ্য: প্রোগ্রামের বিবরণ। সবুজ: ঘড়ি। লাল: রেকর্ড।\n• হলুদ / নীল: আগের / পরের দিন।\n• ঘরানা: একটি প্রোগ্রামের বাম দিকে রঙিন স্ট্রিপ তার জেনারকে বলে: বেগুনি ছায়াছবি, নীল খবর, সবুজ খেলা, হলুদ বাচ্চা, কমলা শো, ম্যাজেন্টা সঙ্গীত, টিল সংস্কৃতি। ধারাটি এসেছে EPG থেকে; যখন EPG এর কোনোটি নেই, শিরোনাম থেকে (Tg, Calcio...)।\n• 0: একটি জেনার হাইলাইট করে (অন্যগুলি বিবর্ণ), পরেরটির জন্য আবার টিপুন, যতক্ষণ না সব ফিরে আসে।\n• জেনার রঙগুলি HeadE2 সেটিংসে বন্ধ করা যেতে পারে৷"
 
 msgid "Channels in the On now row"
 msgstr "চ্যানেলগুলি এখন চালু আছে"
@@ -161,22 +161,19 @@ msgid "Checking for updates…"
 msgstr "আপডেটের জন্য পরীক্ষা করা হচ্ছে..."
 
 msgid "Christmas"
-msgstr ""
+msgstr "বড়দিন"
 
 msgid "City not set (BLUE key)"
 msgstr "শহর সেট করা হয়নি (নীল কী)"
-
-msgid "Classic menu with the skin's look"
-msgstr ""
 
 msgid "Close"
 msgstr "বন্ধ"
 
 msgid "Close the list"
-msgstr ""
+msgstr "তালিকা বন্ধ করুন"
 
 msgid "Close the list: EXIT goes back to TV, RED or the Back card goes up to the bouquets. Go up one level: EXIT goes from the channels to the bouquets, then to TV."
-msgstr ""
+msgstr "তালিকাটি বন্ধ করুন: প্রস্থান করুন টিভিতে ফিরে যান, লাল বা পিছনের কার্ডটি তোড়া পর্যন্ত যায়। এক স্তর উপরে যান: EXIT চ্যানেল থেকে bouquets, তারপর টিভিতে যায়।"
 
 msgid "Colour of the selection border, the progress bars and the highlighted details."
 msgstr "নির্বাচন সীমানার রঙ, অগ্রগতি বার এবং হাইলাইট করা বিবরণ।"
@@ -211,14 +208,8 @@ msgstr "ডিসেম্বর"
 msgid "Delete the timer '%s'?"
 msgstr "টাইমার '%s' মুছবেন?"
 
-msgid "Device manager, hard disks, swap, flash expander and input devices."
-msgstr ""
-
-msgid "Devices"
-msgstr ""
-
 msgid "Dialogs with HeadE2 look"
-msgstr ""
+msgstr "HeadE2 চেহারা সহ ডায়ালগ"
 
 msgid "Directed by"
 msgstr "দ্বারা পরিচালিত"
@@ -236,13 +227,13 @@ msgid "EPG opens the HeadE2 guide"
 msgstr "EPG HeadE2 গাইড খোলে"
 
 msgid "EXIT in the channel list"
-msgstr ""
+msgstr "চ্যানেল তালিকা থেকে প্রস্থান করুন"
 
 msgid "Empty bouquet"
 msgstr "খালি তোড়া"
 
 msgid "Encrypted"
-msgstr ""
+msgstr "এনক্রিপ্ট করা হয়েছে"
 
 msgid "Enlarge the selected tile"
 msgstr "নির্বাচিত টাইল বড় করুন"
@@ -275,7 +266,7 @@ msgid "Forecast"
 msgstr "পূর্বাভাস"
 
 msgid "Free to air"
-msgstr ""
+msgstr "বাতাসে বিনামূল্যে"
 
 msgid "Fri"
 msgstr "শুক্র"
@@ -299,10 +290,10 @@ msgid "GitHub can't be reached: try again later."
 msgstr "GitHub এ পৌঁছানো যাবে না: পরে আবার চেষ্টা করুন।"
 
 msgid "Go up one level"
-msgstr ""
+msgstr "এক স্তর উপরে যান"
 
 msgid "Gold"
-msgstr ""
+msgstr "সোনা"
 
 msgid "Graphite"
 msgstr "গ্রাফাইট"
@@ -321,9 +312,6 @@ msgstr "HeadE2 ইনফোবার (পরীক্ষামূলক)"
 
 msgid "HeadE2 TV guide"
 msgstr "HeadE2 টিভি গাইড"
-
-msgid "HeadE2 always writes its own log in /tmp/HeadE2.log (also in the enigma2 log). With this on it writes every detail too: which screens take the HeadE2 look and from which source, keys, menus. Send that file when something looks wrong."
-msgstr ""
 
 msgid "HeadE2 apps and plugins"
 msgstr "HeadE2 অ্যাপস এবং প্লাগইন"
@@ -367,8 +355,8 @@ msgstr "HeadE2 অনুসন্ধান"
 msgid "HeadE2 settings"
 msgstr "HeadE2 সেটিংস"
 
-msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style: poster, programme now and next, progress, video format, audio track, tuner, signal, encryption, recording, weather and clock. Needs a GUI restart. If something looks wrong, turn it off there.\n• Audio tracks with HeadE2 look: the audio key opens the OpenATV audio and subtitle screen as a card on the right of the picture.\n• Dialogs with HeadE2 look: messages and questions, lists of choices (also the extensions list on long BLUE), text input and the 'please wait' bar. Volume, mute and the pause / fast forward sign have their own option.\n• System screens with HeadE2 look: information, hotkeys, input devices, language, tuners and scans, plugin management, software update, flashing, backups, multiboot, network and mounts, devices, timers, softcam, scripts. They are made from the screens of your skin, so every function stays the same; each group (settings pages, information, network, devices, software, tuners, timers, softcam, plugins, other) can keep the skin's look. Classic menu with the skin's look: BLUE in the home opens the image's menu and its screens as the skin draws them.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
-msgstr ""
+msgid "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n• Theme (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and accent colour.\n• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style: poster, programme now and next, progress, video format, audio track, tuner, signal, encryption, recording, weather and clock. Needs a GUI restart. If something looks wrong, turn it off there.\n• Audio tracks with HeadE2 look: the audio key opens the OpenATV audio and subtitle screen as a card on the right of the picture.\n• Dialogs with HeadE2 look: messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign.\n• System screens with HeadE2 look: channel information, hotkey settings, input devices, language, tuner configuration, automatic and manual scan, blind scan, signal finder, plugin management, software update, online flash, image backup, multiboot, settings backup, network, network mounts, passwords, devices and scripts. They are made from the screens of your skin, so every function stays the same; if one looks wrong, turn the option off.\n• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n• In the settings: YELLOW this guide, BLUE about and credits."
+msgstr "HeadE2 সেটিংস: বাড়িতে HeadE2 কার্ড বা মেনু › সেটআপ › সিস্টেম › HeadE2।\n\n• থিম (নাইট ব্লু, গ্রাফাইট, বেগুনি, OLED কালো, লাল, হালকা, বরফের সাথে ক্রিসমাস, লাইট এবং বাড়ির একটি গাছ) এবং অ্যাকসেন্ট রঙ।\n• HeadE2 চেহারা সহ সেটিংস: প্রতিটি OpenATV সেটিংস পৃষ্ঠা HeadE2 শৈলী নেয়।\n• HeadE2 InfoBar (পরীক্ষামূলক): আপনি চ্যানেল পরিবর্তন করার সময় প্রদর্শিত বারটি HeadE2 শৈলী নেয়: পোস্টার, প্রোগ্রাম এখন এবং পরবর্তী, অগ্রগতি, ভিডিও ফর্ম্যাট, অডিও ট্র্যাক, টিউনার, সংকেত, এনক্রিপশন, রেকর্ডিং, আবহাওয়া এবং ঘড়ি৷ একটি GUI রিস্টার্ট প্রয়োজন। যদি কিছু ভুল মনে হয়, সেখানে এটি বন্ধ করুন।\n• HeadE2 চেহারা সহ অডিও ট্র্যাক: অডিও কী ছবির ডানদিকে একটি কার্ড হিসাবে OpenATV অডিও এবং সাবটাইটেল স্ক্রীন খোলে।\n• HeadE2 চেহারা সহ ডায়ালগ: বার্তা এবং প্রশ্ন, পছন্দের তালিকা, পাঠ্য ইনপুট, ভলিউম, নিঃশব্দ এবং বিরতি / দ্রুত এগিয়ে যাওয়ার চিহ্ন।\n• HeadE2 চেহারা সহ সিস্টেম স্ক্রীন: চ্যানেলের তথ্য, হটকি সেটিংস, ইনপুট ডিভাইস, ভাষা, টিউনার কনফিগারেশন, স্বয়ংক্রিয় এবং ম্যানুয়াল স্ক্যান, ব্লাইন্ড স্ক্যান, সিগন্যাল ফাইন্ডার, প্লাগইন পরিচালনা, সফ্টওয়্যার আপডেট, অনলাইন ফ্ল্যাশ, ইমেজ ব্যাকআপ, মাল্টিবুট, সেটিংস ব্যাকআপ, নেটওয়ার্ক, নেটওয়ার্ক মাউন্ট, পাসওয়ার্ড, ডিভাইস এবং স্ক্রিপ্ট। তারা আপনার ত্বকের পর্দা থেকে তৈরি করা হয়, তাই প্রতিটি ফাংশন একই থাকে; যদি একটি ভুল দেখায়, বিকল্পটি বন্ধ করুন।\n• বাড়ির সারি, রিমাইন্ডার মিনিট, TMDB কী, হার্ড ডিস্ক বা ইউএসবি-তে ইমেজ ক্যাশে।\n• সেটিংসে: এই গাইডটি হলুদ, সম্পর্কে নীল এবং ক্রেডিট।"
 
 msgid "HeadE2 timers"
 msgstr "HeadE2 টাইমার"
@@ -388,9 +376,6 @@ msgstr "লুকান"
 msgid "Home"
 msgstr "বাড়ি"
 
-msgid "Hotkeys, language, quick launch menu, scripts, console and the other screens."
-msgstr ""
-
 msgid "Hour by hour"
 msgstr "ঘণ্টার পর ঘণ্টা"
 
@@ -404,7 +389,7 @@ msgid "Humidity"
 msgstr "আর্দ্রতা"
 
 msgid "INFO on the TV, in the home, in the channels or OK in the guide.\n\n• Backdrop and poster of the programme, from TMDB.\n• Under the title: year, genres, vote (★), seasons or length, original title (TMDB).\n• On the right: director, cast (TMDB) and the next broadcasts of the same title on any channel (EPG).\n• Buttons: Watch the channel, Record, Reminder, Remove timer / reminder. GREEN watch, RED record, YELLOW reminder.\n• BLUE: the TMDB plot (with the tagline) in place of the EPG text, and back.\n• UP / DOWN: scroll a long description.\n• TMDB finds films and series by title: a news or a show may have no picture or cast."
-msgstr ""
+msgstr "টিভিতে, বাড়িতে, চ্যানেলগুলিতে বা গাইডে ঠিক আছে তথ্য।\n\n• প্রোগ্রামের পটভূমি এবং পোস্টার, TMDB থেকে।\n• শিরোনামের অধীনে: বছর, জেনার, ভোট (★), ঋতু বা দৈর্ঘ্য, আসল শিরোনাম (TMDB)।\n• ডানদিকে: পরিচালক, কাস্ট (TMDB) এবং যেকোনো চ্যানেলে একই শিরোনামের পরবর্তী সম্প্রচার (EPG)৷\n• বোতাম: চ্যানেল দেখুন, রেকর্ড করুন, অনুস্মারক, টাইমার / অনুস্মারক সরান। সবুজ ঘড়ি, লাল রেকর্ড, হলুদ অনুস্মারক।\n• নীল: EPG পাঠ্যের জায়গায় TMDB প্লট (ট্যাগলাইন সহ) এবং পিছনে।\n• উপরে / নিচে: একটি দীর্ঘ বিবরণ স্ক্রোল করুন।\n• TMDB শিরোনাম অনুসারে চলচ্চিত্র এবং সিরিজ খুঁজে পায়: একটি সংবাদ বা শোতে কোনো ছবি বা কাস্ট নাও থাকতে পারে।"
 
 msgid "INFO opens the programme details"
 msgstr "INFO প্রোগ্রামের বিস্তারিত খোলে"
@@ -426,12 +411,6 @@ msgstr "টিভি গাইডে একটি রঙিন স্ট্র�
 
 msgid "Information"
 msgstr "তথ্য"
-
-msgid "Information menu: receiver, image, memory, storage, network, tuner, channel information..."
-msgstr ""
-
-msgid "Information pages"
-msgstr ""
 
 msgid "Install OAWeather from Plugins > Download plugins to see the weather."
 msgstr "প্লাগইন থেকে OAWeather ইনস্টল করুন > আবহাওয়া দেখতে প্লাগইন ডাউনলোড করুন।"
@@ -455,7 +434,7 @@ msgid "Kids"
 msgstr "বাচ্চাদের"
 
 msgid "Language of titles, plots and posters from TMDB. Same as the receiver follows the language set in OpenATV."
-msgstr ""
+msgstr "TMDB থেকে শিরোনাম, প্লট এবং পোস্টারের ভাষা। প্রাপক যেমন OpenATV-এ সেট করা ভাষা অনুসরণ করে।"
 
 msgid "Later"
 msgstr "পরে"
@@ -464,7 +443,7 @@ msgid "License: GNU GPL v3"
 msgstr "লাইসেন্স: GNU GPL v3"
 
 msgid "Light"
-msgstr ""
+msgstr "আলো"
 
 msgid "Live TV"
 msgstr "লাইভ টিভি"
@@ -473,7 +452,7 @@ msgid "Looks up each recording on TMDB and shows its poster on the card."
 msgstr "TMDB-তে প্রতিটি রেকর্ডিং দেখে এবং কার্ডে তার পোস্টার দেখায়।"
 
 msgid "Looks up the programme on air on TMDB and shows its poster and backdrop. Needs an internet connection. It works with the key included in HeadE2; you can set your own key below."
-msgstr ""
+msgstr "TMDB এ প্রোগ্রামটি সম্প্রচার করে এবং এর পোস্টার এবং ব্যাকড্রপ দেখায়। একটি ইন্টারনেট সংযোগ প্রয়োজন. এটি HeadE2 এ অন্তর্ভুক্ত কীটির সাথে কাজ করে; আপনি নীচে আপনার নিজের কী সেট করতে পারেন।"
 
 msgid "MENU opens the HeadE2 home"
 msgstr "MENU HeadE2 হোম খোলে"
@@ -499,8 +478,8 @@ msgstr "মেনু '%s' পাওয়া যায়নি।"
 msgid "Menu Navigation Actions"
 msgstr "মেনু নেভিগেশন অ্যাকশন"
 
-msgid "Messages and questions, lists of choices (also the extensions list on long BLUE), text input and the 'please wait' bar take the HeadE2 look. The screens stay the ones of the image."
-msgstr ""
+msgid "Messages and questions, lists of choices, text input, volume, mute and the pause / fast forward sign take the HeadE2 look. The screens stay the ones of the image."
+msgstr "বার্তা এবং প্রশ্ন, পছন্দের তালিকা, পাঠ্য ইনপুট, ভলিউম, নিঃশব্দ এবং বিরতি / দ্রুত এগিয়ে যাওয়ার চিহ্নটি HeadE2 চেহারা নেয়। পর্দা ইমেজ বেশী থাকে."
 
 msgid "Mon"
 msgstr "সোম"
@@ -544,12 +523,6 @@ msgstr "সঙ্গীত"
 msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
 msgstr "OAWeather প্লাগইন প্রয়োজন (প্লাগইন › প্লাগইন ডাউনলোড করুন)।\n\n• এখন: তাপমাত্রা, অবস্থা, অনুভূতি, আর্দ্রতা, বাতাস।\n• ছয় দিন: বাম/ডান দিন বেছে নিন, এর অধীনে ঘণ্টায় ঘণ্টার পূর্বাভাস।\n• ঠিক আছে: সম্পূর্ণ OAWeather প্লাগইন। নীল: আবহাওয়া সেটিংস (শহর, পরিষেবা)।"
 
-msgid "Network"
-msgstr ""
-
-msgid "Network overview, adapters, WiFi, mounts, shares, network services and passwords."
-msgstr ""
-
 msgid "New version %s available: press GREEN to update."
 msgstr "নতুন সংস্করণ %s উপলব্ধ: আপডেট করতে সবুজ টিপুন।"
 
@@ -566,7 +539,7 @@ msgid "Night blue"
 msgstr "রাতের নীল"
 
 msgid "No TMDB plot for this programme."
-msgstr ""
+msgstr "এই প্রোগ্রামের জন্য কোন TMDB প্লট নেই।"
 
 msgid "No channels"
 msgstr "কোনো চ্যানেল নেই"
@@ -605,10 +578,10 @@ msgid "OK open   ·   EXIT close"
 msgstr "ঠিক আছে খুলুন · বন্ধ প্রস্থান করুন"
 
 msgid "OK open  ·  INFO details  ·  EPG guide  ·  BLUE classic menu  ·  EXIT TV"
-msgstr ""
+msgstr "ঠিক আছে খুলুন · তথ্য বিবরণ · EPG নির্দেশিকা · নীল ক্লাসিক মেনু · টিভি থেকে প্রস্থান করুন"
 
 msgid "OK select  ·  AUDIO audio / subtitles  ·  MENU languages  ·  EXIT close"
-msgstr ""
+msgstr "ঠিক আছে নির্বাচন করুন · অডিও অডিও / সাবটাইটেলগুলি · মেনু ভাষাগুলি · প্রস্থান বন্ধ করুন"
 
 msgid "OLED black"
 msgstr "OLED কালো"
@@ -640,23 +613,11 @@ msgstr "HeadE2 হোম খুলুন"
 msgid "Orange"
 msgstr "কমলা"
 
-msgid "Other screens"
-msgstr ""
-
-msgid "Other settings pages"
-msgstr ""
-
 msgid "PVR opens the recordings as cards"
 msgstr "PVR রেকর্ডিংগুলিকে কার্ড হিসাবে খোলে"
 
-msgid "Plugin and package management, software update, flashing, image backup, multiboot, settings backup and restore, logs."
-msgstr ""
-
 msgid "Plugin key opens the app grid"
 msgstr "প্লাগইন কী অ্যাপ গ্রিড খোলে"
-
-msgid "Plugin screens"
-msgstr ""
 
 msgid "Poster and backdrop from TMDB"
 msgstr "TMDB থেকে পোস্টার এবং ব্যাকড্রপ"
@@ -707,7 +668,7 @@ msgid "Recordings"
 msgstr "রেকর্ডিং"
 
 msgid "Red"
-msgstr ""
+msgstr "লাল"
 
 msgid "Reminder"
 msgstr "অনুস্মারক"
@@ -731,10 +692,10 @@ msgid "SETUP opens the settings as cards"
 msgstr "SETUP কার্ড হিসাবে সেটিংস খোলে"
 
 msgid "SUB"
-msgstr ""
+msgstr "উপ"
 
 msgid "Same as the receiver"
-msgstr ""
+msgstr "রিসিভার হিসাবে একই"
 
 msgid "Sat"
 msgstr "শনি"
@@ -748,12 +709,6 @@ msgstr "আপনার ফোন ক্যামেরা দিয়ে ক�
 msgid "Scheduled"
 msgstr "নির্ধারিত"
 
-msgid "Screens of plugins HeadE2 knows (EPG import sources and log, media player and picture player settings, File Commander...)."
-msgstr ""
-
-msgid "Screens of the image (information, tuner, scans, plugin management, software update, flashing, backups, network, devices, timers, softcam...) take the HeadE2 look. Made from the skin's own screens: below you can leave each group with the skin's look."
-msgstr ""
-
 msgid "Search"
 msgstr "অনুসন্ধান করুন"
 
@@ -765,9 +720,6 @@ msgstr "সেটিংস"
 
 msgid "Settings and appearance"
 msgstr "সেটিংস এবং চেহারা"
-
-msgid "Settings pages of the image and of plugins with their own screen (video, input devices, parental control, network adapter, plugin browser settings...)."
-msgstr ""
 
 msgid "Settings with HeadE2 look"
 msgstr "HeadE2 চেহারা সহ সেটিংস"
@@ -802,15 +754,6 @@ msgstr "ঘুমের টাইমার"
 msgid "Smart TV interface - settings"
 msgstr "স্মার্ট টিভি ইন্টারফেস - সেটিংস"
 
-msgid "Softcam"
-msgstr ""
-
-msgid "Softcam and cardserver settings with the ECM information, CCcam and OSCam information."
-msgstr ""
-
-msgid "Software, flashing and backups"
-msgstr ""
-
 msgid "Sport"
 msgstr "খেলাধুলা"
 
@@ -821,7 +764,7 @@ msgid "Starting now"
 msgstr "এখন শুরু হচ্ছে"
 
 msgid "Stream"
-msgstr ""
+msgstr "প্রবাহ"
 
 msgid "Subtitles"
 msgstr "সাবটাইটেল"
@@ -830,7 +773,7 @@ msgid "Sun"
 msgstr "সূর্য"
 
 msgid "System screens with HeadE2 look"
-msgstr ""
+msgstr "HeadE2 চেহারা সহ সিস্টেম স্ক্রীন"
 
 msgid "TIMER opens the timers as cards"
 msgstr "TIMER কার্ড হিসাবে টাইমার খোলে"
@@ -842,16 +785,16 @@ msgid "TMDB images"
 msgstr "TMDB ছবি"
 
 msgid "TMDB is turned off in the HeadE2 settings."
-msgstr ""
+msgstr "TMDB HeadE2 সেটিংসে বন্ধ করা আছে।"
 
 msgid "TMDB language"
 msgstr "TMDB ভাষা"
 
 msgid "TMDB plot"
-msgstr ""
+msgstr "TMDB প্লট"
 
 msgid "TMDB: still looking, try again in a moment."
-msgstr ""
+msgstr "TMDB: এখনো দেখছি, কিছুক্ষণের মধ্যে আবার চেষ্টা করুন।"
 
 msgid "TV / Radio"
 msgstr "টিভি/রেডিও"
@@ -884,10 +827,10 @@ msgid "The SETUP key (on remotes that have it) opens the settings as a grid of c
 msgstr "SETUP কী (এটি থাকা রিমোটগুলিতে) কার্ডের গ্রিড হিসাবে সেটিংস খোলে।"
 
 msgid "The audio key opens OpenATV's audio track and subtitle screen as a HeadE2 card on the right of the picture. Every function stays the same."
-msgstr ""
+msgstr "অডিও কী OpenATV এর অডিও ট্র্যাক এবং সাবটাইটেল স্ক্রীনটি ছবির ডানদিকে একটি HeadE2 কার্ড হিসাবে খোলে। প্রতিটি ফাংশন একই থাকে।"
 
 msgid "The channel info bar takes the HeadE2 look: programme poster, progress, next programme, and the channel data (video format, audio track, tuner, signal, encryption, recording) and the weather. A GUI restart is needed. If something goes wrong, turn it off here."
-msgstr ""
+msgstr "চ্যানেলের তথ্য বারটি HeadE2 চেহারা নেয়: প্রোগ্রাম পোস্টার, অগ্রগতি, পরবর্তী প্রোগ্রাম, এবং চ্যানেল ডেটা (ভিডিও ফর্ম্যাট, অডিও ট্র্যাক, টিউনার, সংকেত, এনক্রিপশন, রেকর্ডিং) এবং আবহাওয়া। একটি GUI রিস্টার্ট প্রয়োজন। কিছু ভুল হলে, এটি এখানে বন্ধ করুন."
 
 msgid "The keys that open the channel list (up/down, OK, TV, bouquet, long CH) open the HeadE2 bouquets and channels as cards. In the list, YELLOW opens the classic one (to edit bouquets)."
 msgstr "যে কীগুলি চ্যানেল তালিকা খুলবে (উপর/নীচ, ঠিক আছে, টিভি, তোড়া, দীর্ঘ CH) HeadE2 তোড়া এবং চ্যানেলগুলিকে কার্ড হিসাবে খোলে। তালিকায়, হলুদ ক্লাসিকটি খোলে ( তোড়া সম্পাদনা করতে)।"
@@ -907,9 +850,6 @@ msgstr "থিম"
 msgid "Thu"
 msgstr "বৃহ"
 
-msgid "Timer lists and their settings: recordings, power timers, cron timers, AutoTimer, sleep timer."
-msgstr ""
-
 msgid "Timers"
 msgstr "টাইমার"
 
@@ -923,13 +863,7 @@ msgid "Tue"
 msgstr "মঙ্গল"
 
 msgid "Tuner %s"
-msgstr ""
-
-msgid "Tuner configuration, automatic and manual scans, signal finder, blind scan, fast scan."
-msgstr ""
-
-msgid "Tuners and scans"
-msgstr ""
+msgstr "টিউনার %s"
 
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "HeadE2 ইন্টারফেস চালু বা বন্ধ করে। বন্ধ থাকলে, প্রতিটি কী স্ট্যান্ডার্ড OpenATV-এর মতো কাজ করে।"
@@ -948,12 +882,6 @@ msgstr "সংস্করণ, ক্রেডিট এবং লাইসে�
 
 msgid "Video settings"
 msgstr "ভিডিও সেটিংস"
-
-msgid "Volume and pause signs with HeadE2 look"
-msgstr ""
-
-msgid "Volume, mute and the pause / fast forward sign take the HeadE2 look."
-msgstr ""
 
 msgid "W"
 msgstr "ডব্লিউ"
@@ -981,6 +909,9 @@ msgstr "বাতাস"
 
 msgid "Without subservices the GREEN key opens the screen chosen in OpenATV (Settings › Usage › green key: timers or plugin browser) in its HeadE2 version. With subservices it stays OpenATV's."
 msgstr "সাবসার্ভিস ছাড়া সবুজ কী তার HeadE2 সংস্করণে OpenATV (সেটিংস › ব্যবহার › সবুজ কী: টাইমার বা প্লাগইন ব্রাউজার) বেছে নেওয়া স্ক্রীন খোলে। সাবসার্ভিসের সাথে এটি ওপেনএটিভিতে থাকে।"
+
+msgid "Writes extra HeadE2 lines in the enigma2 log."
+msgstr "enigma2 লগে অতিরিক্ত HeadE2 লাইন লেখে।"
 
 msgid "back"
 msgstr "ফিরে"
@@ -1022,7 +953,7 @@ msgid "details"
 msgstr "বিস্তারিত"
 
 msgid "details, cast, plot"
-msgstr ""
+msgstr "বিবরণ, কাস্ট, প্লট"
 
 msgid "download"
 msgstr "ডাউনলোড"
@@ -1104,9 +1035,6 @@ msgstr "%d%% দেখেছি"
 
 msgid "weather settings (city)"
 msgstr "আবহাওয়া সেটিংস (শহর)"
-
-#~ msgid "Writes extra HeadE2 lines in the enigma2 log."
-#~ msgstr "enigma2 লগে অতিরিক্ত HeadE2 লাইন লেখে।"
 
 #~ msgid "Language used for titles and images."
 #~ msgstr "শিরোনাম এবং ছবির জন্য ব্যবহৃত ভাষা।"
