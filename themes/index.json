@@ -1,0 +1,19 @@
+[
+ {
+  "id": "halloween",
+  "version": "1.0",
+  "name": {
+   "en": "Halloween",
+   "it": "Halloween",
+   "de": "Halloween",
+   "fr": "Halloween",
+   "es": "Halloween",
+   "pt": "Halloween"
+  },
+  "description": {
+   "en": "Night purple with pumpkin orange channel cards, bats flying by the moon, a cobweb in the corner and a jack-o'-lantern with a flickering candle on the home.",
+   "it": "Viola notte con le card dei canali arancio zucca, pipistrelli che volano davanti alla luna, una ragnatela nell'angolo e una zucca con la candela che tremola nella home."
+  },
+  "size": 929353
+ }
+]
