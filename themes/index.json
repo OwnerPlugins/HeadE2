@@ -17,6 +17,48 @@
   "size": 1010992
  },
  {
+  "id": "newyear",
+  "version": "1.0",
+  "name": {
+   "en": "New Year",
+   "it": "Capodanno",
+   "de": "Silvester",
+   "fr": "Nouvel An",
+   "es": "Año Nuevo",
+   "pt": "Ano Novo"
+  },
+  "description": {
+   "en": "Midnight blue with gold channel cards, fireworks and sparkles in the sky, streamers in the corner and a firework that bursts on the home.",
+   "it": "Blu mezzanotte con le card dei canali dorate, fuochi d'artificio e scintille nel cielo, stelle filanti nell'angolo e un fuoco d'artificio che esplode nella home.",
+   "de": "Mitternachtsblau mit goldenen Senderkarten, Feuerwerk und Funkeln am Himmel, Luftschlangen in der Ecke und ein Feuerwerk, das auf der Startseite explodiert.",
+   "fr": "Bleu minuit avec des cartes de chaînes dorées, feux d'artifice et étincelles dans le ciel, serpentins dans le coin et un feu d'artifice qui éclate sur l'accueil.",
+   "es": "Azul medianoche con tarjetas de canales doradas, fuegos artificiales y destellos en el cielo, serpentinas en la esquina y un fuego artificial que estalla en el inicio.",
+   "pt": "Azul meia-noite com cartões de canais dourados, fogos de artifício e brilhos no céu, serpentinas no canto e um fogo de artifício que explode no início."
+  },
+  "size": 1117049
+ },
+ {
+  "id": "valentine",
+  "version": "1.0",
+  "name": {
+   "en": "Valentine's Day",
+   "it": "San Valentino",
+   "de": "Valentinstag",
+   "fr": "Saint-Valentin",
+   "es": "San Valentín",
+   "pt": "Dia dos Namorados"
+  },
+  "description": {
+   "en": "Wine red with rose channel cards, little hearts floating up, a branch of hearts in the corner and a heart that beats on the home.",
+   "it": "Rosso vino con le card dei canali rosa, cuoricini che salgono, un ramo di cuori nell'angolo e un cuore che batte nella home.",
+   "de": "Weinrot mit rosa Senderkarten, aufsteigenden Herzchen, einem Herzzweig in der Ecke und einem schlagenden Herz auf der Startseite.",
+   "fr": "Rouge vin avec des cartes de chaînes roses, des petits cœurs qui montent, une branche de cœurs dans le coin et un cœur qui bat sur l'accueil.",
+   "es": "Rojo vino con tarjetas de canales rosas, corazoncitos que suben, una rama de corazones en la esquina y un corazón que late en el inicio.",
+   "pt": "Vermelho vinho com cartões de canais rosa, coraçõezinhos que sobem, um ramo de corações no canto e um coração que bate no início."
+  },
+  "size": 962964
+ },
+ {
   "id": "halloween",
   "version": "1.1",
   "name": {
