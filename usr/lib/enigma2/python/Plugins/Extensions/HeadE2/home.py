@@ -251,7 +251,8 @@ class HeadE2Home(Screen):
         self.backdropLoad.PictureData.get().append(self.backdropDecoded)
         self.refreshTimer = eTimer()
         self.refreshTimer.callback.append(self.refreshHero)
-        # Theme decoration that blinks (Christmas lights, Halloween candle): images in turn.
+        # Theme decoration that blinks (Christmas lights, Halloween candle):
+        # images in turn.
         self["lights"] = Pixmap()
         self.lightFrames = []
         self.lightFrame = 0
@@ -666,7 +667,8 @@ class HeadE2Home(Screen):
         elif key in ("setup", "information", "mainmenu", "shutdown"):
             from . import menugrid
             if menugrid.MenuHorizontal is None:
-                self.close("classic")  # Image without the menu screen HeadE2 builds on: its own menu.
+                # Image without the menu screen HeadE2 builds on: its own menu.
+                self.close("classic")
             elif not openMenuGrid(self.session, key):
                 self.session.open(
                     MessageBox, _("Menu '%s' not found.") %

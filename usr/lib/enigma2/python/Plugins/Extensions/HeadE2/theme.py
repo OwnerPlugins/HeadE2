@@ -44,8 +44,13 @@ ACCENTS = {
     "gold": "#E8B04A",
 }
 
-# Text colours of the dark themes; a theme can set its own (the light one does).
-DARK_TEXT = {"TEXT": "#FFFFFF", "TEXT_2": "#C9D6EC", "TEXT_3": "#A9B8D3", "MUTED": "#6E80A3"}
+# Text colours of the dark themes; a theme can set its own (the light one
+# does).
+DARK_TEXT = {
+    "TEXT": "#FFFFFF",
+    "TEXT_2": "#C9D6EC",
+    "TEXT_3": "#A9B8D3",
+    "MUTED": "#6E80A3"}
 
 # Colour themes in the plugin (the others are downloaded, themes.py).  BG: screen background, TOP: top of the header gradient, PANEL: side
 # panels and icon boxes, PANEL_SEL: icon box of the focused card, TRACK: empty part of
@@ -187,7 +192,8 @@ def themeDecorations():
             frames = [join(info["path"], str(name)) for name in item["frames"]]
             (x, y), (w, h) = item["position"], item["size"]
             if len(frames) >= 2 and all(isfile(frame) for frame in frames):
-                blink = (frames, int(x), int(y), int(w), int(h), max(150, int(item.get("interval", 800))))
+                blink = (frames, int(x), int(y), int(w), int(h),
+                         max(150, int(item.get("interval", 800))))
     except Exception:
         blink = None
     return pictures, blink

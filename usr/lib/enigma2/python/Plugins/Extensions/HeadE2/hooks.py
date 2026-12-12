@@ -172,11 +172,24 @@ class HookManager:
                 actions = self.getActions(name)
                 if actions is None:
                     continue
-                contexts = getattr(self.infobar[name], "contexts", None) or getattr(self.infobar[name], "context", None)
-                items = ", ".join(f"{action}={getattr(function, '__name__', '?')}" for action, function in sorted(actions.items()))
+                contexts = getattr(
+                    self.infobar[name], "contexts", None) or getattr(
+                    self.infobar[name], "context", None)
+                items = ", ".join(
+                    f"{action}={getattr(function, '__name__', '?')}" for action,
+                    function in sorted(
+                        actions.items()))
                 log(f"InfoBar map '{name}' {list(contexts) if isinstance(contexts, (list, tuple)) else contexts or ''}: {items}")
-            found = [name for name, _switch, _args in METHOD_HOOKS if callable(getattr(self.infobar, name, None))]
-            log(f"InfoBar functions HeadE2 can take: {', '.join(found) or 'none'}")
+            found = [
+                name for name,
+                _switch,
+                _args in METHOD_HOOKS if callable(
+                    getattr(
+                        self.infobar,
+                        name,
+                        None))]
+            log(
+                f"InfoBar functions HeadE2 can take: {', '.join(found) or 'none'}")
         except Exception:
             print_exc()
 
@@ -471,8 +484,10 @@ class HookManager:
             resume()
             raise
         dialog = getattr(self.session, "current_dialog", None)
-        if dialog is None or dialog is self.infobar or not hasattr(dialog, "onClose"):
-            resume()  # Nothing opened (protected by a PIN that was not given...).
+        if dialog is None or dialog is self.infobar or not hasattr(
+                dialog, "onClose"):
+            # Nothing opened (protected by a PIN that was not given...).
+            resume()
         else:
             dialog.onClose.append(resume)
         return result

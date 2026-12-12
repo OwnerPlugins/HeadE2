@@ -52,11 +52,13 @@ TEXT_KEYS = ("TEXT", "TEXT_2", "TEXT_3", "MUTED")
 
 
 def validId(themeId):
-    return isinstance(themeId, str) and themeId.isidentifier() and themeId.islower() and len(themeId) <= 32
+    return isinstance(themeId, str) and themeId.isidentifier(
+    ) and themeId.islower() and len(themeId) <= 32
 
 
 def validColour(value):
-    return isinstance(value, str) and len(value) == 7 and value[0] == "#" and all(c in "0123456789abcdefABCDEF" for c in value[1:])
+    return isinstance(value, str) and len(value) == 7 and value[0] == "#" and all(
+        c in "0123456789abcdefABCDEF" for c in value[1:])
 
 
 def readTheme(folder):
@@ -65,9 +67,15 @@ def readTheme(folder):
         with open(join(folder, "theme.json"), encoding="utf-8") as fd:
             info = load(fd)
         palette = info.get("palette", {})
-        if not validId(info.get("id")) or not all(validColour(palette.get(key)) for key in PALETTE_KEYS):
+        if not validId(
+            info.get("id")) or not all(
+            validColour(
+                palette.get(key)) for key in PALETTE_KEYS):
             return None
-        info["palette"] = {key: palette[key] for key in PALETTE_KEYS + TEXT_KEYS if validColour(palette.get(key))}
+        info["palette"] = {
+            key: palette[key] for key in PALETTE_KEYS +
+            TEXT_KEYS if validColour(
+                palette.get(key))}
         info["path"] = folder
         return info
     except Exception:
@@ -101,7 +109,8 @@ def localized(value, fallback=""):
         code = language.getLanguage()[:2]
     except Exception:
         code = "en"
-    return value.get(code) or value.get("en") or next(iter(value.values()), fallback)
+    return value.get(code) or value.get(
+        "en") or next(iter(value.values()), fallback)
 
 
 def themeTitle(info):
@@ -124,8 +133,13 @@ def fetchIndex(callback, errback):
 
     def read():
         entries = loads(_get(INDEX_URL, 512 * 1024).decode("utf-8"))
-        return [entry for entry in entries if isinstance(entry, dict) and validId(entry.get("id"))]
-    threads.deferToThread(read).addCallbacks(callback, lambda failure: errback(failure.getErrorMessage()))
+        return [
+            entry for entry in entries if isinstance(
+                entry, dict) and validId(
+                entry.get("id"))]
+    threads.deferToThread(read).addCallbacks(
+        callback, lambda failure: errback(
+            failure.getErrorMessage()))
 
 
 def fetchPreview(themeId, callback):
@@ -139,7 +153,8 @@ def fetchPreview(themeId, callback):
             with open(path, "wb") as fd:
                 fd.write(data)
         return path
-    threads.deferToThread(read).addCallbacks(callback, lambda failure: callback(None))
+    threads.deferToThread(read).addCallbacks(
+        callback, lambda failure: callback(None))
 
 
 def _extract(themeId, data):
@@ -156,7 +171,8 @@ def _extract(themeId, data):
     with tarfile.open(fileobj=BytesIO(data), mode="r:gz") as archive:
         for member in archive.getmembers():
             name = basename(normpath(member.name))
-            if not member.isfile() or not name or name.startswith(".") or not name.endswith((".png", ".json")):
+            if not member.isfile() or not name or name.startswith(
+                    ".") or not name.endswith((".png", ".json")):
                 continue
             source = archive.extractfile(member)
             if source is None:
@@ -185,7 +201,9 @@ def install(themeId, callback):
     def run():
         makedirs(THEMES_DIR, exist_ok=True)
         return _extract(themeId, _get(f"{RAW}{themeId}.tar.gz"))
-    threads.deferToThread(run).addCallbacks(callback, lambda failure: callback(None, failure.getErrorMessage()))
+    threads.deferToThread(run).addCallbacks(
+        callback, lambda failure: callback(
+            None, failure.getErrorMessage()))
 
 
 def remove(themeId):

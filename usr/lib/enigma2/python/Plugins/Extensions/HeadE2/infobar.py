@@ -46,8 +46,20 @@ from Components.Renderer.Renderer import Renderer
 
 from . import _
 
-VIDEO_CODECS = ("MPEG2", "AVC", "H263", "VC1", "MPEG4", "VC1-SM", "MPEG1", "HEVC", "VP8", "VP9", "XVID")
-WIDESCREEN = (1, 3, 4, 7, 8, 11, 12, 15, 16)  # sAspect values, as in ServiceInfo.py.
+VIDEO_CODECS = (
+    "MPEG2",
+    "AVC",
+    "H263",
+    "VC1",
+    "MPEG4",
+    "VC1-SM",
+    "MPEG1",
+    "HEVC",
+    "VP8",
+    "VP9",
+    "XVID")
+# sAspect values, as in ServiceInfo.py.
+WIDESCREEN = (1, 3, 4, 7, 8, 11, 12, 15, 16)
 GAMMA = {1: "HDR", 2: "HDR10", 3: "HLG"}
 # CAID ranges -> conditional access system.
 CA_SYSTEMS = (
@@ -61,7 +73,11 @@ SEPARATOR = " · "
 
 
 def caSystem(caid):
-    return next((name for low, high, name in CA_SYSTEMS if low <= caid <= high), "")
+    return next(
+        (name for low,
+         high,
+         name in CA_SYSTEMS if low <= caid <= high),
+        "")
 
 
 def orbitalText(position):
@@ -108,7 +124,10 @@ def decodingCaid():
     for fileName in ECM_FILES:
         try:
             with open(fileName) as fd:
-                match = search(r"caid:?\s*0x([0-9a-f]{3,4})", fd.read(2048), IGNORECASE)
+                match = search(
+                    r"caid:?\s*0x([0-9a-f]{3,4})",
+                    fd.read(2048),
+                    IGNORECASE)
             if match:
                 return int(match.group(1), 16)
         except OSError:
@@ -179,7 +198,10 @@ class HeadE2Info(Poll, Converter):
                 return reader.temperature()
             if not reader.temperature():
                 return ""
-            return SEPARATOR.join(part for part in (reader.condition(), reader.city()) if part)
+            return SEPARATOR.join(
+                part for part in (
+                    reader.condition(),
+                    reader.city()) if part)
         except Exception:
             return ""
 
@@ -196,7 +218,8 @@ class HeadE2Info(Poll, Converter):
         parts = []
         width, height = self.videoSize(info)
         if height:
-            scan = "p" if info.getInfo(iServiceInformation.sProgressive) == 1 else "i"
+            scan = "p" if info.getInfo(
+                iServiceInformation.sProgressive) == 1 else "i"
             parts.append(f"{width}×{height}{scan}")
         rate = info.getInfo(iServiceInformation.sFrameRate)
         if rate and rate > 0:
@@ -261,7 +284,8 @@ class HeadE2Info(Poll, Converter):
         raw = frontend.getAll(False) if frontend else None
         if not raw:
             info = service.info()
-            reference = info.getInfoString(iServiceInformation.sServiceref) if info else ""
+            reference = info.getInfoString(
+                iServiceInformation.sServiceref) if info else ""
             return _("Stream") if "%3a//" in reference.lower() else ""
         parts = []
         number = raw.get("tuner_number")
@@ -359,7 +383,14 @@ class HeadE2Poster(Renderer):
         self.instance.hide()
         from . import tmdb
         if title and tmdb.enabled():
-            tmdb.requestArt(title, lambda poster, backdrop, vote, title=title: self.posterReady(title, poster))
+            tmdb.requestArt(
+                title,
+                lambda poster,
+                backdrop,
+                vote,
+                title=title: self.posterReady(
+                    title,
+                    poster))
 
     def posterReady(self, title, posterFile):
         if not self.instance or title != self.title or not posterFile:
@@ -416,7 +447,8 @@ def register():
         try:
             from importlib import import_module
             module = sys.modules[__name__]
-            for package, name in (("Components.Converter", "HeadE2Info"), ("Components.Renderer", "HeadE2Poster"), ("Components.Renderer", "HeadE2WeatherIcon")):
+            for package, name in (("Components.Converter", "HeadE2Info"), (
+                    "Components.Renderer", "HeadE2Poster"), ("Components.Renderer", "HeadE2WeatherIcon")):
                 sys.modules[f"{package}.{name}"] = module
                 setattr(import_module(package), name, module)
             _registered = True

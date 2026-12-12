@@ -70,7 +70,8 @@ class HeadE2Themes(Screen):
         self.skin = buildSkin()
         Screen.__init__(self, session)
         self.setTitle(_("Themes"))
-        self.entries = []  # Themes on GitHub, with the installed ones not on the list too.
+        # Themes on GitHub, with the installed ones not on the list too.
+        self.entries = []
         self["list"] = List([])
         self["preview"] = Pixmap()
         self["description"] = StaticText(_("Loading the list of themes..."))
@@ -92,7 +93,8 @@ class HeadE2Themes(Screen):
         log(f"[HeadE2] Themes: the list could not be read ({error}).")
         self.showList([])
         if not self.entries:
-            self["description"].setText(_("The list of themes could not be read. Check the internet connection."))
+            self["description"].setText(
+                _("The list of themes could not be read. Check the internet connection."))
 
     def showList(self, remote):
         installed = themes.installedThemes()
@@ -103,7 +105,8 @@ class HeadE2Themes(Screen):
             seen.add(entry["id"])
         for themeId, info in installed.items():
             if themeId not in seen:
-                entries.append({"id": themeId, "name": info.get("name"), "version": info.get("version", ""), "description": info.get("description", "")})
+                entries.append({"id": themeId, "name": info.get("name"), "version": info.get(
+                    "version", ""), "description": info.get("description", "")})
         self.entries = entries
         rows = []
         for entry in entries:
@@ -118,9 +121,14 @@ class HeadE2Themes(Screen):
             if cfg.theme.value == entry["id"]:
                 status = _("In use")
             size = entry.get("size")
-            sizeText = f"{size / 1048576:.1f} MB" if isinstance(size, (int, float)) and size > 0 else ""
+            sizeText = f"{size / 1048576:.1f} MB" if isinstance(
+                size, (int, float)) and size > 0 else ""
             version = entry.get("version") or (info or {}).get("version", "")
-            rows.append((title, themes.localized(entry.get("description"), ""), status, " · ".join(part for part in (f"v{version}" if version else "", sizeText) if part)))
+            rows.append(
+                (title, themes.localized(
+                    entry.get("description"), ""), status, " · ".join(
+                    part for part in (
+                        f"v{version}" if version else "", sizeText) if part)))
         self["list"].setList(rows)
         if not rows:
             self["description"].setText(_("Loading the list of themes..."))
@@ -128,7 +136,8 @@ class HeadE2Themes(Screen):
 
     def current(self):
         index = self["list"].getIndex() if self.entries else None
-        return self.entries[index] if index is not None and 0 <= index < len(self.entries) else None
+        return self.entries[index] if index is not None and 0 <= index < len(
+            self.entries) else None
 
     def selectionChanged(self):
         entry = self.current()
@@ -144,7 +153,9 @@ class HeadE2Themes(Screen):
         self["description"].setText(text.strip())
         self["preview"].hide()
         themeId = entry["id"]
-        themes.fetchPreview(themeId, lambda path: self.showPreview(themeId, path))
+        themes.fetchPreview(
+            themeId, lambda path: self.showPreview(
+                themeId, path))
 
     def showPreview(self, themeId, path):
         entry = self.current()
@@ -165,14 +176,22 @@ class HeadE2Themes(Screen):
         def done(info, error=None):
             if info is None:
                 log(f"[HeadE2] Themes: '{themeId}' not installed ({error}).")
-                self.session.open(MessageBox, _("The theme could not be installed.") + f"\n{error}", MessageBox.TYPE_ERROR, timeout=8)
+                self.session.open(
+                    MessageBox,
+                    _("The theme could not be installed.") +
+                    f"\n{error}",
+                    MessageBox.TYPE_ERROR,
+                    timeout=8)
                 self.selectionChanged()
                 return
             log(f"[HeadE2] Themes: '{themeId}' {info.get('version', '')} installed.")
             T.loadInstalledThemes()
             updateThemeChoices()
-            self.session.openWithCallback(lambda answer: self.use(themeId) if answer else self.load(),
-                                          MessageBox, _("Theme installed.  Use it now?"), MessageBox.TYPE_YESNO)
+            self.session.openWithCallback(
+                lambda answer: self.use(themeId) if answer else self.load(),
+                MessageBox,
+                _("Theme installed.  Use it now?"),
+                MessageBox.TYPE_YESNO)
         themes.install(themeId, done)
 
     def keyUse(self):
@@ -211,10 +230,13 @@ class HeadE2Themes(Screen):
             T.loadInstalledThemes()
             updateThemeChoices()
             self.load()
-        self.session.openWithCallback(answered, MessageBox, _("Remove the theme '%s'?") % title, MessageBox.TYPE_YESNO)
+        self.session.openWithCallback(
+            answered, MessageBox, _("Remove the theme '%s'?") %
+            title, MessageBox.TYPE_YESNO)
 
 
-# Themes that were in the plugin up to 0.1.3: who used one gets it back by itself.
+# Themes that were in the plugin up to 0.1.3: who used one gets it back by
+# itself.
 MOVED_THEMES = ("graphite", "purple", "red", "christmas")
 
 
