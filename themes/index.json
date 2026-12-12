@@ -1,7 +1,24 @@
 [
  {
-  "id": "halloween",
+  "id": "christmas",
   "version": "1.0",
+  "name": {
+   "en": "Christmas",
+   "it": "Natale",
+   "de": "Weihnachten",
+   "fr": "Noël",
+   "es": "Navidad",
+   "pt": "Natal"
+  },
+  "description": {
+   "en": "Pine green with red channel cards, falling snow, a blinking string of lights and a small tree on the home.",
+   "it": "Verde abete con le card dei canali rosse, neve che cade, una fila di lucine che lampeggiano e un alberello nella home."
+  },
+  "size": 1010992
+ },
+ {
+  "id": "halloween",
+  "version": "1.1",
   "name": {
    "en": "Halloween",
    "it": "Halloween",
@@ -14,6 +31,57 @@
    "en": "Night purple with pumpkin orange channel cards, bats flying by the moon, a cobweb in the corner and a jack-o'-lantern with a flickering candle on the home.",
    "it": "Viola notte con le card dei canali arancio zucca, pipistrelli che volano davanti alla luna, una ragnatela nell'angolo e una zucca con la candela che tremola nella home."
   },
-  "size": 929353
+  "size": 916592
+ },
+ {
+  "id": "red",
+  "version": "1.0",
+  "name": {
+   "en": "Red",
+   "it": "Rosso",
+   "de": "Rot",
+   "fr": "Rouge",
+   "es": "Rojo",
+   "pt": "Vermelho"
+  },
+  "description": {
+   "en": "Deep red, with cards and tiles in red gradients and rosy text.",
+   "it": "Rosso profondo, con card e riquadri in sfumature di rosso e testi rosati."
+  },
+  "size": 746512
+ },
+ {
+  "id": "purple",
+  "version": "1.0",
+  "name": {
+   "en": "Purple",
+   "it": "Viola",
+   "de": "Lila",
+   "fr": "Violet",
+   "es": "Morado",
+   "pt": "Roxo"
+  },
+  "description": {
+   "en": "Deep violet with violet cards.",
+   "it": "Viola intenso con card viola."
+  },
+  "size": 714439
+ },
+ {
+  "id": "graphite",
+  "version": "1.0",
+  "name": {
+   "en": "Graphite",
+   "it": "Grafite",
+   "de": "Graphit",
+   "fr": "Graphite",
+   "es": "Grafito",
+   "pt": "Grafite"
+  },
+  "description": {
+   "en": "Neutral dark grey, for every kind of picture.",
+   "it": "Grigio scuro neutro, per ogni tipo di immagine."
+  },
+  "size": 739977
  }
 ]
