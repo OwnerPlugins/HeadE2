@@ -35,7 +35,7 @@ from . import PLUGIN_PATH, _
 from .data import Weather, bouquetChannels, bouquetRoot, currentEvents, currentService, dateText, lookupEvents
 from .settings import cfg, debug
 from . import theme as T
-from .theme import themedImagePath, FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, e2, iconPath, loadPixmap, progressPixmap, registerFonts, imagePath, weatherIconPath
+from .theme import themedImagePath, FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, e2, iconPath, loadPixmap, progressPixmap, registerFonts, weatherIconPath
 from . import tmdb
 
 # Tile key, label.  Keys match menu.xml where a menu exists for them.
@@ -102,16 +102,17 @@ def ringPath(kind):
     return accentImagePath(f"ring_{kind}_{resolutionName()}")
 
 
-LIGHTS_BLINK = 800  # ms
-
-
-def christmasDecorations():
-    """Christmas theme: a string of lights along the top (it blinks) and a small tree by the logo."""
-    if T.themeName() != "christmas":
-        return ""
-    return f"""
-        <widget name="lights" position="0,0" size="1920,64" alphaTest="blend" scale="scale" zPosition="4" />
-        <ePixmap pixmap="{imagePath('tree_christmas.png')}" position="410,14" size="96,128" alphaTest="blend" scale="scale" zPosition="3" />"""
+def themeDecorationsSkin():
+    """Pictures of the theme on the home (Christmas: lights and a tree; a downloaded theme:
+    those of its theme.json).  The blinking one is the 'lights' widget."""
+    pictures, blink = T.themeDecorations()
+    xml = "".join(f"""
+        <ePixmap pixmap="{path}" position="{x},{y}" size="{w},{h}" alphaTest="blend" scale="scale" zPosition="3" />""" for path, x, y, w, h in pictures)
+    if blink:
+        _frames, x, y, w, h, _interval = blink
+        xml += f"""
+        <widget name="lights" position="{x},{y}" size="{w},{h}" alphaTest="blend" scale="scale" zPosition="4" />"""
+    return xml
 
 
 def buildSkin():
@@ -125,7 +126,7 @@ def buildSkin():
         <ePixmap pixmap="{themedImagePath('fade_bottom')}" position="0,520" size="1920,560" alphaTest="blend" scale="scale" zPosition="1" />
         <ePixmap pixmap="{themedImagePath('fade_top')}" position="580,0" size="1340,260" alphaTest="blend" scale="scale" zPosition="1" />
         <ePixmap pixmap="{accentImagePath('logo')}" position="96,53" size="46,46" alphaTest="blend" scale="scale" zPosition="2" />
-        <ePixmap pixmap="{accentImagePath('wordmark')}" position="156,52" size="220,52" alphaTest="blend" scale="leftCenter" zPosition="2" />{christmasDecorations()}
+        <ePixmap pixmap="{accentImagePath('wordmark')}" position="156,52" size="220,52" alphaTest="blend" scale="leftCenter" zPosition="2" />{themeDecorationsSkin()}
         <widget source="global.CurrentTime" render="Label" position="1560,38" size="264,48" font="{FONT_SEMI};38" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" horizontalAlignment="right" zPosition="2">
             <convert type="ClockToText">Format:%H:%M</convert>
         </widget>
@@ -250,7 +251,7 @@ class HeadE2Home(Screen):
         self.backdropLoad.PictureData.get().append(self.backdropDecoded)
         self.refreshTimer = eTimer()
         self.refreshTimer.callback.append(self.refreshHero)
-        # Christmas theme: the string of lights blinks (two images, swapped).
+        # Theme decoration that blinks (Christmas lights, Halloween candle): images in turn.
         self["lights"] = Pixmap()
         self.lightFrames = []
         self.lightFrame = 0
@@ -272,14 +273,12 @@ class HeadE2Home(Screen):
         self.refreshHero()
         self.setRow(0)
         self.refreshTimer.start(30000)
-        if self["lights"].instance:
-            self.lightFrames = [
-                loadPixmap(
-                    imagePath(f"lights_{frame}_christmas.png")) for frame in (
-                    0, 1)]
+        blink = T.themeDecorations()[1]
+        if self["lights"].instance and blink:
+            self.lightFrames = [loadPixmap(frame) for frame in blink[0]]
             if all(self.lightFrames):
                 self.blinkLights()
-                self.lightsTimer.start(LIGHTS_BLINK)
+                self.lightsTimer.start(blink[5])
 
     def backOnTop(self):
         """Back from a tile (guide, recordings, menus...): the channel may have changed."""
@@ -298,7 +297,7 @@ class HeadE2Home(Screen):
     def blinkLights(self):
         if not getattr(self, "shown", True):
             return  # Covered by another screen: nothing to draw.
-        self.lightFrame = 1 - self.lightFrame
+        self.lightFrame = (self.lightFrame + 1) % len(self.lightFrames)
         self["lights"].instance.setPixmap(self.lightFrames[self.lightFrame])
 
     # Content.
@@ -667,8 +666,7 @@ class HeadE2Home(Screen):
         elif key in ("setup", "information", "mainmenu", "shutdown"):
             from . import menugrid
             if menugrid.MenuHorizontal is None:
-                # Image without the menu screen HeadE2 builds on: its own menu.
-                self.close("classic")
+                self.close("classic")  # Image without the menu screen HeadE2 builds on: its own menu.
             elif not openMenuGrid(self.session, key):
                 self.session.open(
                     MessageBox, _("Menu '%s' not found.") %

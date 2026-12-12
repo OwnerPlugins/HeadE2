@@ -4,7 +4,7 @@
 Home screen, channels, TV guide, recordings, weather and settings, all as cards, on top of the image you already use.</p>
 
 <p align="center">
-  <a href="https://github.com/OwnerPlugins/HeadE2"><img src="https://img.shields.io/badge/Version-0.1.3-blue.svg" alt="Version"></a>
+  <a href="https://github.com/OwnerPlugins/HeadE2"><img src="https://img.shields.io/badge/Version-0.1.4-blue.svg" alt="Version"></a>
   <a href="https://www.opena.tv"><img src="https://img.shields.io/badge/OpenATV-7.x%20%7C%208.x-ff6600.svg" alt="OpenATV"></a>
   <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3-blue.svg" alt="Python 3"></a>
   <a href="https://www.gnu.org/licenses/gpl-3.0.html"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="GPLv3"></a>
@@ -35,9 +35,18 @@ HeadE2 is not a skin. It works with the skin you have and opens its own screens 
 - **HeadE2 look for the screens of the image**: settings pages (also the skin settings), audio tracks and subtitles, messages and questions, choice lists, the 'please wait' bar, volume, mute, pause / fast forward, and the system screens (information, tuner, scans, signal finder, network, devices, plugin management, software update, flashing, backups, multiboot, timers, softcam, quick launch menu, EPG import...). It works with any skin: each group of screens can be left with the skin's look.
 - **Online update**: the About screen checks GitHub and installs the new version (GREEN); a minute after boot HeadE2 also asks by itself when there is one.
 - **Help** card with the whole user guide, **About** with credits.
-- Themes (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and six accent colours (blue, orange, magenta, green, red, gold).
+- Themes: Night blue, OLED black and Light in the plugin; Christmas, New Year, Valentine's Day, Carnival, Easter, Halloween, Red, Purple and Graphite to download from the settings (see [Themes](#themes)). Six accent colours (blue, orange, magenta, green, red, gold).
 - HD, FHD and WQHD: screens are drawn at 1920×1080 and scaled by Enigma2.
 - Languages: English, Italian, German, French, Spanish, Portuguese and more (gettext).
+
+## What's new in 0.1.4
+
+- Themes to download: **HeadE2 settings › YELLOW (Themes)**, with preview; install, use, update and remove. They live outside the plugin and stay when HeadE2 is updated.
+- New theme **Halloween**: bats flying by the moon, a cobweb and a jack-o'-lantern with a flickering candle on the home.
+- New themes **New Year** (fireworks, sparkles and streamers, a firework bursting on the home), **Valentine's Day** (hearts floating up, a branch of hearts, a heart beating on the home), **Carnival** (confetti, streamers, a sparkling Venetian mask) and **Easter** (flowers and little eggs, a blossoming branch, a decorated egg that wobbles).
+- Christmas, Red, Purple and Graphite are now downloads: the plugin is about half the size. Whoever uses one of them gets it back by itself a minute after the update.
+- In the HeadE2 settings: YELLOW themes, BLUE about, INFO help.
+- Debug log: the InfoBar of the image (to support new images).
 
 ## What's new in 0.1.3
 
@@ -86,9 +95,21 @@ HeadE2 is not a skin. It works with the skin you have and opens its own screens 
 
 ## Themes
 
-Seven themes (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas) and six accent colours, in **HeadE2 settings › Theme / Accent colour**.
+**HeadE2 settings › Theme / Accent colour**: three themes are in the plugin (Night blue, OLED black, Light), the others are downloaded with **HeadE2 settings › YELLOW (Themes)**: the list of the [`themes`](themes) folder of this repository, with a preview; OK installs or updates, GREEN uses, YELLOW removes. Downloaded themes are kept in `/usr/share/enigma2/HeadE2/themes` (they stay when HeadE2 is updated), so the plugin stays light.
 
-### Christmas
+| Christmas | New Year |
+|:---:|:---:|
+| <img src="themes/christmas.png" width="420"> | <img src="themes/newyear.png" width="420"> |
+| **Valentine's Day** | **Carnival** |
+| <img src="themes/valentine.png" width="420"> | <img src="themes/carnival.png" width="420"> |
+| **Easter** | **Halloween** |
+| <img src="themes/easter.png" width="420"> | <img src="themes/halloween.png" width="420"> |
+| **Red** | **Purple** |
+| <img src="themes/red.png" width="420"> | <img src="themes/purple.png" width="420"> |
+| **Graphite** | |
+| <img src="themes/graphite.png" width="420"> | |
+
+### Christmas (download)
 
 Pine green, red channel cards, falling snow, a blinking string of lights and a small tree on the home.
 

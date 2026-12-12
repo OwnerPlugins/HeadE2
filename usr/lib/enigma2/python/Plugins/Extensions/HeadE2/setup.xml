@@ -15,7 +15,7 @@
 			<item level="0" text="GREEN opens the HeadE2 timers or apps" description="Without subservices the GREEN key opens the screen chosen in OpenATV (Settings › Usage › green key: timers or plugin browser) in its HeadE2 version. With subservices it stays OpenATV's." indent="1">config.plugins.HeadE2.greenKey</item>
 			<item level="1" text="Respect hotkeys" description="If a key already has a function in the hotkey settings, HeadE2 leaves it alone." indent="1">config.plugins.HeadE2.respectHotkeys</item>
 			<item level="0" text="Appearance" />
-			<item level="0" text="Theme" description="Background colours of every HeadE2 screen: Night blue, Graphite, Purple or OLED black." indent="1">config.plugins.HeadE2.theme</item>
+			<item level="0" text="Theme" description="Background colours of every HeadE2 screen: Night blue, OLED black, Light and the themes you downloaded. YELLOW opens the themes to download (Christmas, Halloween, Red, Purple, Graphite...)." indent="1">config.plugins.HeadE2.theme</item>
 			<item level="0" text="Accent colour" description="Colour of the selection border, the progress bars and the highlighted details." indent="1">config.plugins.HeadE2.accent</item>
 			<item level="1" text="Enlarge the selected tile" description="Experimental: enlarges the focused tile in the home." indent="1">config.plugins.HeadE2.selectionZoom</item>
 			<item level="0" text="Settings with HeadE2 look" description="Every settings page (Video, Audio, Recording...) takes the HeadE2 look." indent="1">config.plugins.HeadE2.setupSkin</item>

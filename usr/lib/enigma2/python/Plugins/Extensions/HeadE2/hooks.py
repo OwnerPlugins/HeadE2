@@ -110,11 +110,22 @@ class HookManager:
             from .update import startupCheck
             # Asks to update when GitHub has a newer version (once per boot).
             startupCheck.start(session)
+            # A theme that left the plugin (0.1.4) comes back by download.
+            self.themeTimer = eTimer()
+            self.themeTimer.callback.append(self.restoreTheme)
+            self.themeTimer.start(45000, True)
         except Exception:
             print_exc()
         self.timer = eTimer()
         self.timer.callback.append(self.delayedInstall)
         self.timer.start(500, True)
+
+    def restoreTheme(self):
+        try:
+            from .themesui import restoreMovedTheme
+            restoreMovedTheme()
+        except Exception:
+            print_exc()
 
     def delayedInstall(self):
         if self.infobar is None:
@@ -132,6 +143,7 @@ class HookManager:
             # The InfoBar is not complete yet, try again.
             self.timer.start(500, True)
             return
+        self.logInfoBar()
         self.install()
         redirected = ", ".join(
             [f"{m}.{a}" for m, a in self.saved] + [f"{m}()" for m in self.savedMethods]) or "none"
@@ -145,6 +157,28 @@ class HookManager:
                 hotkey = "?"
         log(
             f"[HeadE2] GREEN: hotkey '{hotkey or '-'}', green key setting {getattr(getattr(config.usage, 'subservice', None), 'value', '?')}.")
+
+    def logInfoBar(self):
+        """With 'Debug log' on: the InfoBar of this image, its action maps with their actions
+        and the key functions HeadE2 looks for.  What is needed to support a new image (EGAMI,
+        OpenViX...) without guessing."""
+        from .log import debugEnabled
+        if not debugEnabled() or self.infobar is None:
+            return
+        try:
+            bases = [cls.__name__ for cls in type(self.infobar).__mro__]
+            log(f"InfoBar of this image: {type(self.infobar).__module__}.{type(self.infobar).__name__}, classes: {', '.join(bases)}")
+            for name in sorted(self.infobar.keys()):
+                actions = self.getActions(name)
+                if actions is None:
+                    continue
+                contexts = getattr(self.infobar[name], "contexts", None) or getattr(self.infobar[name], "context", None)
+                items = ", ".join(f"{action}={getattr(function, '__name__', '?')}" for action, function in sorted(actions.items()))
+                log(f"InfoBar map '{name}' {list(contexts) if isinstance(contexts, (list, tuple)) else contexts or ''}: {items}")
+            found = [name for name, _switch, _args in METHOD_HOOKS if callable(getattr(self.infobar, name, None))]
+            log(f"InfoBar functions HeadE2 can take: {', '.join(found) or 'none'}")
+        except Exception:
+            print_exc()
 
     def detach(self):
         if self.timer is not None:
@@ -437,10 +471,8 @@ class HookManager:
             resume()
             raise
         dialog = getattr(self.session, "current_dialog", None)
-        if dialog is None or dialog is self.infobar or not hasattr(
-                dialog, "onClose"):
-            # Nothing opened (protected by a PIN that was not given...).
-            resume()
+        if dialog is None or dialog is self.infobar or not hasattr(dialog, "onClose"):
+            resume()  # Nothing opened (protected by a PIN that was not given...).
         else:
             dialog.onClose.append(resume)
         return result

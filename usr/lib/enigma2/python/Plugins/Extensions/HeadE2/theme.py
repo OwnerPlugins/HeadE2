@@ -44,15 +44,10 @@ ACCENTS = {
     "gold": "#E8B04A",
 }
 
-# Text colours of the dark themes; a theme can set its own (the light one
-# does).
-DARK_TEXT = {
-    "TEXT": "#FFFFFF",
-    "TEXT_2": "#C9D6EC",
-    "TEXT_3": "#A9B8D3",
-    "MUTED": "#6E80A3"}
+# Text colours of the dark themes; a theme can set its own (the light one does).
+DARK_TEXT = {"TEXT": "#FFFFFF", "TEXT_2": "#C9D6EC", "TEXT_3": "#A9B8D3", "MUTED": "#6E80A3"}
 
-# Colour themes.  BG: screen background, TOP: top of the header gradient, PANEL: side
+# Colour themes in the plugin (the others are downloaded, themes.py).  BG: screen background, TOP: top of the header gradient, PANEL: side
 # panels and icon boxes, PANEL_SEL: icon box of the focused card, TRACK: empty part of
 # progress bars and scroll bars.  Images that contain the background exist
 # once per theme.
@@ -63,34 +58,12 @@ THEMES = {
         "PANEL": "#182340",
         "PANEL_SEL": "#2C3F6A",
         "TRACK": "#303C58"},
-    "graphite": {
-        "BG": "#0E0F12",
-        "TOP": "#1C1E24",
-        "PANEL": "#1A1C21",
-        "PANEL_SEL": "#2E3138",
-        "TRACK": "#34373F"},
-    "purple": {
-        "BG": "#120D27",
-        "TOP": "#271C55",
-        "PANEL": "#1E1740",
-        "PANEL_SEL": "#352A66",
-        "TRACK": "#3A3060"},
     "oled": {
         "BG": "#000000",
         "TOP": "#0D1015",
         "PANEL": "#101216",
         "PANEL_SEL": "#23272E",
         "TRACK": "#2A2D33"},
-    # Deep red; cards and tiles in red gradients.
-    "red": {
-        "BG": "#1A0709",
-        "TOP": "#3A0F15",
-        "PANEL": "#2A0B10",
-        "PANEL_SEL": "#5C1A24",
-        "TRACK": "#4C1F26",
-        "TEXT_2": "#F1D2D5",
-        "TEXT_3": "#D7AEB3",
-        "MUTED": "#A27077"},
     # Light: dark text on white panels.
     "light": {
         "BG": "#E9EDF3",
@@ -102,19 +75,28 @@ THEMES = {
         "TEXT_2": "#2E3B50",
         "TEXT_3": "#4F5D73",
         "MUTED": "#7D8A9E"},
-    # Christmas: pine green with red cards, warm cream text and snow on the
-    # home.
-    "christmas": {
-        "BG": "#0A1D15",
-        "TOP": "#123323",
-        "PANEL": "#112D20",
-        "PANEL_SEL": "#1F5237",
-        "TRACK": "#24503A",
-        "TEXT": "#FFFBF2",
-        "TEXT_2": "#EBE3CF",
-        "TEXT_3": "#CDC3A8",
-        "MUTED": "#8E9C88"},
 }
+
+BUILTIN_THEMES = tuple(THEMES)
+
+# Themes downloaded from GitHub (themes.py): id -> theme.json with "path".  Their palette is
+# added to THEMES, their images are in their own folder.
+INSTALLED = {}
+
+
+def loadInstalledThemes():
+    """Reads the downloaded themes (at start and after installing / removing one)."""
+    from .themes import installedThemes
+    for themeId in list(INSTALLED):
+        THEMES.pop(themeId, None)
+    INSTALLED.clear()
+    for themeId, info in installedThemes().items():
+        if themeId in BUILTIN_THEMES:
+            continue  # A built-in theme can't be replaced.
+        INSTALLED[themeId] = info
+        THEMES[themeId] = info["palette"]
+    clearPixmapCache()
+
 
 # Active palette (RGB hex, converted to enigma2 #AARRGGBB by e2()); set by
 # applyTheme().
@@ -173,8 +155,42 @@ def isLight():
 
 
 def themedImagePath(name):
-    """Images that contain the background colour, e.g. 'card_menu' -> images/card_menu_night.png."""
-    return imagePath(f"{name}_{themeName()}.png")
+    """Images that contain the background colour, e.g. 'card_menu' -> images/card_menu_night.png.
+    A downloaded theme has them in its folder (card_menu.png); one it lacks is the Night one."""
+    theme = themeName()
+    if theme in INSTALLED:
+        path = join(INSTALLED[theme]["path"], f"{name}.png")
+        return path if isfile(path) else imagePath(f"{name}_night.png")
+    return imagePath(f"{name}_{theme}.png")
+
+
+def themeDecorations():
+    """Pictures of a downloaded theme on the home (theme.json): (fixed pictures
+    [(path, x, y, w, h)], blinking picture (frames, x, y, w, h, interval ms) or None)."""
+    theme = themeName()
+    info = INSTALLED.get(theme)
+    if not info:
+        return [], None
+    pictures = []
+    for item in info.get("decorations", []):
+        try:
+            path = join(info["path"], str(item["file"]))
+            (x, y), (w, h) = item["position"], item["size"]
+            if isfile(path):
+                pictures.append((path, int(x), int(y), int(w), int(h)))
+        except Exception:
+            pass
+    blink = None
+    try:
+        item = info.get("blink")
+        if item:
+            frames = [join(info["path"], str(name)) for name in item["frames"]]
+            (x, y), (w, h) = item["position"], item["size"]
+            if len(frames) >= 2 and all(isfile(frame) for frame in frames):
+                blink = (frames, int(x), int(y), int(w), int(h), max(150, int(item.get("interval", 800))))
+    except Exception:
+        blink = None
+    return pictures, blink
 
 
 def accentName():
@@ -252,3 +268,7 @@ def progressPixmap(percent):
     if percent > 0 and step == 0:
         step = PROGRESS_STEP  # Just started: a dot rather than nothing.
     return loadPixmap(accentImagePath(f"progress_{step:03d}"))
+
+
+# Downloaded themes, read once at start.
+loadInstalledThemes()

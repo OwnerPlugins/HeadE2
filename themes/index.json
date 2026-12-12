@@ -59,6 +59,48 @@
   "size": 962964
  },
  {
+  "id": "carnival",
+  "version": "1.0",
+  "name": {
+   "en": "Carnival",
+   "it": "Carnevale",
+   "de": "Karneval",
+   "fr": "Carnaval",
+   "es": "Carnaval",
+   "pt": "Carnaval"
+  },
+  "description": {
+   "en": "Party purple with turquoise channel cards, confetti in the air, streamers in the corner and a Venetian mask that sparkles on the home.",
+   "it": "Viola festa con le card dei canali turchesi, coriandoli nell'aria, stelle filanti nell'angolo e una maschera veneziana che luccica nella home.",
+   "de": "Partyviolett mit türkisen Senderkarten, Konfetti in der Luft, Luftschlangen in der Ecke und eine venezianische Maske, die auf der Startseite funkelt.",
+   "fr": "Violet de fête avec des cartes de chaînes turquoise, des confettis dans l'air, des serpentins dans le coin et un masque vénitien qui scintille sur l'accueil.",
+   "es": "Violeta de fiesta con tarjetas de canales turquesa, confeti en el aire, serpentinas en la esquina y una máscara veneciana que brilla en el inicio.",
+   "pt": "Violeta de festa com cartões de canais turquesa, confetes no ar, serpentinas no canto e uma máscara veneziana que brilha no início."
+  },
+  "size": 984897
+ },
+ {
+  "id": "easter",
+  "version": "1.0",
+  "name": {
+   "en": "Easter",
+   "it": "Pasqua",
+   "de": "Ostern",
+   "fr": "Pâques",
+   "es": "Pascua",
+   "pt": "Páscoa"
+  },
+  "description": {
+   "en": "Spring green with lilac channel cards, flowers and little eggs in the air, a blossoming branch in the corner and a decorated egg that wobbles on the home.",
+   "it": "Verde primavera con le card dei canali lilla, fiori e ovetti nell'aria, un ramo fiorito nell'angolo e un uovo decorato che dondola nella home.",
+   "de": "Frühlingsgrün mit fliederfarbenen Senderkarten, Blumen und kleinen Eiern in der Luft, ein blühender Zweig in der Ecke und ein bemaltes Ei, das auf der Startseite wackelt.",
+   "fr": "Vert printemps avec des cartes de chaînes lilas, des fleurs et des petits œufs dans l'air, une branche fleurie dans le coin et un œuf décoré qui se balance sur l'accueil.",
+   "es": "Verde primavera con tarjetas de canales lila, flores y huevitos en el aire, una rama florida en la esquina y un huevo decorado que se balancea en el inicio.",
+   "pt": "Verde primavera com cartões de canais lilás, flores e ovinhos no ar, um ramo florido no canto e um ovo decorado que balança no início."
+  },
+  "size": 1046199
+ },
+ {
   "id": "halloween",
   "version": "1.1",
   "name": {

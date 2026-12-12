@@ -80,7 +80,8 @@ def openSettings(session, **kwargs):
     from Screens.Setup import Setup
 
     class HeadE2Setup(Setup):
-        """The HeadE2 settings, with BLUE for the About screen (credits, coffee)."""
+        """The HeadE2 settings: YELLOW themes to download, BLUE the About screen (credits,
+        coffee), INFO the help."""
 
         def __init__(self, session, *args, **kwargs):
             from .skins import setupSkin
@@ -90,10 +91,21 @@ def openSettings(session, **kwargs):
             Setup.__init__(self, session, *args, **kwargs)
             self.skinName = "HeadE2Setup"
             self["key_blue"] = StaticText(_("About"))
-            self["key_yellow"] = StaticText(_("Help"))
+            self["key_yellow"] = StaticText(_("Themes"))
             self["aboutActions"] = ActionMap(
-                ["ColorActions"], {
-                    "blue": self.keyAbout, "yellow": self.keyHelp}, prio=-2)
+                ["ColorActions", "InfoActions"], {
+                    "blue": self.keyAbout, "yellow": self.keyThemes, "info": self.keyHelp}, prio=-2)
+
+        def keyThemes(self):
+            from .themesui import HeadE2Themes
+            self.session.openWithCallback(self.themesClosed, HeadE2Themes)
+
+        def themesClosed(self, changed=None):
+            # The Theme item shows the themes there are now (and the one chosen).
+            try:
+                self.createSetup()
+            except Exception:
+                pass
 
         def keyHelp(self):
             from .help import HeadE2Help
@@ -197,13 +209,8 @@ def sessionStart(reason, session=None, **kwargs):
                 instance = None
             if instance is not None:
                 timer.stop()
-                infobarLoaded(
-                    1,
-                    session=session,
-                    instance=instance,
-                    typeInfoBar="InfoBar")
-            # One minute: no InfoBar, keys stay as they are.
-            elif tries[0] > 120:
+                infobarLoaded(1, session=session, instance=instance, typeInfoBar="InfoBar")
+            elif tries[0] > 120:  # One minute: no InfoBar, keys stay as they are.
                 timer.stop()
         timer.callback.append(check)
         timer.start(500, False)
@@ -214,8 +221,7 @@ def sessionStart(reason, session=None, **kwargs):
 
 def Plugins(**kwargs):
     descriptors = []
-    # Not every image (or version) has every hook: only the ones it knows are
-    # used.
+    # Not every image (or version) has every hook: only the ones it knows are used.
     if hasattr(PluginDescriptor, "WHERE_INFOBARLOADED"):
         descriptors.append(PluginDescriptor(
             name="HeadE2",

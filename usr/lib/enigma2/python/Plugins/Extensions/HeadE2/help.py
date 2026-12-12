@@ -15,7 +15,7 @@
 #  For modifications and redistribution,                #
 #  please maintain this credit header.                  #
 #########################################################
-"""User guide: every HeadE2 function, topic by topic (Help card, hotkey, settings YELLOW)."""
+"""User guide: every HeadE2 function, topic by topic (Help card, hotkey, settings INFO)."""
 from Components.ActionMap import ActionMap
 from Components.Label import Label
 from .ui import ScrollLabel
@@ -103,14 +103,14 @@ def topics():
             "• Each key can be given back to OpenATV in the HeadE2 settings.")),
         ("setup", _("Settings and appearance"), _(
             "HeadE2 settings: the HeadE2 card in the home or Menu › Setup › System › HeadE2.\n\n"
-            "• Theme (Night blue, Graphite, Purple, OLED black, Red, Light, Christmas with snow, lights and a tree on the home) and accent colour.\n"
+            "• Theme and accent colour. In the plugin: Night blue, OLED black, Light. To download with YELLOW (Themes): Christmas (snow, lights and a tree on the home), Halloween (bats, moon and a jack-o'-lantern), Red, Purple, Graphite and the ones that follow; they are installed outside the plugin, stay when HeadE2 is updated and can be removed.\n"
             "• Settings with HeadE2 look: every OpenATV settings page takes the HeadE2 style.\n"
             "• HeadE2 InfoBar (experimental): the bar shown when you change channel takes the HeadE2 style: poster, programme now and next, progress, video format, audio track, tuner, signal, encryption, recording, weather and clock. Needs a GUI restart. If something looks wrong, turn it off there.\n"
             "• Audio tracks with HeadE2 look: the audio key opens the OpenATV audio and subtitle screen as a card on the right of the picture.\n"
             "• Dialogs with HeadE2 look: messages and questions, lists of choices (also the extensions list on long BLUE), text input and the 'please wait' bar. Volume, mute and the pause / fast forward sign have their own option.\n"
             "• System screens with HeadE2 look: information, hotkeys, input devices, language, tuners and scans, plugin management, software update, flashing, backups, multiboot, network and mounts, devices, timers, softcam, scripts. They are made from the screens of your skin, so every function stays the same; each group (settings pages, information, network, devices, software, tuners, timers, softcam, plugins, other) can keep the skin's look. Classic menu with the skin's look: BLUE in the home opens the image's menu and its screens as the skin draws them.\n"
             "• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n"
-            "• In the settings: YELLOW this guide, BLUE about and credits.")),
+            "• In the settings: YELLOW themes to download, BLUE about and credits, INFO this guide.")),
         ("about", _("About and credits"), _(
             "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n"
             "• Updates: the About screen says whether a newer version is on GitHub; GREEN checks again or installs it, then restarts the GUI. A minute after the box starts, HeadE2 also asks by itself when there is a new version (setting Check for updates at startup).\n"

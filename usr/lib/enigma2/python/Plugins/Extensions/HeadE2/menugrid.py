@@ -27,8 +27,7 @@ from .log import print_exc
 from Components.ActionMap import HelpableActionMap
 try:
     from Screens.Menu import MENU_DESCRIPTION, MENU_IMAGE, MENU_KEY, MENU_MODULE, MENU_TEXT, MENU_WEIGHT, MenuHorizontal, WIDGET_DESCRIPTION, WIDGET_TEXT, findMenu
-# Older images (OpenATV 7.x...): the classic menus are used instead.
-except ImportError:
+except ImportError:  # Older images (OpenATV 7.x...): the classic menus are used instead.
     MenuHorizontal = None
 
 from . import _

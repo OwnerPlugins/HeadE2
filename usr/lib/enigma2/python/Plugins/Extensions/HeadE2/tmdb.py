@@ -317,10 +317,8 @@ def tmdbLanguage():
     codes = [choice for choice, name in TMDB_LANGUAGES]
     if code in codes:
         return code
-    # Same language, other country (e.g. 'de-LU' -> 'de-DE'), else the bare
-    # language.
-    return next((choice for choice in codes if choice.split(
-        "-")[0] == code.split("-")[0]), code.split("-")[0] or "en-US")
+    # Same language, other country (e.g. 'de-LU' -> 'de-DE'), else the bare language.
+    return next((choice for choice in codes if choice.split("-")[0] == code.split("-")[0]), code.split("-")[0] or "en-US")
 
 
 def requestInfo(title, callback, details=False, thumb=False):
