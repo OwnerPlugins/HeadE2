@@ -445,6 +445,9 @@ msgstr ""
 msgid "Information pages"
 msgstr ""
 
+msgid "Install"
+msgstr ""
+
 msgid "Install OAWeather from Plugins > Download plugins to see the weather."
 msgstr ""
 
@@ -739,6 +742,9 @@ msgstr ""
 msgid "Reminders"
 msgstr ""
 
+msgid "Remove"
+msgstr ""
+
 msgid "Remove reminder"
 msgstr ""
 
@@ -977,6 +983,9 @@ msgid "Update available"
 msgstr ""
 
 msgid "Updating HeadE2"
+msgstr ""
+
+msgid "Use"
 msgstr ""
 
 msgid "Version %s"
