@@ -310,6 +310,9 @@ msgstr "Altın"
 msgid "Green"
 msgstr "Yeşil"
 
+msgid "Gusts"
+msgstr ""
+
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "Sabit disk veya USB (yeniden başlatmanın ardından saklanır)"
 
@@ -436,11 +439,8 @@ msgstr "Bilgi menüsü: alıcı, görüntü, hafıza, depolama, ağ, tuner, kana
 msgid "Information pages"
 msgstr "Bilgi sayfaları"
 
-msgid "Install"
-msgstr "Yükle"
-
-msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr "Hava durumunu görmek için Eklentiler > Eklentileri indir bölümünden OAWeather uygulamasını yükleyin."
+msgid "Install OAWeather or the Weather plugin (MSN) from Plugins > Download plugins to see the weather."
+msgstr ""
 
 msgid "Installed"
 msgstr "Yüklendi"
@@ -553,8 +553,8 @@ msgstr "Filmler"
 msgid "Music"
 msgstr "Müzik"
 
-msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
-msgstr "OAWeather eklentisi gerekiyor (Eklentiler › Eklentileri indirin).\n\n• Şimdi: sıcaklık, koşullar, his, nem, rüzgar.\n• Altı gün: SOL / SAĞ günü seçin, altında saatlik tahminler bulunur.\n• Tamam: tam OAWeather eklentisi. MAVİ: hava durumu ayarları (şehir, servis)."
+msgid "Needs a weather plugin (Plugins › Download plugins): OAWeather, or the Weather plugin (MSN) on OpenPLi.\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Next days: LEFT / RIGHT choose the day. With OAWeather, under it the forecast hour by hour.\n• OK: the full weather plugin. BLUE: weather settings (city)."
+msgstr ""
 
 msgid "Network"
 msgstr "Ağ"
@@ -570,6 +570,9 @@ msgstr "Haberler"
 
 msgid "Next"
 msgstr "Sonraki"
+
+msgid "Next 24 hours"
+msgstr ""
 
 msgid "Next broadcasts"
 msgstr "Sonraki yayınlar"
@@ -604,6 +607,9 @@ msgstr "Kayıt yok"
 msgid "No timers"
 msgstr "Zamanlayıcı yok"
 
+msgid "No weather plugin installed"
+msgstr ""
+
 msgid "Not installed"
 msgstr "Kurulu değil"
 
@@ -612,9 +618,6 @@ msgstr "Hiçbir şey bulunamadı. Yeni bir arama için YEŞİL."
 
 msgid "Nov"
 msgstr "Kasım"
-
-msgid "OAWeather not installed"
-msgstr "OAWeather yüklü değil"
 
 msgid "OK open   ·   EXIT close"
 msgstr "Tamam aç · ÇIKIŞ kapat"
@@ -652,6 +655,9 @@ msgstr "Yayında · %d dk kaldı"
 msgid "On now"
 msgstr "şu anda"
 
+msgid "Online update is paused for now."
+msgstr ""
+
 msgid "Open the HeadE2 home"
 msgstr "HeadE2 evini aç"
 
@@ -684,6 +690,9 @@ msgstr "Kayıtlarla ilgili posterler"
 
 msgid "Power"
 msgstr "Güç"
+
+msgid "Pressure"
+msgstr ""
 
 msgid "Programme details"
 msgstr "Program ayrıntıları"
@@ -732,9 +741,6 @@ msgstr "Hatırlatma bildirimi (dakikalar önce)"
 
 msgid "Reminders"
 msgstr "Hatırlatıcılar"
-
-msgid "Remove"
-msgstr "Kaldır"
 
 msgid "Remove reminder"
 msgstr "Hatırlatıcıyı kaldır"
@@ -967,6 +973,9 @@ msgstr "Ayarlayıcılar ve taramalar"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "HeadE2 arayüzünü açar veya kapatır. Kapalıyken her tuş standart OpenATV'deki gibi çalışır."
 
+msgid "UV index"
+msgstr ""
+
 msgid "Update HeadE2 from %s to %s?"
 msgstr "HeadE2, %s'den %s'ye güncellensin mi?"
 
@@ -975,9 +984,6 @@ msgstr "Güncelleme mevcut"
 
 msgid "Updating HeadE2"
 msgstr "HeadE2 güncelleniyor"
-
-msgid "Use"
-msgstr "Kullanım"
 
 msgid "Version %s"
 msgstr "Sürüm %s"
@@ -1051,8 +1057,11 @@ msgstr "kapat"
 msgid "confirm"
 msgstr "onayla"
 
-msgid "day"
-msgstr "gün"
+msgid "day / hour"
+msgstr ""
+
+msgid "days / hours"
+msgstr ""
 
 msgid "delete"
 msgstr "sil"
@@ -1092,6 +1101,9 @@ msgstr "yok"
 
 msgid "new search"
 msgstr "yeni arama"
+
+msgid "next / previous programme"
+msgstr ""
 
 msgid "next day"
 msgstr "ertesi gün"
@@ -1143,3 +1155,21 @@ msgstr "%d%% izledim"
 
 msgid "weather settings (city)"
 msgstr "hava durumu ayarları (şehir)"
+
+msgid "• With the HeadE2 InfoBar, the second info bar (OK twice) takes the HeadE2 style too, on images that draw it only from the skin (OpenPLi): programme now and next with their full description."
+msgstr ""
+
+#~ msgid "Install"
+#~ msgstr "Yükle"
+
+#~ msgid "OAWeather not installed"
+#~ msgstr "OAWeather yüklü değil"
+
+#~ msgid "Remove"
+#~ msgstr "Kaldır"
+
+#~ msgid "Use"
+#~ msgstr "Kullanım"
+
+#~ msgid "day"
+#~ msgstr "gün"

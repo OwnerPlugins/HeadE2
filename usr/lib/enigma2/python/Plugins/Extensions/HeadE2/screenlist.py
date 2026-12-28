@@ -32,12 +32,17 @@ SETTINGS_SCREENS = {  # name: (module, class, optional widgets the screen has)
     "DeviceManagerMountPoints": ("Screens.DeviceManager", "DeviceManagerMountPoints", ('description', 'footnote', 'HelpWindow', 'key_yellow')),
     "DeviceManagerSetup": ("Screens.DeviceManager", "DeviceManagerSetup", ('description', 'footnote', 'HelpWindow', 'key_yellow')),
     "DiseqcTesterTestTypeSelection": ("Plugins.SystemPlugins.DiseqcTester.plugin", "DiseqcTesterTestTypeSelection", ('HelpWindow', 'key_yellow')),
+    # OpenATV scan screens: ConfigListScreen without 'description'; their text
+    # Label goes in the panel.
+    "ScanSimple": ("Screens.ScanSetup", "ScanSimple", ('HelpWindow', 'note:footer')),
+    "ScanSetup": ("Screens.ScanSetup", "ScanSetup", ('HelpWindow', 'note:introduction')),
     "EPGJumpTime": ("Screens.DateTimeInput", "EPGJumpTime", ('description', 'footnote', 'HelpWindow', 'key_yellow')),
     "FCCSetup": ("Plugins.SystemPlugins.FastChannelChange.plugin", "FCCSetup", ('description', 'footnote', 'HelpWindow', 'key_yellow')),
     "FactoryReset": ("Screens.FactoryReset", "FactoryReset", ('description', 'footnote', 'HelpWindow', 'key_yellow')),
     "FastScanSettings": ("Plugins.SystemPlugins.FastScan.plugin", "FastScanSettings", ('description', 'footnote', 'HelpWindow', 'key_yellow', 'key_blue')),
     "FileCommanderSetup": ("Plugins.Extensions.FileCommander.ui", "FileCommanderSetup", ('description', 'footnote', 'HelpWindow', 'key_yellow')),
     "FlashExpander": ("Screens.FlashExpander", "FlashExpander", ('description', 'footnote', 'HelpWindow', 'key_yellow')),
+    "WeatherSettingsView": ("Plugins.Extensions.OAWeather.plugin", "WeatherSettingsView", ('description', 'footnote', 'HelpWindow', 'key_yellow', 'key_blue')),
     "GPTSlotManager": ("Screens.MultiBootManager", "GPTSlotManager", ('description', 'footnote', 'HelpWindow', 'key_yellow')),
     "InputDeviceSetup": ("Screens.InputDeviceSetup", "InputDeviceSetup", ('description', 'footnote', 'HelpWindow', 'key_yellow')),
     "InstantRecordTimerEdit": ("Screens.Timers", "InstantRecordTimerEdit", ('description', 'footnote', 'HelpWindow', 'key_yellow')),
@@ -115,4 +120,57 @@ INFORMATION_SCREENS = {  # name: (module, class)
     "InformationTranslation": ("Screens.Information", "InformationTranslation"),
     "InformationTuner": ("Screens.Information", "InformationTuner"),
     "NetworkInformation": ("Screens.NetworkSetup", "NetworkInformation"),
+}
+
+
+# OpenPLi (scarthgap) screens, from the OpenSkin-Designer catalog of OpenPLi: every screen of the
+# modules that its menu.xml opens.  Used where the OpenATV entry above is
+# missing or not in the image.
+PLI_SETTINGS_SCREENS = {  # name: (module, class, optional widgets the screen has)
+    "AdapterSetup": ("Screens.NetworkSetup", "AdapterSetup", ('HelpWindow', 'key_yellow', 'key_blue')),
+    "ChangePasswordScreen": ("Screens.ChangePassword", "ChangePasswordScreen", ('description', 'footnote', 'HelpWindow', 'key_yellow', 'key_blue')),
+    "InputDeviceSetup": ("Screens.InputDeviceSetup", "InputDeviceSetup", ('HelpWindow', 'key_yellow', 'key_blue')),
+    "NimSetup": ("Screens.Satconfig", "NimSetup", ('description', 'footnote', 'HelpWindow', 'key_yellow', 'key_blue')),
+    "ParentalControlChangePin": ("Screens.Ci", "PermanentPinEntry", ('HelpWindow', 'key_yellow', 'key_blue')),
+    "ParentalControlSetup": ("Screens.ParentalControlSetup", "ParentalControlSetup", ('HelpWindow', 'key_yellow', 'key_blue')),
+    "RecordPathsSettings": ("Screens.RecordPaths", "RecordPathsSettings", ('description', 'footnote', 'HelpWindow', 'key_yellow', 'key_blue')),
+    "RemoteControlType": ("Screens.InputDeviceSetup", "RemoteControlType", ('HelpWindow', 'key_yellow', 'key_blue')),
+    "ScanSetup": ("Screens.ScanSetup", "ScanSetup", ('HelpWindow', 'key_yellow', 'key_blue')),
+    "ScanSimple": ("Screens.ScanSetup", "ScanSimple", ('HelpWindow', 'key_yellow', 'key_blue')),
+    "SetupFallbacktuner": ("Screens.SetupFallbacktuner", "SetupFallbacktuner", ('description', 'footnote', 'HelpWindow', 'key_yellow', 'key_blue')),
+    "SleepTimerSetup": ("Screens.SleepTimerEdit", "SleepTimerEdit", ('description', 'footnote', 'HelpWindow', 'key_yellow', 'key_blue')),
+    "SoftcamSetup": ("Screens.SoftcamSetup", "SoftcamSetup", ('description', 'footnote', 'HelpWindow', 'key_yellow', 'key_blue')),
+    "TimerEntry": ("Screens.TimerEntry", "TimerEntry", ('HelpWindow', 'key_yellow', 'key_blue')),
+}
+
+PLI_RESTYLED_SCREENS = {  # name: (other skin names to start from, module, class)
+    "About": ((), "Screens.About", "About"),
+    "AdapterSetupConfiguration": ((), "Screens.NetworkSetup", "AdapterSetupConfiguration"),
+    "CiSelection": ((), "Screens.Ci", "CiSelection"),
+    "CommitInfo": (('About',), "Screens.About", "CommitInfo"),
+    "Console": ((), "Screens.Console", "Console"),
+    "FlashImage": ((), "Screens.FlashImage", "FlashImage"),
+    "HarddiskFsckSelection": (('HarddiskSelection',), "Screens.HarddiskSetup", "HarddiskFsckSelection"),
+    "HarddiskSelection": ((), "Screens.HarddiskSetup", "HarddiskSelection"),
+    "HarddiskSetup": ((), "Screens.HarddiskSetup", "HarddiskSetup"),
+    "HotkeySetup": ((), "Screens.Hotkey", "HotkeySetup"),
+    "HotkeySetupSelect": ((), "Screens.Hotkey", "HotkeySetupSelect"),
+    "InputDeviceSelection": ((), "Screens.InputDeviceSetup", "InputDeviceSelection"),
+    "LanguageSelection": ((), "Screens.LanguageSelection", "LanguageSelection"),
+    "LcdSkinSelector": (('SkinSelector',), "Screens.SkinSelector", "LcdSkinSelector"),
+    "LocationBox": (('TimeshiftLocationBox',), "Screens.LocationBox", "TimeshiftLocationBox"),
+    "MemoryInfo": ((), "Screens.About", "MemoryInfo"),
+    "NetworkAdapterSelection": ((), "Screens.NetworkSetup", "NetworkAdapterSelection"),
+    "NetworkAdapterTest": ((), "Screens.NetworkSetup", "NetworkAdapterTest"),
+    "PluginBrowser": ((), "Screens.PluginBrowser", "PluginBrowser"),
+    "PluginDownloadBrowser": ((), "Screens.PluginBrowser", "PluginDownloadBrowser"),
+    "SelectImage": ((), "Screens.FlashImage", "SelectImage"),
+    "SelectSatsEntryScreen": ((), "Screens.Satconfig", "SelectSatsEntryScreen"),
+    "SkinSelector": ((), "Screens.SkinSelector", "SkinSelector"),
+    "StreamingClientsInfo": ((), "Screens.StreamingClientsInfo", "StreamingClientsInfo"),
+    "TimerEditList": (('TimerSanityConflict',), "Screens.TimerEdit", "TimerSanityConflict"),
+    "TimerLog": ((), "Screens.TimerEntry", "TimerLog"),
+    "TranslationInfo": ((), "Screens.About", "TranslationInfo"),
+    "Troubleshoot": ((), "Screens.About", "Troubleshoot"),
+    "UpdatePlugin": ((), "Screens.SoftwareUpdate", "UpdatePlugin"),
 }

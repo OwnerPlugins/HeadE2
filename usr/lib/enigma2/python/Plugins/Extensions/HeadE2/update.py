@@ -39,6 +39,9 @@ from . import PLUGIN_VERSION, _
 from .settings import cfg, debug
 
 GITHUB_REPO = "OwnerPlugins/HeadE2"
+
+# Online update switch: True stops every check and install (test builds).
+UPDATES_PAUSED = False
 RAW = "https://raw.githubusercontent.com/" + GITHUB_REPO + "/main/"
 VERSION_URL = RAW + "usr/lib/enigma2/python/Plugins/Extensions/HeadE2/__init__.py"
 INSTALLER_URL = RAW + "installer.sh"
@@ -79,6 +82,10 @@ def _fetchVersion():
 
 def checkVersion(callback):
     """Calls callback(remoteVersion) on the main thread; None when GitHub can't be reached."""
+    if UPDATES_PAUSED:
+        callback(None)
+        return
+
     def failed(failure):
         debug(f"Update check failed: {failure.getErrorMessage()}")
         callback(None)
@@ -88,6 +95,8 @@ def checkVersion(callback):
 
 def startUpdate(session, onFinished=None):
     """Runs the installer in a Console, then asks to restart the GUI."""
+    if UPDATES_PAUSED:
+        return
     from Screens.Console import Console
     from Screens.MessageBox import MessageBox
 
@@ -122,7 +131,7 @@ class StartupCheck:
         self.done = False
 
     def start(self, session):
-        if self.done or not cfg.checkUpdates.value:
+        if self.done or UPDATES_PAUSED or not cfg.checkUpdates.value:
             return
         self.done = True
         self.session = session

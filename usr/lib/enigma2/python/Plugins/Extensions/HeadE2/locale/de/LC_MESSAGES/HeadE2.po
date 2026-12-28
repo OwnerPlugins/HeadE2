@@ -310,6 +310,9 @@ msgstr "Gold"
 msgid "Green"
 msgstr "Grün"
 
+msgid "Gusts"
+msgstr "Böen"
+
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "Festplatte oder USB (wird nach einem Neustart beibehalten)"
 
@@ -436,11 +439,8 @@ msgstr "Informationsmenü: Receiver, Image, Speicher, Datenträger, Netzwerk, Tu
 msgid "Information pages"
 msgstr "Informationsseiten"
 
-msgid "Install"
-msgstr "Installieren"
-
-msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr "Installieren Sie OAWeather über Plugins > Plugins herunterladen, um das Wetter anzuzeigen."
+msgid "Install OAWeather or the Weather plugin (MSN) from Plugins > Download plugins to see the weather."
+msgstr "Installiere OAWeather oder das Weather-Plugin (MSN) über Plugins > Plugins herunterladen, um das Wetter zu sehen."
 
 msgid "Installed"
 msgstr "Installiert"
@@ -553,8 +553,8 @@ msgstr "Filme"
 msgid "Music"
 msgstr "Musik"
 
-msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
-msgstr "Benötigt das OAWeather-Plugin (Plugins › Plugins herunterladen).\n\n• Jetzt: Temperatur, Bedingungen, Gefühle, Luftfeuchtigkeit, Wind.\n• Sechs Tage: LINKS / RECHTS wählen Sie den Tag, darunter die Wettervorhersage Stunde für Stunde.\n• OK: das vollständige OAWeather-Plugin. BLAU: Wettereinstellungen (Stadt, Dienst)."
+msgid "Needs a weather plugin (Plugins › Download plugins): OAWeather, or the Weather plugin (MSN) on OpenPLi.\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Next days: LEFT / RIGHT choose the day. With OAWeather, under it the forecast hour by hour.\n• OK: the full weather plugin. BLUE: weather settings (city)."
+msgstr "Benötigt ein Wetter-Plugin (Plugins › Plugins herunterladen): OAWeather oder unter OpenPLi das Weather-Plugin (MSN).\n\n• Jetzt: Temperatur, Wetterlage, gefühlte Temperatur, Luftfeuchtigkeit, Wind.\n• Nächste Tage: LINKS / RECHTS wählen den Tag. Mit OAWeather darunter die Vorhersage Stunde für Stunde.\n• OK: das vollständige Wetter-Plugin. BLAU: Wettereinstellungen (Stadt)."
 
 msgid "Network"
 msgstr "Netzwerk"
@@ -570,6 +570,9 @@ msgstr "Nachricht"
 
 msgid "Next"
 msgstr "Nächste"
+
+msgid "Next 24 hours"
+msgstr "Nächste 24 Stunden"
 
 msgid "Next broadcasts"
 msgstr "Nächste Sendungen"
@@ -604,6 +607,9 @@ msgstr "Keine Aufnahmen"
 msgid "No timers"
 msgstr "Keine Timer"
 
+msgid "No weather plugin installed"
+msgstr "Kein Wetter-Plugin installiert"
+
 msgid "Not installed"
 msgstr "Nicht installiert"
 
@@ -612,9 +618,6 @@ msgstr "Nichts gefunden. GRÜN für eine neue Suche."
 
 msgid "Nov"
 msgstr "Nov"
-
-msgid "OAWeather not installed"
-msgstr "OAWeather nicht installiert"
 
 msgid "OK open   ·   EXIT close"
 msgstr "OK öffnen · EXIT schließen"
@@ -652,6 +655,9 @@ msgstr "Auf Sendung · Noch %d Min. übrig"
 msgid "On now"
 msgstr "Jetzt weiter"
 
+msgid "Online update is paused for now."
+msgstr "Das Online-Update ist vorerst pausiert."
+
 msgid "Open the HeadE2 home"
 msgstr "Öffnen Sie die HeadE2-Startseite"
 
@@ -684,6 +690,9 @@ msgstr "Poster zu Aufnahmen"
 
 msgid "Power"
 msgstr "Leistung"
+
+msgid "Pressure"
+msgstr "Luftdruck"
 
 msgid "Programme details"
 msgstr "Programmdetails"
@@ -732,9 +741,6 @@ msgstr "Erinnerungsmitteilung (Minuten vorher)"
 
 msgid "Reminders"
 msgstr "Erinnerungen"
-
-msgid "Remove"
-msgstr "Entfernen"
 
 msgid "Remove reminder"
 msgstr "Erinnerung entfernen"
@@ -967,6 +973,9 @@ msgstr "Tuner und Suchläufe"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "Schaltet die HeadE2-Schnittstelle ein oder aus. Im ausgeschalteten Zustand funktioniert jede Taste wie im Standard-OpenATV."
 
+msgid "UV index"
+msgstr "UV-Index"
+
 msgid "Update HeadE2 from %s to %s?"
 msgstr "HeadE2 von %s auf %s aktualisieren?"
 
@@ -975,9 +984,6 @@ msgstr "Aktualisierung verfügbar"
 
 msgid "Updating HeadE2"
 msgstr "HeadE2 wird aktualisiert"
-
-msgid "Use"
-msgstr "Benutzen"
 
 msgid "Version %s"
 msgstr "Version %s"
@@ -1051,8 +1057,11 @@ msgstr "schließen"
 msgid "confirm"
 msgstr "bestätigen"
 
-msgid "day"
-msgstr "Tag"
+msgid "day / hour"
+msgstr "Tag / Stunde"
+
+msgid "days / hours"
+msgstr "Tage / Stunden"
 
 msgid "delete"
 msgstr "löschen"
@@ -1092,6 +1101,9 @@ msgstr "n / A"
 
 msgid "new search"
 msgstr "neue Suche"
+
+msgid "next / previous programme"
+msgstr "nächste / vorige Sendung"
 
 msgid "next day"
 msgstr "nächsten Tag"
@@ -1143,3 +1155,21 @@ msgstr "%d%% angesehen"
 
 msgid "weather settings (city)"
 msgstr "Wettereinstellungen (Stadt)"
+
+msgid "• With the HeadE2 InfoBar, the second info bar (OK twice) takes the HeadE2 style too, on images that draw it only from the skin (OpenPLi): programme now and next with their full description."
+msgstr "• Mit der HeadE2-InfoBar bekommt auch die zweite Infoleiste (zweimal OK) den HeadE2-Stil, auf Images, die sie nur aus dem Skin zeichnen (OpenPLi): aktuelle und nächste Sendung mit vollständiger Beschreibung."
+
+#~ msgid "Install"
+#~ msgstr "Installieren"
+
+#~ msgid "OAWeather not installed"
+#~ msgstr "OAWeather nicht installiert"
+
+#~ msgid "Remove"
+#~ msgstr "Entfernen"
+
+#~ msgid "Use"
+#~ msgstr "Benutzen"
+
+#~ msgid "day"
+#~ msgstr "Tag"

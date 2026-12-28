@@ -34,6 +34,7 @@ from urllib.request import Request, urlopen
 
 from twisted.internet import threads
 
+from . import _
 from .settings import cfg, debug
 
 TMP_DIR = "/tmp/HeadE2"
@@ -381,6 +382,41 @@ def requestInfo(title, callback, details=False, thumb=False):
         print_exc()
         _pending.pop(key, None)
         callback(None)
+
+
+def factsText(info, eventTitle=""):
+    """'2018   ·   Comedy, Drama   ·   ★ 6.8   ·   97 min   ·   Original title' from requestInfo()."""
+    if not info:
+        return ""
+    details = info.get("details") or {}
+    facts = []
+    if details.get("year"):
+        facts.append(details["year"])
+    if details.get("genres"):
+        facts.append(", ".join(details["genres"]))
+    if info.get("vote"):
+        facts.append("\u2605 %.1f" % info["vote"])
+    if details.get("seasons"):
+        facts.append(
+            _("%d seasons") %
+            details["seasons"] if details["seasons"] > 1 else _("1 season"))
+    elif details.get("runtime"):
+        facts.append(_("%d min") % details["runtime"])
+    if details.get("originalTitle") and details["originalTitle"].lower() != (
+            eventTitle or "").lower():
+        facts.append(details["originalTitle"])
+    return "   \u00b7   ".join(facts)
+
+
+def creditsText(info):
+    """'Directed by: A, B' and 'Cast: C, D, E' on two lines."""
+    details = (info or {}).get("details") or {}
+    lines = []
+    if details.get("directors"):
+        lines.append(f"{_('Directed by')}: {', '.join(details['directors'])}")
+    if details.get("cast"):
+        lines.append(f"{_('Cast')}: {', '.join(details['cast'][:5])}")
+    return "\n".join(lines)
 
 
 def requestArt(title, callback):

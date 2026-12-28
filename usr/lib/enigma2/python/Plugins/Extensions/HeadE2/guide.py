@@ -25,10 +25,11 @@ from .log import print_exc
 
 from enigma import BT_HALIGN_CENTER, BT_KEEP_ASPECT_RATIO, BT_SCALE, BT_VALIGN_CENTER, RT_HALIGN_LEFT, RT_VALIGN_CENTER, RT_WRAP, ePicLoad, ePoint, eListboxPythonMultiContent, eTimer, gFont, getDesktop
 
-from Components.ActionMap import ActionMap
+from .compat import ActionMap
 from Components.Label import Label
 from Components.MenuList import MenuList
-from Components.MultiContent import MultiContentEntryPixmapAlphaBlend, MultiContentEntryText
+from Components.MultiContent import MultiContentEntryPixmapAlphaBlend
+from .compat import MultiContentEntryText
 from Components.Pixmap import Pixmap
 from Components.ProgressBar import ProgressBar
 from Components.Renderer.Picon import getPiconName
@@ -36,6 +37,7 @@ from Components.Sources.StaticText import StaticText
 from Screens.Screen import Screen
 from Tools.LoadPixmap import LoadPixmap
 
+from .compat import fixSkin
 from . import _, tmdb
 from . import theme as T
 from .actions import addTimer, zapToService
@@ -142,11 +144,21 @@ class GuideList(MenuList):
         MenuList.postWidgetCreate(self, instance)
         instance.setItemHeight(int(ROW_H * self.uiScale))
 
+    # OpenATV's MenuList has these, OpenPLi's does not.
+    if not hasattr(MenuList, "updateEntry"):
+        def updateEntry(self, index, data):
+            self.list[index] = data
+            self.l.invalidateEntry(index)
+
+    if not hasattr(MenuList, "enableAutoNavigation"):
+        def enableAutoNavigation(self, enabled):
+            pass
+
 
 class HeadE2Guide(Screen):
     def __init__(self, session, infobar):
         registerFonts()
-        self.skin = buildSkin()
+        self.skin = fixSkin(buildSkin())
         Screen.__init__(self, session)
         self.skinName = "HeadE2Guide"
         self.setTitle(_("TV guide"))
@@ -279,6 +291,8 @@ class HeadE2Guide(Screen):
         self.updateFocus(redraw=False)
 
     def rowEvents(self, index):
+        if not 0 <= index < len(self.services):
+            return None  # No channels in this list (or not loaded yet).
         if index not in self.events:
             if abs(index - self.row) > FILL:
                 return None  # Not loaded yet.
@@ -589,7 +603,10 @@ class HeadE2Guide(Screen):
                 poster))
 
     def posterReady(self, title, posterFile):
-        if self.closing or title != self.posterTitle or not posterFile:
+        if getattr(
+            self,
+            "closing",
+                True) or title != self.posterTitle or not posterFile:
             return
         try:
             size = self["poster"].instance.size()
@@ -600,7 +617,7 @@ class HeadE2Guide(Screen):
             print_exc()
 
     def posterDecoded(self, picInfo=None):
-        if self.closing:
+        if getattr(self, "closing", True):
             return
         pointer = self.posterLoad.getData()
         if pointer is not None:

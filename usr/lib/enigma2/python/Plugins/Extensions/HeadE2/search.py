@@ -21,14 +21,15 @@ from .log import print_exc
 
 from enigma import eEPGCache, eServiceCenter
 
-from Components.ActionMap import ActionMap
+from .compat import ActionMap
 from Components.Label import Label
 from Components.Renderer.Picon import getPiconName
-from Components.Sources.List import List
+from .compat import List
 from Components.Sources.StaticText import StaticText
 from Screens.Screen import Screen
 from Tools.LoadPixmap import LoadPixmap
 
+from .compat import fixSkin
 from . import _
 from . import theme as T
 from .data import Event, dateText
@@ -45,7 +46,9 @@ def allServices():
     """(eServiceReference, name) of every TV and radio service, for the name search."""
     services = []
     try:
-        from ServiceReference import serviceRefAppendPath, service_types_radio_ref, service_types_tv_ref
+        from .compat import serviceRefAppendPath, serviceTypesRef
+        service_types_tv_ref, service_types_radio_ref = serviceTypesRef(
+            False), serviceTypesRef(True)
         center = eServiceCenter.getInstance()
         for typesRef in (service_types_tv_ref, service_types_radio_ref):
             contents = center.list(
@@ -142,7 +145,7 @@ def buildSkin():
 class HeadE2Search(Screen):
     def __init__(self, session, infobar, text=""):
         registerFonts()
-        self.skin = buildSkin()
+        self.skin = fixSkin(buildSkin())
         Screen.__init__(self, session)
         self.skinName = "HeadE2Search"
         self.setTitle(_("Search"))

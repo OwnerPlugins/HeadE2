@@ -523,6 +523,20 @@ def _restyle(original, header, components=None):
         if widget.get("render") == "Progress":
             widget.set("foregroundColor", a)
             widget.set("backgroundColor", e2(T.TRACK))
+        size = (widget.get("size") or "0,0").split(",")
+        tall = len(size) == 2 and size[1].strip(
+        ).isdigit() and int(size[1]) >= 3 * 62
+        if widget.get("name") == "config" and not widget.get(
+                "render") and tall:
+            # A settings list: rows and fonts of the HeadE2 settings pages, not the skin's small ones.
+            # Only a list with room for rows: a one-line 'config' (EGAMI's softcam choice, a
+            # MenuList moved with LEFT / RIGHT) keeps its own row height and
+            # font.
+            widget.set("itemHeight", "62")
+            widget.set("entryFont", f"{FONT_REGULAR};26")
+            widget.set("valueFont", f"{FONT_SEMI};26")
+            widget.set("itemCornerRadiusSelected", "16")
+            widget.attrib.pop("font", None)
         if "scrollbarMode" in widget.attrib:
             widget.set("scrollbarForegroundColor", a)
             widget.set("scrollbarBackgroundColor", e2(T.TRACK))

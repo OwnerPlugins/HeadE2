@@ -310,6 +310,9 @@ msgstr "طلا"
 msgid "Green"
 msgstr "سبز"
 
+msgid "Gusts"
+msgstr ""
+
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "هارد دیسک یا USB (پس از راه اندازی مجدد نگهداری می شود)"
 
@@ -436,11 +439,8 @@ msgstr "منوی اطلاعات: گیرنده، تصویر، حافظه، ذخی
 msgid "Information pages"
 msgstr "صفحات اطلاعاتی"
 
-msgid "Install"
-msgstr "نصب کنید"
-
-msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr "برای مشاهده آب و هوا، OAWeather را از پلاگین > دانلود افزونه ها نصب کنید."
+msgid "Install OAWeather or the Weather plugin (MSN) from Plugins > Download plugins to see the weather."
+msgstr ""
 
 msgid "Installed"
 msgstr "نصب شده است"
@@ -553,8 +553,8 @@ msgstr "فیلم ها"
 msgid "Music"
 msgstr "موسیقی"
 
-msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
-msgstr "به پلاگین OAWeather (افزونه ها › دانلود افزونه ها) نیاز دارد.\n\n• اکنون: دما، شرایط، احساس، رطوبت، باد.\n• شش روز: چپ / راست روز را انتخاب کنید، زیر آن ساعت به ساعت پیش بینی را انتخاب کنید.\n• OK: افزونه OAWeather کامل. آبی: تنظیمات آب و هوا (شهر، خدمات)."
+msgid "Needs a weather plugin (Plugins › Download plugins): OAWeather, or the Weather plugin (MSN) on OpenPLi.\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Next days: LEFT / RIGHT choose the day. With OAWeather, under it the forecast hour by hour.\n• OK: the full weather plugin. BLUE: weather settings (city)."
+msgstr ""
 
 msgid "Network"
 msgstr "شبکه"
@@ -570,6 +570,9 @@ msgstr "اخبار"
 
 msgid "Next"
 msgstr "بعدی"
+
+msgid "Next 24 hours"
+msgstr ""
 
 msgid "Next broadcasts"
 msgstr "پخش های بعدی"
@@ -604,6 +607,9 @@ msgstr "بدون ضبط"
 msgid "No timers"
 msgstr "بدون تایمر"
 
+msgid "No weather plugin installed"
+msgstr ""
+
 msgid "Not installed"
 msgstr "نصب نشده است"
 
@@ -612,9 +618,6 @@ msgstr "چیزی پیدا نشد سبز برای جستجوی جدید."
 
 msgid "Nov"
 msgstr "نوامبر"
-
-msgid "OAWeather not installed"
-msgstr "OAWeather نصب نشده است"
 
 msgid "OK open   ·   EXIT close"
 msgstr "OK باز شد · EXIT بستن"
@@ -652,6 +655,9 @@ msgstr "در حال پخش · %d دقیقه باقی مانده است"
 msgid "On now"
 msgstr "در حال حاضر"
 
+msgid "Online update is paused for now."
+msgstr ""
+
 msgid "Open the HeadE2 home"
 msgstr "صفحه اصلی HeadE2 را باز کنید"
 
@@ -684,6 +690,9 @@ msgstr "پوسترهای ضبط شده"
 
 msgid "Power"
 msgstr "قدرت"
+
+msgid "Pressure"
+msgstr ""
 
 msgid "Programme details"
 msgstr "جزئیات برنامه"
@@ -732,9 +741,6 @@ msgstr "اطلاعیه یادآوری (دقیقه قبل)"
 
 msgid "Reminders"
 msgstr "یادآوری ها"
-
-msgid "Remove"
-msgstr "حذف کنید"
 
 msgid "Remove reminder"
 msgstr "حذف یادآوری"
@@ -967,6 +973,9 @@ msgstr "تیونر و اسکن"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "رابط HeadE2 را روشن یا خاموش می کند. وقتی خاموش است، هر کلید مانند OpenATV استاندارد کار می کند."
 
+msgid "UV index"
+msgstr ""
+
 msgid "Update HeadE2 from %s to %s?"
 msgstr "HeadE2 از %s به %s به روز شود؟"
 
@@ -975,9 +984,6 @@ msgstr "به روز رسانی موجود است"
 
 msgid "Updating HeadE2"
 msgstr "در حال به روز رسانی HeadE2"
-
-msgid "Use"
-msgstr "استفاده کنید"
 
 msgid "Version %s"
 msgstr "نسخه %s"
@@ -1051,8 +1057,11 @@ msgstr "بستن"
 msgid "confirm"
 msgstr "تایید کنید"
 
-msgid "day"
-msgstr "روز"
+msgid "day / hour"
+msgstr ""
+
+msgid "days / hours"
+msgstr ""
 
 msgid "delete"
 msgstr "حذف کنید"
@@ -1092,6 +1101,9 @@ msgstr ""
 
 msgid "new search"
 msgstr "جستجوی جدید"
+
+msgid "next / previous programme"
+msgstr ""
 
 msgid "next day"
 msgstr "روز بعد"
@@ -1143,3 +1155,21 @@ msgstr "%d%% تماشا کرد"
 
 msgid "weather settings (city)"
 msgstr "تنظیمات آب و هوا (شهر)"
+
+msgid "• With the HeadE2 InfoBar, the second info bar (OK twice) takes the HeadE2 style too, on images that draw it only from the skin (OpenPLi): programme now and next with their full description."
+msgstr ""
+
+#~ msgid "Install"
+#~ msgstr "نصب کنید"
+
+#~ msgid "OAWeather not installed"
+#~ msgstr "OAWeather نصب نشده است"
+
+#~ msgid "Remove"
+#~ msgstr "حذف کنید"
+
+#~ msgid "Use"
+#~ msgstr "استفاده کنید"
+
+#~ msgid "day"
+#~ msgstr "روز"

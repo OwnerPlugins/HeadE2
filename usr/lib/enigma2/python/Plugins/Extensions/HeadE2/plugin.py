@@ -17,7 +17,10 @@
 #########################################################
 """HeadE2 entry points.
 
-- WHERE_INFOBARLOADED: gets the InfoBar once it exists and redirects keys.
+- WHERE_INFOBARLOADED (OpenATV / OE-Alliance): gets the InfoBar once it exists
+  and redirects keys.
+- WHERE_SESSIONSTART (OpenPLi and images without WHERE_INFOBARLOADED): waits
+  for Screens.InfoBar.InfoBar.instance, then does the same.
 - WHERE_PLUGINMENU: HeadE2 settings in the plugin browser.
 - WHERE_MENU: 'HeadE2' entry in the classic Setup menu, so the settings are
   reachable even with every key redirected.
@@ -62,6 +65,53 @@ def infobarLoaded(
         print_exc()
 
 
+class InfoBarWatcher:
+    """For images without WHERE_INFOBARLOADED (OpenPLi).
+
+    WHERE_SESSIONSTART runs before the InfoBar (and before any start-up
+    wizard) is created, so InfoBar.instance is polled until it exists.
+    """
+
+    def __init__(self):
+        self.session = None
+        self.timer = None
+
+    def start(self, session):
+        from enigma import eTimer
+        self.session = session
+        if self.timer is None:
+            self.timer = eTimer()
+            self.timer.callback.append(self.check)
+        self.timer.start(500, True)
+
+    def check(self):
+        try:
+            from Screens.InfoBar import InfoBar
+            instance = InfoBar.instance
+        except Exception:
+            instance = None
+        if instance is None:
+            self.timer.start(500, True)
+            return
+        infobarLoaded(1, session=self.session, instance=instance,
+                      typeInfoBar="InfoBar")
+        try:
+            instance.onClose.append(
+                lambda: infobarLoaded(0, session=self.session,
+                                      instance=instance,
+                                      typeInfoBar="InfoBar"))
+        except Exception:
+            print_exc()
+
+
+infobarWatcher = InfoBarWatcher()
+
+
+def sessionStart(reason, session=None, **kwargs):
+    if reason == 0 and session is not None:
+        infobarWatcher.start(session)
+
+
 def skinChanged(session=None, **kwargs):
     try:
         from .theme import clearPixmapCache, registerFonts
@@ -87,7 +137,8 @@ def openSettings(session, **kwargs):
             from .skins import setupSkin
             from .theme import registerFonts
             registerFonts()
-            self.skin = setupSkin("HeadE2Setup", blue=True)
+            from .compat import fixSkin
+            self.skin = fixSkin(setupSkin("HeadE2Setup", blue=True))
             Setup.__init__(self, session, *args, **kwargs)
             self.skinName = "HeadE2Setup"
             self["key_blue"] = StaticText(_("About"))
@@ -188,59 +239,22 @@ def menuEntry(menuid, **kwargs):
     return []
 
 
-_waitTimer = []
-
-
-def sessionStart(reason, session=None, **kwargs):
-    """Images without WHERE_INFOBARLOADED (OpenATV 7.x and older, other images): waits for the
-    InfoBar to exist, then attaches as infobarLoaded would."""
-    if reason != 0 or session is None:
-        return
-    try:
-        from enigma import eTimer
-        timer = eTimer()
-        tries = [0]
-
-        def check():
-            tries[0] += 1
-            try:
-                from Screens.InfoBar import InfoBar
-                instance = InfoBar.instance
-            except Exception:
-                instance = None
-            if instance is not None:
-                timer.stop()
-                infobarLoaded(
-                    1,
-                    session=session,
-                    instance=instance,
-                    typeInfoBar="InfoBar")
-            # One minute: no InfoBar, keys stay as they are.
-            elif tries[0] > 120:
-                timer.stop()
-        timer.callback.append(check)
-        timer.start(500, False)
-        _waitTimer[:] = [timer]  # Keeps the timer alive.
-    except Exception:
-        print_exc()
-
-
 def Plugins(**kwargs):
-    descriptors = []
-    # Not every image (or version) has every hook: only the ones it knows are
-    # used.
-    if hasattr(PluginDescriptor, "WHERE_INFOBARLOADED"):
-        descriptors.append(PluginDescriptor(
-            name="HeadE2",
-            where=PluginDescriptor.WHERE_INFOBARLOADED,
-            fnc=infobarLoaded,
-            needsRestart=True))
+    # OpenATV / OE-Alliance: WHERE_INFOBARLOADED hands over the InfoBar.
+    # OpenPLi has no such hook: WHERE_SESSIONSTART + InfoBarWatcher instead.
+    whereInfoBar = getattr(PluginDescriptor, "WHERE_INFOBARLOADED", None)
+    if whereInfoBar is not None:
+        descriptors = [PluginDescriptor(name="HeadE2",
+                                        where=whereInfoBar,
+                                        fnc=infobarLoaded,
+                                        needsRestart=True)]
     else:
-        descriptors.append(PluginDescriptor(
-            name="HeadE2",
-            where=PluginDescriptor.WHERE_SESSIONSTART,
-            fnc=sessionStart,
-            needsRestart=True))
+        descriptors = [
+            PluginDescriptor(
+                name="HeadE2",
+                where=PluginDescriptor.WHERE_SESSIONSTART,
+                fnc=sessionStart,
+                needsRestart=True)]
     if hasattr(PluginDescriptor, "WHERE_SKINCHANGE"):
         descriptors.append(PluginDescriptor(
             name="HeadE2",
@@ -270,6 +284,13 @@ def Plugins(**kwargs):
             where=PluginDescriptor.WHERE_MENU,
             fnc=menuEntry),
     ]
+    # OpenATV only. OpenPLi restarts the GUI after a skin change, and the
+    # skins are applied again when the plugin is imported.
+    whereSkin = getattr(PluginDescriptor, "WHERE_SKINCHANGE", None)
+    if whereSkin is not None:
+        descriptors.append(PluginDescriptor(name="HeadE2",
+                                            where=whereSkin,
+                                            fnc=skinChanged))
     # OpenATV's hotkey list (Impostazioni > Tasti rapidi) already shows the home and the quick panel
     # (extensions menu entries) and the settings (plugin menu); these add the other screens.
     where = getattr(PluginDescriptor, "WHERE_BUTTONSETUP", None)

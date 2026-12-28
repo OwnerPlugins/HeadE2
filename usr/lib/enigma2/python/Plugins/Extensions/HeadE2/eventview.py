@@ -27,11 +27,12 @@ from Components.Pixmap import Pixmap
 from Components.ProgressBar import ProgressBar
 from Components.Renderer.Picon import getPiconName
 from .ui import ScrollLabel
-from Components.Sources.List import List
+from .compat import List
 from Screens.Screen import Screen
 from ServiceReference import ServiceReference
 from enigma import eServiceReference
 
+from .compat import fixSkin
 from . import _, tmdb
 from . import theme as T
 from .actions import addTimer, removeTimer, timerFor, zapToService
@@ -42,8 +43,22 @@ from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, 
 def buildSkin():
     T.applyTheme()
     a = e2(accent())
-    keys = footer([("OK", _("confirm")), ("green", _("watch")), ("red", _("record")), ("yellow", _(
-        "reminder")), ("blue", _("TMDB plot")), ("▲▼", _("scroll text")), ("EXIT", _("back"))])
+    keys = footer([("OK",
+                    _("confirm")),
+                   ("green",
+                    _("watch")),
+                   ("red",
+                    _("record")),
+                   ("yellow",
+                    _("reminder")),
+                   ("blue",
+                    _("TMDB plot")),
+                   ("CH +/−",
+                    _("next / previous programme")),
+                   ("▲▼",
+                    _("scroll text")),
+                   ("EXIT",
+                    _("back"))])
     return f"""
     <screen name="HeadE2Event" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{e2(T.BG)}" resolution="1920,1080">
         <widget name="backdrop" position="580,0" size="1340,760" zPosition="0" />
@@ -82,7 +97,7 @@ class HeadE2Event(Screen):
 
     def __init__(self, session, infobar, refString, event):
         registerFonts()
-        self.skin = buildSkin()
+        self.skin = fixSkin(buildSkin())
         Screen.__init__(self, session)
         self.skinName = "HeadE2Event"
         self.setTitle(_("Programme details"))
@@ -112,6 +127,13 @@ class HeadE2Event(Screen):
             "yellow": lambda: self.run("remind"),
             "blue": self.keyPlot,
         }, prio=-1)
+        # CH+ / CH-: the next / previous programme of the same channel (as far
+        # back as the first one shown).
+        self["eventActions"] = ActionMap(["ChannelSelectBaseActions"], {
+            "nextBouquet": lambda: self.stepEvent(1),
+            "prevBouquet": lambda: self.stepEvent(-1),
+        }, prio=-1)
+        self.timeline = None
         self.showingPlot = False
         self.posterLoad = ePicLoad()
         self.posterLoad.PictureData.get().append(
@@ -131,7 +153,6 @@ class HeadE2Event(Screen):
         self["buttons"].enableAutoNavigation(False)
         self["poster"].hide()
         self["backdrop"].hide()
-        event = self.event
         name = ServiceReference(
             eServiceReference(
                 self.refString)).getServiceName().replace(
@@ -147,12 +168,23 @@ class HeadE2Event(Screen):
             self["picon"].instance.setPixmap(picon)
         else:
             self["picon"].hide()
+        self.showEvent()
+
+    def showEvent(self):
+        """Fills the screen with self.event (at the start and after CH+ / CH-)."""
+        event = self.event
+        self.details = None
+        self.showingPlot = False
+        self["facts"].setText("")
+        self["poster"].hide()
+        self["backdrop"].hide()
         self["title"].setText(event.title)
         minutes = event.duration // 60
         self["info"].setText(f"{event.timeRange()}  ·  {minutes} min")
         now = time()
         if event.begin <= now < event.end:
             self["progress"].setValue(event.progress(now))
+            self["progress"].show()
             self["state"].setText(
                 _("On air  ·  %d min left") %
                 event.remainingMinutes(now))
@@ -167,7 +199,30 @@ class HeadE2Event(Screen):
         self.airings = nextAirings(event.title, event.begin)
         self.updateSide()
         if tmdb.enabled():
-            tmdb.requestInfo(event.title, self.infoReady, details=True)
+            tmdb.requestInfo(event.title, lambda info, shown=event: self.infoReady(
+                info) if shown is getattr(self, "event", None) else None, details=True)
+
+    def stepEvent(self, step):
+        """CH+ / CH-: the programme after / before the one shown, same channel."""
+        if self.timeline is None:
+            from .data import eventsInRange
+            first = self.event
+            later = [
+                e for e in eventsInRange(
+                    self.refString,
+                    first.begin,
+                    48 * 60) if e.begin > first.begin]
+            self.timeline = [first] + later
+        try:
+            index = next(
+                i for i, e in enumerate(
+                    self.timeline) if e is self.event)
+        except StopIteration:
+            index = 0
+        index += step
+        if 0 <= index < len(self.timeline):
+            self.event = self.timeline[index]
+            self.showEvent()
 
     def buildButtons(self):
         from .reminders import reminders
@@ -190,30 +245,14 @@ class HeadE2Event(Screen):
         self["buttons"].setList(buttons)
 
     def infoReady(self, info):
-        if self.closing:
+        if getattr(self, "closing", True):
             return
         if not info:
             self.details = {}  # Not found on TMDB: BLUE says so.
             return
         self.details = info.get("details") or {}
         details = self.details
-        facts = []
-        if details.get("year"):
-            facts.append(details["year"])
-        if details.get("genres"):
-            facts.append(", ".join(details["genres"]))
-        if info.get("vote"):
-            facts.append("\u2605 %.1f" % info["vote"])
-        if details.get("seasons"):
-            facts.append(
-                _("%d seasons") %
-                details["seasons"] if details["seasons"] > 1 else _("1 season"))
-        elif details.get("runtime"):
-            facts.append(_("%d min") % details["runtime"])
-        if details.get("originalTitle") and details["originalTitle"].lower(
-        ) != self.event.title.lower():
-            facts.append(details["originalTitle"])
-        self["facts"].setText("   ·   ".join(facts))
+        self["facts"].setText(tmdb.factsText(info, self.event.title))
         if not self.event.description() and details.get("overview"):
             # No EPG text: the TMDB plot.
             self.showingPlot = True
@@ -270,7 +309,7 @@ class HeadE2Event(Screen):
         self["side"].setText("\n".join(lines).strip())
 
     def artReady(self, posterFile, backdropFile, vote):
-        if self.closing:
+        if getattr(self, "closing", True):
             return
         for picLoad, name, fileName in (
                 (self.posterLoad, "poster", posterFile), (self.backdropLoad, "backdrop", backdropFile)):
@@ -284,7 +323,7 @@ class HeadE2Event(Screen):
                     print_exc()
 
     def showDecoded(self, picLoad, name):
-        if self.closing:
+        if getattr(self, "closing", True):
             return
         pointer = picLoad.getData()
         if pointer is not None:
@@ -340,5 +379,5 @@ class HeadE2Event(Screen):
             self.close()
 
     def timerDone(self, changed=None):
-        if not self.closing:
+        if not getattr(self, "closing", True):
             self.buildButtons()

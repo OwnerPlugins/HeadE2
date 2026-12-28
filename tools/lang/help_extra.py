@@ -6,6 +6,36 @@ an empty string is the blank line after the first paragraph.  apply.py fills the
 msgstr only, when the number of lines matches the English text.
 """
 HELP = {
+    "Needs a weather plugin": {
+        "de": [
+            "Benötigt ein Wetter-Plugin (Plugins › Plugins herunterladen): OAWeather oder unter OpenPLi das Weather-Plugin (MSN).",
+            "",
+            "• Jetzt: Temperatur, Wetterlage, gefühlte Temperatur, Luftfeuchtigkeit, Wind.",
+            "• Nächste Tage: LINKS / RECHTS wählen den Tag. Mit OAWeather darunter die Vorhersage Stunde für Stunde.",
+            "• OK: das vollständige Wetter-Plugin. BLAU: Wettereinstellungen (Stadt).",
+        ],
+        "fr": [
+            "Nécessite un plugin météo (Plugins › Télécharger les plugins) : OAWeather, ou le plugin Weather (MSN) sur OpenPLi.",
+            "",
+            "• Maintenant : température, conditions, ressenti, humidité, vent.",
+            "• Jours suivants : GAUCHE / DROITE choisissent le jour. Avec OAWeather, en dessous les prévisions heure par heure.",
+            "• OK : le plugin météo complet. BLEU : paramètres météo (ville).",
+        ],
+        "es": [
+            "Necesita un complemento del tiempo (Complementos › Descargar complementos): OAWeather, o el complemento Weather (MSN) en OpenPLi.",
+            "",
+            "• Ahora: temperatura, condiciones, sensación térmica, humedad, viento.",
+            "• Próximos días: IZQUIERDA / DERECHA eligen el día. Con OAWeather, debajo el pronóstico hora a hora.",
+            "• OK: el complemento del tiempo completo. AZUL: ajustes del tiempo (ciudad).",
+        ],
+        "pt": [
+            "Precisa de um plugin de meteorologia (Plugins › Transferir plugins): OAWeather, ou o plugin Weather (MSN) no OpenPLi.",
+            "",
+            "• Agora: temperatura, condições, sensação térmica, humidade, vento.",
+            "• Próximos dias: ESQUERDA / DIREITA escolhem o dia. Com o OAWeather, por baixo a previsão hora a hora.",
+            "• OK: o plugin de meteorologia completo. AZUL: definições de meteorologia (cidade).",
+        ],
+    },
     "At the top: the channel on now": {
         "de": [
             "Oben: der laufende Kanal mit Sendung, Fortschritt, Beschreibung, Poster und Hintergrund, dann Uhr, Datum und Wetter.",

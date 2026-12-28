@@ -310,6 +310,9 @@ msgstr "ทอง"
 msgid "Green"
 msgstr "สีเขียว"
 
+msgid "Gusts"
+msgstr ""
+
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "ฮาร์ดดิสก์หรือ USB (เก็บไว้หลังจากรีสตาร์ท)"
 
@@ -436,11 +439,8 @@ msgstr "เมนูข้อมูล: ตัวรับสัญญาณ, �
 msgid "Information pages"
 msgstr "หน้าข้อมูล"
 
-msgid "Install"
-msgstr "ติดตั้ง"
-
-msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr "ติดตั้ง OAWeather จากปลั๊กอิน > ดาวน์โหลดปลั๊กอินเพื่อดูสภาพอากาศ"
+msgid "Install OAWeather or the Weather plugin (MSN) from Plugins > Download plugins to see the weather."
+msgstr ""
 
 msgid "Installed"
 msgstr "ติดตั้งแล้ว"
@@ -553,8 +553,8 @@ msgstr "ภาพยนตร์"
 msgid "Music"
 msgstr "ดนตรี"
 
-msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
-msgstr "ต้องการปลั๊กอิน OAWeather (ปลั๊กอิน › ดาวน์โหลดปลั๊กอิน)\n\n• ขณะนี้: อุณหภูมิ สภาวะ ความรู้สึก ความชื้น ลม\n• หกวัน: ซ้าย / ขวา เลือกวัน ภายใต้การคาดการณ์แบบชั่วโมงต่อชั่วโมง\n• ตกลง: ปลั๊กอิน OAWeather แบบเต็ม สีฟ้า: การตั้งค่าสภาพอากาศ (เมือง บริการ)"
+msgid "Needs a weather plugin (Plugins › Download plugins): OAWeather, or the Weather plugin (MSN) on OpenPLi.\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Next days: LEFT / RIGHT choose the day. With OAWeather, under it the forecast hour by hour.\n• OK: the full weather plugin. BLUE: weather settings (city)."
+msgstr ""
 
 msgid "Network"
 msgstr "เครือข่าย"
@@ -570,6 +570,9 @@ msgstr "ข่าว"
 
 msgid "Next"
 msgstr "ถัดไป"
+
+msgid "Next 24 hours"
+msgstr ""
 
 msgid "Next broadcasts"
 msgstr "ออกอากาศครั้งต่อไป"
@@ -604,6 +607,9 @@ msgstr "ไม่มีการบันทึก"
 msgid "No timers"
 msgstr "ไม่มีตัวจับเวลา"
 
+msgid "No weather plugin installed"
+msgstr ""
+
 msgid "Not installed"
 msgstr "ไม่ได้ติดตั้ง"
 
@@ -612,9 +618,6 @@ msgstr "ไม่พบอะไรเลย สีเขียวสำหร�
 
 msgid "Nov"
 msgstr "พ.ย"
-
-msgid "OAWeather not installed"
-msgstr "OAWeather ไม่ได้ติดตั้ง"
 
 msgid "OK open   ·   EXIT close"
 msgstr "ตกลง เปิด · ปิดทางออก"
@@ -652,6 +655,9 @@ msgstr "ออนแอร์ · เหลือเวลาอีก %d นา�
 msgid "On now"
 msgstr "ตอนนี้"
 
+msgid "Online update is paused for now."
+msgstr ""
+
 msgid "Open the HeadE2 home"
 msgstr "เปิดหน้าแรก HeadE2"
 
@@ -684,6 +690,9 @@ msgstr "โปสเตอร์เกี่ยวกับการบันท
 
 msgid "Power"
 msgstr "พลัง"
+
+msgid "Pressure"
+msgstr ""
 
 msgid "Programme details"
 msgstr "รายละเอียดโปรแกรม"
@@ -732,9 +741,6 @@ msgstr "การแจ้งเตือน (นาทีก่อนหน้�
 
 msgid "Reminders"
 msgstr "การแจ้งเตือน"
-
-msgid "Remove"
-msgstr "ลบ"
 
 msgid "Remove reminder"
 msgstr "ลบการช่วยเตือน"
@@ -967,6 +973,9 @@ msgstr "จูนเนอร์และการสแกน"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "เปิดหรือปิดอินเทอร์เฟซ HeadE2 เมื่อปิด ทุกคีย์จะทำงานตามปกติใน OpenATV"
 
+msgid "UV index"
+msgstr ""
+
 msgid "Update HeadE2 from %s to %s?"
 msgstr "อัปเดต HeadE2 จาก %s เป็น %s หรือไม่"
 
@@ -975,9 +984,6 @@ msgstr "อัปเดตพร้อมใช้งาน"
 
 msgid "Updating HeadE2"
 msgstr "กำลังอัปเดต HeadE2"
-
-msgid "Use"
-msgstr "ใช้"
 
 msgid "Version %s"
 msgstr "เวอร์ชัน %s"
@@ -1051,8 +1057,11 @@ msgstr "ปิด"
 msgid "confirm"
 msgstr "ยืนยัน"
 
-msgid "day"
-msgstr "วัน"
+msgid "day / hour"
+msgstr ""
+
+msgid "days / hours"
+msgstr ""
 
 msgid "delete"
 msgstr "ลบ"
@@ -1092,6 +1101,9 @@ msgstr "ไม่มี"
 
 msgid "new search"
 msgstr "การค้นหาใหม่"
+
+msgid "next / previous programme"
+msgstr ""
 
 msgid "next day"
 msgstr "วันถัดไป"
@@ -1143,3 +1155,21 @@ msgstr "ดู %d%%"
 
 msgid "weather settings (city)"
 msgstr "การตั้งค่าสภาพอากาศ (เมือง)"
+
+msgid "• With the HeadE2 InfoBar, the second info bar (OK twice) takes the HeadE2 style too, on images that draw it only from the skin (OpenPLi): programme now and next with their full description."
+msgstr ""
+
+#~ msgid "Install"
+#~ msgstr "ติดตั้ง"
+
+#~ msgid "OAWeather not installed"
+#~ msgstr "OAWeather ไม่ได้ติดตั้ง"
+
+#~ msgid "Remove"
+#~ msgstr "ลบ"
+
+#~ msgid "Use"
+#~ msgstr "ใช้"
+
+#~ msgid "day"
+#~ msgstr "วัน"

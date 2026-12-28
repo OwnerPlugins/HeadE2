@@ -420,6 +420,8 @@ def pluginEntries():
     order follows config.usage.plugins_sort_mode (alphabetical, default or user defined).
     """
     from Components.config import config
+    if not hasattr(config.usage, "plugin_sort_weight"):
+        return _pluginEntriesOrdered(config)
     weights = config.usage.plugin_sort_weight
     mode = config.usage.plugins_sort_mode.value
     entries = []
@@ -447,6 +449,36 @@ def pluginEntries():
     return [entry for _weight, entry in entries]
 
 
+def _pluginEntriesOrdered(config):
+    """OpenPLi: the order of its plugin browser (config.misc.pluginbrowser.plugin_order)."""
+    pluginList = []
+    seen = set()
+    for plugin in plugins.getPlugins(PluginDescriptor.WHERE_PLUGINMENU):
+        key = (plugin.name, plugin.path)
+        if key not in seen:
+            seen.add(key)
+            pluginList.append(plugin)
+    ordered = []
+    try:
+        order = config.misc.pluginbrowser.plugin_order.value.split(",")
+    except Exception:
+        order = []
+    for path in order:
+        for plugin in pluginList:
+            if plugin.path and plugin.path[24:] == path:
+                ordered.append(plugin)
+                pluginList.remove(plugin)
+                break
+    entries = []
+    for plugin in ordered + pluginList:
+        try:
+            icon = plugin.icon
+        except Exception:
+            icon = None
+        entries.append((plugin.name, plugin.description or "", icon, plugin))
+    return entries
+
+
 def findPlugin(pathPart):
     """First plugin-menu plugin whose folder contains pathPart (e.g. 'OAWeather')."""
     for plugin in plugins.getPlugins(PluginDescriptor.WHERE_PLUGINMENU):
@@ -455,17 +487,164 @@ def findPlugin(pathPart):
     return None
 
 
+class MSNWeatherSource:
+    """The MSN WeatherPlugin (OpenPLi feed: enigma2-plugin-extensions-weatherplugin) read with
+    the same calls as the OAWeather source, so every HeadE2 screen works with both.
+
+    Data of the first city of the plugin (getDefaultWeatherData), fetched in the background
+    and every 30 minutes.  MSN sky codes use the Yahoo numbering of the HeadE2 icons."""
+
+    REFRESH = 30 * 60 * 1000
+    _instance = None
+
+    @classmethod
+    def get(cls):
+        if cls._instance is None:
+            try:
+                from Plugins.Extensions.WeatherPlugin.MSNWeather import MSNWeather
+            except Exception:
+                return None
+            cls._instance = cls(MSNWeather)
+        return cls._instance
+
+    def __init__(self, readerClass):
+        from enigma import eTimer
+        self.readerClass = readerClass
+        self.reader = None
+        self.items = {}
+        self.unit = ""
+        self.onUpdate = []
+        self.timer = eTimer()
+        self.timer.callback.append(self.refresh)
+        self.refresh()
+
+    def refresh(self):
+        self.timer.stop()
+        try:
+            if self.reader is not None:
+                self.reader.cancel()
+            self.reader = self.readerClass()
+            if not self.reader.getDefaultWeatherData(self.done):
+                self.items = {}  # No city in the plugin yet.
+        except Exception:
+            print_exc()
+        self.timer.start(self.REFRESH, True)
+
+    def done(self, result, errortext=None):
+        if result == 1:  # MSNWeather.OK
+            self.items = dict(getattr(self.reader, "weatherItems", {}) or {})
+            self.unit = str(getattr(self.reader, "degreetype", "") or "")
+        else:
+            print(f"[HeadE2] Weather (MSN): {errortext}")
+        for callback in list(self.onUpdate):
+            try:
+                callback()
+            except Exception:
+                print_exc()
+
+    @property
+    def tempunit(self):
+        return f"°{self.unit}" if self.unit else "°"
+
+    def current(self):
+        return self.items.get("-1")
+
+    def forecast(self, day):
+        return self.items.get(str(day + 1))  # MSN: "1" is today.
+
+    @staticmethod
+    def value(item, name):
+        return str(
+            getattr(
+                item,
+                name,
+                "") or "").strip() if item is not None else ""
+
+    def getCurrentVal(self, key, default=""):
+        name = {"temp": "temperature", "text": "skytext"}.get(key, key)
+        return self.value(self.current(), name) or default
+
+    def getCity(self):
+        try:
+            from Components.config import config
+            entries = config.plugins.WeatherPlugin.Entry
+            if config.plugins.WeatherPlugin.entrycount.value and len(entries):
+                return entries[0].city.value
+        except Exception:
+            pass
+        return self.value(self.current(), "observationpoint")
+
+    def getYahooCode(self, day):
+        item = self.current() if day == 0 else self.forecast(day)
+        return self.value(item, "code")
+
+    def getFeeltemp(self):
+        value = self.value(self.current(), "feelslike")
+        return f"{value}°" if value else ""
+
+    def getHumidity(self):
+        value = self.value(self.current(), "humidity")
+        return f"{value}%" if value else ""
+
+    def getWindSpeed(self):
+        return self.value(self.current(), "winddisplay")
+
+    def getWindDirName(self):
+        return ""  # Part of winddisplay in MSN.
+
+    def getKeyforDay(self, key, day, default=""):
+        name = {"day": "day", "text": "skytextday"}.get(key, key)
+        return self.value(self.forecast(day), name) or default
+
+    def getMaxTemp(self, day):
+        value = self.value(self.forecast(day), "high")
+        return f"{value}°" if value else ""
+
+    def getMinTemp(self, day):
+        value = self.value(self.forecast(day), "low")
+        return f"{value}°" if value else ""
+
+    def getPrecipitation(self, day, text=False):
+        return ""  # The plugin does not keep it.
+
+
 class Weather:
-    """Reads the OAWeather source if that plugin is installed."""
+    """Reads the OAWeather source if that plugin is installed, else the MSN WeatherPlugin."""
 
     def __init__(self, session):
         self.session = session
 
     def source(self):
         try:
-            return self.session.screen.get("OAWeather")
+            source = self.session.screen.get("OAWeather")
+            if source is not None:
+                return source
         except Exception:
+            pass
+        return MSNWeatherSource.get()
+
+    def provider(self):
+        """'OAWeather', 'WeatherPlugin' or None."""
+        source = self.source()
+        if source is None:
             return None
+        return "WeatherPlugin" if isinstance(
+            source, MSNWeatherSource) else "OAWeather"
+
+    def watch(self, callback):
+        """Calls callback when new data arrive (MSN data come in the background)."""
+        source = self.source()
+        if isinstance(
+                source,
+                MSNWeatherSource) and callback not in source.onUpdate:
+            source.onUpdate.append(callback)
+
+    def unwatch(self, callback):
+        source = self.source()
+        if isinstance(
+                source,
+                MSNWeatherSource) and callback in source.onUpdate:
+            source.onUpdate.remove(callback)
 
     def available(self):
         return self.source() is not None
@@ -525,7 +704,10 @@ class Weather:
             return ""
 
     def hourly(self, day=0):
-        """Hours of a day (0 = today, from now on): list of (\"HH:MM\", temperature, rain chance %, icon).
+        """Hours of a day: list of ("HH:MM", temperature, rain chance %, icon, details).
+        Day 0 is the next 24 hours from now (past midnight too), the other days 00:00-23:00.
+        details is a dict with what the service gives for that hour: text, feels, humidity,
+        wind, gusts, uv, pressure (strings, already with their unit).
         Read from the raw data OAWeather keeps for MSN, Open-Meteo or OpenWeatherMap."""
         try:
             from datetime import datetime, timedelta
@@ -536,12 +718,40 @@ class Weather:
             converter = weatherhandler.WI.convert2icon
         except Exception:
             return []
-        wanted = (datetime.now() + timedelta(days=day)).date()
-        now = datetime.now() - timedelta(minutes=30)
+        try:
+            kmh = config.plugins.OAWeather.windspeedMetricUnit.value == "km/h"
+        except Exception:
+            kmh = True
+        try:
+            degrees = "°C" if config.plugins.OAWeather.tempUnit.value == "Celsius" else "°F"
+        except Exception:
+            degrees = "°"
+        speedUnit = "km/h" if kmh else "m/s"
+        now = datetime.now()
+        if day == 0:
+            first = now - timedelta(minutes=30)
+            # 24 cards: from the hour on now.
+            last = first + timedelta(hours=24)
+        else:
+            wanted = (now + timedelta(days=day)).date()
+            first = datetime(wanted.year, wanted.month, wanted.day)
+            last = first + timedelta(days=1)
         hours = []
 
-        def add(when, temp, rain, mode, code):
-            if when.date() != wanted or (day == 0 and when < now):
+        def direction(value):
+            try:
+                return _(weatherhandler.WI.direction_sign(round(float(value))))
+            except Exception:
+                return ""
+
+        def number(value, unit=""):
+            try:
+                return f"{round(float(value))}{unit}"
+            except (TypeError, ValueError):
+                return ""
+
+        def add(when, temp, rain, mode, code, details):
+            if not first <= when < last:
                 return
             try:
                 yahoo = str(converter(mode, code).get("yahooCode", ""))
@@ -553,51 +763,81 @@ class Weather:
                         temp or 0)), round(
                     float(
                         rain or 0)), self.YAHOO_ICONS.get(
-                    yahoo, "cloud")))
+                    yahoo, "cloud"), {
+                            key: value for key, value in details.items() if value}))
 
         try:
             if service == "MSN":
-                for forecastDay in full.get(
+                days = full.get(
                     "responses", [
                         {}])[0].get(
                     "weather", [
                         {}])[0].get(
                     "forecast", {}).get(
-                        "days", []):
+                        "days", [])
+                for forecastDay in days:
                     for hour in forecastDay.get("hourly", []):
                         if hour.get("valid"):
-                            add(datetime.fromisoformat(hour["valid"]).replace(tzinfo=None), hour.get(
-                                "temp"), hour.get("precip"), "MSN", hour.get("symbol", ""))
+                            add(
+                                datetime.fromisoformat(
+                                    hour["valid"]).replace(
+                                    tzinfo=None),
+                                hour.get("temp"),
+                                hour.get("precip"),
+                                "MSN",
+                                hour.get(
+                                    "symbol",
+                                    ""),
+                                {
+                                    "text": str(
+                                        hour.get(
+                                            "pvdrCap",
+                                            "") or "").strip(),
+                                    "feels": number(
+                                        hour.get("feels"),
+                                        degrees),
+                                    "humidity": number(
+                                        hour.get("rh"),
+                                        " %"),
+                                    "wind": f"{number(hour.get('windSpd'), ' ' + speedUnit)} {direction(hour.get('windDir'))}".strip(),
+                                    "gusts": number(
+                                        hour.get("windGust"),
+                                        " " + speedUnit),
+                                    "uv": number(
+                                        hour.get("uv")),
+                                    "pressure": number(
+                                        hour.get("baro"),
+                                        " mbar")})
             elif service == "OpenMeteo":
-                hourlyData = full.get("hourly", {})
-                times = hourlyData.get("time", [])
-                temps, rains, codes = hourlyData.get(
-                    "temperature_2m", []), hourlyData.get(
-                    "precipitation_probability", []), hourlyData.get(
-                    "weathercode", [])
-                for index, iso in enumerate(times):
-                    add(datetime.fromisoformat(iso),
-                        temps[index] if index < len(temps) else 0,
-                        rains[index] if index < len(rains) else 0,
-                        "OMW",
-                        codes[index] if index < len(codes) else 0)
+                data = full.get("hourly", {})
+
+                def at(name, index):
+                    values = data.get(name) or []
+                    return values[index] if index < len(values) else None
+                for index, iso in enumerate(data.get("time", [])):
+                    add(datetime.fromisoformat(iso), at("temperature_2m", index) or 0, at("precipitation_probability", index) or 0,
+                        "OMW", at("weathercode", index) or 0, {
+                            "feels": number(at("apparent_temperature", index), degrees),
+                            "humidity": number(at("relativehumidity_2m", index), " %"),
+                            "wind": f"{number(at('windspeed_10m', index), ' ' + speedUnit)} {direction(at('winddirection_10m', index))}".strip(),
+                            "gusts": number(at("wind_gusts_10m", index), " " + speedUnit),
+                            "uv": number(at("uv_index", index)),
+                            "pressure": number(at("pressure_msl", index), " mbar")})
             elif service == "OpenWeather":
                 for hour in full.get("list", []):  # Every 3 hours.
                     weather = (hour.get("weather") or [{}])[0]
-                    add(
-                        datetime.fromisoformat(
-                            hour.get(
-                                "dt_txt",
-                                "1900-01-01 00:00:00")),
-                        hour.get(
-                            "main",
-                            {}).get("temp"),
-                        (hour.get("pop") or 0) *
-                        100,
-                        "OWM",
-                        weather.get(
-                            "id",
-                            "n/a"))
+                    main, wind = hour.get("main", {}), hour.get("wind", {})
+                    factor = 3.6 if kmh else 1  # OpenWeatherMap gives m/s.
+                    speed = wind.get("speed")
+                    gust = wind.get("gust")
+                    add(datetime.fromisoformat(hour.get("dt_txt", "1900-01-01 00:00:00")), main.get("temp"),
+                        (hour.get("pop") or 0) * 100, "OWM", weather.get("id", "n/a"), {
+                            "text": str(weather.get("description", "") or "").strip(),
+                            "feels": number(main.get("feels_like"), degrees),
+                            "humidity": number(main.get("humidity"), " %"),
+                            "wind": f"{number(speed * factor if speed is not None else None, ' ' + speedUnit)} {direction(wind.get('deg'))}".strip(),
+                            "gusts": number(gust * factor if gust is not None else None, " " + speedUnit),
+                            "pressure": number(main.get("pressure"), " mbar")})
         except Exception:
             print_exc()
         return hours

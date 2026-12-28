@@ -22,16 +22,17 @@ from .log import print_exc
 
 from enigma import ePicLoad, eServiceCenter, eServiceReference, eTimer, iServiceInformation
 
-from Components.ActionMap import ActionMap
+from .compat import ActionMap
 from Components.config import config
 from Components.Label import Label
 from Components.Pixmap import Pixmap
 from Components.ProgressBar import ProgressBar
-from Components.Sources.List import List
+from .compat import List
 from Components.Sources.StaticText import StaticText
 from Screens.Screen import Screen
 from Tools.LoadPixmap import LoadPixmap
 
+from .compat import fixSkin
 from . import _, tmdb
 from . import theme as T
 from .home import resolutionName
@@ -50,19 +51,46 @@ TRANSPARENT = 0xFF000000
 UP, FOLDER, MOVIE = 0, 1, 2
 
 
+def startFolder():
+    """Last folder of the movie list if it still exists, else the image's recording
+    location (OpenPLi: the largest mounted disk, e.g. /media/usb), else /media/."""
+    from os.path import isdir
+    last = config.movielist.last_videodir.value
+    if last and isdir(last):
+        return last
+    try:
+        from Tools.Directories import defaultRecordingLocation
+        path = defaultRecordingLocation(config.usage.default_path.value)
+        if path and isdir(path):
+            return path
+    except Exception:
+        print_exc()
+    return "/media/"
+
+
 def directoryRef(path):
-    ref = eServiceReference(
-        eServiceReference.idFile,
-        eServiceReference.flagDirectory,
-        DIRECTORY_TYPE)
-    ref.setPath(path if path.endswith("/") else path + "/")
+    path = path if path.endswith("/") else path + "/"
+    try:
+        ref = eServiceReference(
+            eServiceReference.idFile,
+            eServiceReference.flagDirectory,
+            DIRECTORY_TYPE)
+    except TypeError:
+        # OpenPLi exports only the string constructors: same reference as its
+        # MovieSelection.
+        return eServiceReference(
+            "2:0:1:0:0:0:0:0:0:0:" +
+            path.replace(
+                ":",
+                "%3a"))
+    ref.setPath(path)
     return ref
 
 
 def resumePercent(refString, length):
     try:
-        from Screens.InfoBarGenerics import resumePointCache
-        entry = resumePointCache.get(refString)
+        from .compat import resumePoints
+        entry = resumePoints().get(refString)
         if entry and entry[1]:
             total = entry[2] or (length * 90000 if length else 0)
             if total:
@@ -149,11 +177,11 @@ def buildSkin():
 class HeadE2Recordings(Screen):
     def __init__(self, session, infobar):
         registerFonts()
-        self.skin = buildSkin()
+        self.skin = fixSkin(buildSkin())
         Screen.__init__(self, session)
         self.skinName = "HeadE2Recordings"
         self.infobar = infobar
-        path = config.movielist.last_videodir.value or "/media/hdd/movie/"
+        path = startFolder()
         self.path = path if path.endswith("/") else path + "/"
         self.sortByName = False
         self.entries = []
@@ -352,8 +380,8 @@ class HeadE2Recordings(Screen):
                 thumb=True)
 
     def thumbReady(self, index, name, info):
-        if self.closing or not info or not info.get("thumb") or index >= len(
-                self.entries) or self.entries[index][2] != name:
+        if getattr(self, "closing", True) or not info or not info.get(
+                "thumb") or index >= len(self.entries) or self.entries[index][2] != name:
             return  # Closed, nothing found, or another folder is shown now.
         picture = LoadPixmap(info["thumb"])
         if picture is None:
@@ -402,7 +430,10 @@ class HeadE2Recordings(Screen):
                 poster))
 
     def posterReady(self, title, posterFile):
-        if self.closing or title != self.posterTitle or not posterFile:
+        if getattr(
+            self,
+            "closing",
+                True) or title != self.posterTitle or not posterFile:
             return
         try:
             size = self["poster"].instance.size()
@@ -413,7 +444,7 @@ class HeadE2Recordings(Screen):
             print_exc()
 
     def posterDecoded(self, picInfo=None):
-        if self.closing:
+        if getattr(self, "closing", True):
             return
         pointer = self.posterLoad.getData()
         if pointer is not None:

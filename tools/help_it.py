@@ -1,4 +1,5 @@
-"""Italian texts of the HeadE2 guide (help.py), in the same order as its topics."""
+"""Italian texts of the HeadE2 guide (help.py), in the order tools/fix_po.py reads them
+(ast.walk order: a text joined with "+" comes after the topics that follow it)."""
 
 TITLES = {
     "Getting started": "Per iniziare",
@@ -70,10 +71,11 @@ TEXTS = [
     "• OK su un canale o su un programma in onda: lo guardi. OK su un programma più tardi: dettagli, con Registra e Promemoria.\n"
     "• VERDE: nuova ricerca. INFO: dettagli.",
 
-    "Serve il plugin OAWeather (Plugin › Scarica plugin).\n\n"
+    "Serve un plugin meteo (Plugin › Scarica plugin): OAWeather, oppure il plugin Weather (MSN) su OpenPLi.\n"
+    "\n"
     "• Adesso: temperatura, condizioni, percepita, umidità, vento.\n"
-    "• Sei giorni: SINISTRA / DESTRA scelgono il giorno, sotto le previsioni ora per ora.\n"
-    "• OK: il plugin OAWeather completo. BLU: impostazioni meteo (città, servizio).",
+    "• Prossimi giorni: SINISTRA / DESTRA scelgono il giorno. Con OAWeather, sotto le previsioni ora per ora.\n"
+    "• OK: il plugin meteo completo. BLU: impostazioni meteo (città).",
 
     "Un pannello a destra, sopra l'immagine: traccia audio, sottotitoli, formato immagine, spegnimento programmato, registra ora, impostazioni video, informazioni canale.\n\n"
     "• Si apre dalla card Rapide oppure assegnandolo a un tasto nei tasti rapidi (HeadE2 impostazioni rapide).",
@@ -84,6 +86,15 @@ TEXTS = [
     "• Tasti rapidi (Menu › Impostazioni › Sistema › Tasti rapidi): nell'elenco ci sono home, guida, canali, radio, cerca, registrazioni, timer, app, meteo, dettagli programma, impostazioni rapide e aiuto di HeadE2. I tasti rapidi impostati su Plugin Browser o Timer aprono la versione HeadE2.\n"
     "• Ogni tasto si può restituire a OpenATV nelle impostazioni di HeadE2.",
 
+    "Versione, crediti e licenza: la card Info e crediti nella home oppure BLU nelle impostazioni di HeadE2.\n\n"
+    "• Aggiornamenti: la schermata Info e crediti dice se su GitHub c'è una versione più recente; il VERDE ricontrolla oppure la installa e poi riavvia la GUI. Un minuto dopo l'accensione HeadE2 lo chiede anche da solo quando c'è una nuova versione (impostazione Cerca aggiornamenti all'avvio).\n"
+    "• HeadE2 è software libero (GNU GPL v3).\n"
+    "• Se ti piace, puoi offrire un caffè allo sviluppatore con il QR code PayPal o Ko-fi di quella schermata. Grazie!",
+
+    # The second info bar note, a paragraph of its own in help.py (added to
+    # the settings topic).
+    "• Con l'InfoBar HeadE2, anche la seconda barra informazioni (OK due volte) prende lo stile HeadE2, sulle immagini che la disegnano solo dalla skin (OpenPLi): programma in onda e successivo con la descrizione completa.",
+
     "Impostazioni HeadE2: la card HeadE2 nella home oppure Menu › Impostazioni › Sistema › HeadE2.\n\n"
     "• Tema (Notte blu, Grafite, Viola, Nero OLED, Rosso, Chiaro, Natale con neve, lucine e alberello nella home) e colore di accento.\n"
     "• Impostazioni con grafica HeadE2: tutte le pagine di impostazioni di OpenATV prendono lo stile HeadE2.\n"
@@ -93,9 +104,4 @@ TEXTS = [
     "• Schermate di sistema con grafica HeadE2: informazioni canale, tasti rapidi, dispositivi di input, lingua, configurazione tuner, scansione automatica e manuale, blind scan, misuratore di segnale, gestione plugin, aggiornamento software, flash in linea, backup immagine, multiboot, backup impostazioni, rete, montaggi di rete, password, dispositivi e script. Sono ricavate dalle schermate della tua skin, quindi ogni funzione resta la stessa; se una non va bene, spegni l'opzione.\n"
     "• Righe della home, minuti del promemoria, chiave TMDB, cache delle immagini su hard disk o USB.\n"
     "• Nelle impostazioni: GIALLO questa guida, BLU info e crediti.",
-
-    "Versione, crediti e licenza: la card Info e crediti nella home oppure BLU nelle impostazioni di HeadE2.\n\n"
-    "• Aggiornamenti: la schermata Info e crediti dice se su GitHub c'è una versione più recente; il VERDE ricontrolla oppure la installa e poi riavvia la GUI. Un minuto dopo l'accensione HeadE2 lo chiede anche da solo quando c'è una nuova versione (impostazione Cerca aggiornamenti all'avvio).\n"
-    "• HeadE2 è software libero (GNU GPL v3).\n"
-    "• Se ti piace, puoi offrire un caffè allo sviluppatore con il QR code PayPal o Ko-fi di quella schermata. Grazie!",
 ]

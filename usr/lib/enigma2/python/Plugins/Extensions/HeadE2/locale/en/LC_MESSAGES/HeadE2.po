@@ -310,6 +310,9 @@ msgstr ""
 msgid "Green"
 msgstr "Green"
 
+msgid "Gusts"
+msgstr ""
+
 msgid "Hard disk or USB (kept after a restart)"
 msgstr ""
 
@@ -436,11 +439,8 @@ msgstr ""
 msgid "Information pages"
 msgstr "Information pages"
 
-msgid "Install"
-msgstr "Install"
-
-msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr "Install OAWeather from Plugins > Download plugins to see the weather."
+msgid "Install OAWeather or the Weather plugin (MSN) from Plugins > Download plugins to see the weather."
+msgstr ""
 
 msgid "Installed"
 msgstr ""
@@ -553,7 +553,7 @@ msgstr ""
 msgid "Music"
 msgstr ""
 
-msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
+msgid "Needs a weather plugin (Plugins › Download plugins): OAWeather, or the Weather plugin (MSN) on OpenPLi.\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Next days: LEFT / RIGHT choose the day. With OAWeather, under it the forecast hour by hour.\n• OK: the full weather plugin. BLUE: weather settings (city)."
 msgstr ""
 
 msgid "Network"
@@ -570,6 +570,9 @@ msgstr ""
 
 msgid "Next"
 msgstr "Next"
+
+msgid "Next 24 hours"
+msgstr ""
 
 msgid "Next broadcasts"
 msgstr "Next broadcasts"
@@ -604,6 +607,9 @@ msgstr "No recordings"
 msgid "No timers"
 msgstr "No timers"
 
+msgid "No weather plugin installed"
+msgstr ""
+
 msgid "Not installed"
 msgstr "Not installed"
 
@@ -612,9 +618,6 @@ msgstr ""
 
 msgid "Nov"
 msgstr "Nov"
-
-msgid "OAWeather not installed"
-msgstr "OAWeather not installed"
 
 msgid "OK open   ·   EXIT close"
 msgstr "OK open   ·   EXIT close"
@@ -652,6 +655,9 @@ msgstr "On air  ·  %d min left"
 msgid "On now"
 msgstr "On now"
 
+msgid "Online update is paused for now."
+msgstr ""
+
 msgid "Open the HeadE2 home"
 msgstr "Open the HeadE2 home"
 
@@ -684,6 +690,9 @@ msgstr "Posters on recordings"
 
 msgid "Power"
 msgstr "Power"
+
+msgid "Pressure"
+msgstr ""
 
 msgid "Programme details"
 msgstr "Programme details"
@@ -732,9 +741,6 @@ msgstr ""
 
 msgid "Reminders"
 msgstr "Reminders"
-
-msgid "Remove"
-msgstr "Remove"
 
 msgid "Remove reminder"
 msgstr "Remove reminder"
@@ -967,6 +973,9 @@ msgstr "Tuners and scans"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 
+msgid "UV index"
+msgstr ""
+
 msgid "Update HeadE2 from %s to %s?"
 msgstr ""
 
@@ -974,9 +983,6 @@ msgid "Update available"
 msgstr ""
 
 msgid "Updating HeadE2"
-msgstr ""
-
-msgid "Use"
 msgstr ""
 
 msgid "Version %s"
@@ -1051,8 +1057,11 @@ msgstr "close"
 msgid "confirm"
 msgstr "confirm"
 
-msgid "day"
-msgstr "day"
+msgid "day / hour"
+msgstr ""
+
+msgid "days / hours"
+msgstr ""
 
 msgid "delete"
 msgstr "delete"
@@ -1091,6 +1100,9 @@ msgid "n/a"
 msgstr "n/a"
 
 msgid "new search"
+msgstr ""
+
+msgid "next / previous programme"
 msgstr ""
 
 msgid "next day"
@@ -1143,3 +1155,18 @@ msgstr ""
 
 msgid "weather settings (city)"
 msgstr "weather settings (city)"
+
+msgid "• With the HeadE2 InfoBar, the second info bar (OK twice) takes the HeadE2 style too, on images that draw it only from the skin (OpenPLi): programme now and next with their full description."
+msgstr ""
+
+#~ msgid "Install"
+#~ msgstr "Install"
+
+#~ msgid "OAWeather not installed"
+#~ msgstr "OAWeather not installed"
+
+#~ msgid "Remove"
+#~ msgstr "Remove"
+
+#~ msgid "day"
+#~ msgstr "day"

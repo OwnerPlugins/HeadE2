@@ -38,7 +38,7 @@ import sys
 from re import IGNORECASE, search
 from .log import log, print_exc
 
-from enigma import ePixmap, iServiceInformation
+from enigma import eLabel, ePixmap, iServiceInformation
 
 from Components.Converter.Converter import Converter
 from Components.Converter.Poll import Poll
@@ -402,6 +402,115 @@ class HeadE2Poster(Renderer):
             print_exc()
 
 
+class _TmdbRenderer(Renderer):
+    """TMDB data of the programme on air, looked up once per title (HeadE2 cache)."""
+
+    def __init__(self):
+        Renderer.__init__(self)
+        self.title = None
+
+    def changed(self, what):
+        if not self.instance:
+            return
+        try:
+            event = self.source.event
+            title = event.getEventName() if event else ""
+        except Exception:
+            title = ""
+        if title == self.title:
+            return
+        self.title = title
+        self.clearInfo()
+        from . import tmdb
+        if title and tmdb.enabled():
+            tmdb.requestInfo(
+                title, lambda info, title=title: self.ready(
+                    title, info), details=True)
+
+    def ready(self, title, info):
+        if not self.instance or title != self.title or not info:
+            return
+        try:
+            self.showInfo(info)
+        except Exception:
+            print_exc()
+
+    def clearInfo(self):
+        pass
+
+    def showInfo(self, info):
+        pass
+
+
+class HeadE2Backdrop(_TmdbRenderer):
+    """TMDB backdrop of the programme on air (second info bar).  Decoded with ePicLoad to the
+    size of the widget, as the backdrop of the home."""
+    GUI_WIDGET = ePixmap
+
+    def __init__(self):
+        _TmdbRenderer.__init__(self)
+        self.picLoad = None
+
+    def postWidgetCreate(self, instance):
+        instance.hide()
+        from enigma import ePicLoad
+        self.picLoad = ePicLoad()
+        self.picLoad.PictureData.get().append(self.decoded)
+
+    def preWidgetRemove(self, instance):
+        if self.picLoad is not None:
+            try:
+                self.picLoad.PictureData.get().remove(self.decoded)
+            except Exception:
+                pass
+            self.picLoad = None
+
+    def clearInfo(self):
+        self.instance.hide()
+
+    def showInfo(self, info):
+        if not info.get("backdrop") or self.picLoad is None:
+            return
+        from . import theme as T
+        from .theme import e2
+        size = self.instance.size()
+        self.picLoad.setPara(
+            (size.width(), size.height(), 1, 1, False, 1, e2(T.BG)))
+        self.picLoad.startDecode(info["backdrop"])
+
+    def decoded(self, picInfo=None):
+        if not self.instance or self.picLoad is None:
+            return
+        pointer = self.picLoad.getData()
+        if pointer is not None:
+            self.instance.setPixmap(pointer)
+            self.instance.show()
+
+
+class HeadE2Facts(_TmdbRenderer):
+    """'2018 · Comedy · ★ 6.8 · 97 min · Original title' of the programme on air."""
+    GUI_WIDGET = eLabel
+
+    def clearInfo(self):
+        self.instance.setText("")
+
+    def showInfo(self, info):
+        from . import tmdb
+        self.instance.setText(tmdb.factsText(info, self.title or ""))
+
+
+class HeadE2Credits(_TmdbRenderer):
+    """'Directed by: …' and 'Cast: …' of the programme on air."""
+    GUI_WIDGET = eLabel
+
+    def clearInfo(self):
+        self.instance.setText("")
+
+    def showInfo(self, info):
+        from . import tmdb
+        self.instance.setText(tmdb.creditsText(info))
+
+
 class HeadE2WeatherIcon(Renderer):
     """HeadE2 icon of the weather now (OAWeather); hidden while there is no data."""
     GUI_WIDGET = ePixmap
@@ -448,7 +557,9 @@ def register():
             from importlib import import_module
             module = sys.modules[__name__]
             for package, name in (("Components.Converter", "HeadE2Info"), (
-                    "Components.Renderer", "HeadE2Poster"), ("Components.Renderer", "HeadE2WeatherIcon")):
+                    "Components.Renderer", "HeadE2Poster"), ("Components.Renderer", "HeadE2WeatherIcon"),
+                    ("Components.Renderer", "HeadE2Backdrop"), ("Components.Renderer", "HeadE2Facts"),
+                    ("Components.Renderer", "HeadE2Credits")):
                 sys.modules[f"{package}.{name}"] = module
                 setattr(import_module(package), name, module)
             _registered = True

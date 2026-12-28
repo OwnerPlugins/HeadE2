@@ -310,6 +310,9 @@ msgstr "Emas"
 msgid "Green"
 msgstr "Hijau"
 
+msgid "Gusts"
+msgstr ""
+
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "Hard disk atau USB (disimpan setelah restart)"
 
@@ -436,11 +439,8 @@ msgstr "Menu informasi: penerima, gambar, memori, penyimpanan, jaringan, tuner, 
 msgid "Information pages"
 msgstr "Halaman informasi"
 
-msgid "Install"
-msgstr "Instal"
-
-msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr "Instal OAWeather dari Plugins > Download plugins untuk melihat cuaca."
+msgid "Install OAWeather or the Weather plugin (MSN) from Plugins > Download plugins to see the weather."
+msgstr ""
 
 msgid "Installed"
 msgstr "Dipasang"
@@ -553,8 +553,8 @@ msgstr "Film"
 msgid "Music"
 msgstr "Musik"
 
-msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
-msgstr "Membutuhkan plugin OAWeather (Plugin › Unduh plugin).\n\n• Sekarang: suhu, kondisi, rasa, kelembapan, angin.\n• Enam hari: KIRI / KANAN pilih hari, di bawahnya ramalan jam demi jam.\n• Oke: plugin OAWeather lengkap. BIRU: pengaturan cuaca (kota, layanan)."
+msgid "Needs a weather plugin (Plugins › Download plugins): OAWeather, or the Weather plugin (MSN) on OpenPLi.\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Next days: LEFT / RIGHT choose the day. With OAWeather, under it the forecast hour by hour.\n• OK: the full weather plugin. BLUE: weather settings (city)."
+msgstr ""
 
 msgid "Network"
 msgstr "Jaringan"
@@ -570,6 +570,9 @@ msgstr "Berita"
 
 msgid "Next"
 msgstr "Selanjutnya"
+
+msgid "Next 24 hours"
+msgstr ""
 
 msgid "Next broadcasts"
 msgstr "Siaran selanjutnya"
@@ -604,6 +607,9 @@ msgstr "Tidak ada rekaman"
 msgid "No timers"
 msgstr "Tidak ada pengatur waktu"
 
+msgid "No weather plugin installed"
+msgstr ""
+
 msgid "Not installed"
 msgstr "Tidak dipasang"
 
@@ -612,9 +618,6 @@ msgstr "Tidak ada yang ditemukan. HIJAU untuk pencarian baru."
 
 msgid "Nov"
 msgstr "November"
-
-msgid "OAWeather not installed"
-msgstr "OAWeather tidak diinstal"
 
 msgid "OK open   ·   EXIT close"
 msgstr "OK buka · KELUAR tutup"
@@ -652,6 +655,9 @@ msgstr "Siaran · %d menit lagi"
 msgid "On now"
 msgstr "Sekarang"
 
+msgid "Online update is paused for now."
+msgstr ""
+
 msgid "Open the HeadE2 home"
 msgstr "Buka rumah HeadE2"
 
@@ -684,6 +690,9 @@ msgstr "Poster pada rekaman"
 
 msgid "Power"
 msgstr "Kekuatan"
+
+msgid "Pressure"
+msgstr ""
 
 msgid "Programme details"
 msgstr "Detail program"
@@ -732,9 +741,6 @@ msgstr "Pemberitahuan pengingat (menit sebelumnya)"
 
 msgid "Reminders"
 msgstr "Pengingat"
-
-msgid "Remove"
-msgstr "Hapus"
 
 msgid "Remove reminder"
 msgstr "Hapus pengingat"
@@ -967,6 +973,9 @@ msgstr "Tuner dan pemindaian"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "Mengaktifkan atau menonaktifkan antarmuka HeadE2. Saat mati, setiap kunci berfungsi seperti pada standar OpenATV."
 
+msgid "UV index"
+msgstr ""
+
 msgid "Update HeadE2 from %s to %s?"
 msgstr "Perbarui HeadE2 dari %s ke %s?"
 
@@ -975,9 +984,6 @@ msgstr "Pembaruan tersedia"
 
 msgid "Updating HeadE2"
 msgstr "Memperbarui HeadE2"
-
-msgid "Use"
-msgstr "Gunakan"
 
 msgid "Version %s"
 msgstr "Versi %s"
@@ -1051,8 +1057,11 @@ msgstr "tutup"
 msgid "confirm"
 msgstr "konfirmasi"
 
-msgid "day"
-msgstr "hari"
+msgid "day / hour"
+msgstr ""
+
+msgid "days / hours"
+msgstr ""
 
 msgid "delete"
 msgstr "hapus"
@@ -1092,6 +1101,9 @@ msgstr "tidak ada"
 
 msgid "new search"
 msgstr "pencarian baru"
+
+msgid "next / previous programme"
+msgstr ""
 
 msgid "next day"
 msgstr "hari berikutnya"
@@ -1143,3 +1155,21 @@ msgstr "menonton %d%%"
 
 msgid "weather settings (city)"
 msgstr "pengaturan cuaca (kota)"
+
+msgid "• With the HeadE2 InfoBar, the second info bar (OK twice) takes the HeadE2 style too, on images that draw it only from the skin (OpenPLi): programme now and next with their full description."
+msgstr ""
+
+#~ msgid "Install"
+#~ msgstr "Instal"
+
+#~ msgid "OAWeather not installed"
+#~ msgstr "OAWeather tidak diinstal"
+
+#~ msgid "Remove"
+#~ msgstr "Hapus"
+
+#~ msgid "Use"
+#~ msgstr "Gunakan"
+
+#~ msgid "day"
+#~ msgstr "hari"

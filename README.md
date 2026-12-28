@@ -6,6 +6,8 @@ Home screen, channels, TV guide, recordings, weather and settings, all as cards,
 <p align="center">
   <a href="https://github.com/OwnerPlugins/HeadE2"><img src="https://img.shields.io/badge/Version-0.1.4-blue.svg" alt="Version"></a>
   <a href="https://www.opena.tv"><img src="https://img.shields.io/badge/OpenATV-7.x%20%7C%208.x-ff6600.svg" alt="OpenATV"></a>
+  <a href="https://openpli.org"><img src="https://img.shields.io/badge/OpenPLi-supported-1e88e5.svg" alt="OpenPLi"></a>
+  <a href="https://www.egami-image.com"><img src="https://img.shields.io/badge/EGAMI-supported-6a1b9a.svg" alt="EGAMI"></a>
   <a href="https://www.python.org"><img src="https://img.shields.io/badge/Python-3-blue.svg" alt="Python 3"></a>
   <a href="https://www.gnu.org/licenses/gpl-3.0.html"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="GPLv3"></a>
   <a href="https://github.com/OwnerPlugins/HeadE2/actions/workflows/flake8.yml"><img src="https://github.com/OwnerPlugins/HeadE2/actions/workflows/flake8.yml/badge.svg" alt="PEP8"></a>
@@ -47,6 +49,12 @@ HeadE2 is not a skin. It works with the skin you have and opens its own screens 
 - Christmas, Red, Purple and Graphite are now downloads: the plugin is about half the size. Whoever uses one of them gets it back by itself a minute after the update.
 - In the HeadE2 settings: YELLOW themes, BLUE about, INFO help.
 - Debug log: the InfoBar of the image (to support new images).
+- One plugin for OpenATV, OpenPLi and EGAMI: HeadE2 finds the image by itself (card lists, menus, keys and EPG screens for each image).
+- Weather: hour-by-hour row for 24 hours (DOWN / UP between days and hours); the weather settings and favourites take the HeadE2 look.
+- Programme information: CH+ / CH- show the next / previous programme of the channel.
+- Card lists wrap around (LEFT on the first card goes to the last) on every image.
+- More screens with the HeadE2 look: channel history (RECALL), tuner choice, scan help notes; on OpenPLi also the EPG lists and the graphical EPG.
+- EGAMI: EPG and INFO keys follow the image's keymap; the softcam list in the BLUE panel keeps its size.
 
 ## What's new in 0.1.3
 
@@ -139,7 +147,7 @@ wget -q --no-check-certificate "https://raw.githubusercontent.com/OwnerPlugins/H
 
 or install the `.ipk` from the [upload feed](https://github.com/OwnerPlugins/upload) / LinuxsatPanel. Then restart the GUI.
 
-**Requirements**: OpenATV 7.x or 8.x (Python 3). Optional: [OAWeather](https://github.com/oe-alliance/OAWeather) for the weather, an internet connection for TMDB pictures and cast.
+**Requirements**: OpenATV 7.x or 8.x, OpenPLi or EGAMI (Python 3): one plugin for all three. Optional: [OAWeather](https://github.com/oe-alliance/OAWeather) (or the Weather plugin (MSN) on OpenPLi) for the weather, an internet connection for TMDB pictures and cast.
 
 ### TMDB key
 

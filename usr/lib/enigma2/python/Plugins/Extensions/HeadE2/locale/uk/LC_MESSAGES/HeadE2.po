@@ -310,6 +310,9 @@ msgstr "золото"
 msgid "Green"
 msgstr "Зелений"
 
+msgid "Gusts"
+msgstr ""
+
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "Жорсткий диск або USB (зберігається після перезавантаження)"
 
@@ -436,11 +439,8 @@ msgstr "Інформаційне меню: приймач, зображення,
 msgid "Information pages"
 msgstr "Інформаційні сторінки"
 
-msgid "Install"
-msgstr "встановити"
-
-msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr "Встановіть OAWeather з Плагіни > Завантажити плагіни, щоб побачити погоду."
+msgid "Install OAWeather or the Weather plugin (MSN) from Plugins > Download plugins to see the weather."
+msgstr ""
 
 msgid "Installed"
 msgstr "встановлено"
@@ -553,8 +553,8 @@ msgstr "фільми"
 msgid "Music"
 msgstr "музика"
 
-msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
-msgstr "Потрібен плагін OAWeather (Плагіни › Завантажити плагіни).\n\n• Зараз: температура, умови, відчуття, вологість, вітер.\n• Шість днів: ВЛІВО / ВПРАВО виберіть день, під ним погодинний прогноз.\n• OK: повний плагін OAWeather. СИНИЙ: налаштування погоди (місто, служба)."
+msgid "Needs a weather plugin (Plugins › Download plugins): OAWeather, or the Weather plugin (MSN) on OpenPLi.\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Next days: LEFT / RIGHT choose the day. With OAWeather, under it the forecast hour by hour.\n• OK: the full weather plugin. BLUE: weather settings (city)."
+msgstr ""
 
 msgid "Network"
 msgstr "Мережа"
@@ -570,6 +570,9 @@ msgstr "Новини"
 
 msgid "Next"
 msgstr "Далі"
+
+msgid "Next 24 hours"
+msgstr ""
 
 msgid "Next broadcasts"
 msgstr "Наступні ефіри"
@@ -604,6 +607,9 @@ msgstr "Немає записів"
 msgid "No timers"
 msgstr "Без таймерів"
 
+msgid "No weather plugin installed"
+msgstr ""
+
 msgid "Not installed"
 msgstr "Не встановлено"
 
@@ -612,9 +618,6 @@ msgstr "Нічого не знайдено. ЗЕЛЕНИЙ для нового �
 
 msgid "Nov"
 msgstr "лист"
-
-msgid "OAWeather not installed"
-msgstr "OAWeather не встановлено"
 
 msgid "OK open   ·   EXIT close"
 msgstr "OK відкрити · EXIT закрити"
@@ -652,6 +655,9 @@ msgstr "В ефірі · Залишилося %d хв"
 msgid "On now"
 msgstr "Зараз"
 
+msgid "Online update is paused for now."
+msgstr ""
+
 msgid "Open the HeadE2 home"
 msgstr "Відкрийте дім HeadE2"
 
@@ -684,6 +690,9 @@ msgstr "Плакати на записи"
 
 msgid "Power"
 msgstr "потужність"
+
+msgid "Pressure"
+msgstr ""
 
 msgid "Programme details"
 msgstr "Деталі програми"
@@ -732,9 +741,6 @@ msgstr "Нагадування (за хвилини до)"
 
 msgid "Reminders"
 msgstr "Нагадування"
-
-msgid "Remove"
-msgstr "видалити"
 
 msgid "Remove reminder"
 msgstr "Видалити нагадування"
@@ -967,6 +973,9 @@ msgstr "Тюнери та скани"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "Вмикає або вимикає інтерфейс HeadE2. Коли вимкнено, кожна клавіша працює як у стандартному OpenATV."
 
+msgid "UV index"
+msgstr ""
+
 msgid "Update HeadE2 from %s to %s?"
 msgstr "Оновити HeadE2 з %s на %s?"
 
@@ -975,9 +984,6 @@ msgstr "Доступне оновлення"
 
 msgid "Updating HeadE2"
 msgstr "Оновлення HeadE2"
-
-msgid "Use"
-msgstr "використання"
 
 msgid "Version %s"
 msgstr "Версія %s"
@@ -1051,8 +1057,11 @@ msgstr "закрити"
 msgid "confirm"
 msgstr "підтвердити"
 
-msgid "day"
-msgstr "день"
+msgid "day / hour"
+msgstr ""
+
+msgid "days / hours"
+msgstr ""
 
 msgid "delete"
 msgstr "видалити"
@@ -1092,6 +1101,9 @@ msgstr ""
 
 msgid "new search"
 msgstr "новий пошук"
+
+msgid "next / previous programme"
+msgstr ""
 
 msgid "next day"
 msgstr "наступного дня"
@@ -1143,3 +1155,21 @@ msgstr "переглянув %d%%"
 
 msgid "weather settings (city)"
 msgstr "налаштування погоди (місто)"
+
+msgid "• With the HeadE2 InfoBar, the second info bar (OK twice) takes the HeadE2 style too, on images that draw it only from the skin (OpenPLi): programme now and next with their full description."
+msgstr ""
+
+#~ msgid "Install"
+#~ msgstr "встановити"
+
+#~ msgid "OAWeather not installed"
+#~ msgstr "OAWeather не встановлено"
+
+#~ msgid "Remove"
+#~ msgstr "видалити"
+
+#~ msgid "Use"
+#~ msgstr "використання"
+
+#~ msgid "day"
+#~ msgstr "день"

@@ -310,6 +310,9 @@ msgstr "ゴールド"
 msgid "Green"
 msgstr "緑"
 
+msgid "Gusts"
+msgstr ""
+
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "ハードディスクまたはUSB（再起動後も保持）"
 
@@ -436,11 +439,8 @@ msgstr "情報メニュー：受信機、画像、メモリ、ストレージ、
 msgid "Information pages"
 msgstr "情報ページ"
 
-msgid "Install"
-msgstr "インストール"
-
-msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr "天気を確認するには、[プラグイン] > [プラグインのダウンロード] から OAWeather をインストールします。"
+msgid "Install OAWeather or the Weather plugin (MSN) from Plugins > Download plugins to see the weather."
+msgstr ""
 
 msgid "Installed"
 msgstr "インストール済み"
@@ -553,8 +553,8 @@ msgstr "映画"
 msgid "Music"
 msgstr "音楽"
 
-msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
-msgstr "OAWeather プラグインが必要です (プラグイン › プラグインのダウンロード)。\n\n• 現在: 温度、条件、感触、湿度、風。\n• 6 日: 左/右で日を選択し、その下に時間ごとの予報が表示されます。\n• OK: 完全な OAWeather プラグイン。青: 天気設定 (都市、サービス)。"
+msgid "Needs a weather plugin (Plugins › Download plugins): OAWeather, or the Weather plugin (MSN) on OpenPLi.\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Next days: LEFT / RIGHT choose the day. With OAWeather, under it the forecast hour by hour.\n• OK: the full weather plugin. BLUE: weather settings (city)."
+msgstr ""
 
 msgid "Network"
 msgstr "ネットワーク"
@@ -570,6 +570,9 @@ msgstr "ニュース"
 
 msgid "Next"
 msgstr "次へ"
+
+msgid "Next 24 hours"
+msgstr ""
 
 msgid "Next broadcasts"
 msgstr "次回の放送"
@@ -604,6 +607,9 @@ msgstr "録音なし"
 msgid "No timers"
 msgstr "タイマーなし"
 
+msgid "No weather plugin installed"
+msgstr ""
+
 msgid "Not installed"
 msgstr "インストールされていません"
 
@@ -612,9 +618,6 @@ msgstr "何も見つかりませんでした。新しい検索の場合は緑色
 
 msgid "Nov"
 msgstr "11月"
-
-msgid "OAWeather not installed"
-msgstr "OAWeather がインストールされていません"
 
 msgid "OK open   ·   EXIT close"
 msgstr "OKオープン・EXITクローズ"
@@ -652,6 +655,9 @@ msgstr "放送中 · 残り %d 分"
 msgid "On now"
 msgstr "ただいま開催中"
 
+msgid "Online update is paused for now."
+msgstr ""
+
 msgid "Open the HeadE2 home"
 msgstr "HeadE2 ホームを開きます"
 
@@ -684,6 +690,9 @@ msgstr "レコーディングに関するポスター"
 
 msgid "Power"
 msgstr "パワー"
+
+msgid "Pressure"
+msgstr ""
 
 msgid "Programme details"
 msgstr "プログラム詳細"
@@ -732,9 +741,6 @@ msgstr "リマインダー通知（分前）"
 
 msgid "Reminders"
 msgstr "リマインダー"
-
-msgid "Remove"
-msgstr "削除"
 
 msgid "Remove reminder"
 msgstr "リマインダーを削除する"
@@ -967,6 +973,9 @@ msgstr "チューナーとスキャン"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "HeadE2 インターフェイスをオンまたはオフにします。オフの場合、すべてのキーは標準 OpenATV と同様に機能します。"
 
+msgid "UV index"
+msgstr ""
+
 msgid "Update HeadE2 from %s to %s?"
 msgstr "HeadE2 を %s から %s に更新しますか?"
 
@@ -975,9 +984,6 @@ msgstr "利用可能なアップデート"
 
 msgid "Updating HeadE2"
 msgstr "HeadE2 を更新しています"
-
-msgid "Use"
-msgstr "使用する"
 
 msgid "Version %s"
 msgstr "バージョン %s"
@@ -1051,8 +1057,11 @@ msgstr "閉じる"
 msgid "confirm"
 msgstr "確認する"
 
-msgid "day"
-msgstr "日"
+msgid "day / hour"
+msgstr ""
+
+msgid "days / hours"
+msgstr ""
 
 msgid "delete"
 msgstr "削除する"
@@ -1092,6 +1101,9 @@ msgstr "該当なし"
 
 msgid "new search"
 msgstr "新しい検索"
+
+msgid "next / previous programme"
+msgstr ""
 
 msgid "next day"
 msgstr "翌日"
@@ -1143,3 +1155,21 @@ msgstr "%d%% を見ました"
 
 msgid "weather settings (city)"
 msgstr "天気設定（都市）"
+
+msgid "• With the HeadE2 InfoBar, the second info bar (OK twice) takes the HeadE2 style too, on images that draw it only from the skin (OpenPLi): programme now and next with their full description."
+msgstr ""
+
+#~ msgid "Install"
+#~ msgstr "インストール"
+
+#~ msgid "OAWeather not installed"
+#~ msgstr "OAWeather がインストールされていません"
+
+#~ msgid "Remove"
+#~ msgstr "削除"
+
+#~ msgid "Use"
+#~ msgstr "使用する"
+
+#~ msgid "day"
+#~ msgstr "日"

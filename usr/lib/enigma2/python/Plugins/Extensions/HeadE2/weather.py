@@ -21,9 +21,10 @@ from .log import print_exc
 from Components.ActionMap import ActionMap
 from Components.Label import Label
 from Components.Pixmap import Pixmap
-from Components.Sources.List import List
+from .compat import List
 from Screens.Screen import Screen
 
+from .compat import fixSkin
 from . import _
 from . import theme as T
 from .data import Weather, findPlugin
@@ -35,8 +36,16 @@ from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, 
 def buildSkin():
     T.applyTheme()
     a = e2(accent())
-    keys = footer([("◀ ▶", _("day")), ("OK", _("full weather plugin")),
-                  ("blue", _("weather settings (city)")), ("EXIT", _("back"))])
+    keys = footer([("▲ ▼",
+                    _("days / hours")),
+                   ("◀ ▶",
+                    _("day / hour")),
+                   ("OK",
+                    _("full weather plugin")),
+                   ("blue",
+                    _("weather settings (city)")),
+                   ("EXIT",
+                    _("back"))])
     return f"""
     <screen name="HeadE2Weather" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{e2(T.BG)}" resolution="1920,1080">
         {header()}
@@ -58,10 +67,10 @@ def buildSkin():
             </template>
         </widget>
         <widget name="hourLabel" position="96,734" size="1720,40" font="{FONT_BOLD};26" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="1" />
-        <widget source="hours" render="Listbox" position="80,780" size="1760,240" listOrientation="horizontal" itemWidth="146" itemHeight="232" backgroundColor="{e2(T.BG)}" backgroundColorSelected="{e2(T.BG)}" scrollbarMode="showNever" selectionDisabled="1" zPosition="1">
+        <widget source="hours" render="Listbox" position="80,780" size="1760,240" listOrientation="horizontal" itemWidth="146" itemHeight="232" backgroundColor="{e2(T.BG)}" backgroundColorSelected="{e2(T.BG)}" scrollbarMode="showNever" zPosition="1">
             <template name="Default" fonts="{FONT_SEMI};22,{FONT_BOLD};30,{FONT_REGULAR};19" itemWidth="146" itemHeight="232">
                 <mode name="default">
-                    <rectangle index="Time" position="6,6" size="134,220" backgroundColor="{e2(T.PANEL)}" backgroundColorSelected="{e2(T.PANEL)}" cornerRadius="18" />
+                    <rectangle index="Time" position="6,6" size="134,220" backgroundColor="{e2(T.PANEL)}" backgroundColorSelected="{e2(T.PANEL_SEL)}" cornerRadius="18" />
                     <text index="Time" position="6,20" size="134,32" font="0" horizontalAlignment="center" foregroundColor="{e2(T.TEXT_2)}" foregroundColorSelected="{e2(T.TEXT_2)}" />
                     <pixmap index="Icon" position="37,62" size="72,72" alpha="blend" scale="centerScaled" />
                     <text index="Temperature" position="6,140" size="134,40" font="1" horizontalAlignment="center" foregroundColor="{e2(T.TEXT)}" foregroundColorSelected="{e2(T.TEXT)}" />
@@ -76,7 +85,7 @@ def buildSkin():
 class HeadE2Weather(Screen):
     def __init__(self, session):
         registerFonts()
-        self.skin = buildSkin()
+        self.skin = fixSkin(buildSkin())
         Screen.__init__(self, session)
         self.skinName = "HeadE2Weather"
         self.setTitle(_("Weather"))
@@ -108,28 +117,44 @@ class HeadE2Weather(Screen):
                 "Icon": 1,
                 "Temperature": 2,
                 "Rain": 3})
+        self["hours"].onSelectionChanged.append(self.hourChanged)
+        # Left / right move the days, or the hours (down / up).
+        self.onHours = False
+        self.hourDetails = []
+        self.current = ""  # Details of now, shown again when back on the days.
         self["actions"] = ActionMap(["OkCancelActions",
                                      "ColorActions",
                                      "MenuActions",
                                      "DirectionActions"],
-                                    {"left": lambda: self["days"].goLeft(),
-                                     "right": lambda: self["days"].goRight(),
+                                    {"left": lambda: self.focused().goLeft(),
+                                     "right": lambda: self.focused().goRight(),
+                                     "down": self.toHours,
+                                     "up": self.toDays,
                                      "ok": self.openPlugin,
                                      "blue": self.openSettings,
                                      "cancel": self.close,
                                      "menu": self.close,
                                      },
                                     prio=-1)
-        self.onLayoutFinish.append(self.load)
+        self.onLayoutFinish.append(self.layoutFinished)
+        self.weather.watch(self.load)
+        self.onClose.append(lambda: self.weather.unwatch(self.load))
+
+    def layoutFinished(self):
+        # A bound method: Enigma2 passes anything else in onLayoutFinish to
+        # exec().
+        self["hours"].selectionEnabled(False)
+        self.load()
 
     def load(self):
         source = self.weather.source()
         if source is None:
-            self["city"].setText(_("OAWeather not installed"))
+            self["city"].setText(_("No weather plugin installed"))
             self["condition"].setText(
-                _("Install OAWeather from Plugins > Download plugins to see the weather."))
+                _("Install OAWeather or the Weather plugin (MSN) from Plugins > Download plugins to see the weather."))
             self["icon"].hide()
             return
+        self["icon"].show()
         icon = loadPixmap(
             weatherIconPath(self.weather.iconName() or 'cloud'))
         if icon is not None:
@@ -147,7 +172,9 @@ class HeadE2Weather(Screen):
                     details.append(f"{label}:  {value}")
             except Exception:
                 pass
-        self["details"].setText("\n".join(details))
+        self.current = "\n".join(details)
+        if not self.onHours:
+            self["details"].setText(self.current)
         self["forecastLabel"].setText(_("Forecast"))
         background = loadPixmap(themedImagePath("card_menu"))
         days = []
@@ -189,10 +216,21 @@ class HeadE2Weather(Screen):
             return
         _background, name, _icon, _temperatures, text, _rain, day = current
         hours = self.weather.hourly(day)
+        self.hourDetails = [
+            details for _time,
+            _temperature,
+            _rain,
+            _icon,
+            details in hours]
+        if not hours and self.weather.provider() == "WeatherPlugin":
+            # The MSN plugin has no hourly forecast.
+            self["hourLabel"].setText("")
+            self["hours"].setList([])
+            return
         self["hourLabel"].setText(
             "   ·   ".join(
                 part for part in (
-                    _("Hour by hour"),
+                    _("Next 24 hours") if day == 0 else _("Hour by hour"),
                     name.capitalize(),
                     text) if part))
         rows = [
@@ -204,17 +242,81 @@ class HeadE2Weather(Screen):
                 rain) for time,
             temperature,
             rain,
-            icon in hours]
+            icon,
+            _details in hours]
         if not rows:
             rows = [(_("n/a"), None, "", "")]
+            self.hourDetails = []
+            self.toDays()
+        keep = self["hours"].getIndex() or 0 if self.onHours else 0
         self["hours"].setList(rows)
+        if self.onHours:  # Data refreshed while on the hours: stay on the same hour.
+            self["hours"].setIndex(min(keep, len(rows) - 1))
+            self.hourChanged()
+
+    def focused(self):
+        return self["hours"] if self.onHours else self["days"]
+
+    def toHours(self):
+        """Down: into the hours of the chosen day."""
+        if self.onHours or not getattr(self, "hourDetails", None):
+            return
+        self.onHours = True
+        self["hours"].selectionEnabled(True)
+        self["hours"].setIndex(0)
+        self.hourChanged()
+
+    def toDays(self):
+        """Up: back to the days; the details of now come back."""
+        if not self.onHours:
+            return
+        self.onHours = False
+        self["hours"].selectionEnabled(False)
+        self["details"].setText(self.current)
+
+    def hourChanged(self):
+        """The details of the chosen hour, where the details of now are."""
+        if not self.onHours:
+            return
+        index = self["hours"].getIndex() or 0
+        current = self["hours"].getCurrent()
+        details = self.hourDetails[index] if index < len(
+            getattr(self, "hourDetails", [])) else {}
+        if not current:
+            return
+        lines = [f"{current[0]}   {details['text']}" if details.get(
+            "text") else current[0]]
+        pairs = ((("feels", _("Feels like")), ("humidity", _("Humidity"))),
+                 (("wind", _("Wind")), ("gusts", _("Gusts"))),
+                 (("uv", _("UV index")), ("pressure", _("Pressure"))))
+        for pair in pairs:  # Two values a line: four lines fit the box.
+            line = "     ".join(
+                f"{label}:  {details[key]}" for key,
+                label in pair if details.get(key))
+            if line:
+                lines.append(line)
+        self["details"].setText("\n".join(lines))
 
     def openPlugin(self):
-        plugin = findPlugin("OAWeather")
+        plugin = findPlugin("OAWeather") if self.weather.provider(
+        ) != "WeatherPlugin" else findPlugin("WeatherPlugin")
         if plugin is not None:
             plugin(session=self.session)
 
     def openSettings(self):
+        if self.weather.provider() == "WeatherPlugin":
+            try:
+                from Plugins.Extensions.WeatherPlugin.setup import MSNWeatherPluginEntriesListConfigScreen
+
+                def closed(*args):
+                    source = self.weather.source()
+                    if source is not None:
+                        source.refresh()
+                self.session.openWithCallback(
+                    closed, MSNWeatherPluginEntriesListConfigScreen)
+            except Exception:
+                print_exc()
+            return
         try:
             from Plugins.Extensions.OAWeather.plugin import WeatherSettingsView
             self.session.openWithCallback(

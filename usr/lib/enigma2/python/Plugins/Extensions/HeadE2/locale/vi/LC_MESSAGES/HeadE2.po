@@ -310,6 +310,9 @@ msgstr "Vàng"
 msgid "Green"
 msgstr "màu xanh lá cây"
 
+msgid "Gusts"
+msgstr ""
+
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "Đĩa cứng hoặc USB (được giữ lại sau khi khởi động lại)"
 
@@ -436,11 +439,8 @@ msgstr "Menu thông tin: đầu thu, hình ảnh, bộ nhớ, bộ lưu trữ, m
 msgid "Information pages"
 msgstr "Trang thông tin"
 
-msgid "Install"
-msgstr "cài đặt"
-
-msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr "Cài đặt OAWeather từ Plugin > Tải xuống plugin để xem thời tiết."
+msgid "Install OAWeather or the Weather plugin (MSN) from Plugins > Download plugins to see the weather."
+msgstr ""
 
 msgid "Installed"
 msgstr "Đã cài đặt"
@@ -553,8 +553,8 @@ msgstr "Phim"
 msgid "Music"
 msgstr "Âm nhạc"
 
-msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
-msgstr "Cần plugin OAWeather (Plugins > Tải xuống plugin).\n\n• Bây giờ: nhiệt độ, điều kiện, cảm giác, độ ẩm, gió.\n• Sáu ngày: TRÁI / PHẢI chọn ngày, theo đó dự báo từng giờ.\n• OK: plugin OAWeather đầy đủ. XANH: cài đặt thời tiết (thành phố, dịch vụ)."
+msgid "Needs a weather plugin (Plugins › Download plugins): OAWeather, or the Weather plugin (MSN) on OpenPLi.\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Next days: LEFT / RIGHT choose the day. With OAWeather, under it the forecast hour by hour.\n• OK: the full weather plugin. BLUE: weather settings (city)."
+msgstr ""
 
 msgid "Network"
 msgstr "Mạng"
@@ -570,6 +570,9 @@ msgstr "Tin tức"
 
 msgid "Next"
 msgstr "Tiếp theo"
+
+msgid "Next 24 hours"
+msgstr ""
 
 msgid "Next broadcasts"
 msgstr "Buổi phát sóng tiếp theo"
@@ -604,6 +607,9 @@ msgstr "Không có bản ghi âm"
 msgid "No timers"
 msgstr "Không có bộ hẹn giờ"
 
+msgid "No weather plugin installed"
+msgstr ""
+
 msgid "Not installed"
 msgstr "Chưa được cài đặt"
 
@@ -612,9 +618,6 @@ msgstr "Không tìm thấy gì. XANH cho một tìm kiếm mới."
 
 msgid "Nov"
 msgstr "tháng 11"
-
-msgid "OAWeather not installed"
-msgstr "OAWeather chưa được cài đặt"
 
 msgid "OK open   ·   EXIT close"
 msgstr "OK mở · EXIT đóng"
@@ -652,6 +655,9 @@ msgstr "Đang phát sóng · Còn %d phút"
 msgid "On now"
 msgstr "Bây giờ"
 
+msgid "Online update is paused for now."
+msgstr ""
+
 msgid "Open the HeadE2 home"
 msgstr "Mở nhà HeadE2"
 
@@ -684,6 +690,9 @@ msgstr "Áp phích trên bản ghi âm"
 
 msgid "Power"
 msgstr "quyền lực"
+
+msgid "Pressure"
+msgstr ""
 
 msgid "Programme details"
 msgstr "Chi tiết chương trình"
@@ -732,9 +741,6 @@ msgstr "Thông báo nhắc nhở (phút trước)"
 
 msgid "Reminders"
 msgstr "Lời nhắc"
-
-msgid "Remove"
-msgstr "Xóa"
 
 msgid "Remove reminder"
 msgstr "Xóa lời nhắc"
@@ -967,6 +973,9 @@ msgstr "Bộ điều chỉnh và quét"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "Bật hoặc tắt giao diện HeadE2. Khi tắt, mọi phím sẽ hoạt động như trong OpenATV tiêu chuẩn."
 
+msgid "UV index"
+msgstr ""
+
 msgid "Update HeadE2 from %s to %s?"
 msgstr "Cập nhật HeadE2 từ %s lên %s?"
 
@@ -975,9 +984,6 @@ msgstr "Đã có bản cập nhật"
 
 msgid "Updating HeadE2"
 msgstr "Đang cập nhật HeadE2"
-
-msgid "Use"
-msgstr "sử dụng"
 
 msgid "Version %s"
 msgstr "Phiên bản %s"
@@ -1051,8 +1057,11 @@ msgstr "đóng"
 msgid "confirm"
 msgstr "xác nhận"
 
-msgid "day"
-msgstr "ngày"
+msgid "day / hour"
+msgstr ""
+
+msgid "days / hours"
+msgstr ""
 
 msgid "delete"
 msgstr "xóa"
@@ -1092,6 +1101,9 @@ msgstr "không có"
 
 msgid "new search"
 msgstr "tìm kiếm mới"
+
+msgid "next / previous programme"
+msgstr ""
 
 msgid "next day"
 msgstr "ngày hôm sau"
@@ -1143,3 +1155,21 @@ msgstr "đã xem %d%%"
 
 msgid "weather settings (city)"
 msgstr "cài đặt thời tiết (thành phố)"
+
+msgid "• With the HeadE2 InfoBar, the second info bar (OK twice) takes the HeadE2 style too, on images that draw it only from the skin (OpenPLi): programme now and next with their full description."
+msgstr ""
+
+#~ msgid "Install"
+#~ msgstr "cài đặt"
+
+#~ msgid "OAWeather not installed"
+#~ msgstr "OAWeather chưa được cài đặt"
+
+#~ msgid "Remove"
+#~ msgstr "Xóa"
+
+#~ msgid "Use"
+#~ msgstr "sử dụng"
+
+#~ msgid "day"
+#~ msgstr "ngày"

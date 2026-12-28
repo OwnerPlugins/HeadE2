@@ -319,6 +319,9 @@ msgstr ""
 msgid "Green"
 msgstr ""
 
+msgid "Gusts"
+msgstr ""
+
 msgid "Hard disk or USB (kept after a restart)"
 msgstr ""
 
@@ -445,10 +448,7 @@ msgstr ""
 msgid "Information pages"
 msgstr ""
 
-msgid "Install"
-msgstr ""
-
-msgid "Install OAWeather from Plugins > Download plugins to see the weather."
+msgid "Install OAWeather or the Weather plugin (MSN) from Plugins > Download plugins to see the weather."
 msgstr ""
 
 msgid "Installed"
@@ -562,7 +562,7 @@ msgstr ""
 msgid "Music"
 msgstr ""
 
-msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
+msgid "Needs a weather plugin (Plugins › Download plugins): OAWeather, or the Weather plugin (MSN) on OpenPLi.\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Next days: LEFT / RIGHT choose the day. With OAWeather, under it the forecast hour by hour.\n• OK: the full weather plugin. BLUE: weather settings (city)."
 msgstr ""
 
 msgid "Network"
@@ -578,6 +578,9 @@ msgid "News"
 msgstr ""
 
 msgid "Next"
+msgstr ""
+
+msgid "Next 24 hours"
 msgstr ""
 
 msgid "Next broadcasts"
@@ -613,6 +616,9 @@ msgstr ""
 msgid "No timers"
 msgstr ""
 
+msgid "No weather plugin installed"
+msgstr ""
+
 msgid "Not installed"
 msgstr ""
 
@@ -620,9 +626,6 @@ msgid "Nothing found. GREEN for a new search."
 msgstr ""
 
 msgid "Nov"
-msgstr ""
-
-msgid "OAWeather not installed"
 msgstr ""
 
 msgid "OK open   ·   EXIT close"
@@ -661,6 +664,9 @@ msgstr ""
 msgid "On now"
 msgstr ""
 
+msgid "Online update is paused for now."
+msgstr ""
+
 msgid "Open the HeadE2 home"
 msgstr ""
 
@@ -692,6 +698,9 @@ msgid "Posters on recordings"
 msgstr ""
 
 msgid "Power"
+msgstr ""
+
+msgid "Pressure"
 msgstr ""
 
 msgid "Programme details"
@@ -740,9 +749,6 @@ msgid "Reminder notice (minutes before)"
 msgstr ""
 
 msgid "Reminders"
-msgstr ""
-
-msgid "Remove"
 msgstr ""
 
 msgid "Remove reminder"
@@ -976,6 +982,9 @@ msgstr ""
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr ""
 
+msgid "UV index"
+msgstr ""
+
 msgid "Update HeadE2 from %s to %s?"
 msgstr ""
 
@@ -983,9 +992,6 @@ msgid "Update available"
 msgstr ""
 
 msgid "Updating HeadE2"
-msgstr ""
-
-msgid "Use"
 msgstr ""
 
 msgid "Version %s"
@@ -1060,7 +1066,10 @@ msgstr ""
 msgid "confirm"
 msgstr ""
 
-msgid "day"
+msgid "day / hour"
+msgstr ""
+
+msgid "days / hours"
 msgstr ""
 
 msgid "delete"
@@ -1100,6 +1109,9 @@ msgid "n/a"
 msgstr ""
 
 msgid "new search"
+msgstr ""
+
+msgid "next / previous programme"
 msgstr ""
 
 msgid "next day"
@@ -1151,5 +1163,8 @@ msgid "watched %d%%"
 msgstr ""
 
 msgid "weather settings (city)"
+msgstr ""
+
+msgid "• With the HeadE2 InfoBar, the second info bar (OK twice) takes the HeadE2 style too, on images that draw it only from the skin (OpenPLi): programme now and next with their full description."
 msgstr ""
 

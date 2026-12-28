@@ -20,10 +20,11 @@ from .log import print_exc
 
 from Components.ActionMap import ActionMap
 from Components.Label import Label
-from Components.Sources.List import List
+from .compat import List
 from Components.Sources.StaticText import StaticText
 from Screens.Screen import Screen
 
+from .compat import fixSkin
 from . import _
 from .data import pluginEntries
 from .home import resolutionName
@@ -62,7 +63,7 @@ def buildSkin():
 class HeadE2Plugins(Screen):
     def __init__(self, session):
         registerFonts()
-        self.skin = buildSkin()
+        self.skin = fixSkin(buildSkin())
         Screen.__init__(self, session)
         self.skinName = "HeadE2Plugins"
         self.setTitle(_("Apps and plugins"))
@@ -146,13 +147,8 @@ class HeadE2Plugins(Screen):
                 print_exc()
 
     def packageAction(self, mode):
-        from Screens.PluginBrowser import PackageAction
-        self.session.openWithCallback(
-            lambda *args: self.buildList(),
-            PackageAction,
-            getattr(
-                PackageAction,
-                mode))
+        from .compat import openPackageAction
+        openPackageAction(self.session, mode, lambda *args: self.buildList())
 
     def keyRemove(self):
         self.packageAction("MODE_REMOVE")

@@ -21,16 +21,17 @@ from .log import print_exc
 
 from enigma import ePicLoad, eTimer, getDesktop
 
-from Components.ActionMap import ActionMap
+from .compat import ActionMap
 from Components.Label import Label
 from Components.Pixmap import Pixmap
 from Components.ProgressBar import ProgressBar
 from Components.Renderer.Picon import getPiconName
-from Components.Sources.List import List
+from .compat import List
 from Screens.MessageBox import MessageBox
 from Screens.Screen import Screen
 from Tools.LoadPixmap import LoadPixmap
 
+from .compat import fixSkin
 from . import PLUGIN_PATH, _
 from .data import Weather, bouquetChannels, bouquetRoot, currentEvents, currentService, dateText, lookupEvents
 from .settings import cfg, debug
@@ -143,7 +144,7 @@ def buildSkin():
         <widget name="description" position="96,394" size="1150,150" font="{FONT_REGULAR};26" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" zPosition="2" />
         <widget name="next" position="96,556" size="1300,36" font="{FONT_REGULAR};23" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" zPosition="2" />
         <widget name="poster" position="1520,140" size="300,450" zPosition="2" />
-        <widget source="tiles" render="Listbox" position="80,632" size="1760,200" listOrientation="horizontal" itemWidth="196" itemHeight="186" backgroundColor="{e2(T.BG)}" backgroundColorSelected="{e2(T.BG)}" selectionPixmap="{ringPath('tile')}" scrollbarMode="showNever"{zoom} zPosition="3">
+        <widget source="tiles" render="Listbox" position="78,632" size="1764,200" listOrientation="horizontal" itemWidth="196" itemHeight="186" backgroundColor="{e2(T.BG)}" backgroundColorSelected="{e2(T.BG)}" selectionPixmap="{ringPath('tile')}" scrollbarMode="showNever"{zoom} zPosition="3">
             <template name="Default" fonts="{FONT_SEMI};21" itemWidth="196" itemHeight="186">
                 <mode name="default">
                     <pixmap index="Background" position="8,8" size="180,170" alpha="blend" scale="scale" />
@@ -173,7 +174,7 @@ def buildSkin():
 class HeadE2Home(Screen):
     def __init__(self, session, hooks):
         registerFonts()
-        self.skin = buildSkin()
+        self.skin = fixSkin(buildSkin())
         Screen.__init__(self, session)
         self.skinName = "HeadE2Home"
         self.setTitle("HeadE2")
@@ -261,6 +262,8 @@ class HeadE2Home(Screen):
         self.onLayoutFinish.append(self.layoutFinished)
         self.onExecBegin.append(self.backOnTop)
         self.onClose.append(self.cleanup)
+        self.weather.watch(self.refreshWeather)
+        self.onClose.append(lambda: self.weather.unwatch(self.refreshWeather))
         self.firstExec = True
 
     def layoutFinished(self):
@@ -457,7 +460,7 @@ class HeadE2Home(Screen):
             self.fillLive()
 
     def refreshHero(self):
-        if self.closing:
+        if getattr(self, "closing", True):
             return
         try:
             ref, refString, name, number = currentService(self.session)
@@ -525,7 +528,7 @@ class HeadE2Home(Screen):
     # TMDB images.
     #
     def artReady(self, posterFile, backdropFile, vote):
-        if self.closing:
+        if getattr(self, "closing", True):
             return
         debug(f"Art poster={posterFile} backdrop={backdropFile} vote={vote}")
         if posterFile:
@@ -549,7 +552,7 @@ class HeadE2Home(Screen):
         self.showDecoded(self.backdropLoad, self["backdrop"])
 
     def showDecoded(self, picLoad, widget):
-        if self.closing:
+        if getattr(self, "closing", True):
             return
         pointer = picLoad.getData()
         if pointer is not None:
@@ -642,7 +645,8 @@ class HeadE2Home(Screen):
             self.session.openWithCallback(
                 self.subClosed, HeadE2Recordings, self.infobar)
         elif key == "media":
-            self.infobar.showMediaPlayer()
+            from .compat import openMediaPlayer
+            openMediaPlayer(self.session, self.infobar)
         elif key == "quick":
             from .quickpanel import HeadE2Quick
             self.session.openWithCallback(
@@ -720,11 +724,13 @@ def runAfterHome(hooks, result):
             setListMode(infobar.servicelist, isRadioRef(ref))
             infobar.selectAndStartService(ref, root)
         elif result == "epg":
-            infobar.EPGPressed()
+            from .compat import openClassicGuide
+            openClassicGuide(infobar)
         elif result == "movies":
             infobar.showMovies()
         elif result == "media":
-            infobar.showMediaPlayer()
+            from .compat import openMediaPlayer
+            openMediaPlayer(hooks.session, infobar)
         elif result == "classic":
             hooks.openClassicMenu()
         elif result == "classiclist":

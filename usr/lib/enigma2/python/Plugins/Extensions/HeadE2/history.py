@@ -156,9 +156,9 @@ class WatchHistory:
 def continueWatching(count=15):
     """Recordings started and not finished, last watched first: list of
     (eServiceReference, title, percent watched, minutes left)."""
-    try:
-        from Screens.InfoBarGenerics import resumePointCache
-    except ImportError:
+    from .compat import resumePoints
+    resumePointCache = resumePoints()
+    if not resumePointCache:
         return []
     items = []
     for key, entry in sorted(resumePointCache.items(

@@ -310,6 +310,9 @@ msgstr "الذهب"
 msgid "Green"
 msgstr "أخضر"
 
+msgid "Gusts"
+msgstr ""
+
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "القرص الصلب أو USB (يتم الاحتفاظ به بعد إعادة التشغيل)"
 
@@ -436,11 +439,8 @@ msgstr "قائمة المعلومات: جهاز الاستقبال، الصور�
 msgid "Information pages"
 msgstr "صفحات المعلومات"
 
-msgid "Install"
-msgstr "ثَبَّتَ"
-
-msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr "قم بتثبيت OAWeather من المكونات الإضافية > قم بتنزيل المكونات الإضافية لمعرفة الطقس."
+msgid "Install OAWeather or the Weather plugin (MSN) from Plugins > Download plugins to see the weather."
+msgstr ""
 
 msgid "Installed"
 msgstr "تم التثبيت"
@@ -553,8 +553,8 @@ msgstr "أفلام"
 msgid "Music"
 msgstr "موسيقى"
 
-msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
-msgstr "يحتاج إلى البرنامج المساعد OAWeather (المكونات الإضافية › تنزيل المكونات الإضافية).\n\n• الآن: درجة الحرارة، الظروف، الرطوبة، الرياح.\n• ستة أيام: يسار / يمين، اختر اليوم، وتحته التوقعات ساعة بساعة.\n• موافق: البرنامج المساعد الكامل لـ OAWeather. الأزرق: إعدادات الطقس (المدينة، الخدمة)."
+msgid "Needs a weather plugin (Plugins › Download plugins): OAWeather, or the Weather plugin (MSN) on OpenPLi.\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Next days: LEFT / RIGHT choose the day. With OAWeather, under it the forecast hour by hour.\n• OK: the full weather plugin. BLUE: weather settings (city)."
+msgstr ""
 
 msgid "Network"
 msgstr "شبكة"
@@ -570,6 +570,9 @@ msgstr "أخبار"
 
 msgid "Next"
 msgstr "التالي"
+
+msgid "Next 24 hours"
+msgstr ""
 
 msgid "Next broadcasts"
 msgstr "البث القادم"
@@ -604,6 +607,9 @@ msgstr "لا توجد تسجيلات"
 msgid "No timers"
 msgstr "لا توقيت"
 
+msgid "No weather plugin installed"
+msgstr ""
+
 msgid "Not installed"
 msgstr "غير مثبت"
 
@@ -612,9 +618,6 @@ msgstr "لم يتم العثور على شيء. اللون الأخضر لبحث
 
 msgid "Nov"
 msgstr "نوفمبر"
-
-msgid "OAWeather not installed"
-msgstr "OAWeather غير مثبت"
 
 msgid "OK open   ·   EXIT close"
 msgstr "موافق مفتوح · إغلاق الخروج"
@@ -652,6 +655,9 @@ msgstr "على الهواء · متبقي %d دقيقة"
 msgid "On now"
 msgstr "الآن"
 
+msgid "Online update is paused for now."
+msgstr ""
+
 msgid "Open the HeadE2 home"
 msgstr "افتح الصفحة الرئيسية HeadE2"
 
@@ -684,6 +690,9 @@ msgstr "الملصقات على التسجيلات"
 
 msgid "Power"
 msgstr "قوة"
+
+msgid "Pressure"
+msgstr ""
 
 msgid "Programme details"
 msgstr "تفاصيل البرنامج"
@@ -732,9 +741,6 @@ msgstr "إشعار تذكير (قبل دقائق)"
 
 msgid "Reminders"
 msgstr "تذكيرات"
-
-msgid "Remove"
-msgstr "يزيل"
 
 msgid "Remove reminder"
 msgstr "إزالة التذكير"
@@ -967,6 +973,9 @@ msgstr "الموالفات والمسح الضوئي"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "يقوم بتشغيل واجهة HeadE2 أو إيقاف تشغيلها. عند إيقاف التشغيل، يعمل كل مفتاح كما هو الحال في OpenATV القياسي."
 
+msgid "UV index"
+msgstr ""
+
 msgid "Update HeadE2 from %s to %s?"
 msgstr "هل تريد تحديث HeadE2 من %s إلى %s؟"
 
@@ -975,9 +984,6 @@ msgstr "التحديث متاح"
 
 msgid "Updating HeadE2"
 msgstr "تحديث HeadE2"
-
-msgid "Use"
-msgstr "استخدم"
 
 msgid "Version %s"
 msgstr "الإصدار %s"
@@ -1051,8 +1057,11 @@ msgstr "يغلق"
 msgid "confirm"
 msgstr "يتأكد"
 
-msgid "day"
-msgstr "يوم"
+msgid "day / hour"
+msgstr ""
+
+msgid "days / hours"
+msgstr ""
 
 msgid "delete"
 msgstr "يمسح"
@@ -1092,6 +1101,9 @@ msgstr "غير متوفر"
 
 msgid "new search"
 msgstr "بحث جديد"
+
+msgid "next / previous programme"
+msgstr ""
 
 msgid "next day"
 msgstr "في اليوم التالي"
@@ -1143,3 +1155,21 @@ msgstr "تمت المشاهدة %d%%"
 
 msgid "weather settings (city)"
 msgstr "إعدادات الطقس (المدينة)"
+
+msgid "• With the HeadE2 InfoBar, the second info bar (OK twice) takes the HeadE2 style too, on images that draw it only from the skin (OpenPLi): programme now and next with their full description."
+msgstr ""
+
+#~ msgid "Install"
+#~ msgstr "ثَبَّتَ"
+
+#~ msgid "OAWeather not installed"
+#~ msgstr "OAWeather غير مثبت"
+
+#~ msgid "Remove"
+#~ msgstr "يزيل"
+
+#~ msgid "Use"
+#~ msgstr "استخدم"
+
+#~ msgid "day"
+#~ msgstr "يوم"

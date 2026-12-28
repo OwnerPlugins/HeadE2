@@ -22,20 +22,40 @@ items, conditions, plugin entries, PIN protection, sorting) and changes only
 the look.  Sub-menus are opened by Menu with self.__class__, so every level
 below the first one is a card grid too.
 """
+from .theme import themedImagePath, FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, e2, iconPath, loadPixmap, registerFonts
+from . import theme as T
+from .ui import footer, header
+from .home import resolutionName
+from . import _
+from .compat import fixSkin
 from .log import print_exc
 
 from Components.ActionMap import HelpableActionMap
+EGAMI_MENU = False
 try:
+    # OpenATV / OE-Alliance.
     from Screens.Menu import MENU_DESCRIPTION, MENU_IMAGE, MENU_KEY, MENU_MODULE, MENU_TEXT, MENU_WEIGHT, MenuHorizontal, WIDGET_DESCRIPTION, WIDGET_TEXT, findMenu
-# Older images (OpenATV 7.x...): the classic menus are used instead.
+    NATIVE_MENU = True
 except ImportError:
-    MenuHorizontal = None
-
-from . import _
-from .home import resolutionName
-from .ui import footer, header
-from . import theme as T
-from .theme import themedImagePath, FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, e2, iconPath, loadPixmap, registerFonts
+    NATIVE_MENU = False
+    from .compat import NATIVE_TEMPLATES, TEMPLATE_CHECK
+    if TEMPLATE_CHECK.get("EGAMI"):
+        # EGAMI: the OpenATV Menu of before MenuHorizontal (same columns, setMenuList, findMenu).
+        # HeadE2MenuGridEgami makes it a card grid; the cards are drawn by
+        # HeadE2 (HeadE2Template).
+        try:
+            from Screens.Menu import MENU_DESCRIPTION, MENU_IMAGE, MENU_KEY, MENU_MODULE, MENU_TEXT, MENU_WEIGHT, WIDGET_DESCRIPTION, WIDGET_TEXT, findMenu
+            from Screens.Menu import Menu as MenuHorizontal
+            EGAMI_MENU = True
+        except ImportError:
+            MenuHorizontal = None
+    elif NATIVE_TEMPLATES:
+        # Older OpenATV (7.x): no grid menu, the classic menus are used
+        # instead.
+        MenuHorizontal = None
+    else:
+        # OpenPLi: classic Menu, menu.xml read here (see HeadE2MenuGridPli).
+        from Screens.Menu import Menu as MenuHorizontal
 
 
 def buildSkin():
@@ -67,11 +87,41 @@ def buildSkin():
     </screen>"""
 
 
-class HeadE2MenuGrid(MenuHorizontal or object):
+class MenuGridActions:
+    """HeadE2 screens for some menu.xml items, for both versions of the grid."""
+
+    def headE2Action(self, key):
+        """menu.xml items that open a screen HeadE2 has its own version of."""
+        from .hooks import hookManager
+        from .settings import cfg
+        infobar = hookManager.infobar
+        if not cfg.enabled.value or infobar is None:
+            return None
+        if key == "plugin_selection" and cfg.pluginKey.value:
+            return hookManager.onPlugins
+        if key == "movie_selection" and cfg.recordingsKey.value:
+            from .recordings import HeadE2Recordings
+            return lambda: self.session.openWithCallback(
+                self.headE2Closed, HeadE2Recordings, infobar)
+        if key == "timer_edit" and cfg.timersKey.value:
+            from .timers import HeadE2Timers
+            return lambda: self.session.openWithCallback(
+                self.headE2Closed, HeadE2Timers)
+        return None
+
+    def headE2Closed(self, result=None):
+        """A recording to play or a classic list to open: close the menus first, then run it."""
+        if result and result != "zapped":
+            from .hooks import hookManager
+            self.close(True)
+            hookManager.runLater(result)
+
+
+class HeadE2MenuGrid(MenuGridActions, MenuHorizontal or object):
     def __init__(self, session, parentMenu, PluginLanguageDomain=None):
         from Components.Label import Label
         registerFonts()
-        self.skin = buildSkin()
+        self.skin = fixSkin(buildSkin())
         self.cardBackground = loadPixmap(themedImagePath("card_menu"))
         MenuHorizontal.__init__(
             self, session, parentMenu, PluginLanguageDomain)
@@ -110,32 +160,6 @@ class HeadE2MenuGrid(MenuHorizontal or object):
                     self.cardBackground))
         self["menu"].setList(menu)
 
-    def headE2Action(self, key):
-        """menu.xml items that open a screen HeadE2 has its own version of."""
-        from .hooks import hookManager
-        from .settings import cfg
-        infobar = hookManager.infobar
-        if not cfg.enabled.value or infobar is None:
-            return None
-        if key == "plugin_selection" and cfg.pluginKey.value:
-            return hookManager.onPlugins
-        if key == "movie_selection" and cfg.recordingsKey.value:
-            from .recordings import HeadE2Recordings
-            return lambda: self.session.openWithCallback(
-                self.headE2Closed, HeadE2Recordings, infobar)
-        if key == "timer_edit" and cfg.timersKey.value:
-            from .timers import HeadE2Timers
-            return lambda: self.session.openWithCallback(
-                self.headE2Closed, HeadE2Timers)
-        return None
-
-    def headE2Closed(self, result=None):
-        """A recording to play or a classic list to open: close the menus first, then run it."""
-        if result and result != "zapped":
-            from .hooks import hookManager
-            self.close(True)
-            hookManager.runLater(result)
-
     def selectionChanged(self):
         current = self["menu"].getCurrent()
         if current:
@@ -148,6 +172,199 @@ class HeadE2MenuGrid(MenuHorizontal or object):
                         current[5], "hidden") else _("Hide"))
             else:
                 self["key_yellow"].setText("")
+
+
+if not NATIVE_MENU and not EGAMI_MENU and MenuHorizontal is not None:
+    from Components.ActionMap import ActionMap
+    from Components.Label import Label
+    from Components.Sources.StaticText import StaticText
+    from Screens.Menu import Menu, mdom
+    from Tools.BoundFunction import boundFunction
+
+    from .compat import List
+
+    def findMenu(key):  # noqa: F811 - OpenPLi has none
+        for menu in mdom.getroot().iter("menu"):
+            if menu.get("key") == key:
+                return menu
+        return None
+
+    class HeadE2MenuGridPli(MenuGridActions, Menu):
+        """The same card grid on OpenPLi's Menu: menu.xml items, conditions, plugins,
+        PIN protection and sorting stay those of the image."""
+
+        def __init__(self, session, parentMenu, PluginLanguageDomain=None):
+            registerFonts()
+            self.skin = fixSkin(buildSkin())
+            self.cardBackground = loadPixmap(themedImagePath("card_menu"))
+            Menu.__init__(self, session, parentMenu, PluginLanguageDomain)
+            self.skinName = ["HeadE2MenuGrid"]
+            self["current"] = Label("")
+            if "description" not in self:
+                self["description"] = StaticText("")
+            self["navigationActions"] = ActionMap(["DirectionActions"], {
+                "up": lambda: self["menu"].goLineUp(),
+                "down": lambda: self["menu"].goLineDown(),
+                "left": lambda: self["menu"].goLeft(),
+                "right": lambda: self["menu"].goRight(),
+            }, prio=-1)
+            self["menu"].onSelectionChanged.append(self.selectionChanged)
+            self.onLayoutFinish.append(self.selectionChanged)
+
+        def createMenuList(self, showNumericHelp=False):
+            if not getattr(self["menu"], "indexNames", None):
+                self["menu"] = List(
+                    [],
+                    indexNames={
+                        "Text": 0,
+                        "Description": 4,
+                        "Image": 6})
+            Menu.createMenuList(self, showNumericHelp)
+            # Same first columns as Menu (text, function, key, weight, description,
+            # image), then the HeadE2 icon, the number and the card background.
+            self.list = [
+                self.card(
+                    entry, number) for number, entry in enumerate(
+                    self.list, start=1)]
+            self["menu"].setList(self.list)
+
+        def card(self, entry, number):
+            entry = tuple(entry) + (None,) * max(0, 6 - len(entry))
+            text, function, key, weight, description, image = entry[:6]
+            function = self.headE2Action(key) or self.subMenu(function)
+            icon = loadPixmap(iconPath(key, "chips")) if key else None
+            return (
+                text,
+                function,
+                key,
+                weight,
+                description or "",
+                image,
+                icon,
+                str(number),
+                self.cardBackground)
+
+        def subMenu(self, function):
+            """Menu opens its sub-menus with Menu itself: here they are card grids too."""
+            if isinstance(function, boundFunction) and len(
+                    function.args) > 1 and function.args[1] is Menu:
+                args = list(function.args)
+                args[1] = self.__class__
+                return boundFunction(function.fnc, *args, **function.kwargs)
+            return function
+
+        def selectionChanged(self):
+            current = self["menu"].getCurrent()
+            self["current"].setText(current[0] if current else "")
+            self["description"].setText(
+                current[4] if current and current[4] else "")
+
+    HeadE2MenuGrid = HeadE2MenuGridPli  # noqa: F811
+
+
+if EGAMI_MENU:
+    from Components.ActionMap import ActionMap
+    from Components.Label import Label
+    from Components.Sources.StaticText import StaticText
+    from Tools.BoundFunction import boundFunction
+
+    from .compat import List
+
+    class HeadE2MenuGridEgami(MenuGridActions, MenuHorizontal):
+        """The card grid on EGAMI's Menu (OpenATV's of before MenuHorizontal): menu.xml items,
+        conditions, plugins, PIN protection and sorting stay those of the image."""
+
+        INDEX_NAMES = {
+            "NumberText": 0,
+            "Image": 1,
+            "Number": 2,
+            "Text": 3,
+            "Description": 4,
+            "Key": 5,
+            "Weight": 6}
+
+        def __init__(self, session, parentMenu, PluginLanguageDomain=None):
+            registerFonts()
+            self.skin = fixSkin(buildSkin())
+            self.cardBackground = loadPixmap(themedImagePath("card_menu"))
+            MenuHorizontal.__init__(
+                self, session, parentMenu, PluginLanguageDomain)
+            self.skinName = ["HeadE2MenuGrid"]
+            self["current"] = Label("")
+            if "description" not in self:
+                self["description"] = StaticText("")
+            self["navigationActions"] = ActionMap(["DirectionActions"], {
+                "up": lambda: self["menu"].goLineUp(),
+                "down": lambda: self["menu"].goLineDown(),
+                "left": lambda: self["menu"].goLeft(),
+                "right": lambda: self["menu"].goRight(),
+            }, prio=-1)
+            self.onLayoutFinish.append(self.selectionChanged)
+
+        def headE2List(self):
+            """The menu list as HeadE2's List (HeadE2Template draws it): once, before the first fill."""
+            if not isinstance(self.get("menu"), List):
+                menu = List([], indexNames=self.INDEX_NAMES)
+                menu.onSelectionChanged.append(self.selectionChanged)
+                self["menu"] = menu
+
+        def createMenuList(self, *args, **kwargs):
+            self.headE2List()
+            return MenuHorizontal.createMenuList(self, *args, **kwargs)
+
+        def getMenuEntryImage(self, key, *args):
+            return loadPixmap(iconPath(key, "chips"))
+
+        def setMenuList(self, menuList):
+            # Same columns as Menu.setMenuList plus the card background at
+            # index 8.
+            self.headE2List()
+            menu = []
+            for number, entry in enumerate(menuList, start=1):
+                menu.append(
+                    (entry[MENU_TEXT],
+                     entry[MENU_IMAGE],
+                        str(number),
+                        entry[MENU_TEXT],
+                        entry[MENU_DESCRIPTION],
+                        entry[MENU_KEY],
+                        entry[MENU_WEIGHT],
+                        self.headE2Action(
+                        entry[MENU_KEY]) or self.subMenu(
+                        entry[MENU_MODULE]),
+                        self.cardBackground))
+            self["menu"].setList(menu)
+
+        def subMenu(self, function):
+            """Menu opens its sub-menus with Menu itself: here they are card grids too."""
+            if isinstance(
+                    function, boundFunction) and len(
+                    function.args) > 1 and function.args[1] is MenuHorizontal:
+                args = list(function.args)
+                args[1] = self.__class__
+                return boundFunction(function.fnc, *args, **function.kwargs)
+            return function
+
+        def selectionChanged(self):
+            menu = self.get("menu")
+            current = menu.getCurrent() if menu is not None else None
+            if "current" in self:
+                self["current"].setText(
+                    current[WIDGET_TEXT] if current else "")
+            if "description" in self:
+                self["description"].setText(
+                    (current[WIDGET_DESCRIPTION] or "") if current else "")
+            if "key_yellow" in self and getattr(
+                    self,
+                    "sortMode",
+                    False) and current and hasattr(
+                    self,
+                    "subMenuSort"):
+                self["key_yellow"].setText(
+                    _("Show") if self.subMenuSort.getConfigValue(
+                        current[5], "hidden") else _("Hide"))
+
+    HeadE2MenuGrid = HeadE2MenuGridEgami  # noqa: F811
 
 
 def openMenuGrid(session, key):

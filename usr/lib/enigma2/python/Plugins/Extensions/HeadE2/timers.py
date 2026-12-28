@@ -22,11 +22,12 @@ from .log import print_exc
 from Components.ActionMap import ActionMap
 from Components.Label import Label
 from Components.Renderer.Picon import getPiconName
-from Components.Sources.List import List
+from .compat import List
 from Components.Sources.StaticText import StaticText
 from Screens.Screen import Screen
 from Tools.LoadPixmap import LoadPixmap
 
+from .compat import fixSkin
 from . import _
 from . import theme as T
 from .actions import removeTimer
@@ -85,7 +86,7 @@ STATE_COLORS = {
 class HeadE2Timers(Screen):
     def __init__(self, session):
         registerFonts()
-        self.skin = buildSkin()
+        self.skin = fixSkin(buildSkin())
         Screen.__init__(self, session)
         self.skinName = "HeadE2Timers"
         self.setTitle(_("Timers"))
@@ -214,8 +215,8 @@ class HeadE2Timers(Screen):
         if getattr(timer, "external", False):
             self.close("classicTimers")
             return
-        from Screens.Timers import RecordTimerEdit
-        self.session.openWithCallback(self.edited, RecordTimerEdit, timer)
+        from .compat import timerEditScreen
+        self.session.openWithCallback(self.edited, timerEditScreen(), timer)
 
     def edited(self, result):
         if not result or isinstance(result, bool) or not result[0]:

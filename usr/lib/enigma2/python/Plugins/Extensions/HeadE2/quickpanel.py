@@ -21,9 +21,10 @@ from .log import print_exc
 from Components.ActionMap import ActionMap
 from Components.config import config
 from Components.Label import Label
-from Components.Sources.List import List
+from .compat import List
 from Screens.Screen import Screen
 
+from .compat import fixSkin
 from . import _
 from . import theme as T
 from .home import resolutionName
@@ -65,7 +66,7 @@ def buildSkin():
 class HeadE2Quick(Screen):
     def __init__(self, session, infobar):
         registerFonts()
-        self.skin = buildSkin()
+        self.skin = fixSkin(buildSkin())
         Screen.__init__(self, session)
         self.skinName = "HeadE2Quick"
         self.setTitle(_("Quick settings"))
@@ -95,7 +96,11 @@ class HeadE2Quick(Screen):
     def value(self, key):
         try:
             if key == "aspect":
-                return config.av.aspect.getText()
+                # OpenPLi's toggle changes the 16:9 policy (see
+                # compat.toggleAspectRatio).
+                setting = config.av.aspect if hasattr(
+                    self.infobar, "toggleAspectRatio") else config.av.policy_169
+                return setting.getText()
             if key == "sleep":
                 timer = self.session.nav.SleepTimer if hasattr(
                     self.session.nav, "SleepTimer") else None
@@ -130,18 +135,20 @@ class HeadE2Quick(Screen):
             elif key == "subtitles":
                 infobar.subtitleSelection()
             elif key == "aspect":
-                infobar.toggleAspectRatio()
+                from .compat import toggleAspectRatio
+                toggleAspectRatio(self.session, infobar)
                 self.refresh()
             elif key == "sleep":
-                infobar.openSleepTimer()
+                from .compat import openSleepTimer
+                openSleepTimer(self.session, infobar)
             elif key == "record":
                 # The opener starts it once this panel has closed.
                 self.close("record")
             elif key == "video":
-                from Screens.VideoMode import VideoSetup
-                self.session.open(VideoSetup)
+                from .compat import openVideoSettings
+                openVideoSettings(self.session)
             elif key == "info":
-                from Screens.Information import InformationService
-                self.session.open(InformationService)
+                from .compat import openServiceInformation
+                openServiceInformation(self.session)
         except Exception:
             print_exc()

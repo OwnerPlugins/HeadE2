@@ -25,17 +25,19 @@ from .log import log, print_exc
 
 from enigma import ePicLoad, eServiceCenter, eServiceReference, eTimer
 
-from Components.ActionMap import ActionMap, NumberActionMap
-from ServiceReference import serviceRefAppendPath
+from Components.ActionMap import NumberActionMap
+from .compat import ActionMap
+from .compat import listTypesRef, serviceRefAppendPath
 from Components.Label import Label
 from Components.Pixmap import Pixmap
 from Components.ProgressBar import ProgressBar
 from Components.Renderer.Picon import getPiconName
-from Components.Sources.List import List
+from .compat import List
 from Components.Sources.StaticText import StaticText
 from Screens.Screen import Screen
 from Tools.LoadPixmap import LoadPixmap
 
+from .compat import fixSkin
 from . import _, tmdb
 from .data import lookupEvents
 from .settings import cfg
@@ -197,7 +199,7 @@ class HeadE2Channels(Screen):
 
     def __init__(self, session, infobar, path=None, radio=None):
         registerFonts()
-        self.skin = buildSkin()
+        self.skin = fixSkin(buildSkin())
         Screen.__init__(self, session)
         self.skinName = "HeadE2Channels"
         self.infobar = infobar
@@ -206,7 +208,7 @@ class HeadE2Channels(Screen):
         self.radio = listRadio if radio is None else bool(radio)
         self.root, typesRef = modeRoots(
             self.radio) if self.radio != listRadio else (
-            servicelist.bouquet_root, servicelist.service_types_ref)
+            servicelist.bouquet_root, listTypesRef(servicelist, self.radio))
         self.path = list(
             path or (
                 servicelist.servicePath if self.radio == listRadio else None) or [
@@ -314,7 +316,8 @@ class HeadE2Channels(Screen):
         servicelist = self.infobar.servicelist
         self.radio = not self.radio
         if self.radio == isRadioMode(servicelist):
-            self.root, typesRef = servicelist.bouquet_root, servicelist.service_types_ref
+            self.root, typesRef = servicelist.bouquet_root, listTypesRef(
+                servicelist, self.radio)
             self.path = list(servicelist.servicePath or [self.root])
             if self.path[0] != self.root:
                 self.path.insert(0, self.root)
@@ -636,7 +639,10 @@ class HeadE2Channels(Screen):
                 poster))
 
     def posterReady(self, title, posterFile):
-        if self.closing or title != self.posterTitle or not posterFile:
+        if getattr(
+            self,
+            "closing",
+                True) or title != self.posterTitle or not posterFile:
             return
         try:
             size = self["poster"].instance.size()
@@ -647,7 +653,7 @@ class HeadE2Channels(Screen):
             print_exc()
 
     def posterDecoded(self, picInfo=None):
-        if self.closing:
+        if getattr(self, "closing", True):
             return
         pointer = self.posterLoad.getData()
         if pointer is not None:
@@ -743,14 +749,8 @@ def isRadioMode(servicelist):
 
 def modeRoots(radio):
     """(bouquet root, service types reference) of the TV or radio channel list."""
-    from Components.config import config
-    from Screens import ChannelSelection as CS
-    multibouquet = config.usage.multibouquet.value
-    if radio:
-        return eServiceReference(
-            CS.multibouquet_radio_ref if multibouquet else CS.singlebouquet_radio_ref), CS.service_types_radio_ref
-    return eServiceReference(
-        CS.multibouquet_tv_ref if multibouquet else CS.singlebouquet_tv_ref), CS.service_types_tv_ref
+    from .compat import bouquetRoot, serviceTypesRef
+    return bouquetRoot(radio), serviceTypesRef(radio)
 
 
 def isRadioRef(ref):

@@ -32,10 +32,11 @@ def addTimer(session, refString, event, zap=False, callback=None):
     zap=True creates a reminder (zap timer) instead of a recording.
     """
     try:
-        from RecordTimer import RecordTimerEntry, parseEvent
+        from RecordTimer import RecordTimerEntry
         from ServiceReference import ServiceReference
         from Components.UsageConfig import preferredTimerPath
-        from Screens.Timers import RecordTimerEdit
+        from .compat import parseEvent, timerEditScreen
+        RecordTimerEdit = timerEditScreen()
     except Exception:
         print_exc()
         return
@@ -53,7 +54,7 @@ def addTimer(session, refString, event, zap=False, callback=None):
         *
         parseEvent(
             epgEvent,
-            isZapTimer=zap),
+            zap),
         checkOldTimers=True,
         dirname=preferredTimerPath(),
         justplay=zap)
@@ -147,6 +148,21 @@ def zapToService(infobar, refString):
     return False
 
 
+def playMovie(infobar, ref):
+    """Starts a recording or a video file through the info bar.  OpenATV's movieSelected has
+    fromMovieSelection (False: not opened from the movie list); OpenPLi's takes the service only."""
+    try:
+        from inspect import signature
+        extra = "fromMovieSelection" in signature(
+            infobar.movieSelected).parameters
+    except (TypeError, ValueError):
+        extra = False
+    if extra:
+        infobar.movieSelected(ref, fromMovieSelection=False)
+    else:
+        infobar.movieSelected(ref)
+
+
 def runResult(infobar, result):
     """Runs what a HeadE2 screen asked for once it has closed.
 
@@ -158,7 +174,7 @@ def runResult(infobar, result):
     try:
         if isinstance(result, tuple) and result[0] == "play":
             infobar.lastservice = infobar.session.nav.getCurrentlyPlayingServiceOrGroup()
-            infobar.movieSelected(result[1], fromMovieSelection=False)
+            playMovie(infobar, result[1])
         elif result == "classicMovies":
             from .hooks import hookManager
             hookManager.callOriginalMethod("showMovies")

@@ -310,6 +310,9 @@ msgstr "সোনা"
 msgid "Green"
 msgstr "সবুজ"
 
+msgid "Gusts"
+msgstr ""
+
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "হার্ড ডিস্ক বা ইউএসবি (পুনরায় চালু করার পরে রাখা)"
 
@@ -436,11 +439,8 @@ msgstr "তথ্য মেনু: রিসিভার, ছবি, মেম�
 msgid "Information pages"
 msgstr "তথ্য পাতা"
 
-msgid "Install"
-msgstr "ইনস্টল করুন"
-
-msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr "প্লাগইন থেকে OAWeather ইনস্টল করুন > আবহাওয়া দেখতে প্লাগইন ডাউনলোড করুন।"
+msgid "Install OAWeather or the Weather plugin (MSN) from Plugins > Download plugins to see the weather."
+msgstr ""
 
 msgid "Installed"
 msgstr "ইনস্টল করা হয়েছে"
@@ -553,8 +553,8 @@ msgstr "সিনেমা"
 msgid "Music"
 msgstr "সঙ্গীত"
 
-msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
-msgstr "OAWeather প্লাগইন প্রয়োজন (প্লাগইন › প্লাগইন ডাউনলোড করুন)।\n\n• এখন: তাপমাত্রা, অবস্থা, অনুভূতি, আর্দ্রতা, বাতাস।\n• ছয় দিন: বাম/ডান দিন বেছে নিন, এর অধীনে ঘণ্টায় ঘণ্টার পূর্বাভাস।\n• ঠিক আছে: সম্পূর্ণ OAWeather প্লাগইন। নীল: আবহাওয়া সেটিংস (শহর, পরিষেবা)।"
+msgid "Needs a weather plugin (Plugins › Download plugins): OAWeather, or the Weather plugin (MSN) on OpenPLi.\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Next days: LEFT / RIGHT choose the day. With OAWeather, under it the forecast hour by hour.\n• OK: the full weather plugin. BLUE: weather settings (city)."
+msgstr ""
 
 msgid "Network"
 msgstr "নেটওয়ার্ক"
@@ -570,6 +570,9 @@ msgstr "খবর"
 
 msgid "Next"
 msgstr "পরবর্তী"
+
+msgid "Next 24 hours"
+msgstr ""
 
 msgid "Next broadcasts"
 msgstr "পরবর্তী সম্প্রচার"
@@ -604,6 +607,9 @@ msgstr "কোনো রেকর্ডিং নেই"
 msgid "No timers"
 msgstr "টাইমার নেই"
 
+msgid "No weather plugin installed"
+msgstr ""
+
 msgid "Not installed"
 msgstr "ইনস্টল করা হয়নি"
 
@@ -612,9 +618,6 @@ msgstr "কিছুই পাওয়া যায়নি। একটি �
 
 msgid "Nov"
 msgstr "নভেম্বর"
-
-msgid "OAWeather not installed"
-msgstr "OAWeather ইনস্টল করা নেই"
 
 msgid "OK open   ·   EXIT close"
 msgstr "ঠিক আছে খুলুন · বন্ধ প্রস্থান করুন"
@@ -652,6 +655,9 @@ msgstr "সম্প্রচারে · %d মিনিট বাকি"
 msgid "On now"
 msgstr "এখন চালু"
 
+msgid "Online update is paused for now."
+msgstr ""
+
 msgid "Open the HeadE2 home"
 msgstr "HeadE2 হোম খুলুন"
 
@@ -684,6 +690,9 @@ msgstr "রেকর্ডিং এর পোস্টার"
 
 msgid "Power"
 msgstr "শক্তি"
+
+msgid "Pressure"
+msgstr ""
 
 msgid "Programme details"
 msgstr "প্রোগ্রামের বিবরণ"
@@ -732,9 +741,6 @@ msgstr "অনুস্মারক বিজ্ঞপ্তি (মিনিট
 
 msgid "Reminders"
 msgstr "অনুস্মারক"
-
-msgid "Remove"
-msgstr "সরান"
 
 msgid "Remove reminder"
 msgstr "অনুস্মারক সরান"
@@ -967,6 +973,9 @@ msgstr "টিউনার এবং স্ক্যান"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "HeadE2 ইন্টারফেস চালু বা বন্ধ করে। বন্ধ থাকলে, প্রতিটি কী স্ট্যান্ডার্ড OpenATV-এর মতো কাজ করে।"
 
+msgid "UV index"
+msgstr ""
+
 msgid "Update HeadE2 from %s to %s?"
 msgstr "HeadE2 কে %s থেকে %s এ আপডেট করবেন?"
 
@@ -975,9 +984,6 @@ msgstr "আপডেট উপলব্ধ"
 
 msgid "Updating HeadE2"
 msgstr "আপডেট হচ্ছে HeadE2"
-
-msgid "Use"
-msgstr "ব্যবহার করুন"
 
 msgid "Version %s"
 msgstr "সংস্করণ %s"
@@ -1051,8 +1057,11 @@ msgstr "বন্ধ"
 msgid "confirm"
 msgstr "নিশ্চিত করুন"
 
-msgid "day"
-msgstr "দিন"
+msgid "day / hour"
+msgstr ""
+
+msgid "days / hours"
+msgstr ""
 
 msgid "delete"
 msgstr "মুছে ফেলুন"
@@ -1092,6 +1101,9 @@ msgstr ""
 
 msgid "new search"
 msgstr "নতুন অনুসন্ধান"
+
+msgid "next / previous programme"
+msgstr ""
 
 msgid "next day"
 msgstr "পরের দিন"
@@ -1143,3 +1155,21 @@ msgstr "%d%% দেখেছি"
 
 msgid "weather settings (city)"
 msgstr "আবহাওয়া সেটিংস (শহর)"
+
+msgid "• With the HeadE2 InfoBar, the second info bar (OK twice) takes the HeadE2 style too, on images that draw it only from the skin (OpenPLi): programme now and next with their full description."
+msgstr ""
+
+#~ msgid "Install"
+#~ msgstr "ইনস্টল করুন"
+
+#~ msgid "OAWeather not installed"
+#~ msgstr "OAWeather ইনস্টল করা নেই"
+
+#~ msgid "Remove"
+#~ msgstr "সরান"
+
+#~ msgid "Use"
+#~ msgstr "ব্যবহার করুন"
+
+#~ msgid "day"
+#~ msgstr "দিন"

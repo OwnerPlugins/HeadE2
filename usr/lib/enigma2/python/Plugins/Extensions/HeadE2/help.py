@@ -19,9 +19,10 @@
 from Components.ActionMap import ActionMap
 from Components.Label import Label
 from .ui import ScrollLabel
-from Components.Sources.List import List
+from .compat import List
 from Screens.Screen import Screen
 
+from .compat import fixSkin
 from . import _
 from . import theme as T
 from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, e2, iconPath, loadPixmap, registerFonts
@@ -88,10 +89,10 @@ def topics():
             "• OK on a channel or a programme on air: watch it. OK on a later programme: details, with Record and Reminder.\n"
             "• GREEN: new search. INFO: details.")),
         ("weather", _("Weather"), _(
-            "Needs the OAWeather plugin (Plugins › Download plugins).\n\n"
+            "Needs a weather plugin (Plugins › Download plugins): OAWeather, or the Weather plugin (MSN) on OpenPLi.\n\n"
             "• Now: temperature, conditions, feels like, humidity, wind.\n"
-            "• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n"
-            "• OK: the full OAWeather plugin. BLUE: weather settings (city, service).")),
+            "• Next days: LEFT / RIGHT choose the day. With OAWeather, under it the forecast hour by hour.\n"
+            "• OK: the full weather plugin. BLUE: weather settings (city).")),
         ("quick", _("Quick settings"), _(
             "A panel on the right, over the picture: audio track, subtitles, aspect ratio, sleep timer, record now, video settings, channel information.\n\n"
             "• Open it from the Quick card or assign it to a key in the hotkeys (HeadE2 quick settings).")),
@@ -110,7 +111,8 @@ def topics():
             "• Dialogs with HeadE2 look: messages and questions, lists of choices (also the extensions list on long BLUE), text input and the 'please wait' bar. Volume, mute and the pause / fast forward sign have their own option.\n"
             "• System screens with HeadE2 look: information, hotkeys, input devices, language, tuners and scans, plugin management, software update, flashing, backups, multiboot, network and mounts, devices, timers, softcam, scripts. They are made from the screens of your skin, so every function stays the same; each group (settings pages, information, network, devices, software, tuners, timers, softcam, plugins, other) can keep the skin's look. Classic menu with the skin's look: BLUE in the home opens the image's menu and its screens as the skin draws them.\n"
             "• Rows of the home, reminder minutes, TMDB key, image cache on hard disk or USB.\n"
-            "• In the settings: YELLOW themes to download, BLUE about and credits, INFO this guide.")),
+            "• In the settings: YELLOW themes to download, BLUE about and credits, INFO this guide.") + "\n" + _(
+            "• With the HeadE2 InfoBar, the second info bar (OK twice) takes the HeadE2 style too, on images that draw it only from the skin (OpenPLi): programme now and next with their full description.")),
         ("about", _("About and credits"), _(
             "Version, credits and licence: the About card in the home or BLUE in the HeadE2 settings.\n\n"
             "• Updates: the About screen says whether a newer version is on GitHub; GREEN checks again or installs it, then restarts the GUI. A minute after the box starts, HeadE2 also asks by itself when there is a new version (setting Check for updates at startup).\n"
@@ -147,7 +149,7 @@ def buildSkin():
 class HeadE2Help(Screen):
     def __init__(self, session, start=0):
         registerFonts()
-        self.skin = buildSkin()
+        self.skin = fixSkin(buildSkin())
         Screen.__init__(self, session)
         self.skinName = "HeadE2Help"
         self.setTitle(_("Help"))

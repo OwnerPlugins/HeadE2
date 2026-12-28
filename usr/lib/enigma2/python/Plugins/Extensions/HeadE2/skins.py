@@ -28,7 +28,8 @@ from xml.etree.ElementTree import fromstring, tostring
 from . import PLUGIN_PATH, _
 from . import theme as T
 from .settings import cfg
-from .screenlist import INFORMATION_SCREENS, SETTINGS_SCREENS
+from .compat import fixSkin
+from .screenlist import INFORMATION_SCREENS, PLI_RESTYLED_SCREENS, PLI_SETTINGS_SCREENS, SETTINGS_SCREENS
 from .ui import header
 from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, e2
 
@@ -45,6 +46,8 @@ _names = {}
 def screenNames(moduleName, className):
     """Every text written in the code of the screen class (and its bases): a superset of the
     names it creates (self["name"]).  None when the screen can't be read."""
+    if not moduleName:
+        return None  # Screen known only by its skin name (EGAMI panel).
     key = (moduleName, className)
     if key not in _names:
         def strings(code):
@@ -90,11 +93,39 @@ def screenHas(moduleName, className, widget):
                 code = getattr(member, "__code__", None)
                 if code is not None and widget in strings(code):
                     return True
-    except ImportError:
-        pass  # Screen (or plugin) not in this image.
+    except (ImportError, AttributeError):
+        # Screen (or plugin) not in this image (OpenPLi has other screen
+        # names).
+        pass
     except Exception:
         print_exc()
     return False
+
+
+def classMissing(moduleName, className):
+    """True when the module is in this image but the screen class is not (EGAMI and older
+    OpenATV have Screens.Information without InformationMemory, InformationTuner...)."""
+    if not moduleName:
+        return False
+    try:
+        from importlib import import_module
+        module = import_module(moduleName)
+    except Exception:
+        # Module not there or not readable now: decided elsewhere.
+        return False
+    return not hasattr(module, className)
+
+
+def isEgami():
+    """EGAMI (OpenATV-based, with its own panel screens)."""
+    try:
+        from os.path import isdir
+        if isdir("/usr/lib/enigma2/python/EGAMI"):
+            return True
+        from Components.SystemInfo import BoxInfo
+        return "egami" in str(BoxInfo.getItem("distro", "")).lower()
+    except Exception:
+        return False
 
 
 def setupSkin(
@@ -136,6 +167,13 @@ def setupSkin(
         ("footnote", f'<widget name="footnote" position="1332,890" size="476,110" font="{FONT_REGULAR};20" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />'),
         ("HelpWindow", '<widget name="HelpWindow" position="1700,900" size="100,60" transparent="1" alphaTest="on" zPosition="5" />'),
     ) if widget in widgets or (widget == "preview" and preview))
+    # 'note:<widget>': a text Label of the screen (e.g. 'introduction' of a scan screen) in the
+    # panel on the right, where the description goes (under it when the screen
+    # has one too).
+    for note in (widget[5:]
+                 for widget in widgets if widget.startswith("note:")):
+        top, height = (890, 110) if "description" in widgets else (272, 600)
+        optional += f'<widget name="{note}" position="1332,{top}" size="476,{height}" font="{FONT_REGULAR};25" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.PANEL)}" transparent="1" zPosition="1" />'
     return f"""
     <screen name="{name}" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{e2(T.BG)}" resolution="1920,1080">
         {header()}
@@ -284,6 +322,91 @@ def infobarSkin():
     </screen>"""
 
 
+def secondInfobarSkin(name="SecondInfoBar"):
+    """Skin for the second info bar (OK twice), where the image draws it only from the session
+    sources (OpenPLi).  It goes from the top of the screen down to the HeadE2 InfoBar (which
+    starts at y 656): together they fill the screen.  Unlike the InfoBar it shows the TMDB
+    backdrop and the programme details (year, genres, vote, director, cast).  OpenATV's
+    SecondInfoBar has widgets of its own and keeps the skin's look."""
+    if screenHas(
+        "Screens.InfoBarGenerics",
+        "SecondInfoBar",
+        "FullDescription") or screenHas(
+        "Screens.InfoBarGenerics",
+        "SecondInfoBar",
+            "epg_description"):
+        return None
+    from .theme import themedImagePath
+    T.applyTheme()
+    a = e2(accent())
+    bg = e2(T.BG)
+    try:
+        from .infobar import register
+        extras = register()
+    except Exception:
+        print_exc()
+        extras = False
+    text = f'backgroundColor="{bg}" transparent="1" zPosition="3"'
+    width = 930  # Text column on the left; the backdrop fills the right.
+    tmdb = f"""
+        <widget source="session.Event_Now" render="HeadE2Backdrop" position="811,36" size="1039,584" zPosition="1" />
+        <ePixmap pixmap="{themedImagePath('fade_left')}" position="811,36" size="400,584" alphaTest="blend" scale="1" zPosition="2" />
+        <ePixmap pixmap="{themedImagePath('fade_top')}" position="811,36" size="1039,160" alphaTest="blend" scale="1" zPosition="2" />
+        <widget source="session.Event_Now" render="HeadE2Facts" position="70,310" size="{width},34" font="{FONT_SEMI};23" foregroundColor="{a}" {text} noWrap="1" verticalAlignment="center" />
+        <widget source="session.Event_Now" render="HeadE2Credits" position="70,498" size="{width},84" font="{FONT_REGULAR};20" foregroundColor="{e2(T.TEXT_3)}" {text} />""" if extras else ""
+    now, nextLabel = _("On air"), _("Next")
+    return f"""
+    <screen name="{name}" position="0,0" size="1920,650" flags="wfNoBorder" backgroundColor="#FF000000" resolution="1920,1080">
+        <eLabel position="40,30" size="1840,610" backgroundColor="{bg}" cornerRadius="30" zPosition="0" />
+        {tmdb}
+        <eLabel position="40,30" size="1840,6" backgroundColor="{a}" cornerRadius="3" zPosition="4" />
+        <widget source="session.CurrentService" render="Picon" position="70,56" size="130,78" alphaTest="blend" zPosition="3">
+            <convert type="ServiceName">Reference</convert>
+        </widget>
+        <widget source="session.CurrentService" render="Label" position="220,70" size="760,50" font="{FONT_SEMI};34" foregroundColor="{a}" {text} noWrap="1" verticalAlignment="center">
+            <convert type="ServiceName">Name</convert>
+        </widget>
+        <widget source="global.CurrentTime" render="Label" position="1560,52" size="280,56" font="{FONT_SEMI};44" foregroundColor="{e2(T.TEXT)}" {text} horizontalAlignment="right">
+            <convert type="ClockToText">Format:%H:%M</convert>
+        </widget>
+        <widget source="global.CurrentTime" render="Label" position="1440,108" size="400,30" font="{FONT_REGULAR};21" foregroundColor="{e2(T.TEXT_2)}" {text} horizontalAlignment="right" noWrap="1">
+            <convert type="ClockToText">Format:%A %d %B</convert>
+        </widget>
+        <eLabel text="{now}" position="70,152" size="400,30" font="{FONT_SEMI};22" foregroundColor="{a}" {text} noWrap="1" />
+        <widget source="session.Event_Now" render="Label" position="70,184" size="{width},56" font="{FONT_BOLD};40" foregroundColor="{e2(T.TEXT)}" {text} noWrap="1">
+            <convert type="EventName">Name</convert>
+        </widget>
+        <widget source="session.Event_Now" render="Label" position="70,244" size="100,36" font="{FONT_SEMI};26" foregroundColor="{e2(T.TEXT)}" {text} noWrap="1">
+            <convert type="EventTime">StartTime</convert>
+            <convert type="ClockToText">Format:%H:%M</convert>
+        </widget>
+        <widget source="session.Event_Now" render="Label" position="160,244" size="200,36" font="{FONT_SEMI};26" foregroundColor="{e2(T.TEXT)}" {text} noWrap="1">
+            <convert type="EventTime">EndTime</convert>
+            <convert type="ClockToText">Format:- %H:%M</convert>
+        </widget>
+        <widget source="session.Event_Now" render="Label" position="{70 + width - 300},244" size="300,36" font="{FONT_REGULAR};24" foregroundColor="{e2(T.TEXT_3)}" {text} horizontalAlignment="right" noWrap="1">
+            <convert type="EventTime">Remaining</convert>
+            <convert type="RemainingToText"></convert>
+        </widget>
+        <eLabel position="70,290" size="{width},8" backgroundColor="{e2(T.TRACK)}" cornerRadius="4" zPosition="3" />
+        <widget source="session.Event_Now" render="Progress" position="70,290" size="{width},8" foregroundColor="{a}" backgroundColor="{e2(T.TRACK)}" borderWidth="0" cornerRadius="4" zPosition="4">
+            <convert type="EventTime">Progress</convert>
+        </widget>
+        <widget source="session.Event_Now" render="Label" position="70,350" size="{width},142" font="{FONT_REGULAR};22" foregroundColor="{e2(T.TEXT_2)}" {text}>
+            <convert type="EventName">FullDescription</convert>
+        </widget>
+        <eLabel position="70,588" size="{width},2" backgroundColor="{e2(T.TRACK)}" zPosition="3" />
+        <eLabel text="{nextLabel}" position="70,594" size="140,40" font="{FONT_SEMI};22" foregroundColor="{a}" {text} noWrap="1" verticalAlignment="center" />
+        <widget source="session.Event_Next" render="Label" position="220,594" size="90,40" font="{FONT_SEMI};24" foregroundColor="{e2(T.TEXT_2)}" {text} noWrap="1" verticalAlignment="center">
+            <convert type="EventTime">StartTime</convert>
+            <convert type="ClockToText">Format:%H:%M</convert>
+        </widget>
+        <widget source="session.Event_Next" render="Label" position="320,594" size="{width - 250},40" font="{FONT_SEMI};26" foregroundColor="{e2(T.TEXT)}" {text} noWrap="1" verticalAlignment="center">
+            <convert type="EventName">Name</convert>
+        </widget>
+    </screen>"""
+
+
 def audioSkin():
     """Skin for 'AudioSelection' (audio key, also used for subtitles): a card on the right of
     the picture.  The screen is OpenATV's own, so every function stays as in the image."""
@@ -364,6 +487,32 @@ self.instance.move(ePoint((desktop.width() - width) // 2, (desktop.height() - he
 """
 
 
+# Shortens a list of choices to its entries (no empty half card for 4 items), then centres it.
+# The row height comes from the list (the skin's ChoiceList font sets it).
+CHOICE_APPLET = """
+from enigma import eSize, ePoint, getDesktop
+desktop = getDesktop(0).size()
+f = desktop.width() / 1920.0
+menu = self["list"]
+try:
+    rowHeight = menu.instance.getItemHeight()
+except Exception:
+    try:
+        from skin import fonts
+        rowHeight = int(getattr(menu, "itemHeight", 0) or fonts.get("ChoiceList", ("Regular", 20, 25))[2])
+    except Exception:
+        rowHeight = 0
+rows = len(menu.list) if getattr(menu, "list", None) is not None else 0
+size = menu.instance.size()
+if rows and rowHeight > 0 and rows * rowHeight < size.height():
+    listHeight = rows * rowHeight
+    menu.instance.resize(eSize(size.width(), listHeight))
+    width = self.instance.size().width()
+    height = menu.instance.position().y() + listHeight + int(34 * f)
+    self.instance.resize(eSize(width, height))
+    self.instance.move(ePoint((desktop.width() - width) // 2, (desktop.height() - height) // 2))
+"""
+
 # Icons of the message types, in the order of MessageBox.TYPE_YESNO ...
 # TYPE_MESSAGE.
 MESSAGE_ICONS = ("question", "info", "warning", "error", "message")
@@ -393,15 +542,243 @@ def messageSkin(name="MessageBox"):
     </screen>"""
 
 
+def favoritesSkin():
+    """OAWeather's favourite places (BLUE in the weather settings): list of places with their
+    coordinates, the four colour keys of the screen."""
+    T.applyTheme()
+    a = e2(accent())
+    dots = ""
+    for x, key in ((96, "key_red"), (420, "key_green"),
+                   (744, "key_yellow"), (1068, "key_blue")):
+        dots += f"""
+        <ePixmap pixmap="{PLUGIN_PATH}/images/dot_{key[4:]}.png" position="{x},1043" size="18,18" alphaTest="blend" zPosition="1" />
+        <widget source="{key}" render="Label" position="{x + 28},1032" size="280,40" font="{FONT_REGULAR};21" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" verticalAlignment="center" noWrap="1" zPosition="1" />"""
+    return f"""
+    <screen name="OAWeatherFavorites" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{e2(T.BG)}" resolution="1920,1080">
+        {header()}
+        <widget source="headline" render="Label" position="390,52" size="820,52" font="{FONT_SEMI};30" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" verticalAlignment="center" noWrap="1" zPosition="2" />
+        <eLabel position="80,236" size="1760,6" backgroundColor="{a}" cornerRadius="3" zPosition="1" />
+        <widget source="favoriteList" render="Listbox" position="80,262" size="1760,744" foregroundColor="{e2(T.TEXT)}" foregroundColorSelected="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" backgroundColorSelected="{e2(T.PANEL_SEL)}" itemCornerRadiusSelected="16" scrollbarMode="showOnDemand" scrollbarWidth="6" scrollbarForegroundColor="{a}" scrollbarBackgroundColor="{e2(T.TRACK)}" enableWrapAround="1" transparent="1" zPosition="1">
+            <convert type="TemplatedMultiContent">
+                {{"template": [
+                    MultiContentEntryText(pos=(28, 0), size=(1100, 72), font=0, flags=RT_VALIGN_CENTER, text=0),
+                    MultiContentEntryText(pos=(1140, 0), size=(590, 72), font=1, flags=RT_HALIGN_RIGHT | RT_VALIGN_CENTER, text=1, color={int(T.TEXT_3[1:], 16)})
+                ],
+                "fonts": [gFont("{FONT_SEMI}", 28), gFont("{FONT_REGULAR}", 22)],
+                "itemHeight": 72}}
+            </convert>
+        </widget>
+        {dots}
+        <eLabel text="EXIT" position="1440,1034" size="76,36" font="{FONT_SEMI};19" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.TRACK)}" cornerRadius="8" horizontalAlignment="center" verticalAlignment="center" />
+        <eLabel text="{_("back")}" position="1526,1032" size="280,40" font="{FONT_REGULAR};21" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" verticalAlignment="center" noWrap="1" />
+    </screen>"""
+
+
+def historySkin(name="HistoryZapSelector"):
+    """Skin for the channel history (RECALL key, OpenATV / EGAMI 'HistoryZapSelector'): a card on
+    the right of the picture.  Rows of the image: 1 marker (current), 2 channel, 3 programme,
+    4 description, 5 time and minutes left, 6 picon."""
+    T.applyTheme()
+    a = e2(accent())
+    bg, sel = e2(T.BG), e2(T.PANEL_SEL)
+    rows = ""
+    for mode, selected in (("default", sel), ("notselected", bg)):
+        rows += f"""
+                <mode name="{mode}">
+                    <rectangle index="2" position="4,4" size="712,104" backgroundColor="{bg}" backgroundColorSelected="{selected}" cornerRadius="16" />
+                    <pixmap index="6" position="20,17" size="130,78" alpha="blend" scale="scale" />
+                    <text index="2" position="170,10" size="480,34" font="0" verticalAlignment="center" wrap="ellipsis" foregroundColor="{e2(T.TEXT)}" foregroundColorSelected="{e2(T.TEXT)}" />
+                    <text index="1" position="656,10" size="44,34" font="0" horizontalAlignment="center" verticalAlignment="center" foregroundColor="{a}" foregroundColorSelected="{a}" />
+                    <text index="3" position="170,44" size="530,30" font="1" verticalAlignment="center" wrap="ellipsis" foregroundColor="{e2(T.TEXT_2)}" foregroundColorSelected="{e2(T.TEXT)}" />
+                    <text index="5" position="170,74" size="530,28" font="2" verticalAlignment="center" wrap="ellipsis" foregroundColor="{e2(T.TEXT_3)}" foregroundColorSelected="{e2(T.TEXT_2)}" />
+                </mode>"""
+    dots = ""
+    for x, key in ((60, "key_red"), (330, "key_green")):
+        dots += f"""
+        <ePixmap pixmap="{PLUGIN_PATH}/images/dot_{key[4:]}.png" position="{x},1003" size="18,18" alphaTest="blend" zPosition="1" />
+        <widget source="{key}" render="Label" position="{x + 28},992" size="230,40" font="{FONT_REGULAR};21" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{bg}" transparent="1" verticalAlignment="center" noWrap="1" zPosition="1" />"""
+    return f"""
+    <screen name="{name}" position="1100,0" size="820,1080" flags="wfNoBorder" backgroundColor="#FF000000" resolution="1920,1080">
+        <eLabel position="20,20" size="780,1040" backgroundColor="{bg}" cornerRadius="28" />
+        <eLabel position="20,20" size="780,6" backgroundColor="{a}" cornerRadius="3" zPosition="1" />
+        <ePixmap pixmap="{accentImagePath('logo')}" position="60,56" size="40,40" alphaTest="blend" scale="scale" zPosition="1" />
+        <widget source="Title" render="Label" position="116,50" size="650,52" font="{FONT_SEMI};32" foregroundColor="{e2(T.TEXT)}" backgroundColor="{bg}" transparent="1" verticalAlignment="center" noWrap="1" zPosition="1" />
+        <eLabel position="60,124" size="700,2" backgroundColor="{e2(T.TRACK)}" zPosition="1" />
+        <widget source="menu" render="Listbox" position="50,140" size="720,840" itemHeight="112" backgroundColor="{bg}" backgroundColorSelected="{bg}" scrollbarMode="showOnDemand" scrollbarWidth="6" scrollbarForegroundColor="{a}" scrollbarBackgroundColor="{e2(T.TRACK)}" enableWrapAround="1" transparent="1" zPosition="1">
+            <template name="Default" fonts="{FONT_SEMI};28,{FONT_REGULAR};23,{FONT_REGULAR};20" itemWidth="720" itemHeight="112">{rows}
+            </template>
+        </widget>
+        {dots}
+        <eLabel text="EXIT" position="600,994" size="76,36" font="{FONT_SEMI};19" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.TRACK)}" cornerRadius="8" horizontalAlignment="center" verticalAlignment="center" zPosition="1" />
+    </screen>"""
+
+
+def _epgKeys(named=False):
+    """The four colour keys of the EPG screens: sources (EPGSelection) or Button widgets (GraphMultiEPG)."""
+    keys = ""
+    for x, key in ((96, "key_red"), (420, "key_green"),
+                   (744, "key_yellow"), (1068, "key_blue")):
+        what = f'name="{key}"' if named else f'source="{key}" render="Label"'
+        keys += f"""
+        <ePixmap pixmap="{PLUGIN_PATH}/images/dot_{key[4:]}.png" position="{x},1043" size="18,18" alphaTest="blend" zPosition="1" />
+        <widget {what} position="{x + 28},1032" size="280,40" font="{FONT_REGULAR};21" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" verticalAlignment="center" noWrap="1" zPosition="1" />"""
+    return keys + f"""
+        <eLabel text="EXIT" position="1440,1034" size="76,36" font="{FONT_SEMI};19" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.TRACK)}" cornerRadius="8" horizontalAlignment="center" verticalAlignment="center" />
+        <eLabel text="{_("back")}" position="1526,1032" size="280,40" font="{FONT_REGULAR};21" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{e2(T.BG)}" transparent="1" verticalAlignment="center" noWrap="1" />"""
+
+
+def _epgEventPanel(x, y, width, height):
+    """The highlighted programme on the right of the EPG list (the screen's 'Event' source)."""
+    panel, a = e2(T.PANEL), e2(accent())
+    text = f'backgroundColor="{panel}" transparent="1" zPosition="2"'
+    inner = width - 64
+    return f"""
+        <eLabel position="{x},{y}" size="{width},{height}" backgroundColor="{panel}" cornerRadius="22" zPosition="1" />
+        <widget source="Service" render="Label" position="{x + 32},{y + 26}" size="{inner},32" font="{FONT_SEMI};24" foregroundColor="{a}" {text} noWrap="1">
+            <convert type="ServiceName">Name</convert>
+        </widget>
+        <widget source="Event" render="Label" position="{x + 32},{y + 64}" size="{inner},96" font="{FONT_BOLD};32" foregroundColor="{e2(T.TEXT)}" {text}>
+            <convert type="EventName">Name</convert>
+        </widget>
+        <widget source="Event" render="Label" position="{x + 32},{y + 166}" size="90,32" font="{FONT_SEMI};24" foregroundColor="{e2(T.TEXT)}" {text} noWrap="1">
+            <convert type="EventTime">StartTime</convert>
+            <convert type="ClockToText">Format:%H:%M</convert>
+        </widget>
+        <widget source="Event" render="Label" position="{x + 118},{y + 166}" size="140,32" font="{FONT_SEMI};24" foregroundColor="{e2(T.TEXT)}" {text} noWrap="1">
+            <convert type="EventTime">EndTime</convert>
+            <convert type="ClockToText">Format:- %H:%M</convert>
+        </widget>
+        <widget source="Event" render="Label" position="{x + 260},{y + 166}" size="{inner - 228},32" font="{FONT_REGULAR};22" foregroundColor="{e2(T.TEXT_3)}" {text} horizontalAlignment="right" noWrap="1">
+            <convert type="EventTime">StartTime</convert>
+            <convert type="ClockToText">Format:%A %d %B</convert>
+        </widget>
+        <eLabel position="{x + 32},{y + 210}" size="{inner},6" backgroundColor="{e2(T.TRACK)}" cornerRadius="3" zPosition="2" />
+        <widget source="Event" render="Progress" position="{x + 32},{y + 210}" size="{inner},6" foregroundColor="{a}" backgroundColor="{e2(T.TRACK)}" borderWidth="0" cornerRadius="3" zPosition="3">
+            <convert type="EventTime">Progress</convert>
+        </widget>
+        <widget source="Event" render="Label" position="{x + 32},{y + 236}" size="{inner},{height - 262}" font="{FONT_REGULAR};22" foregroundColor="{e2(T.TEXT_2)}" {text}>
+            <convert type="EventName">FullDescription</convert>
+        </widget>"""
+
+
+def epgSelectionSkin(name="EPGSelection"):
+    """OpenPLi's EPG of a channel (and Multi EPG, name 'EPGSelectionMulti'): the list on the left,
+    the highlighted programme on the right.  The screen and its keys are the image's."""
+    T.applyTheme()
+    a, bg = e2(accent()), e2(T.BG)
+    listTop, tabs = 252, ""
+    if name == "EPGSelectionMulti":
+        # Now / next / later: the screen shows the *_button_sel of the chosen
+        # one.
+        for index, part in enumerate(("now", "next", "more")):
+            x = 80 + index * 232
+            tabs += f"""
+        <widget name="{part}_button" position="{x},252" size="220,44" zPosition="1" />
+        <widget name="{part}_button_sel" pixmap="{PLUGIN_PATH}/images/epg_tab.png" position="{x},252" size="220,44" alphaTest="blend" zPosition="1" />
+        <widget name="{part}_text" position="{x},252" size="220,44" font="{FONT_SEMI};22" foregroundColor="{e2(T.TEXT)}" backgroundColor="{bg}" transparent="1" horizontalAlignment="center" verticalAlignment="center" zPosition="2" />"""
+        tabs += f"""
+        <widget name="date" position="800,252" size="380,44" font="{FONT_REGULAR};22" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{bg}" transparent="1" horizontalAlignment="right" verticalAlignment="center" zPosition="2" />"""
+        listTop = 312
+    return f"""
+    <screen name="{name}" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{bg}" resolution="1920,1080">
+        {header()}
+        <eLabel position="80,236" size="1760,6" backgroundColor="{a}" cornerRadius="3" zPosition="1" />{tabs}
+        <widget name="list" position="80,{listTop}" size="1100,{1008 - listTop}" itemHeight="56" setEventItemFont="{FONT_SEMI};24" setEventTimeFont="{FONT_REGULAR};20" foregroundColor="{e2(T.TEXT)}" foregroundColorSelected="{e2(T.TEXT)}" backgroundColor="{bg}" backgroundColorSelected="{e2(T.PANEL_SEL)}" scrollbarMode="showOnDemand" scrollbarWidth="6" scrollbarForegroundColor="{a}" scrollbarBackgroundColor="{e2(T.TRACK)}" transparent="1" zPosition="1" />
+        {_epgEventPanel(1210, 252, 630, 756)}
+        {_epgKeys()}
+    </screen>"""
+
+
+def graphEpgSkin(name="GraphMultiEPG"):
+    """OpenPLi's graphical Multi EPG (plugin GraphMultiEPG; 'GraphMultiEPGList' is its list mode):
+    time bar, channels with their programmes, the highlighted programme under them.  The time bar
+    and the list share x and width: the plugin measures the programmes from the time bar."""
+    from .theme import accentName
+    T.applyTheme()
+    a, bg, panel, sel = e2(accent()), e2(T.BG), e2(T.PANEL), e2(T.PANEL_SEL)
+    listHeight = 712 if name == "GraphMultiEPGList" else 520
+    lines = "".join(f"""
+        <widget name="timeline{index}" pixmap="{PLUGIN_PATH}/images/epg_line.png" position="80,300" size="2,{listHeight}" scale="1" alphaTest="blend" zPosition="2" />""" for index in range(6))
+    details = "" if name == "GraphMultiEPGList" else f"""
+        <eLabel position="80,840" size="1760,168" backgroundColor="{panel}" cornerRadius="22" zPosition="1" />
+        <widget source="Event" render="Label" position="112,854" size="1100,40" font="{FONT_BOLD};28" foregroundColor="{e2(T.TEXT)}" backgroundColor="{panel}" transparent="1" noWrap="1" zPosition="2">
+            <convert type="EventName">Name</convert>
+        </widget>
+        <widget source="Event" render="Label" position="1230,854" size="100,40" font="{FONT_SEMI};24" foregroundColor="{e2(T.TEXT)}" backgroundColor="{panel}" transparent="1" noWrap="1" verticalAlignment="center" zPosition="2">
+            <convert type="EventTime">StartTime</convert>
+            <convert type="ClockToText">Format:%H:%M</convert>
+        </widget>
+        <widget source="Event" render="Label" position="1320,854" size="140,40" font="{FONT_SEMI};24" foregroundColor="{e2(T.TEXT)}" backgroundColor="{panel}" transparent="1" noWrap="1" verticalAlignment="center" zPosition="2">
+            <convert type="EventTime">EndTime</convert>
+            <convert type="ClockToText">Format:- %H:%M</convert>
+        </widget>
+        <widget source="Event" render="Label" position="1460,854" size="348,40" font="{FONT_REGULAR};22" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{panel}" transparent="1" horizontalAlignment="right" noWrap="1" verticalAlignment="center" zPosition="2">
+            <convert type="EventTime">StartTime</convert>
+            <convert type="ClockToText">Format:%A %d %B</convert>
+        </widget>
+        <widget source="Event" render="Label" position="112,900" size="1696,96" font="{FONT_REGULAR};22" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{panel}" transparent="1" zPosition="2">
+            <convert type="EventName">ExtendedDescription</convert>
+        </widget>"""
+    return f"""
+    <screen name="{name}" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{bg}" resolution="1920,1080">
+        {header()}
+        <eLabel position="80,236" size="1760,6" backgroundColor="{a}" cornerRadius="3" zPosition="1" />
+        <widget name="timeline_text" position="80,254" size="1760,40" font="{FONT_SEMI};22" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{bg}" zPosition="1" />
+        <widget name="list" position="80,300" size="1760,{listHeight}" EntryFont="{FONT_REGULAR};22" ServiceFont="{FONT_SEMI};24" EntryForegroundColor="{e2(T.TEXT)}" EntryForegroundColorSelected="{e2(T.TEXT)}" EntryBackgroundColor="{panel}" EntryBackgroundColorSelected="{sel}" EntryBackgroundColorNow="{e2(T.TRACK)}" EntryBorderColor="{bg}" EventBorderWidth="2" ServiceForegroundColor="{e2(T.TEXT)}" ServiceForegroundColorSelected="{a}" ServiceBackgroundColor="{bg}" ServiceBackgroundColorSelected="{panel}" ServiceBorderColor="{bg}" ServiceBorderWidth="2" foregroundColor="{e2(T.TEXT)}" backgroundColor="{bg}" scrollbarMode="showNever" zPosition="1" />{lines}
+        <widget name="timeline_now" pixmap="{PLUGIN_PATH}/images/epg_now_{accentName()}.png" position="80,292" size="20,{listHeight + 8}" scale="1" alphaTest="blend" zPosition="3" />{details}
+        {_epgKeys(named=True)}
+    </screen>"""
+
+
+def nimSkin():
+    """'Choose a tuner' (NimSelection, OpenATV / OpenPLi / EGAMI): one card per tuner, its name and
+    its settings in big text.  Rows of the image: 1 name, 2 description (several lines)."""
+    T.applyTheme()
+    a, bg = e2(accent()), e2(T.BG)
+    keys = ""
+    for x, key in ((96, "key_red"), (420, "key_green")):
+        keys += f"""
+        <widget source="{key}" render="Pixmap" pixmap="{PLUGIN_PATH}/images/dot_{key[4:]}.png" position="{x},1043" size="18,18" alphaTest="blend" zPosition="1" objectTypes="{key},StaticText">
+            <convert type="ConditionalShowHide" />
+        </widget>
+        <widget source="{key}" render="Label" position="{x + 28},1032" size="280,40" font="{FONT_REGULAR};21" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{bg}" transparent="1" verticalAlignment="center" noWrap="1" zPosition="1" objectTypes="{key},StaticText" />"""
+    return f"""
+    <screen name="NimSelection" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{bg}" resolution="1920,1080">
+        {header()}
+        <eLabel position="80,236" size="1760,6" backgroundColor="{a}" cornerRadius="3" zPosition="1" />
+        <widget source="nimlist" render="Listbox" position="80,256" size="1760,750" foregroundColor="{e2(T.TEXT)}" foregroundColorSelected="{e2(T.TEXT)}" backgroundColor="{bg}" backgroundColorSelected="{e2(T.PANEL_SEL)}" itemCornerRadiusSelected="18" scrollbarMode="showOnDemand" scrollbarWidth="6" scrollbarForegroundColor="{a}" scrollbarBackgroundColor="{e2(T.TRACK)}" enableWrapAround="1" zPosition="1">
+            <convert type="TemplatedMultiContent">
+                {{"template": [
+                    MultiContentEntryText(pos=(32, 16), size=(1680, 42), font=0, flags=RT_HALIGN_LEFT | RT_VALIGN_CENTER, text=1),
+                    MultiContentEntryText(pos=(32, 62), size=(1680, 84), font=1, flags=RT_HALIGN_LEFT | RT_WRAP, text=2, color={int(T.TEXT_2[1:], 16)})
+                ],
+                "fonts": [gFont("{FONT_SEMI}", 30), gFont("{FONT_REGULAR}", 23)],
+                "itemHeight": 160}}
+            </convert>
+        </widget>
+        {keys}
+        <eLabel text="EXIT" position="1440,1034" size="76,36" font="{FONT_SEMI};19" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.TRACK)}" cornerRadius="8" horizontalAlignment="center" verticalAlignment="center" />
+        <eLabel text="{_("back")}" position="1526,1032" size="280,40" font="{FONT_REGULAR};21" foregroundColor="{e2(T.TEXT_3)}" backgroundColor="{bg}" transparent="1" verticalAlignment="center" noWrap="1" />
+    </screen>"""
+
+
 def choiceSkin(name="ChoiceBox"):
     """Lists of choices (ChoiceBox, also the extensions list on long BLUE)."""
     T.applyTheme()
     a, bg = e2(accent()), e2(T.BG)
+    applet = CHOICE_APPLET.replace(
+        "&",
+        "&amp;").replace(
+        "<",
+        "&lt;").replace(
+            ">",
+        "&gt;")
     return f"""
     <screen name="{name}" position="center,center" size="1100,800" flags="wfNoBorder" backgroundColor="{bg}" cornerRadius="26" resolution="1920,1080">{_card(1100, bg, a)}
         <widget source="Title" render="Label" position="48,30" size="1004,50" font="{FONT_SEMI};30" foregroundColor="{a}" backgroundColor="{bg}" transparent="1" noWrap="1" zPosition="1" />
         <widget name="text" position="48,90" size="1004,76" font="{FONT_REGULAR};24" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{bg}" transparent="1" zPosition="1" />
         <widget name="list" position="40,176" size="1020,590" foregroundColor="{e2(T.TEXT)}" foregroundColorSelected="{e2(T.TEXT)}" backgroundColor="{bg}" backgroundColorSelected="{e2(T.PANEL_SEL)}" itemCornerRadiusSelected="12" scrollbarMode="showOnDemand" scrollbarWidth="6" scrollbarForegroundColor="{a}" scrollbarBackgroundColor="{e2(T.TRACK)}" transparent="1" zPosition="1" />
+        <applet type="onLayoutFinish">{applet}</applet>
     </screen>"""
 
 
@@ -514,10 +891,7 @@ RESTYLED_SCREENS = {
     "ButtonSetupSelect": ((), "Screens.ButtonSetup", "ButtonSetupSelect"),
     "InputDeviceSelection": ((), "Screens.InputDeviceSetup", "InputDeviceSelection"),
     "LocaleSelection": ((), "Screens.LocaleSelection", "LocaleSelection"),
-    "NimSelection": ((), "Screens.Satconfig", "NimSelection"),
     "NimSetup": ((), "Screens.Satconfig", "NimSetup"),
-    "ScanSimple": ((), "Screens.ScanSetup", "ScanSimple"),
-    "ScanSetup": ((), "Screens.ScanSetup", "ScanSetup"),
     "Satfinder": ((), "Plugins.SystemPlugins.Satfinder.plugin", "Satfinder"),
     "PluginAction": (("PackageAction",), "Screens.PluginBrowser", "PluginAction"),
     "PackageAction": (("PluginAction",), "Screens.PluginBrowser", "PackageAction"),
@@ -578,6 +952,49 @@ RESTYLED_SCREENS = {
 }
 RESTYLED_SCREENS.update({name: (("Information",), module, className)
                         for name, (module, className) in INFORMATION_SCREENS.items()})
+
+# EGAMI panel screens (EGAMI is closed: no module to read).  Made from the installed skin's own
+# screen, only on EGAMI.  name: group of the HeadE2 settings.
+EGAMI_SCREENS = {
+    "EgamiMainPanel": "other",
+    "EGGreenPanel": "other",
+    "EGAMIMainNews": "other",
+    "EGAMIUpdateInfo": "software",
+    "EGAMIBackupPanel": "software",
+    "EGAMIBackupPanel_Step2": "software",
+    "EGAMIRestorePanel_Step1": "software",
+    "EGFullBackup": "software",
+    "DownloadOnLineImage": "software",
+    "EGAMIChooseOnLineImage": "software",
+    "EGAMIBootImageChoose": "software",
+    "EGAMIBootImageInstall": "software",
+    "EGAMIBootInstallation": "software",
+    "EgamiBootLogoSelector": "software",
+    "EGAddonMenu": "software",
+    "EGAddonInfo": "software",
+    "EGAddonRemove": "software",
+    "EG_InternetAddons": "software",
+    "EG_Manual_installation": "software",
+    "EG_PrzegladaczAddonow": "software",
+    "EGDeviceManager": "devices",
+    "EGDeviceManager_Setup": "devices",
+    "EGAMI_UsbFormat": "devices",
+    "EGAMISwap": "devices",
+    "EGSwapManager": "devices",
+    "EGNetBrowser": "network",
+    "EGDropbearConfig": "network",
+    "EmuManager": "softcam",
+    "EGSoftCamInfo": "softcam",
+    "EGEmuInfoScript": "softcam",
+    "EGCCcamConfigEdit": "softcam",
+    "EGKernelInfo": "information",
+    "EGProcessInfo": "information",
+    "EGStreamInfo": "information",
+    "EGEnigma2ConfigInfo": "information",
+    "EGScript": "other",
+}
+if isEgami():
+    RESTYLED_SCREENS.update({name: ((), "", "") for name in EGAMI_SCREENS})
 
 # Softcam / cardserver settings: Setup look with the yellow (restart) key, and for the softcam
 # the blue (info) key and the ECM information under the description.
@@ -672,6 +1089,11 @@ def screenGroup(name):
         module = "Plugins.Extensions.Aglare.plugin"
     if name == "AtileHD_Config":
         return "settings"
+    if name == "OAWeatherFavorites":
+        # Same switch as the weather settings it opens from.
+        return screenGroup("WeatherSettingsView")
+    if name in EGAMI_SCREENS:
+        return EGAMI_SCREENS[name]
     for group, modules in GROUP_MODULES.items():
         if any(
             module == prefix or module.startswith(
@@ -720,6 +1142,53 @@ def moduleExists(module):
         return find_spec(module) is not None
     except Exception:
         return False
+
+
+# OpenPLi screens (screenlist.PLI_*): where the OpenATV entry is missing or not in the image,
+# and on images with OpenPLi's screen layout (LanguageSelection instead of
+# LocaleSelection).
+PLI_LAYOUT = moduleExists("Screens.LanguageSelection") and not moduleExists(
+    "Screens.LocaleSelection")
+
+
+def _mergePli(target, pli):
+    for name, entry in pli.items():
+        current = target.get(name)
+        module = current[1] if current is not None and isinstance(
+            current[0], tuple) else (current[0] if current else None)
+        if current is None or PLI_LAYOUT or not moduleExists(module):
+            target[name] = entry
+
+
+if PLI_LAYOUT:  # OpenATV / OE-Alliance keep exactly their own lists.
+    _mergePli(SETUP_SCREENS, PLI_SETTINGS_SCREENS)
+    for _name in PLI_SETTINGS_SCREENS:
+        # A settings screen on OpenPLi: Setup look.
+        RESTYLED_SCREENS.pop(_name, None)
+    _mergePli(RESTYLED_SCREENS,
+              {name: entry for name,
+               entry in PLI_RESTYLED_SCREENS.items() if name not in SETUP_SCREENS})
+
+
+def expandPanels(element, depth=0):
+    """Puts the widgets of <panel name="..."/> in place, as the skin engine does (OpenPLi's
+    skins keep picture, title and buttons of most screens in panels)."""
+    try:
+        import skin
+    except Exception:
+        return element
+    for parent in list(element.iter()):
+        for index, child in reversed(list(enumerate(list(parent)))):
+            if child.tag != "panel" or not child.get("name") or depth > 4:
+                continue
+            found = skin.domScreens.get(child.get("name"))
+            parent.remove(child)
+            if found is None:
+                continue
+            panel = expandPanels(fromstring(tostring(found[0])), depth + 1)
+            for offset, item in enumerate(list(panel)):
+                parent.insert(index + offset, item)
+    return element
 
 
 def settingsScreenSkin(name):
@@ -782,13 +1251,19 @@ def originalScreens(name, alternatives, module, className):
     screen (kept by apply() before HeadE2 replaces it) is the last resort, for screens that
     have neither."""
     try:
-        from importlib import import_module
-        code = getattr(getattr(import_module(module), className), "skin", None)
-        if isinstance(code, str) and code.strip():
-            element = fromstring(code.strip())
-            element.set("name", name)
-            yield element, "/usr/share/enigma2/", "code"
-    except ImportError:
+        if module:
+            from importlib import import_module
+            code = getattr(
+                getattr(
+                    import_module(module),
+                    className),
+                "skin",
+                None)
+            if isinstance(code, str) and code.strip():
+                element = fromstring(code.strip())
+                element.set("name", name)
+                yield element, "/usr/share/enigma2/", "code"
+    except (ImportError, AttributeError):
         pass  # Screen (or plugin) not in this image.
     except Exception:
         print_exc()
@@ -821,6 +1296,9 @@ def restyledSkin(name):
     not know is skipped."""
     from .restyle import restyle
     alternatives, module, className = RESTYLED_SCREENS[name]
+    if classMissing(module, className):
+        debug(f"{name}: {module} has no {className} in this image")
+        return None
     T.applyTheme()
     names = screenNames(module, className)
     best, bestScore = None, (-1, False, -1)
@@ -872,9 +1350,80 @@ OVERLAYS = (
     "PVRState",
     "TimeshiftState")
 
+
+# OpenPLi's channel information (Screens/ServiceInfo.py).  Its list takes font and
+# columns from the skin's fonts/parameters, so they are set while the
+# HeadE2 look is on.
+_serviceInfoSaved = {}
+
+
+def _serviceInfoParameters(on):
+    try:
+        import skin
+        from enigma import getDesktop
+        f = getDesktop(0).size().width() / 1920.0
+        values = {
+            ("fonts", "ServiceInfo"): (FONT_REGULAR, int(26 * f), int(48 * f)),
+            ("parameters", "ServiceInfoLeft"): (0, 0, int(560 * f), int(48 * f)),
+            ("parameters", "ServiceInfoRight"): (int(580 * f), 0, int(1120 * f), int(48 * f)),
+            ("parameters", "ServiceInfoAltColor"): int(e2(accent())[1:], 16),
+        }
+        for (table, key), value in values.items():
+            store = getattr(skin, table)
+            if on:
+                _serviceInfoSaved.setdefault((table, key), store.get(key))
+                store[key] = value
+            elif (table, key) in _serviceInfoSaved:
+                old = _serviceInfoSaved.pop((table, key))
+                if old is None:
+                    store.pop(key, None)
+                else:
+                    store[key] = old
+    except Exception:
+        print_exc()
+
+
+def serviceInfoSkin(name="ServiceInfo"):
+    """HeadE2 page for OpenPLi's channel information; None where the screen does not exist."""
+    if not moduleExists("Screens.ServiceInfo"):
+        return None
+    from .ui import KEY_COLORS
+    _serviceInfoParameters(True)
+    T.applyTheme()
+    panel = e2(T.PANEL)
+    # The "simple" version (no tuner data) never has the BLUE button.
+    colors = (
+        "red",
+        "green",
+        "yellow") if name == "ServiceInfoSimple" else (
+        "red",
+        "green",
+        "yellow",
+        "blue")
+    keys = "".join(f"""
+        <eLabel position="{96 + i * 440},1010" size="18,18" backgroundColor="{KEY_COLORS[color]}" cornerRadius="9" zPosition="1" />
+        <widget name="{color}" position="{126 + i * 440},996" size="400,46" font="{FONT_SEMI};22" foregroundColor="{e2(T.TEXT_2)}" backgroundColor="{e2(T.BG)}" transparent="1" noWrap="1" verticalAlignment="center" zPosition="1" />"""
+                   for i, color in enumerate(colors))
+    return f"""
+    <screen name="{name}" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{e2(T.BG)}" resolution="1920,1080">
+        {header()}
+        <eLabel position="80,236" size="1760,740" backgroundColor="{panel}" cornerRadius="22" />
+        <widget name="infolist" position="110,256" size="1700,700" foregroundColor="{e2(T.TEXT)}" foregroundColorSelected="{e2(T.TEXT)}" backgroundColor="{panel}" backgroundColorSelected="{e2(T.PANEL_SEL)}" scrollbarMode="showOnDemand" scrollbarWidth="6" scrollbarForegroundColor="{e2(accent())}" transparent="1" zPosition="1" />
+        {keys}
+    </screen>"""
+
+
 SKINS = {
     "Setup": ("setupSkin", setupSkin),
+    "ServiceInfo": ("systemSkin", serviceInfoSkin),
+    "ServiceInfoSimple": ("systemSkin", lambda: serviceInfoSkin("ServiceInfoSimple")),
     "InfoBar": ("infobarSkin", infobarSkin),
+    "SecondInfoBar": ("infobarSkin", secondInfobarSkin),
+    # The channel history (RECALL) is a list to choose from: with the dialogs,
+    # on by default.
+    "HistoryZapSelector": ("dialogSkin", historySkin),
+    "HistoryZap": ("dialogSkin", lambda: historySkin("HistoryZap")),
+    "SecondInfoBarSimple": ("infobarSkin", lambda: secondInfobarSkin("SecondInfoBarSimple")),
     "AudioSelection": ("audioSkin", audioSkin),
     "MessageBox": ("dialogSkin", messageSkin),
     "MessageBoxSimple": ("dialogSkin", lambda: messageSkin("MessageBoxSimple")),
@@ -893,8 +1442,22 @@ SKINS.update({name: ("systemSkin", lambda name=name: settingsScreenSkin(name))
              for name in SETUP_SCREENS})
 SKINS.update({name: ("systemSkin", lambda name=name: restyledSkin(name))
              for name in RESTYLED_SCREENS})
+# Own skin on every image (the converted one had small, tight rows).
+SKINS["NimSelection"] = ("systemSkin", nimSkin)
+
+# OpenPLi's EPG screens (OpenATV has other EPG screens with other widgets).
+if PLI_LAYOUT:
+    SKINS.update({"EPGSelection": ("systemSkin", epgSelectionSkin), "EPGSelectionMulti": (
+        "systemSkin", lambda: epgSelectionSkin("EPGSelectionMulti")), })
+    if moduleExists("Plugins.Extensions.GraphMultiEPG.GraphMultiEpg"):
+        SKINS.update({
+            "GraphMultiEPG": ("systemSkin", graphEpgSkin),
+            "GraphMultiEPGList": ("systemSkin", lambda: graphEpgSkin("GraphMultiEPGList")),
+        })
 SKINS.update({name: ("systemSkin", lambda name=name: setupSkin(name, preview=True))
              for name in PREVIEW_SCREENS if moduleExists(PREVIEW_SCREENS[name][0])})
+if moduleExists("Plugins.Extensions.OAWeather.plugin"):
+    SKINS["OAWeatherFavorites"] = ("systemSkin", favoritesSkin)
 if moduleExists("Plugins.Extensions.AtileHD.plugin"):
     SKINS["AtileHD_Config"] = ("systemSkin", atileSetupSkin)
 if moduleExists("Plugins.Extensions.Aglare.plugin"):
@@ -922,6 +1485,9 @@ def wanted(name, switch):
 
 
 def _restore(skin, name):
+    if name.startswith("ServiceInfo"):
+        # OpenPLi's channel information: the skin's fonts back.
+        _serviceInfoParameters(False)
     original = _originals.pop(name, None)
     if original is None:
         skin.domScreens.pop(name, None)
@@ -957,6 +1523,17 @@ def logStart():
             from enigma import getDesktop
             size = getDesktop(0).size()
             details.append(f"screen {size.width()}x{size.height()}")
+        except Exception:
+            pass
+        if isEgami():
+            details.append("EGAMI panel screens on")
+        try:
+            from .compat import NATIVE_TEMPLATES, TEMPLATE_CHECK
+            checks = ", ".join(
+                f"{k} {'yes' if v else 'no'}" for k,
+                v in TEMPLATE_CHECK.items())
+            details.append(
+                f"card lists: {'native XML templates' if NATIVE_TEMPLATES else 'HeadE2Template'} ({checks})")
         except Exception:
             pass
         details.append(f"debug log {'on' if cfg.debug.value else 'off'}")
@@ -1072,6 +1649,9 @@ def apply():
                 xml, path = built if isinstance(
                     built, tuple) else (
                     built, f"{PLUGIN_PATH}/")
+                # OpenPLi & co.: OpenATV-only attributes and list templates
+                # adapted.
+                xml = fixSkin(xml)
                 _built[name] = skin.domScreens[name] = (fromstring(xml), path)
                 dump(name, xml, path)
                 debug(f"{name}: HeadE2 look ({switch})")
@@ -1149,6 +1729,9 @@ def retrySkipped():
             xml, path = built if isinstance(
                 built, tuple) else (
                 built, f"{PLUGIN_PATH}/")
+            # OpenPLi & co.: OpenATV-only attributes and list templates
+            # adapted.
+            xml = fixSkin(xml)
             if name not in _originals:
                 _originals[name] = skin.domScreens.get(name)
             _built[name] = skin.domScreens[name] = (fromstring(xml), path)

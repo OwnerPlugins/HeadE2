@@ -310,6 +310,9 @@ msgstr "골드"
 msgid "Green"
 msgstr "녹색"
 
+msgid "Gusts"
+msgstr ""
+
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "하드 디스크 또는 USB(다시 시작한 후에도 보관됨)"
 
@@ -436,11 +439,8 @@ msgstr "정보 메뉴: 수신기, 이미지, 메모리, 저장, 네트워크, �
 msgid "Information pages"
 msgstr "정보 페이지"
 
-msgid "Install"
-msgstr "설치"
-
-msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr "날씨를 보려면 플러그인 > 플러그인 다운로드에서 OAWeather을(를) 설치하세요."
+msgid "Install OAWeather or the Weather plugin (MSN) from Plugins > Download plugins to see the weather."
+msgstr ""
 
 msgid "Installed"
 msgstr "설치됨"
@@ -553,8 +553,8 @@ msgstr "영화"
 msgid "Music"
 msgstr "음악"
 
-msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
-msgstr "OAWeather 플러그인이 필요합니다(플러그인 › 플러그인 다운로드).\n\n• 현재: 온도, 조건, 느낌, 습도, 바람.\n• 6일: 왼쪽/오른쪽으로 날짜를 선택하고 그 아래에 시간별 예측이 표시됩니다.\n• 확인: 전체 OAWeather 플러그인. 파란색: 날씨 설정(도시, 서비스)."
+msgid "Needs a weather plugin (Plugins › Download plugins): OAWeather, or the Weather plugin (MSN) on OpenPLi.\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Next days: LEFT / RIGHT choose the day. With OAWeather, under it the forecast hour by hour.\n• OK: the full weather plugin. BLUE: weather settings (city)."
+msgstr ""
 
 msgid "Network"
 msgstr "네트워크"
@@ -570,6 +570,9 @@ msgstr "뉴스"
 
 msgid "Next"
 msgstr "다음"
+
+msgid "Next 24 hours"
+msgstr ""
 
 msgid "Next broadcasts"
 msgstr "다음 방송"
@@ -604,6 +607,9 @@ msgstr "녹음 없음"
 msgid "No timers"
 msgstr "타이머 없음"
 
+msgid "No weather plugin installed"
+msgstr ""
+
 msgid "Not installed"
 msgstr "설치되지 않음"
 
@@ -612,9 +618,6 @@ msgstr "아무것도 발견되지 않았습니다. 새로운 검색은 녹색입
 
 msgid "Nov"
 msgstr "11월"
-
-msgid "OAWeather not installed"
-msgstr "OAWeather이 설치되지 않았습니다."
 
 msgid "OK open   ·   EXIT close"
 msgstr "OK 열림 · EXIT 닫힘"
@@ -652,6 +655,9 @@ msgstr "방송 중 · %d분 남음"
 msgid "On now"
 msgstr "지금 켜짐"
 
+msgid "Online update is paused for now."
+msgstr ""
+
 msgid "Open the HeadE2 home"
 msgstr "HeadE2 집 열기"
 
@@ -684,6 +690,9 @@ msgstr "녹음 포스터"
 
 msgid "Power"
 msgstr "힘"
+
+msgid "Pressure"
+msgstr ""
 
 msgid "Programme details"
 msgstr "프로그램 세부정보"
@@ -732,9 +741,6 @@ msgstr "알림 공지(분 전)"
 
 msgid "Reminders"
 msgstr "알림"
-
-msgid "Remove"
-msgstr "제거"
 
 msgid "Remove reminder"
 msgstr "알림 삭제"
@@ -967,6 +973,9 @@ msgstr "튜너 및 스캔"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "HeadE2 인터페이스를 켜거나 끕니다. 꺼져 있으면 모든 키가 표준 OpenATV에서처럼 작동합니다."
 
+msgid "UV index"
+msgstr ""
+
 msgid "Update HeadE2 from %s to %s?"
 msgstr "HeadE2을 %s에서 %s로 업데이트하시겠습니까?"
 
@@ -975,9 +984,6 @@ msgstr "업데이트 가능"
 
 msgid "Updating HeadE2"
 msgstr "HeadE2 업데이트 중"
-
-msgid "Use"
-msgstr "사용"
 
 msgid "Version %s"
 msgstr "버전 %s"
@@ -1051,8 +1057,11 @@ msgstr "닫기"
 msgid "confirm"
 msgstr "확인하다"
 
-msgid "day"
-msgstr "일"
+msgid "day / hour"
+msgstr ""
+
+msgid "days / hours"
+msgstr ""
 
 msgid "delete"
 msgstr "삭제"
@@ -1092,6 +1101,9 @@ msgstr "해당사항 없음"
 
 msgid "new search"
 msgstr "새로운 검색"
+
+msgid "next / previous programme"
+msgstr ""
 
 msgid "next day"
 msgstr "다음날"
@@ -1143,3 +1155,21 @@ msgstr "%d%% 시청함"
 
 msgid "weather settings (city)"
 msgstr "날씨 설정(도시)"
+
+msgid "• With the HeadE2 InfoBar, the second info bar (OK twice) takes the HeadE2 style too, on images that draw it only from the skin (OpenPLi): programme now and next with their full description."
+msgstr ""
+
+#~ msgid "Install"
+#~ msgstr "설치"
+
+#~ msgid "OAWeather not installed"
+#~ msgstr "OAWeather이 설치되지 않았습니다."
+
+#~ msgid "Remove"
+#~ msgstr "제거"
+
+#~ msgid "Use"
+#~ msgstr "사용"
+
+#~ msgid "day"
+#~ msgstr "일"

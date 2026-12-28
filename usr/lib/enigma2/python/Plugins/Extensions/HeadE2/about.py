@@ -20,12 +20,13 @@ from Components.ActionMap import ActionMap
 from Components.Label import Label
 from Screens.Screen import Screen
 
+from .compat import fixSkin
 from . import PLUGIN_VERSION, _
 from . import theme as T
 from .home import resolutionName
 from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, e2, imagePath, registerFonts
 from .ui import footer, header
-from .update import GITHUB_REPO, checkVersion, isNewer, startUpdate
+from .update import GITHUB_REPO, UPDATES_PAUSED, checkVersion, isNewer, startUpdate
 
 DONATIONS = (("PayPal", "qr_paypal"), ("Ko-fi", "qr_kofi"))
 
@@ -35,7 +36,8 @@ def buildSkin():
     a = e2(accent())
     # QR codes are drawn 1:1 on every resolution, so they stay sharp to scan.
     res = resolutionName()
-    keys = footer([("OK", _("close")), ("green", _("Check for updates"))])
+    keys = footer([("OK", _("close"))] +
+                  ([] if UPDATES_PAUSED else [("green", _("Check for updates"))]))
     qrs = ""
     for index, (_name, image) in enumerate(DONATIONS):
         x = 1162 + index * 330
@@ -68,7 +70,7 @@ def buildSkin():
 class HeadE2About(Screen):
     def __init__(self, session):
         registerFonts()
-        self.skin = buildSkin()
+        self.skin = fixSkin(buildSkin())
         Screen.__init__(self, session)
         self.skinName = "HeadE2About"
         self.setTitle(_("About HeadE2"))
@@ -107,6 +109,9 @@ class HeadE2About(Screen):
         self.checking = False
 
     def check(self):
+        if UPDATES_PAUSED:
+            self["update"].setText(_("Online update is paused for now."))
+            return
         self.checking = True
         self["update"].setText(_("Checking for updates…"))
         checkVersion(self.checked)
@@ -127,7 +132,7 @@ class HeadE2About(Screen):
             self["update"].setText(_("HeadE2 is up to date."))
 
     def keyUpdate(self):
-        if self.checking:
+        if self.checking or UPDATES_PAUSED:
             return
         if not isNewer(self.remote):
             self.check()

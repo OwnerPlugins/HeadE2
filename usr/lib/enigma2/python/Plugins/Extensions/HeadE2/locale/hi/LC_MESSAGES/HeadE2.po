@@ -310,6 +310,9 @@ msgstr "सोना"
 msgid "Green"
 msgstr "हरा"
 
+msgid "Gusts"
+msgstr ""
+
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "हार्ड डिस्क या यूएसबी (पुनः आरंभ के बाद रखा गया)"
 
@@ -436,11 +439,8 @@ msgstr "सूचना मेनू: रिसीवर, छवि, मेम�
 msgid "Information pages"
 msgstr "सूचना पृष्ठ"
 
-msgid "Install"
-msgstr "स्थापित करें"
-
-msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr "प्लगइन्स से OAWeather इंस्टॉल करें > मौसम देखने के लिए प्लगइन्स डाउनलोड करें।"
+msgid "Install OAWeather or the Weather plugin (MSN) from Plugins > Download plugins to see the weather."
+msgstr ""
 
 msgid "Installed"
 msgstr "स्थापित"
@@ -553,8 +553,8 @@ msgstr "चलचित्र"
 msgid "Music"
 msgstr "संगीत"
 
-msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
-msgstr "OAWeather प्लगइन की आवश्यकता है (प्लगइन्स › प्लगइन्स डाउनलोड करें)।\n\n• अब: तापमान, स्थितियाँ, अहसास, नमी, हवा।\n• छह दिन: बाएं/दाएं दिन चुनें, इसके तहत घंटे दर घंटे पूर्वानुमान लगाएं।\n• ठीक है: पूर्ण OAWeather प्लगइन। नीला: मौसम सेटिंग्स (शहर, सेवा)।"
+msgid "Needs a weather plugin (Plugins › Download plugins): OAWeather, or the Weather plugin (MSN) on OpenPLi.\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Next days: LEFT / RIGHT choose the day. With OAWeather, under it the forecast hour by hour.\n• OK: the full weather plugin. BLUE: weather settings (city)."
+msgstr ""
 
 msgid "Network"
 msgstr "नेटवर्क"
@@ -570,6 +570,9 @@ msgstr "समाचार"
 
 msgid "Next"
 msgstr "अगला"
+
+msgid "Next 24 hours"
+msgstr ""
 
 msgid "Next broadcasts"
 msgstr "अगला प्रसारण"
@@ -604,6 +607,9 @@ msgstr "कोई रिकॉर्डिंग नहीं"
 msgid "No timers"
 msgstr "कोई टाइमर नहीं"
 
+msgid "No weather plugin installed"
+msgstr ""
+
 msgid "Not installed"
 msgstr "स्थापित नहीं"
 
@@ -612,9 +618,6 @@ msgstr "कुछ भी नहीं मिला। नई खोज के �
 
 msgid "Nov"
 msgstr "नवंबर"
-
-msgid "OAWeather not installed"
-msgstr "OAWeather स्थापित नहीं है"
 
 msgid "OK open   ·   EXIT close"
 msgstr "ठीक है खोलें · बाहर निकलें बंद करें"
@@ -652,6 +655,9 @@ msgstr "ऑन एयर · %d मिनट शेष"
 msgid "On now"
 msgstr "अब चालू"
 
+msgid "Online update is paused for now."
+msgstr ""
+
 msgid "Open the HeadE2 home"
 msgstr "HeadE2 होम खोलें"
 
@@ -684,6 +690,9 @@ msgstr "रिकॉर्डिंग पर पोस्टर"
 
 msgid "Power"
 msgstr "शक्ति"
+
+msgid "Pressure"
+msgstr ""
 
 msgid "Programme details"
 msgstr "कार्यक्रम विवरण"
@@ -732,9 +741,6 @@ msgstr "अनुस्मारक सूचना (मिनट पहले)"
 
 msgid "Reminders"
 msgstr "अनुस्मारक"
-
-msgid "Remove"
-msgstr "हटाओ"
 
 msgid "Remove reminder"
 msgstr "अनुस्मारक हटाएँ"
@@ -967,6 +973,9 @@ msgstr "ट्यूनर और स्कैन"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "HeadE2 इंटरफ़ेस को चालू या बंद करता है। बंद होने पर, प्रत्येक कुंजी मानक OpenATV के अनुसार कार्य करती है।"
 
+msgid "UV index"
+msgstr ""
+
 msgid "Update HeadE2 from %s to %s?"
 msgstr "HeadE2 को %s से %s में अपडेट करें?"
 
@@ -975,9 +984,6 @@ msgstr "अपडेट उपलब्ध है"
 
 msgid "Updating HeadE2"
 msgstr "अपडेट किया जा रहा है HeadE2"
-
-msgid "Use"
-msgstr "उपयोग करें"
 
 msgid "Version %s"
 msgstr "संस्करण %s"
@@ -1051,8 +1057,11 @@ msgstr "बंद करना"
 msgid "confirm"
 msgstr "पुष्टि करना"
 
-msgid "day"
-msgstr "दिन"
+msgid "day / hour"
+msgstr ""
+
+msgid "days / hours"
+msgstr ""
 
 msgid "delete"
 msgstr "मिटाना"
@@ -1092,6 +1101,9 @@ msgstr "एन/ए"
 
 msgid "new search"
 msgstr "नई खोज"
+
+msgid "next / previous programme"
+msgstr ""
 
 msgid "next day"
 msgstr "अगले दिन"
@@ -1143,3 +1155,21 @@ msgstr "%d%% देखा"
 
 msgid "weather settings (city)"
 msgstr "मौसम सेटिंग (शहर)"
+
+msgid "• With the HeadE2 InfoBar, the second info bar (OK twice) takes the HeadE2 style too, on images that draw it only from the skin (OpenPLi): programme now and next with their full description."
+msgstr ""
+
+#~ msgid "Install"
+#~ msgstr "स्थापित करें"
+
+#~ msgid "OAWeather not installed"
+#~ msgstr "OAWeather स्थापित नहीं है"
+
+#~ msgid "Remove"
+#~ msgstr "हटाओ"
+
+#~ msgid "Use"
+#~ msgstr "उपयोग करें"
+
+#~ msgid "day"
+#~ msgstr "दिन"

@@ -45,6 +45,37 @@ HOOKS = (
     ("SubserviceSelectionAction", "selectSubservices", "green", "greenKey"),
 )
 
+# The same keys on OpenPLi, whose InfoBar maps use other action names.
+HOOKS_PLI = (
+    ("MenuActions", "mainMenu", None, "menuKey"),
+    ("EPGActions", "showEventInfoSingleEPG", None, "guideKey"),  # EPG key
+    ("EPGActions", "showEventInfo", None, "infoKey"),  # INFO key
+    ("actions", "showMovies", None, "recordingsKey"),
+    ("TimerButtonActions", "timerSelection", None, "timersKey"),
+    ("SubserviceSelectionAction", "subserviceSelection", "green", "greenKey"),
+)
+
+# OpenATV names of the original functions -> the same function on OpenPLi.
+ACTION_ALIASES = {
+    ("MenuActions", "showMenu"): ("MenuActions", "mainMenu"),
+    ("EPGActions", "InfoPressed"): ("EPGActions", "showEventInfo"),
+    ("EPGActions", "EPGPressed"): ("EPGActions", "showEventInfoSingleEPG"),
+    ("actions", "openTimerList"): ("TimerButtonActions", "timerSelection"),
+}
+METHOD_ALIASES = {
+    "keySelectSubservice": ("subserviceSelection",),
+    "openTimerList": ("timerSelection",),
+    "EPGPressed": ("showSingleEPG", "showDefaultEPG"),
+    "showMainMenu": ("mainMenu",),
+}
+
+# OpenPLi opens the channel list from UP/DOWN with these, not with
+# openServiceList().
+METHOD_HOOKS_PLI = (
+    ("switchChannelUp", "channelKey", False),
+    ("switchChannelDown", "channelKey", False),
+)
+
 # InfoBar methods replaced on the instance.  The key maps above hold the methods
 # bound when the InfoBar was built, so they need their own hook; everything else
 # calls the method by name and lands here: the InfoBar itself (every channel list
@@ -70,6 +101,41 @@ METHOD_HOOKS = (
     # "Infobar/openEventView" (INFO default in Screens/Hotkey.py).
     ("openEventView", "infoKey", False),
 )
+
+
+def epgKeyActions():
+    """The InfobarEPGActions actions of the EPG and INFO keys in the image's keymap.
+    OpenATV: EPG -> EPGPressed, INFO -> InfoPressed.  EGAMI: EPG -> InfoPressed, INFO -> IPressed."""
+    epg, info = "EPGPressed", "InfoPressed"
+    try:
+        from os.path import isfile
+        from xml.etree.ElementTree import parse
+        from Tools.Directories import SCOPE_SKINS, resolveFilename
+        name = getattr(
+            getattr(
+                config.usage,
+                "keymap",
+                None),
+            "value",
+            "") or ""
+        path = name if isfile(name) else resolveFilename(
+            SCOPE_SKINS, "keymap.xml")
+        for keymap in parse(path).getroot().iter("map"):
+            if keymap.get("context") != "InfobarEPGActions":
+                continue
+            for key in keymap.iter("key"):
+                if "b" not in (
+                        key.get("flags") or "") and "m" not in (
+                        key.get("flags") or ""):
+                    continue  # Only the short press.
+                if key.get("id") == "KEY_EPG":
+                    epg = key.get("mapto") or epg
+                elif key.get("id") == "KEY_INFO":
+                    info = key.get("mapto") or info
+    except Exception:
+        print_exc()
+    return epg, info
+
 
 # Hotkey functions that import and open a classic screen directly ("Module/..."),
 # without any InfoBar function: path -> (config switch, HookManager method).
@@ -134,7 +200,7 @@ class HookManager:
             f"{mapName}.{action}" for mapName,
             action,
             _hotkey,
-            switch in HOOKS if getattr(
+            switch in self.keyTables()[0] if getattr(
                 cfg,
                 switch).value and (
                 self.getActions(mapName) is None or action not in self.getActions(mapName))]
@@ -221,12 +287,44 @@ class HookManager:
             "execHotkey": lambda *args: self.onHotkey("execHotkey", *args),
             "mainMenu": self.onMenu,
             "openEventView": self.onInfo,
-            "selectSubservices": self.onSubservice
+            "selectSubservices": self.onSubservice,
+            # OpenPLi.
+            "showEventInfo": self.onInfo,
+            "showEventInfoSingleEPG": self.onGuide,
+            "timerSelection": self.onTimers,
+            "subserviceSelection": self.onSubservice,
+            "switchChannelUp": self.onChannels,
+            "switchChannelDown": self.onChannels,
         }
-        for name, switch, passArgs in METHOD_HOOKS:
+        hooks, methodHooks = self.keyTables()
+        # The EPG and INFO keys by what the image's keymap gives them (EGAMI:
+        # EPG is InfoPressed).
+        epgAction, infoAction = self.epgActions = epgKeyActions(
+        ) if hooks is HOOKS else ("EPGPressed", "InfoPressed")
+        if hooks is HOOKS and (
+                epgAction,
+                infoAction) != (
+                "EPGPressed",
+                "InfoPressed") and epgAction != infoAction:
+            debug(f"Keymap: EPG key -> {epgAction}, INFO key -> {infoAction}.")
+            handlers[epgAction] = self.onGuide
+            handlers[infoAction] = self.onInfo
+            swap = {"EPGPressed": epgAction, "InfoPressed": infoAction}
+            switches = {"EPGPressed": "guideKey", "InfoPressed": "infoKey"}
+            hooks = tuple(
+                h for h in hooks if h[1] not in swap) + tuple(
+                ("EPGActions",
+                 swap[action],
+                    None,
+                    switches[action]) for action in (
+                    "EPGPressed",
+                    "InfoPressed"))
+            methodHooks = tuple(m for m in methodHooks if m[0] not in swap and m[0] not in swap.values(
+            )) + tuple((swap[action], switches[action], False) for action in ("EPGPressed", "InfoPressed"))
+        for name, switch, passArgs in methodHooks:
             if getattr(cfg, switch).value:
                 self.replaceMethod(name, handlers[name], passArgs)
-        for mapName, action, hotkey, switch in HOOKS:
+        for mapName, action, hotkey, switch in hooks:
             if not getattr(cfg, switch).value:
                 continue
             if hotkey and cfg.respectHotkeys.value and self.hotkeyAssigned(
@@ -235,6 +333,13 @@ class HookManager:
                     f"Key '{hotkey}' has a ButtonSetup assignment, '{action}' is left alone.")
                 continue
             self.replace(mapName, action, handlers[action])
+
+    def keyTables(self):
+        """OpenATV / OE-Alliance names, or OpenPLi's: chosen by what the InfoBar's MENU map holds."""
+        menu = self.getActions("MenuActions") or {}
+        if "showMenu" not in menu and "mainMenu" in menu:
+            return HOOKS_PLI, METHOD_HOOKS + METHOD_HOOKS_PLI
+        return HOOKS, METHOD_HOOKS
 
     def uninstall(self):
         if self.infobar is not None:
@@ -270,14 +375,36 @@ class HookManager:
         debug(f"Replaced InfoBar method '{name}'.")
 
     def callOriginalMethod(self, name, *args):
-        """The InfoBar function as OpenATV made it (classic screens)."""
-        original = self.savedMethods.get(name)
-        if original is None and self.infobar is not None:
-            # Class function: never our wrapper.
-            original = getattr(type(self.infobar), name, None)
-            if original is not None:
-                return original(self.infobar, *args)
-        return original(*args) if callable(original) else None
+        """The InfoBar function as the image made it (classic screens)."""
+        for candidate in (name,) + METHOD_ALIASES.get(name, ()):
+            original = self.savedMethods.get(candidate)
+            if callable(original):
+                return original(*args) if candidate == name else original()
+            if self.infobar is not None:
+                # Class function: never our wrapper.
+                original = getattr(type(self.infobar), candidate, None)
+                if callable(original):
+                    return original(
+                        self.infobar,
+                        *
+                        args) if candidate == name else original(
+                        self.infobar)
+        return self.openClassicScreen(name)
+
+    def openClassicScreen(self, name):
+        """Images without that InfoBar function (OpenPLi): the classic screen itself."""
+        if self.session is None:
+            return None
+        if name == "showPluginBrowser":
+            from Screens.PluginBrowser import PluginBrowser
+            return self.session.open(PluginBrowser)
+        if name == "showSetup":
+            from Screens.Menu import Menu, mdom
+            for menu in mdom.getroot().iter("menu"):
+                if menu.get("key") == "setup":
+                    return self.session.open(Menu, menu)
+        print(f"[HeadE2] Warning: No classic function '{name}' in this image.")
+        return None
 
     def reinstall(self):
         self.uninstall()
@@ -326,13 +453,16 @@ class HookManager:
         return wrapper
 
     def callOriginal(self, mapName, action):
-        original = self.saved.get((mapName, action))
-        if original is None and self.infobar is not None:
-            actions = self.getActions(mapName)
-            original = actions.get(action) if actions else None
-        if callable(original):
-            return original()
-        return None
+        for key in ((mapName, action), ACTION_ALIASES.get((mapName, action))):
+            if key is None:
+                continue
+            original = self.saved.get(key)
+            if original is None and self.infobar is not None:
+                actions = self.getActions(key[0])
+                original = actions.get(key[1]) if actions else None
+            if callable(original):
+                return original()
+        return self.openClassicScreen(action)
 
     # Key handlers.
     #
@@ -397,7 +527,8 @@ class HookManager:
         ref, refString, name, number = currentService(self.session)
         now, nextEvent = currentEvents(self.session)
         if now is None or not refString:
-            return self.callOriginal("EPGActions", "InfoPressed")
+            return self.callOriginal("EPGActions", getattr(
+                self, "epgActions", ("", "InfoPressed"))[1])
         self.session.openWithCallback(
             self.runResult,
             HeadE2Event,
@@ -427,7 +558,15 @@ class HookManager:
         """GREEN: subservices stay OpenATV's; without them the screen chosen in OpenATV's
         "green key" setting (timers or plugin browser) opens as the HeadE2 version."""
         infobar = self.infobar
-        value = config.usage.subservice.value
+        subservice = getattr(config.usage, "subservice", None)
+        if subservice is None:
+            # OpenPLi: GREEN shows the subservices when there are some, else
+            # HeadE2's apps.
+            from .compat import hasSubservices
+            if hasSubservices(self.session) or not cfg.pluginKey.value:
+                return self.callOriginalMethod("keySelectSubservice")
+            return self.onPlugins()
+        value = subservice.value
         if value > 1 and infobar.countSubservices():
             return self.callOriginalMethod("keySelectSubservice", noSubservice)
         if not noSubservice:

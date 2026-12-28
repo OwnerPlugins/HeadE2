@@ -18,7 +18,7 @@ cleanup() {
 
 echo "Installing HeadE2..."
 if ! { python3 --version || python --version; } 2>&1 | grep -q '^Python 3\.'; then
-    echo "HeadE2 needs a Python 3 image (OpenATV 7.x / 8.x)."
+    echo "HeadE2 needs a Python 3 image (OpenATV 7.x / 8.x, OpenPLi, EGAMI)."
     exit 1
 fi
 

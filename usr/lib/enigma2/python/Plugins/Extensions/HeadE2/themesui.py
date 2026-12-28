@@ -19,7 +19,6 @@
 uses the theme, YELLOW removes it."""
 from Components.ActionMap import ActionMap
 from Components.Pixmap import Pixmap
-from Components.Sources.List import List
 from Components.Sources.StaticText import StaticText
 from Screens.MessageBox import MessageBox
 from Screens.Screen import Screen
@@ -27,6 +26,7 @@ from Screens.Screen import Screen
 from . import _
 from . import theme as T
 from . import themes
+from .compat import List, fixSkin
 from .log import log, print_exc
 from .settings import cfg, updateThemeChoices
 from .theme import FONT_REGULAR, FONT_SEMI, accent, e2, loadPixmap, registerFonts
@@ -67,7 +67,7 @@ def buildSkin():
 class HeadE2Themes(Screen):
     def __init__(self, session):
         registerFonts()
-        self.skin = buildSkin()
+        self.skin = fixSkin(buildSkin())
         Screen.__init__(self, session)
         self.setTitle(_("Themes"))
         # Themes on GitHub, with the installed ones not on the list too.

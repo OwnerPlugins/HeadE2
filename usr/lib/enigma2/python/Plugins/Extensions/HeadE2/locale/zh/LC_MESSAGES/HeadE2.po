@@ -310,6 +310,9 @@ msgstr "黄金"
 msgid "Green"
 msgstr "绿色"
 
+msgid "Gusts"
+msgstr ""
+
 msgid "Hard disk or USB (kept after a restart)"
 msgstr "硬盘或USB（重启后保留）"
 
@@ -436,11 +439,8 @@ msgstr "信息菜单：接收机、图像、内存、存储、网络、调谐器
 msgid "Information pages"
 msgstr "信息页面"
 
-msgid "Install"
-msgstr "安装"
-
-msgid "Install OAWeather from Plugins > Download plugins to see the weather."
-msgstr "从插件 > 下载插件安装 OAWeather 以查看天气。"
+msgid "Install OAWeather or the Weather plugin (MSN) from Plugins > Download plugins to see the weather."
+msgstr ""
 
 msgid "Installed"
 msgstr "已安装"
@@ -553,8 +553,8 @@ msgstr "电影"
 msgid "Music"
 msgstr "音乐"
 
-msgid "Needs the OAWeather plugin (Plugins › Download plugins).\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Six days: LEFT / RIGHT choose the day, under it the forecast hour by hour.\n• OK: the full OAWeather plugin. BLUE: weather settings (city, service)."
-msgstr "需要 OAWeather 插件（插件 › 下载插件）。\n\n• 现在：温度、条件、感觉、湿度、风。\n• 六天：向左/向右选择日期，在其下方显示每小时的预报。\n• 好的：完整的OAWeather 插件。蓝色：天气设置（城市、服务）。"
+msgid "Needs a weather plugin (Plugins › Download plugins): OAWeather, or the Weather plugin (MSN) on OpenPLi.\n\n• Now: temperature, conditions, feels like, humidity, wind.\n• Next days: LEFT / RIGHT choose the day. With OAWeather, under it the forecast hour by hour.\n• OK: the full weather plugin. BLUE: weather settings (city)."
+msgstr ""
 
 msgid "Network"
 msgstr "网络"
@@ -570,6 +570,9 @@ msgstr "新闻动态"
 
 msgid "Next"
 msgstr "下一步"
+
+msgid "Next 24 hours"
+msgstr ""
 
 msgid "Next broadcasts"
 msgstr "下一个广播"
@@ -604,6 +607,9 @@ msgstr "没有录音"
 msgid "No timers"
 msgstr "没有计时器"
 
+msgid "No weather plugin installed"
+msgstr ""
+
 msgid "Not installed"
 msgstr "未安装"
 
@@ -612,9 +618,6 @@ msgstr "什么也没找到。绿色表示新搜索。"
 
 msgid "Nov"
 msgstr "十一月"
-
-msgid "OAWeather not installed"
-msgstr "OAWeather 未安装"
 
 msgid "OK open   ·   EXIT close"
 msgstr "OK 打开 · EXIT 关闭"
@@ -652,6 +655,9 @@ msgstr "正在播出 · 还剩 %d 分钟"
 msgid "On now"
 msgstr "现在开启"
 
+msgid "Online update is paused for now."
+msgstr ""
+
 msgid "Open the HeadE2 home"
 msgstr "打开 HeadE2 主目录"
 
@@ -684,6 +690,9 @@ msgstr "录音海报"
 
 msgid "Power"
 msgstr "电源"
+
+msgid "Pressure"
+msgstr ""
 
 msgid "Programme details"
 msgstr "节目详情"
@@ -732,9 +741,6 @@ msgstr "提醒通知（分钟前）"
 
 msgid "Reminders"
 msgstr "提醒事项"
-
-msgid "Remove"
-msgstr "删除"
 
 msgid "Remove reminder"
 msgstr "删除提醒"
@@ -967,6 +973,9 @@ msgstr "调谐器和扫描"
 msgid "Turns the HeadE2 interface on or off. When off, every key works as in standard OpenATV."
 msgstr "打开或关闭 HeadE2 接口。关闭时，每个键都按照标准 OpenATV 工作。"
 
+msgid "UV index"
+msgstr ""
+
 msgid "Update HeadE2 from %s to %s?"
 msgstr "将 HeadE2 从 %s 更新为 %s？"
 
@@ -975,9 +984,6 @@ msgstr "可用更新"
 
 msgid "Updating HeadE2"
 msgstr "正在更新 HeadE2"
-
-msgid "Use"
-msgstr "使用"
 
 msgid "Version %s"
 msgstr "版本 %s"
@@ -1051,8 +1057,11 @@ msgstr "关闭"
 msgid "confirm"
 msgstr "确认"
 
-msgid "day"
-msgstr "日"
+msgid "day / hour"
+msgstr ""
+
+msgid "days / hours"
+msgstr ""
 
 msgid "delete"
 msgstr "删除"
@@ -1092,6 +1101,9 @@ msgstr "不适用"
 
 msgid "new search"
 msgstr "新搜索"
+
+msgid "next / previous programme"
+msgstr ""
 
 msgid "next day"
 msgstr "第二天"
@@ -1143,3 +1155,21 @@ msgstr "观看了 %d%%"
 
 msgid "weather settings (city)"
 msgstr "天气设置（城市）"
+
+msgid "• With the HeadE2 InfoBar, the second info bar (OK twice) takes the HeadE2 style too, on images that draw it only from the skin (OpenPLi): programme now and next with their full description."
+msgstr ""
+
+#~ msgid "Install"
+#~ msgstr "安装"
+
+#~ msgid "OAWeather not installed"
+#~ msgstr "OAWeather 未安装"
+
+#~ msgid "Remove"
+#~ msgstr "删除"
+
+#~ msgid "Use"
+#~ msgstr "使用"
+
+#~ msgid "day"
+#~ msgstr "日"

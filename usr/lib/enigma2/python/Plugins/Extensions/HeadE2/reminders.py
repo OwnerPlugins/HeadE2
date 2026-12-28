@@ -31,6 +31,7 @@ from Components.ActionMap import ActionMap
 from Components.Label import Label
 from Screens.Screen import Screen
 
+from .compat import fixSkin
 from . import _
 from . import theme as T
 from .settings import cfg, debug
@@ -172,7 +173,7 @@ def noticeSkin():
 class HeadE2Notice(Screen):
     def __init__(self, session, item):
         registerFonts()
-        self.skin = noticeSkin()
+        self.skin = fixSkin(noticeSkin())
         Screen.__init__(self, session)
         self.skinName = "HeadE2Notice"
         self.item = item
