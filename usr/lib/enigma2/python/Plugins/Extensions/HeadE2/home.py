@@ -32,7 +32,7 @@ from Screens.Screen import Screen
 from Tools.LoadPixmap import LoadPixmap
 
 from .compat import fixSkin
-from . import PLUGIN_PATH, _
+from . import PLUGIN_PATH, _, flatart
 from .data import Weather, bouquetChannels, bouquetRoot, currentEvents, currentService, dateText, lookupEvents
 from .settings import cfg, debug
 from . import theme as T
@@ -122,10 +122,7 @@ def buildSkin():
     zoom = ' selectionZoom="6"' if cfg.selectionZoom.value else ""
     return f"""
     <screen name="HeadE2Home" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{e2(T.BG)}" resolution="1920,1080">
-        <widget name="backdrop" position="580,0" size="1340,760" zPosition="0" />
-        <ePixmap pixmap="{themedImagePath('fade_left')}" position="580,0" size="1340,760" alphaTest="blend" scale="scale" zPosition="1" />
-        <ePixmap pixmap="{themedImagePath('fade_bottom')}" position="0,520" size="1920,560" alphaTest="blend" scale="scale" zPosition="1" />
-        <ePixmap pixmap="{themedImagePath('fade_top')}" position="580,0" size="1340,260" alphaTest="blend" scale="scale" zPosition="1" />
+        <widget name="backdrop" position="580,0" size="1340,760" zPosition="0" />{T.fadesSkin()}
         <ePixmap pixmap="{accentImagePath('logo')}" position="96,53" size="46,46" alphaTest="blend" scale="scale" zPosition="2" />
         <ePixmap pixmap="{accentImagePath('wordmark')}" position="156,52" size="220,52" alphaTest="blend" scale="leftCenter" zPosition="2" />{themeDecorationsSkin()}
         <widget source="global.CurrentTime" render="Label" position="1560,38" size="264,48" font="{FONT_SEMI};38" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" horizontalAlignment="right" zPosition="2">
@@ -534,7 +531,22 @@ class HeadE2Home(Screen):
         if posterFile:
             self.decode(self.posterLoad, self["poster"], posterFile)
         if backdropFile:
-            self.decode(self.backdropLoad, self["backdrop"], backdropFile)
+            self.flatBackdrop(backdropFile)
+
+    def flatBackdrop(self, fileName):
+        """The fades are blended into the backdrop in a thread, then it is one opaque picture."""
+        if not flatart.AVAILABLE:
+            self.decode(self.backdropLoad, self["backdrop"], fileName)
+            return
+        title = self.lastTitle
+        size = self["backdrop"].instance.size()
+        size = (size.width(), size.height())
+
+        def ready(flat):
+            if not getattr(self, "closing", True) and self.lastTitle == title:
+                self.decode(self.backdropLoad, self["backdrop"], flat or fileName)
+        flatart.composeAsync(fileName, size, T.fadeLayers(
+            size, 1340, 760, T.BACKDROP_FADES), "/tmp/heade2_flat", ready)
 
     def decode(self, picLoad, widget, fileName):
         try:

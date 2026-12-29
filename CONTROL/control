@@ -1,5 +1,5 @@
 Package: enigma2-plugin-extensions-heade2
-Version: 0.1.4
+Version: 0.1.5
 Section: enigma2
 Priority: optional
 Architecture: all
@@ -10,4 +10,4 @@ Homepage: https://github.com/OwnerPlugins/HeadE2
 OE: Enigma2 Plugin
 License: GPLv3 (code), OFL-1.1 (Inter font)
 Depends: enigma2
-Recommends: enigma2-plugin-extensions-oaweather
+Recommends: enigma2-plugin-extensions-oaweather, python3-pillow

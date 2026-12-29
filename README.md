@@ -4,7 +4,7 @@
 Home screen, channels, TV guide, recordings, weather and settings, all as cards, on top of the image you already use.</p>
 
 <p align="center">
-  <a href="https://github.com/OwnerPlugins/HeadE2"><img src="https://img.shields.io/badge/Version-0.1.4-blue.svg" alt="Version"></a>
+  <a href="https://github.com/OwnerPlugins/HeadE2"><img src="https://img.shields.io/badge/Version-0.1.5-blue.svg" alt="Version"></a>
   <a href="https://www.opena.tv"><img src="https://img.shields.io/badge/OpenATV-7.x%20%7C%208.x-ff6600.svg" alt="OpenATV"></a>
   <a href="https://openpli.org"><img src="https://img.shields.io/badge/OpenPLi-supported-1e88e5.svg" alt="OpenPLi"></a>
   <a href="https://www.egami-image.com"><img src="https://img.shields.io/badge/EGAMI-supported-6a1b9a.svg" alt="EGAMI"></a>
@@ -41,6 +41,16 @@ HeadE2 is not a skin. It works with the skin you have and opens its own screens 
 - HD, FHD and WQHD: screens are drawn at 1920×1080 and scaled by Enigma2.
 - Languages: English, Italian, German, French, Spanish, Portuguese and more (gettext).
 
+## What's new in 0.1.5
+
+- One plugin for OpenATV, OpenPLi and EGAMI: HeadE2 finds the image by itself (card lists, menus, keys and EPG screens for each image).
+- Weather: hour-by-hour row for 24 hours (DOWN / UP between days and hours); the weather settings and favourites take the HeadE2 look.
+- Programme information: CH+ / CH- show the next / previous programme of the channel.
+- Card lists wrap around (LEFT on the first card goes to the last) on every image.
+- More screens with the HeadE2 look: channel history (RECALL), tuner choice, scan help notes; on OpenPLi also the EPG lists and the graphical EPG.
+- EGAMI: EPG and INFO keys follow the image's keymap; the softcam list in the BLUE panel keeps its size.
+- Smoother screens on OpenPLi: with python3-pillow installed, the shades are blended into the background picture once, so the home, the programme page and the second info bar no longer flicker when they redraw.
+
 ## What's new in 0.1.4
 
 - Themes to download: **HeadE2 settings › YELLOW (Themes)**, with preview; install, use, update and remove. They live outside the plugin and stay when HeadE2 is updated.
@@ -49,12 +59,6 @@ HeadE2 is not a skin. It works with the skin you have and opens its own screens 
 - Christmas, Red, Purple and Graphite are now downloads: the plugin is about half the size. Whoever uses one of them gets it back by itself a minute after the update.
 - In the HeadE2 settings: YELLOW themes, BLUE about, INFO help.
 - Debug log: the InfoBar of the image (to support new images).
-- One plugin for OpenATV, OpenPLi and EGAMI: HeadE2 finds the image by itself (card lists, menus, keys and EPG screens for each image).
-- Weather: hour-by-hour row for 24 hours (DOWN / UP between days and hours); the weather settings and favourites take the HeadE2 look.
-- Programme information: CH+ / CH- show the next / previous programme of the channel.
-- Card lists wrap around (LEFT on the first card goes to the last) on every image.
-- More screens with the HeadE2 look: channel history (RECALL), tuner choice, scan help notes; on OpenPLi also the EPG lists and the graphical EPG.
-- EGAMI: EPG and INFO keys follow the image's keymap; the softcam list in the BLUE panel keeps its size.
 
 ## What's new in 0.1.3
 

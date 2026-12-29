@@ -27,7 +27,7 @@ from os.path import isfile, join
 from enigma import addFont
 from Tools.LoadPixmap import LoadPixmap
 
-from . import PLUGIN_PATH
+from . import PLUGIN_PATH, flatart
 from .log import log
 from .settings import cfg
 
@@ -167,6 +167,27 @@ def themedImagePath(name):
         path = join(INSTALLED[theme]["path"], f"{name}.png")
         return path if isfile(path) else imagePath(f"{name}_night.png")
     return imagePath(f"{name}_{theme}.png")
+
+
+def fadeLayers(size, width, height, names):
+    """Layers of flatart for a backdrop drawn at width x height in the skin and now size pixels.
+    names: [(fade image, x, y, w, h)] in skin coordinates of the backdrop."""
+    fx, fy = size[0] / float(width), size[1] / float(height)
+    return [(themedImagePath(name), int(round(x * fx)), int(round(y * fy)),
+             int(round(w * fx)), int(round(h * fy))) for name, x, y, w, h in names]
+
+
+# The big backdrop (580,0 1340x760) of the home and of the event page, and its fades.
+BACKDROP_FADES = [("fade_left", 0, 0, 1340, 760), ("fade_bottom", -580, 520, 1920, 560),
+                  ("fade_top", 0, 0, 1340, 260)]
+
+
+def fadesSkin():
+    """The fades as separate layers: only without pillow, which blends them into the backdrop."""
+    if flatart.AVAILABLE:
+        return ""
+    return "".join(f"""
+        <ePixmap pixmap="{themedImagePath(name)}" position="{x + 580},{y}" size="{w},{h}" alphaTest="blend" scale="scale" zPosition="1" />""" for name, x, y, w, h in BACKDROP_FADES)
 
 
 def themeDecorations():

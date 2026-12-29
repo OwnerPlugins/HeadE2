@@ -473,10 +473,22 @@ class HeadE2Backdrop(_TmdbRenderer):
             return
         from . import theme as T
         from .theme import e2
+        from . import flatart
         size = self.instance.size()
-        self.picLoad.setPara(
-            (size.width(), size.height(), 1, 1, False, 1, e2(T.BG)))
-        self.picLoad.startDecode(info["backdrop"])
+        size = (size.width(), size.height())
+        fileName, title = info["backdrop"], self.title
+
+        def show(flat=None):
+            if not self.instance or self.picLoad is None or self.title != title:
+                return
+            self.picLoad.setPara((size[0], size[1], 1, 1, False, 1, e2(T.BG)))
+            self.picLoad.startDecode(flat or fileName)
+        if flatart.AVAILABLE:
+            flatart.composeAsync(fileName, size, T.fadeLayers(
+                size, 1039, 584, [("fade_left", 0, 0, 400, 584), ("fade_top", 0, 0, 1039, 160)]),
+                "/tmp/heade2_flat", show)
+        else:
+            show()
 
     def decoded(self, picInfo=None):
         if not self.instance or self.picLoad is None:

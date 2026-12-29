@@ -25,7 +25,7 @@ Originals are kept and put back when the option is turned off.
 from .log import debug, log, print_exc
 from xml.etree.ElementTree import fromstring, tostring
 
-from . import PLUGIN_PATH, _
+from . import PLUGIN_PATH, _, flatart
 from . import theme as T
 from .settings import cfg
 from .compat import fixSkin
@@ -348,10 +348,12 @@ def secondInfobarSkin(name="SecondInfoBar"):
         extras = False
     text = f'backgroundColor="{bg}" transparent="1" zPosition="3"'
     width = 930  # Text column on the left; the backdrop fills the right.
-    tmdb = f"""
-        <widget source="session.Event_Now" render="HeadE2Backdrop" position="811,36" size="1039,584" zPosition="1" />
+    # With pillow the renderer blends the fades into the backdrop.
+    fades = "" if flatart.AVAILABLE else f"""
         <ePixmap pixmap="{themedImagePath('fade_left')}" position="811,36" size="400,584" alphaTest="blend" scale="1" zPosition="2" />
-        <ePixmap pixmap="{themedImagePath('fade_top')}" position="811,36" size="1039,160" alphaTest="blend" scale="1" zPosition="2" />
+        <ePixmap pixmap="{themedImagePath('fade_top')}" position="811,36" size="1039,160" alphaTest="blend" scale="1" zPosition="2" />"""
+    tmdb = f"""
+        <widget source="session.Event_Now" render="HeadE2Backdrop" position="811,36" size="1039,584" zPosition="1" />{fades}
         <widget source="session.Event_Now" render="HeadE2Facts" position="70,310" size="{width},34" font="{FONT_SEMI};23" foregroundColor="{a}" {text} noWrap="1" verticalAlignment="center" />
         <widget source="session.Event_Now" render="HeadE2Credits" position="70,498" size="{width},84" font="{FONT_REGULAR};20" foregroundColor="{e2(T.TEXT_3)}" {text} />""" if extras else ""
     now, nextLabel = _("On air"), _("Next")

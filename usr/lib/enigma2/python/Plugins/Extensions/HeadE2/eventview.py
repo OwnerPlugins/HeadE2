@@ -33,11 +33,11 @@ from ServiceReference import ServiceReference
 from enigma import eServiceReference
 
 from .compat import fixSkin
-from . import _, tmdb
+from . import _, flatart, tmdb
 from . import theme as T
 from .actions import addTimer, removeTimer, timerFor, zapToService
 from .ui import footer
-from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, e2, loadPixmap, registerFonts, themedImagePath
+from .theme import FONT_BOLD, FONT_REGULAR, FONT_SEMI, accent, accentImagePath, e2, loadPixmap, registerFonts
 
 
 def buildSkin():
@@ -61,10 +61,7 @@ def buildSkin():
                     _("back"))])
     return f"""
     <screen name="HeadE2Event" position="0,0" size="1920,1080" flags="wfNoBorder" backgroundColor="{e2(T.BG)}" resolution="1920,1080">
-        <widget name="backdrop" position="580,0" size="1340,760" zPosition="0" />
-        <ePixmap pixmap="{themedImagePath('fade_left')}" position="580,0" size="1340,760" alphaTest="blend" scale="scale" zPosition="1" />
-        <ePixmap pixmap="{themedImagePath('fade_bottom')}" position="0,520" size="1920,560" alphaTest="blend" scale="scale" zPosition="1" />
-        <ePixmap pixmap="{themedImagePath('fade_top')}" position="580,0" size="1340,260" alphaTest="blend" scale="scale" zPosition="1" />
+        <widget name="backdrop" position="580,0" size="1340,760" zPosition="0" />{T.fadesSkin()}
         <ePixmap pixmap="{accentImagePath('logo')}" position="96,53" size="46,46" alphaTest="blend" scale="scale" zPosition="2" />
         <ePixmap pixmap="{accentImagePath('wordmark')}" position="156,52" size="220,52" alphaTest="blend" scale="leftCenter" zPosition="2" />
         <widget source="global.CurrentTime" render="Label" position="1560,38" size="264,48" font="{FONT_SEMI};38" foregroundColor="{e2(T.TEXT)}" backgroundColor="{e2(T.BG)}" transparent="1" horizontalAlignment="right" zPosition="2">
@@ -316,11 +313,27 @@ class HeadE2Event(Screen):
             if fileName:
                 try:
                     size = self[name].instance.size()
+                    if name == "backdrop" and flatart.AVAILABLE:
+                        self.flatBackdrop(fileName, (size.width(), size.height()))
+                        continue
                     picLoad.setPara(
                         (size.width(), size.height(), 1, 1, False, 1, e2(T.BG)))
                     picLoad.startDecode(fileName)
                 except Exception:
                     print_exc()
+
+    def flatBackdrop(self, fileName, size):
+        """The fades are blended into the backdrop in a thread, then it is one opaque picture."""
+        self.backdropFile = fileName
+
+        def ready(flat):
+            if getattr(self, "closing", True) or self.backdropFile != fileName:
+                return
+            self.backdropLoad.setPara(
+                (size[0], size[1], 1, 1, False, 1, e2(T.BG)))
+            self.backdropLoad.startDecode(flat or fileName)
+        flatart.composeAsync(fileName, size, T.fadeLayers(
+            size, 1340, 760, T.BACKDROP_FADES), "/tmp/heade2_flat", ready)
 
     def showDecoded(self, picLoad, name):
         if getattr(self, "closing", True):
