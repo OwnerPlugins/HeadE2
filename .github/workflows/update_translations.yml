@@ -27,6 +27,8 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y gettext
       - name: Update catalogues, clear wrong fuzzy entries, apply hand translations
+        env:
+          TRANSLATE_ONLINE: "0"
         run: |
           (cd "$PLUGIN" && python3 update_translations.py)
           python3 tools/fix_po.py "$PLUGIN"

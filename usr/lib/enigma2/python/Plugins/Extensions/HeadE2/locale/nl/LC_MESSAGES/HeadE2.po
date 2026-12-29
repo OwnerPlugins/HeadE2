@@ -95,7 +95,7 @@ msgid "BLUE in the HeadE2 home opens the classic menu of the image: with this on
 msgstr "BLAUW in het HeadE2-huis opent het klassieke menu van de afbeelding: als dit is ingeschakeld, behouden het klassieke menu en elk geopend scherm het uiterlijk van de skin."
 
 msgid "Back"
-msgstr "Rug"
+msgstr "Terug"
 
 msgid "Back to %s"
 msgstr "Terug naar %s"
@@ -167,7 +167,7 @@ msgid "Classic menu with the skin's look"
 msgstr "Klassiek menu met de look van de huid"
 
 msgid "Close"
-msgstr "Dichtbij"
+msgstr "Sluiten"
 
 msgid "Close the list"
 msgstr "Sluit de lijst"
@@ -782,7 +782,7 @@ msgid "Screens of the image (information, tuner, scans, plugin management, softw
 msgstr "Schermen van het beeld (informatie, tuner, scans, plug-inbeheer, software-update, flashen, back-ups, netwerk, apparaten, timers, softcam...) zien er HeadE2 uit. Gemaakt van de eigen schermen van de huid: hieronder kunt u elke groep achterlaten met het uiterlijk van de huid."
 
 msgid "Search"
-msgstr "Zoekopdracht"
+msgstr "Zoeken"
 
 msgid "Sep"
 msgstr "september"
