@@ -41,7 +41,7 @@ msgid "A smart TV style interface for Enigma2: home with live TV, channels, TV g
 msgstr "Interfejs w stylu inteligentnej telewizji dla Enigma2: dom z telewizją na żywo, kanałami, przewodnikiem telewizyjnym, nagraniami, timerami, aplikacjami, pogodą i ustawieniami, wszystko w postaci kart."
 
 msgid "About"
-msgstr "O"
+msgstr "O programie"
 
 msgid "About HeadE2"
 msgstr "O HeadE2"
@@ -95,7 +95,7 @@ msgid "BLUE in the HeadE2 home opens the classic menu of the image: with this on
 msgstr "NIEBIESKI w domu HeadE2 otwiera klasyczne menu obrazu: po włączeniu tej opcji klasyczne menu i każdy otwarty z niego ekran zachowują wygląd skóry."
 
 msgid "Back"
-msgstr "Z powrotem"
+msgstr "Wstecz"
 
 msgid "Back to %s"
 msgstr "Powrót do %s"
@@ -167,7 +167,7 @@ msgid "Classic menu with the skin's look"
 msgstr "Klasyczne menu z wyglądem skóry"
 
 msgid "Close"
-msgstr "Zamknąć"
+msgstr "Zamknij"
 
 msgid "Close the list"
 msgstr "Zamknij listę"

@@ -41,7 +41,7 @@ msgid "A smart TV style interface for Enigma2: home with live TV, channels, TV g
 msgstr "Rozhraní ve stylu chytré televize pro Enigmu2: domov s živou televizí, kanály, TV průvodcem, nahrávkami, časovači, aplikacemi, počasím a nastavením, vše jako karty."
 
 msgid "About"
-msgstr "O"
+msgstr "O aplikaci"
 
 msgid "About HeadE2"
 msgstr "O HeadE2"

@@ -107,7 +107,7 @@ msgid "Blue"
 msgstr "Blu"
 
 msgid "Bouquet"
-msgstr "Mazzo"
+msgstr "Bouquet"
 
 msgid "Bouquets and channels as cards, with the programme on now, its progress bar and a panel on the right with poster and description.\n\n• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n• On the top level: All channels, Satellites and Providers.\n• EXIT: back to TV. RED (or the '..' card): up to the bouquets. In the HeadE2 settings EXIT can go up one level instead.\n• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details (TMDB). EPG: TV guide."
 msgstr "Bouquet e canali a card, con il programma in onda, la sua barra di avanzamento e un pannello a destra con locandina e descrizione.\n\n• OK: guardi il canale, oppure apri un bouquet. La card '..' sale di un livello.\n• CH+ / CH−: bouquet successivo / precedente. 0–9: scrivi il numero del canale.\n• BLU: passi dai canali TV alla radio e ritorno. La card Radio e il tasto RADIO aprono direttamente la radio.\n• Al primo livello: Tutti i canali, Satelliti e Provider.\n• EXIT: torni alla TV. ROSSO (o la card '..'): sali ai bouquet. Nelle impostazioni di HeadE2 EXIT può invece salire di un livello.\n• GIALLO: lista classica di OpenATV, per modificare i bouquet. INFO: dettagli programma (TMDB). EPG: guida TV."
@@ -1031,7 +1031,7 @@ msgid "back"
 msgstr "indietro"
 
 msgid "bouquet"
-msgstr "mazzolino"
+msgstr "bouquet"
 
 msgid "bouquets"
 msgstr "bouquet"

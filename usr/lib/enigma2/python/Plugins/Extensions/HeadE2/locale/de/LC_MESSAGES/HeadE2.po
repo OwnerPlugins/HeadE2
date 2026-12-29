@@ -41,7 +41,7 @@ msgid "A smart TV style interface for Enigma2: home with live TV, channels, TV g
 msgstr "Eine Schnittstelle im Smart-TV-Stil für Enigma2: Zuhause mit Live-TV, Kanälen, TV-Guide, Aufnahmen, Timern, Apps, Wetter und Einstellungen, alles als Karten."
 
 msgid "About"
-msgstr "Um"
+msgstr "Über"
 
 msgid "About HeadE2"
 msgstr "Über HeadE2"
@@ -107,7 +107,7 @@ msgid "Blue"
 msgstr "Blau"
 
 msgid "Bouquet"
-msgstr "Strauß"
+msgstr "Bouquet"
 
 msgid "Bouquets and channels as cards, with the programme on now, its progress bar and a panel on the right with poster and description.\n\n• OK: watch the channel, or open a bouquet. The '..' card goes one level up.\n• CH+ / CH−: next / previous bouquet. 0–9: type a channel number.\n• BLUE: from TV channels to radio and back. The Radio card and the RADIO key open the radio directly.\n• On the top level: All channels, Satellites and Providers.\n• EXIT: back to TV. RED (or the '..' card): up to the bouquets. In the HeadE2 settings EXIT can go up one level instead.\n• YELLOW: classic OpenATV list, to edit bouquets. INFO: programme details (TMDB). EPG: TV guide."
 msgstr "Bouquets und Kanäle als Karten, mit der laufenden Sendung, ihrem Fortschrittsbalken und rechts einem Feld mit Poster und Beschreibung.\n\n• OK: den Kanal ansehen oder ein Bouquet öffnen. Die Karte '..' geht eine Ebene nach oben.\n• CH+ / CH−: nächstes / vorheriges Bouquet. 0–9: Kanalnummer eingeben.\n• BLAU: von TV-Kanälen zum Radio und zurück. Die Radio-Karte und die RADIO-Taste öffnen direkt das Radio.\n• Auf der obersten Ebene: Alle Kanäle, Satelliten und Anbieter.\n• EXIT: zurück zum Fernsehen. ROT (oder die Karte '..'): zu den Bouquets. In den HeadE2-Einstellungen kann EXIT stattdessen eine Ebene nach oben gehen.\n• GELB: klassische OpenATV-Liste, um Bouquets zu bearbeiten. INFO: Sendungsdetails (TMDB). EPG: Programmführer."

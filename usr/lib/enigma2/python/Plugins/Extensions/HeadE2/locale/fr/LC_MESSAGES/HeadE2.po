@@ -95,7 +95,7 @@ msgid "BLUE in the HeadE2 home opens the classic menu of the image: with this on
 msgstr "BLEU dans l'accueil HeadE2 ouvre le menu classique de l'image : avec cette option activée, le menu classique et chaque écran ouvert depuis celui-ci gardent l'apparence du skin."
 
 msgid "Back"
-msgstr "Dos"
+msgstr "Retour"
 
 msgid "Back to %s"
 msgstr "Retour à %s"
