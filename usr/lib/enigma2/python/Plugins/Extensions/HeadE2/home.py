@@ -544,7 +544,10 @@ class HeadE2Home(Screen):
 
         def ready(flat):
             if not getattr(self, "closing", True) and self.lastTitle == title:
-                self.decode(self.backdropLoad, self["backdrop"], flat or fileName)
+                self.decode(
+                    self.backdropLoad,
+                    self["backdrop"],
+                    flat or fileName)
         flatart.composeAsync(fileName, size, T.fadeLayers(
             size, 1340, 760, T.BACKDROP_FADES), "/tmp/heade2_flat", ready)
 

@@ -314,7 +314,8 @@ class HeadE2Event(Screen):
                 try:
                     size = self[name].instance.size()
                     if name == "backdrop" and flatart.AVAILABLE:
-                        self.flatBackdrop(fileName, (size.width(), size.height()))
+                        self.flatBackdrop(
+                            fileName, (size.width(), size.height()))
                         continue
                     picLoad.setPara(
                         (size.width(), size.height(), 1, 1, False, 1, e2(T.BG)))

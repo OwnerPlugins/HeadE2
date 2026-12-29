@@ -177,9 +177,10 @@ def fadeLayers(size, width, height, names):
              int(round(w * fx)), int(round(h * fy))) for name, x, y, w, h in names]
 
 
-# The big backdrop (580,0 1340x760) of the home and of the event page, and its fades.
-BACKDROP_FADES = [("fade_left", 0, 0, 1340, 760), ("fade_bottom", -580, 520, 1920, 560),
-                  ("fade_top", 0, 0, 1340, 260)]
+# The big backdrop (580,0 1340x760) of the home and of the event page, and
+# its fades.
+BACKDROP_FADES = [("fade_left", 0, 0, 1340, 760), ("fade_bottom", -
+                                                   580, 520, 1920, 560), ("fade_top", 0, 0, 1340, 260)]
 
 
 def fadesSkin():
